@@ -1,5 +1,17 @@
 # IA-dem — AI Automation, Regime Type, and Crossed Fragility
 
+## Linha atual (desde 11/12/2026)
+
+As seções "Modelo (reformulado — v2)", "Resultados", "Review status" e "Plano de trabalho" abaixo descrevem versões abandonadas (selectorate, fragilidade cruzada) e ficam como histórico. A linha em vigor:
+
+- **Decisão do autor (11/12/2026)**: derivar o poder político dos trabalhadores do lugar deles na produção (capacidade disruptiva) e, sobre isso, perguntar se "adotar a IA e compensar os perdedores" é um equilíbrio político. Registro, alternativas descartadas e literatura: `quality_reports/2026-12-11_caminhos-modelo-pergunta-certa.md`.
+- **Exemplo numérico do caminho 1 (concluído em 12/12/2026)**: `model/exemplo_capacidade_disruptiva.md`, com script `model/verificar_exemplo_capacidade_disruptiva.py` e tabelas em `quality_reports/2026-12-11_exemplo-capacidade-disruptiva-resultados.md`. Fórmulas conferidas por derivação independente e por solução numérica. Leitura do agente: com tarefas complementares a capacidade disruptiva se concentra em vez de cair, e o exemplo estático, sozinho, não passa no critério do autor.
+- **Decisão do autor (12/12/2026)**: seguir com um exemplo de dois períodos, considerando três transformações da industrialização que a IA pode reverter (riqueza da elite menos vulnerável à expropriação; produção dependente da cooperação de muitos; financiamento do Estado dependente de muitos) e a conjectura de que a democracia de massas depende da distribuição da indispensabilidade econômica, mesmo condicionalmente à distribuição da riqueza.
+- **Estado e decisão aberta** (de onde vem o trade-off no exemplo de dois períodos, três opções): `quality_reports/plans/2026-12-12_dois-periodos-indispensabilidade.md`. Ler antes de retomar. Traz o texto literal do autor, a tradução para o modelo e a primeira passagem à mão, ainda sem verificação.
+- **Decisão do autor (12/12/2026, depois do rascunho "Democracia e IA")**: o paper 1 trata de interesses materiais, em quatro passos: modelo unido; divisão dos trabalhadores; divisão da elite entre empresas que produzem e que consomem o algoritmo de IA; os dois juntos. A IA cobre as tarefas de quem para (caminho A). A variação de microinstituições entre países fica para um segundo paper. **Estado corrente**: `quality_reports/plans/2026-12-12_programa-interesses-materiais.md`. Ler primeiro. O exemplo de dois períodos não aparece na nova sequência; o agente o trata como suspenso até o autor dizer onde entra.
+- **Antecedentes que continuam valendo**: jogo político do esboço de 23/11/2026 (`model/mudanca_estrutural_ia_democracia.tex`, seção 2) e notas sobre trabalho relacional em `notes/`.
+- **Critério do autor para qualquer caminho de modelo**: nada de resultado óbvio ou mecânico; exige microfundação e um agente que enfrente um trade-off.
+
 ## Projeto
 
 Paper teórico-formal na tradição OEP sobre como trajetórias de automação por IA afetam a estabilidade de democracias vs. autocracias. **Autor**: cientista político (não economista). A economia é premissa importada; a contribuição é a camada política.
