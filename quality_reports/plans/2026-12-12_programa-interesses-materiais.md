@@ -20,7 +20,7 @@ Em resposta às três opções da seção 7.8 do plano anterior:
 
 | Passo | Conteúdo (autor) | Situação |
 |---|---|---|
-| 1 | Modelo em que tudo é unido: um proprietário, trabalhadores do setor $A$ agindo como um só | Primeira passagem em `model/exemplo_substituicao_e_divisao.md`, conferida por derivação independente, sem script |
+| 1 | Modelo em que tudo é unido: um proprietário, trabalhadores do setor $A$ agindo como um só | Primeira passagem em `model/exemplo_substituicao_e_divisao.md`, conferida por derivação independente e por script (1275 comparações sem falha, 14/12/2026) |
 | 2 | Divisão dos trabalhadores, como extensão do modelo básico | Idem, na mesma nota |
 | 3 | Divisão da elite: empresas que produzem o algoritmo de IA e empresas que o consomem; modelo simples em que um parâmetro define se a riqueza se concentra a montante ou a jusante; efeito sobre a divisão entre elites | Especificações candidatas propostas em 14/12/2026 (seção do passo 3 abaixo); aguarda a escolha do autor |
 | 4 | Tudo junto: elites divididas e trabalhadores divididos | Não iniciado |
@@ -135,14 +135,14 @@ Decisões de desenho dos passos 1 e 2, provisórias do agente, com alternativas 
 ## Arquivos a modificar
 
 - [ ] `model/exemplo_substituicao_e_divisao.md` (novo): passos 1 e 2
-- [ ] `model/verificar_exemplo_substituicao_e_divisao.py` (novo): verificação numérica. Escrito em 14/12/2026; em revisão por agente distinto; ainda não rodado
+- [x] `model/verificar_exemplo_substituicao_e_divisao.py` (novo): verificação numérica. Revisado em duas rodadas (65/100 e 96/100) e rodado em 14/12/2026
 - [ ] `quality_reports/` (novos): enunciado, derivação independente, revisão do script, tabelas
 - [ ] Nota do passo 3 (novo arquivo em `model/`), depois das decisões de desenho do autor
 
 ## Verificação
 
 - [x] Passos 1 e 2: derivação independente coincide com a conta à mão (12/12/2026; uma correção, na razão entre as fronteiras com massa fixa)
-- [ ] Passos 1 e 2: script revisado (grau A) antes de rodar; comparações numéricas sem falha
+- [x] Passos 1 e 2: script revisado (grau A, 96/100, na segunda rodada) antes de rodar; 1275 comparações numéricas sem falha (14/12/2026). Tabelas em `quality_reports/2026-12-14_substituicao-divisao-resultados.md`; parecer em `quality_reports/2026-12-14_substituicao-divisao-revisao-python.md`
 - [ ] Passo 3: decisões de desenho do autor registradas antes da conta
 - [ ] `literature-gap` antes de comprometer a linha
 
@@ -152,7 +152,7 @@ Citadas de memória nesta sessão, a conferir antes de entrar em qualquer texto:
 
 ## Estado
 
-1. **Situação atual.** Passos 1 e 2 feitos à mão e conferidos por derivação analítica independente (`model/exemplo_substituicao_e_divisao.md`); o script de verificação numérica está escrito (`model/verificar_exemplo_substituicao_e_divisao.py`), em revisão por agente distinto, e ainda não foi rodado. O autor decidiu em 14/12/2026 seguir para o passo 3 com o jogo de dissuasão como está. Para o passo 3 o agente propôs, com contas à mão não conferidas, três formas de pagar o produtor do algoritmo: participação no lucro (sem divisão entre elites), taxa fixa (opção 1) e preço por uso (opção 2, recomendada). Seção "Passo 3" acima.
+1. **Situação atual.** Passos 1 e 2 feitos à mão e conferidos por derivação analítica independente e por script (`model/exemplo_substituicao_e_divisao.md`, seção 8; `model/verificar_exemplo_substituicao_e_divisao.py`; 1275 comparações sem falha). A revisão do script corrigiu dois pontos da nota: o segundo pico da fronteira superior (0,1086 em $a \approx 0{,}693$) e a desigualdade da fronteira inferior. Com $\chi = 1{,}8$ o vale da alíquota sustentada some; com $\chi = 4$ o grupo perde o interesse entre $a = 0{,}667$ e $a = 0{,}8$. O autor decidiu em 14/12/2026 seguir para o passo 3 com o jogo de dissuasão como está. Para o passo 3 o agente propôs, com contas à mão não conferidas, três formas de pagar o produtor do algoritmo: participação no lucro (sem divisão entre elites), taxa fixa (opção 1) e preço por uso (opção 2, recomendada). Seção "Passo 3" acima.
 2. **Decisões.** Seção "Decisões" acima; decisões de desenho dos passos 1 e 2 na nota do modelo, seção 9 (provisórias do agente).
-3. **Próximos passos.** (a) Autor escolhe a forma de pagamento do produtor para a especificação principal do passo 3 e diz se aceita reportar três regras de referência entre as elites (conjunta, veto, basta uma). (b) Agente: corrigir o script conforme a revisão, rodar e gravar as tabelas em `quality_reports/2026-12-14_substituicao-divisao-resultados.md`. (c) Depois da escolha: derivação completa do passo 3 à mão, enunciado só com primitivas, derivação independente, nota em `model/`. (d) Autor diz onde entram os dois períodos.
+3. **Próximos passos.** (a) Autor escolhe a forma de pagamento do produtor para a especificação principal do passo 3 e diz se aceita reportar três regras de referência entre as elites (conjunta, veto, basta uma). (b) Pendência menor do script: validar mudanças de parâmetros que desalinhem as tabelas transcritas (minor n3 da segunda rodada). (c) Depois da escolha: derivação completa do passo 3 à mão, enunciado só com primitivas, derivação independente, nota em `model/`. (d) Autor diz onde entram os dois períodos.
 4. **Arquivos a ler na retomada.** Este plano; `model/exemplo_substituicao_e_divisao.md`; `model/exemplo_capacidade_disruptiva.md`; o plano anterior (seções 6 e 7).

@@ -49,13 +49,28 @@ Separar a firma americana que precifica e investe do governo americano que pode 
 - [Hall e Lerner, The Financing of R&D and Innovation](https://www.nber.org/papers/w15325). Preferência por recursos próprios e restrição financeira vinculante são hipóteses distintas.
 - [Aghion et al., Competition and Innovation](https://www.nber.org/papers/w9269). Competição e retorno incremental de inovar. O efeito sobre o esforço pode ter ambos os sinais.
 
+## Sequência M1–M5 aprovada pelo autor em 14/12/2026
+
+O autor incluiu o financiamento estatal chinês da abertura como peça central. A perda de receitas privadas pode reduzir o investimento necessário para alcançar os EUA. O jogo precisa permitir comparar abertura sem financiamento, abertura financiada e fechamento. A diferença tecnológica deve ser determinada em equilíbrio.
+
+| Etapa | Conteúdo | Situação |
+|---|---|---|
+| M1 | Competição de preços, financiamento nos dois países e investimento | Primeira formulação em dois períodos |
+| M2 | Restrição de hardware, escolha do financiamento estatal chinês e distância final | Primeira formulação com produtividade e data de disponibilidade do hardware exógenas |
+| M3 | Coerção econômica sobre terceiros | Pendente |
+| M4 | Custo político doméstico da abertura | Pendente de integração |
+| M5 | Decisão dinâmica de abertura e trajetória da distância | Pendente de integração |
+
+Em M2 a distância é entre capacidades tecnológicas. Em M5 será preciso distinguir a melhor geração de que a China dispõe da melhor geração que decide publicar. A diferença observada entre modelos abertos e fechados pode refletir as duas escolhas.
+
 ## Estado
 
 - **Prioridade do autor em 14/12.** Começar a discussão pela abertura de pesos por uma autocracia como a China, considerada a peça mais contraintuitiva. A frente A fica disponível para a integração posterior.
-- **Situação.** Primeira rodada com dois agentes de construção isolados e conferência analítica independente. As três notas e as contas dos exemplos sintéticos foram verificadas à mão. Sem scripts, estimação empírica, revisão de novidade ou solução conjunta.
+- **Situação.** [M1 e M2](../../model/ia_china_m1_m2_financiamento.md) têm uma primeira solução analítica com [conferência independente](../2026-12-14_auditoria-china-m1-m2.md). A etapa atual é discutir as hipóteses da oferta estatal e da participação da firma. Exemplos sintéticos, sem estimação, revisão de novidade ou solução conjunta M1–M5. As primeiras notas de A e B permanecem isoladas.
 - **Decisões.** O autor aprovou dividir o trabalho e fixou o foco na margem. Usar apenas mudança de regime como desfecho perderia mudanças na intensidade da preferência que preservam sua ordenação. A integração imediata dificultaria atribuir efeitos a cada mecanismo. As regras fiscais, a fiscalização empresarial na China e os exemplos são propostas dos agentes, em aberto.
 - **A.** No [modelo de mobilidade](../../model/ia_mobilidade_preferencias.md), as derivadas locais são negativas dos dois lados de um salto positivo quando a maioria preserva o serviço. A [extensão com várias atividades](../../model/ia_mobilidade_margem_continua.md) permite derivada positiva em intervalo aberto para a mesma elite. Exige distinguir atividades ao tributar, vincular as rendas dentro da atividade e permitir a saída do fornecedor por atividade. A saída em bloco com alíquota uniforme restaura o salto. No produtor, a expansão de renda externa tributável diminui o apoio à democracia, efeito que desaparece na substituição de renda igualmente tributável. Ver a [auditoria de mobilidade](../2026-12-14_auditoria-mobilidade.md).
 - **B.** Na [nota de abertura](../../model/ia_abertura_china.md), renovar a abertura pode ser ótimo mesmo quando iniciar seria desvantajoso. Isso exige uma perda política residual das cópias antigas após cessar a demanda. Ver a [auditoria de abertura](../2026-12-14_auditoria-abertura.md).
 - **Decisão sobre B.** O autor escolheu a corrida tecnológica via reinvestimento e a redução da coerção dos EUA. Os argumentos condicionais sobre preço, financiamento e vulnerabilidade foram conferidos separadamente por revisor independente. A especificação é provisória. O jogo anterior de renovação foi conferido com benefício externo dado. Seu resultado não se transfere automaticamente para o novo jogo.
-- **Próximos passos propostos.** (1) Derivar o valor da alternativa externa sob serviço fechado e pesos abertos, inclusive se o modelo americano continuar sendo usado. (2) Resolver a precificação com coerção antecipada, a decisão de investimento e a escolha chinesa. (3) Comparar a distância tecnológica na data em que o hardware chinês fica pronto e depois permitir renovação. (4) Na integração com A, distinguir intensidade da IA e idade da cópia, levando ao jogo doméstico o preço e a possibilidade de retirar o acesso.
+- **Decisão de desenho em aberto.** A oferta única e a possibilidade de uma segunda oferta após recusa produzem resultados diferentes. Financiar também o desenvolvimento fechado permite isolar o ganho de abrir sob as mesmas oportunidades de apoio. O resultado sobre o subsídio necessário depende de a firma poder obter esse apoio mesmo após recusar a abertura. O desenho dos contratos e o retorno futuro não antecipável são propostas, não decisões do autor.
+- **Próximos passos propostos.** (1) Avaliar a alternativa da firma à publicação, a origem do caixa e a restrição de hardware. (2) Em M3 incorporar preço e concessão política antecipada no mesmo jogo. (3) Em M4 rever o mecanismo de controle doméstico. (4) Em M5 derivar a idade da versão publicada e a evolução das capacidades. (5) Retomar a preferência marginal por regime em A.
 - **Leitura na retomada.** Esta nota, os modelos e auditorias acima, o [esboço inicial](2026-12-14_mobilidade-e-pesos-abertos.md) e o [programa sobre interesses materiais](2026-12-12_programa-interesses-materiais.md).

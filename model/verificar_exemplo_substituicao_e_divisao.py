@@ -10,7 +10,7 @@ O script resolve a economia, a barganha e os jogos politicos descritos em
 model/exemplo_substituicao_e_divisao.md a partir das primitivas, por metodos
 numericos que nao usam as formulas fechadas (bissecao, busca de secao aurea,
 varredura em grade, teste de melhor resposta perfil a perfil). Compara cada
-grandeza com a formula fechada correspondente e com as tabelas feitas a mao na
+grandeza com a formula fechada correspondente e com os numeros feitos a mao na
 nota, e grava o resultado em
 quality_reports/2026-12-14_substituicao-divisao-resultados.md.
 
@@ -37,21 +37,30 @@ from typing import Callable, Optional, Sequence
 ALPHA: float = 0.75              # parcela do gasto no bem A, como no exemplo conferido
 MASSA_FIXA: float = 3.0 / 22.0   # massa de cada equipe na comparacao com massa fixa (L_A/4 em a = 0,6)
 A_GRID: tuple[float, ...] = (0.30, 0.40, 0.50, 0.60, 0.65, 0.70, 0.80, 0.90)
-# Grade para os testes perfil a perfil: fora dos limiares a_n de todos os cenarios,
-# onde "preferir parar" depende de uma igualdade exata.
-A_GRID_PERFIS: tuple[float, ...] = (0.30, 0.45, 0.55, 0.58, 0.65, 0.80)
-# Aliquotas testadas perfil a perfil, como fracao da fronteira superior (a ultima fica acima dela).
-FRACOES_TAU: tuple[float, ...] = (0.25, 0.50, 0.90, 1.05)
+# Grade dos testes perfil a perfil: fora dos limiares a_n de todos os cenarios, onde
+# "preferir parar" depende de uma igualdade exata.
+A_GRID_PERFIS: tuple[float, ...] = (0.30, 0.45, 0.55, 0.58, 0.65, 0.80, 0.90)
+# Aliquotas testadas perfil a perfil, como fracao da fronteira superior (a ultima fica acima
+# dela). Fracoes fora de {1/4, 1/3, 1/2, 2/3, 3/4, 1}: com a fronteira no teto 1/r, o esforco
+# de j equipes ativas e fracao * K / j, que assim nao cai exatamente em 1.
+FRACOES_TAU: tuple[float, ...] = (0.20, 0.45, 0.90, 1.05)
+# Aliquotas do teste de Nash do perfil sem esforco, como fracao da fronteira inferior.
+FRACOES_INFERIOR: tuple[float, float] = (0.90, 1.10)
 
-TAU_STEPS: int = 400         # pontos da grade logaritmica de aliquotas em cada varredura
-TAU_PISO: float = 1e-9       # menor aliquota da grade
+TAU_STEPS: int = 400         # pontos da grade logaritmica de aliquotas nas varreduras baratas
+TAU_STEPS_NASH: int = 60     # idem, na varredura que roda o teste de Nash a cada aliquota
+TAU_PISO: float = 1e-9       # menor aliquota das grades
 TOL_ROOT: float = 1e-13      # largura final do intervalo na bissecao
 TOL_GOLD_REL: float = 1e-9   # largura final relativa na secao aurea
 TOL_EXATA: float = 1e-10     # grandezas obtidas so por bissecao
-TOL_COMPARE: float = 1e-6    # grandezas que dependem da secao aurea (precisao ~1e-8 no maximizador)
+TOL_COMPARE: float = 1e-6    # grandezas que dependem da secao aurea (erro de ate 2,4e-8 em w_A)
+# Fronteiras e equilibrio misto dependem de Y - w_A. O erro de w_A vindo da secao aurea (ate
+# 2,4e-8 nos cenarios rodados) dividido pelo menor Y - w_A das grades (0,0226) da um limite
+# superior de 1,1e-6 para o erro relativo das fronteiras; o x do equilibrio misto herda ate o dobro.
+TOL_FRONTEIRA_REL: float = 1e-5
 FOLGA_VIAVEL: float = 1e-11  # folga numerica em oposicao >= ganho do proprietario
-FOLGA_LIMIAR: float = 1e-6   # folga na leitura fraca de "preferir parar" sobre um limiar
-TOL_PAYOFF: float = 1e-9     # ganho minimo para um desvio contar como lucrativo
+FOLGA_LIMIAR: float = 1e-6   # folga, em unidades de s, na leitura fraca de "preferir parar"
+TOL_PAYOFF: float = 1e-11    # ganho minimo para um desvio contar como lucrativo
 TAU_MINIMO: float = 1e-6     # abaixo disso a fronteira e tratada como nula
 PASSOS_DESVIO: int = 400     # grade de esforcos no teste de desvios do equilibrio misto
 
@@ -70,19 +79,20 @@ class Cenario:
     k: int
     rotulo: str
     no_painel: bool
+    confere_nota: bool = False
 
 
 CENARIOS: tuple[Cenario, ...] = (
-    Cenario(2.5, 1.0, 4, "painel da nota", True),
-    Cenario(1.8, 1.0, 4, "chi baixo", True),
-    Cenario(4.0, 1.0, 4, "chi acima de alpha/(1-alpha)", True),
-    Cenario(2.5, 4.0, 3, "so verificacao: c = 4, K = 3", False),
-    Cenario(1.8, 0.25, 2, "so verificacao: c = 0,25, K = 2", False),
-    Cenario(2.5, 0.01, 4, "so verificacao: tetos de viabilidade ativos", False),
+    Cenario(2.5, 1.0, 4, "painel da nota", True, True),
+    Cenario(1.8, 1.0, 4, "custo de substituição baixo", True),
+    Cenario(4.0, 1.0, 4, "custo de substituição acima de alpha/(1-alpha)", True),
+    Cenario(2.5, 4.0, 3, "só verificação: c = 4, K = 3", False),
+    Cenario(1.8, 0.25, 2, "só verificação: c = 0,25, K = 2", False),
+    Cenario(2.5, 0.01, 4, "só verificação: tetos de viabilidade ativos", False),
 )
 
-# Tabelas feitas a mao em model/exemplo_substituicao_e_divisao.md, secao 5 (chi = 2,5; c = 1; K = 4).
-# Colunas: Y, L_A, w_A, Pi, D, r, s, n*, fronteira inferior, fronteira superior.
+# Numeros feitos a mao em model/exemplo_substituicao_e_divisao.md (chi = 2,5; c = 1; K = 4).
+# Secao 5, tabela principal. Colunas: Y, L_A, w_A, Pi, D, r, s, n*, fronteira inferior, superior.
 TABELA_NOTA: dict[float, tuple[str, ...]] = {
     0.30: ("1,2903", "0,6774", "1,2143", "0,1452", "0,1452", "1,000", "0,667", "1", "0,0664", "0,0664"),
     0.40: ("1,4286", "0,6429", "1,3333", "0,2143", "0,2143", "1,000", "1,143", "2", "0,0697", "0,0784"),
@@ -94,7 +104,7 @@ TABELA_NOTA: dict[float, tuple[str, ...]] = {
     0.90: ("3,0769", "0,2308", "1,7500", "1,9038", "0,1731", "11,00", "44,00", "nenhum", "0,0014", "0,0214"),
 }
 COLUNAS_NOTA: tuple[str, ...] = ("y", "l_a", "w", "pi", "d", "r", "s", "n_estrela", "tau_inf", "tau_sup")
-# Colunas: ideal do mediano, aliquota com expectativa de defesa, aliquota com expectativa contraria.
+# Secao 5, segunda tabela: ideal do mediano, aliquota com expectativa de defesa, com a contraria.
 TAXA_NOTA: dict[float, tuple[str, str, str]] = {
     0.30: ("0,0589", "0,0589", "0,0589"),
     0.40: ("0,0667", "0,0667", "0,0667"),
@@ -105,21 +115,25 @@ TAXA_NOTA: dict[float, tuple[str, str, str]] = {
     0.80: ("0,6000", "0,0705", "0,0050"),
     0.90: ("0,6750", "0,0214", "0,0014"),
 }
-# Razao entre as fronteiras com equipes de massa fixa (secao 4.3 da nota), na ordem de A_GRID.
+# Secao 4.3: razao entre as fronteiras com equipes de massa fixa, na ordem de A_GRID.
 RAZAO_MASSA_NOTA: tuple[str, ...] = ("1,00", "0,75", "0,40", "0,16", "0,13", "0,12", "0,15", "0,35")
-# Equilibrio misto da secao 4.4 da nota: a, aliquota, x, probabilidade de implementacao.
+# Secao 4.4: a, aliquota, x, probabilidade de implementacao no equilibrio misto.
 MISTO_NOTA: tuple[float, float, str, str] = (0.30, 0.05, "0,571", "0,47")
-# Extremos da fronteira superior na secao 5 da nota: (posicao, tolerancia da posicao, valor).
+# Secao 5: limiares escritos e a folga Y - w_A em a_chi.
+LIMIARES_NOTA: dict[str, str] = {"a_1": "0,3750", "a_2": "0,5000", "a_3": "0,5625",
+                                 "a_chi": "0,6000", "a_m": "0,667"}
+FOLGA_EM_A_CHI_NOTA: str = "0,068"
+# Secao 5: extremos da fronteira superior (nome, posicao, tolerancia da posicao, valor).
 EXTREMOS_NOTA: tuple[tuple[str, float, float, str], ...] = (
     ("primeiro pico", 4.0 / 9.0, 2e-3, "0,080"),
     ("vale", 0.6, 2e-3, "0,048"),
-    ("segundo pico", 0.69, 5e-3, "0,1085"),
+    ("segundo pico", 0.693, 2e-3, "0,1086"),
 )
 
 
 @dataclass
 class Comparacao:
-    """Uma comparacao entre a solucao numerica e uma referencia (formula fechada ou tabela da nota)."""
+    """Uma comparacao entre a solucao numerica e uma referencia (formula fechada ou numero da nota)."""
 
     nome: str
     erro: float
@@ -152,7 +166,7 @@ def bissecao(f: Callable[[float], float], lo: float, hi: float,
 
 def secao_aurea_max(f: Callable[[float], float], lo: float, hi: float,
                     tol_rel: float = TOL_GOLD_REL, max_iter: int = 500) -> float:
-    """Maximizador de f unimodal em [lo, hi]; para quando o intervalo encolhe a tol_rel da largura inicial."""
+    """Maximizador de f unimodal em [lo, hi]; para quando o intervalo encolhe a tol_rel da largura."""
     if hi <= lo:
         return lo
     limite = tol_rel * (hi - lo)
@@ -176,21 +190,21 @@ def secao_aurea_max(f: Callable[[float], float], lo: float, hi: float,
     return 0.5 * (lo + hi)
 
 
-def maior_aliquota(indicador: Callable[[float], bool]) -> float:
+def maior_aliquota(indicador: Callable[[float], bool], passos: int = TAU_STEPS) -> float:
     """Maior aliquota em (0, 1] com indicador verdadeiro.
 
     Varre uma grade logaritmica, exige que o conjunto verdadeiro seja um intervalo
     inicial da grade (sem isso a nocao de fronteira nao se aplica) e refina a troca
     por bissecao. Devolve 0 se o indicador e falso em toda a grade.
     """
-    grade = [TAU_PISO * (1.0 / TAU_PISO) ** (i / (TAU_STEPS - 1)) for i in range(TAU_STEPS)]
+    grade = [TAU_PISO * (1.0 / TAU_PISO) ** (i / (passos - 1)) for i in range(passos)]
     valores = [indicador(tau) for tau in grade]
     if not any(valores):
         return 0.0
     ultimo = max(i for i, valor in enumerate(valores) if valor)
     if not all(valores[: ultimo + 1]):
         raise RuntimeError("o conjunto de aliquotas sustentadas nao e um intervalo inicial")
-    if ultimo == TAU_STEPS - 1:
+    if ultimo == passos - 1:
         return 1.0
     lo, hi = grade[ultimo], grade[ultimo + 1]
     while hi - lo > TOL_ROOT:
@@ -238,12 +252,14 @@ def economia_fechada(a: float, alpha: float, chi: float) -> Economia:
         w = 1.0 + a / (2.0 * (1.0 - a))
         pi = sigma / 2.0
         d = sigma / 2.0
+        r = 1.0
     else:
         w = (1.0 + chi) / 2.0
         pi = sigma - 0.5 * (chi - 1.0) * l_a
         d = 0.5 * (chi - 1.0) * l_a
+        r = 2.0 * a / ((chi - 1.0) * (1.0 - a)) - 1.0
     return {"a": a, "alpha": alpha, "chi": chi, "y": y, "l_a": l_a, "sigma": sigma,
-            "w": w, "pi": pi, "d": d, "r": pi / d}
+            "w": w, "pi": pi, "d": d, "r": r}
 
 
 def perda_de_fluxo(eco: Economia, massa_parada: float) -> float:
@@ -274,8 +290,12 @@ def utilidade(tau: float, renda: float, y: float) -> float:
 
 
 def interesse(tau: float, renda: float, y: float) -> float:
-    """Ganho de um trabalhador com a aliquota tau em relacao a aliquota zero."""
-    return utilidade(tau, renda, y) - utilidade(0.0, renda, y)
+    """Ganho de um trabalhador com a aliquota tau em relacao a aliquota zero.
+
+    E utilidade(tau) - utilidade(0), escrita sem cancelamento: tau (Y - renda) - tau^2 Y / 2.
+    A diferenca direta das utilidades perde o sinal por arredondamento quando Y - renda e nulo.
+    """
+    return tau * (y - renda) - 0.5 * tau * tau * y
 
 
 # ---------------------------------------------------------------------------
@@ -290,6 +310,7 @@ def esforco_minimo(tau: float, eco: Economia, massa_equipe: float,
     ganho = tau * eco["pi"]
 
     def falta(esforco: float) -> float:
+        """Oposicao menos o ganho do proprietario, com a equipe no esforco dado."""
         return oposicao([esforco, *outros], massa_equipe, eco) - ganho
 
     if falta(0.0) >= -FOLGA_VIAVEL:
@@ -315,23 +336,13 @@ def defesa_possivel_equipes(tau: float, eco: Economia, c: float, k: int) -> bool
 
     Esforco acima de sqrt(2 V / c) custa mais do que o interesse. Com todas as
     equipes nesse esforco (ou em 1, se menor), a oposicao tem de alcancar o ganho.
+    E, por construcao, a mesma desigualdade do grupo unido.
     """
     valor = interesse(tau, eco["w"], eco["y"])
     if valor <= 0.0:
         return False
     teto = min(1.0, math.sqrt(2.0 * valor / c))
     return oposicao([teto] * k, eco["l_a"] / k, eco) >= tau * eco["pi"] - FOLGA_VIAVEL
-
-
-def fronteiras_numericas(eco: Economia, c: float, k: int, massa_fixa: float) -> dict[str, float]:
-    """Fronteiras por varredura e bissecao, sem formula fechada."""
-    l_a = eco["l_a"]
-    return {
-        "unida": maior_aliquota(lambda tau: defesa_compensa(tau, eco, c, l_a)),
-        "sup_equipes": maior_aliquota(lambda tau: defesa_possivel_equipes(tau, eco, c, k)),
-        "inf_equipes": maior_aliquota(lambda tau: defesa_compensa(tau, eco, c, l_a / k)),
-        "inf_massa": maior_aliquota(lambda tau: defesa_compensa(tau, eco, c, min(massa_fixa, l_a))),
-    }
 
 
 def fronteira_fechada(eco: Economia, c: float, multiplo: float) -> float:
@@ -356,6 +367,7 @@ def fronteiras_fechadas(eco: Economia, c: float, k: int, massa_fixa: float) -> d
     k_massa = eco["l_a"] / min(massa_fixa, eco["l_a"])
     return {
         "unida": unida,
+        "sup_necessaria": unida,
         "sup_equipes": unida,
         "inf_equipes": fronteira_fechada(eco, c, max(1.0, s_fechado(eco, k))),
         "inf_massa": fronteira_fechada(eco, c, max(1.0, s_fechado(eco, k_massa))),
@@ -363,10 +375,14 @@ def fronteiras_fechadas(eco: Economia, c: float, k: int, massa_fixa: float) -> d
 
 
 def n_estrela_numerico(eco: Economia, k: int) -> Optional[int]:
-    """Menor numero de equipes paradas com que o proprietario prefere (fracamente) parar a producao."""
-    massa = eco["l_a"] / k
+    """Menor numero de equipes paradas com que o proprietario prefere (fracamente) parar a producao.
+
+    Com n equipes paradas ele para se substituir nao rende fluxo positivo, isto e, se
+    Pi <= n delta. A folga da leitura fraca e medida em unidades de s = Pi / delta.
+    """
+    delta = (eco["chi"] - eco["w"]) * eco["l_a"] / k
     for n in range(1, k + 1):
-        if eco["pi"] - (eco["chi"] - eco["w"]) * n * massa <= FOLGA_LIMIAR:
+        if eco["pi"] / delta <= n + FOLGA_LIMIAR:
             return n
     return None
 
@@ -388,7 +404,7 @@ def renda_do_mediano(eco: Economia) -> tuple[str, float]:
     """Grupo e renda do eleitor mediano: trabalhador de A se L_A > 1/2, de servicos caso contrario."""
     if eco["l_a"] > 0.5:
         return "A", eco["w"]
-    return "servicos", 1.0
+    return "serviços", 1.0
 
 
 # ---------------------------------------------------------------------------
@@ -422,6 +438,7 @@ def esforco_comum(tau: float, eco: Economia, massa_equipe: float, ativas: int) -
     ganho = tau * eco["pi"]
 
     def falta(esforco: float) -> float:
+        """Oposicao menos o ganho do proprietario, com as equipes ativas no esforco dado."""
         return oposicao([esforco] * ativas, massa_equipe, eco) - ganho
 
     falta_final = falta(1.0)
@@ -433,7 +450,7 @@ def esforco_comum(tau: float, eco: Economia, massa_equipe: float, ativas: int) -
 
 
 def ativas_em_equilibrio_numerico(tau: float, eco: Economia, c: float, k: int) -> set[int]:
-    """Numeros j para os quais 'j equipes com o mesmo esforco, as demais paradas em zero' e equilibrio de defesa."""
+    """Numeros j para os quais 'j equipes com o mesmo esforco, as demais em zero' e equilibrio de defesa."""
     massa = eco["l_a"] / k
     aprovados: set[int] = set()
     for j in range(1, k + 1):
@@ -444,6 +461,17 @@ def ativas_em_equilibrio_numerico(tau: float, eco: Economia, c: float, k: int) -
         if e_equilibrio(perfil, tau, eco, c, massa):
             aprovados.add(j)
     return aprovados
+
+
+def existe_defesa_equipes(tau: float, eco: Economia, c: float, k: int) -> bool:
+    """Algum perfil com j equipes de esforco igual passa no teste de Nash como equilibrio de defesa.
+
+    Exige interesse positivo: sem isso, a folga TOL_PAYOFF aprovaria perfis de custo
+    infimo quando o grupo nao ganha nada com as eleicoes.
+    """
+    if interesse(tau, eco["w"], eco["y"]) <= 0.0:
+        return False
+    return bool(ativas_em_equilibrio_numerico(tau, eco, c, k))
 
 
 def ativas_em_equilibrio_fechado(tau: float, eco: Economia, c: float, k: int) -> set[int]:
@@ -458,6 +486,22 @@ def ativas_em_equilibrio_fechado(tau: float, eco: Economia, c: float, k: int) ->
         if esforco <= 1.0 and valor >= 0.5 * c * esforco * esforco:
             aprovados.add(j)
     return aprovados
+
+
+def fronteiras_numericas(eco: Economia, c: float, k: int, massa_fixa: float) -> dict[str, float]:
+    """Fronteiras por varredura e bissecao, sem formula fechada.
+
+    'sup_equipes' vem do teste de Nash (existe perfil de defesa em equilibrio);
+    'sup_necessaria' vem da condicao necessaria, igual por construcao a do grupo unido.
+    """
+    l_a = eco["l_a"]
+    return {
+        "unida": maior_aliquota(lambda tau: defesa_compensa(tau, eco, c, l_a)),
+        "sup_necessaria": maior_aliquota(lambda tau: defesa_possivel_equipes(tau, eco, c, k)),
+        "sup_equipes": maior_aliquota(lambda tau: existe_defesa_equipes(tau, eco, c, k), TAU_STEPS_NASH),
+        "inf_equipes": maior_aliquota(lambda tau: defesa_compensa(tau, eco, c, l_a / k)),
+        "inf_massa": maior_aliquota(lambda tau: defesa_compensa(tau, eco, c, min(massa_fixa, l_a))),
+    }
 
 
 def misto_numerico(tau: float, eco: Economia, c: float, k: int) -> Optional[tuple[float, float, float]]:
@@ -501,19 +545,32 @@ def misto_fechado(tau: float, eco: Economia, c: float, k: int) -> tuple[float, f
 # ---------------------------------------------------------------------------
 # Limiares
 # ---------------------------------------------------------------------------
+def folga_de_interesse(a: float, alpha: float, chi: float) -> float:
+    """Y - w_A na economia numerica: positivo quando o grupo A quer redistribuicao."""
+    eco = economia_numerica(a, alpha, chi)
+    return eco["y"] - eco["w"]
+
+
 def limiares_numericos(alpha: float, chi: float, k: int) -> dict[str, float]:
-    """a_chi, a_n para n = 1..K e o maximo da oposicao maxima, por bissecao e secao aurea."""
+    """a_chi, a_n para n < K, a_m e o maximo da oposicao maxima, por bissecao e secao aurea.
+
+    a_K nao entra: Pi - K delta = Sigma - (chi - 1) L_A para qualquer premio, de modo que a
+    funcao cuja raiz define a_K e a mesma que define a_chi.
+    """
     def substituir_todos(a: float) -> float:
+        """Fluxo do proprietario se substituir todos: positivo no regime de substituicao."""
         eco = economia_numerica(a, alpha, chi)
         return eco["sigma"] - (chi - 1.0) * eco["l_a"]
 
     def folga_ao_substituir(a: float, n: int) -> float:
+        """Fluxo do proprietario se substituir n equipes paradas."""
         eco = economia_numerica(a, alpha, chi)
         return eco["pi"] - (chi - eco["w"]) * n * eco["l_a"] / k
 
     limiares = {"a_chi": bissecao(substituir_todos, 1e-6, 1.0 - 1e-6)}
-    for n in range(1, k + 1):
+    for n in range(1, k):
         limiares[f"a_{n}"] = bissecao(lambda a, n=n: folga_ao_substituir(a, n), 1e-6, 1.0 - 1e-6)
+    limiares["a_m"] = bissecao(lambda a: 0.5 - economia_numerica(a, alpha, chi)["l_a"], 1e-6, 1.0 - 1e-6)
     a_pico = secao_aurea_max(lambda a: economia_numerica(a, alpha, chi)["d"], 0.01, 0.99)
     limiares["a_pico_d"] = a_pico
     limiares["d_max"] = economia_numerica(a_pico, alpha, chi)["d"]
@@ -521,19 +578,14 @@ def limiares_numericos(alpha: float, chi: float, k: int) -> dict[str, float]:
 
 
 def limiares_fechados(alpha: float, chi: float, k: int) -> dict[str, float]:
-    """Os mesmos limiares pelas formulas das secoes 3.1 e 4.2 da nota."""
+    """Os mesmos limiares pelas formulas das secoes 3.1, 4.2 e 5 da nota."""
     limiares = {"a_chi": (chi - 1.0) / chi}
-    for n in range(1, k + 1):
+    for n in range(1, k):
         limiares[f"a_{n}"] = 2.0 * n * (chi - 1.0) / (k + n * (2.0 * chi - 1.0))
+    limiares["a_m"] = (2.0 * alpha - 1.0) / alpha
     limiares["a_pico_d"] = (chi - 1.0) / chi
     limiares["d_max"] = (chi - 1.0) * alpha / (2.0 * (chi - alpha * (chi - 1.0)))
     return limiares
-
-
-def folga_de_interesse(a: float, alpha: float, chi: float) -> float:
-    """Y - w_A na economia numerica: positivo quando o grupo A quer redistribuicao."""
-    eco = economia_numerica(a, alpha, chi)
-    return eco["y"] - eco["w"]
 
 
 # ---------------------------------------------------------------------------
@@ -546,21 +598,43 @@ def conferir(nome: str, numerico: float, referencia: float, tol: float, tipo: st
     registro.append(Comparacao(nome, erro, tol, tipo, erro <= tol))
 
 
+def conferir_fronteira(nome: str, numerico: float, fechado: float, tipo: str,
+                       registro: list[Comparacao]) -> None:
+    """Registra uma fronteira: erro relativo ao valor fechado, ou absoluto quando ele e nulo.
+
+    Fronteiras nulas (grupo sem interesse) comparam zero com zero e recebem tipo proprio.
+    """
+    if fechado <= TAU_MINIMO:
+        erro = abs(numerico - fechado)
+        registro.append(Comparacao(nome, erro, TOL_COMPARE, "fronteira nula", erro <= TOL_COMPARE))
+        return
+    erro = abs(numerico - fechado) / fechado
+    registro.append(Comparacao(nome, erro, TOL_FRONTEIRA_REL, tipo, erro <= TOL_FRONTEIRA_REL))
+
+
 def conferir_logico(nome: str, condicao: bool, tipo: str, registro: list[Comparacao]) -> None:
     """Registra uma checagem de verdadeiro ou falso (erro 0 ou 1, tolerancia 0,5)."""
     registro.append(Comparacao(nome, 0.0 if condicao else 1.0, 0.5, tipo, condicao))
 
 
-def ler_nota(texto: str) -> tuple[float, float]:
-    """Valor e tolerancia de arredondamento de um numero escrito a mao com virgula decimal."""
-    casas = len(texto.split(",")[1]) if "," in texto else 0
-    return float(texto.replace(",", ".")), 0.51 * 10.0 ** (-casas)
+def conferir_nota(nome: str, valor: float, escrito: str, registro: list[Comparacao]) -> None:
+    """Compara um valor com o numero escrito a mao na nota, com a tolerancia do arredondamento.
+
+    A tolerancia e 0,51 unidade da ultima casa escrita, para absorver metades exatas.
+    """
+    casas = len(escrito.split(",")[1]) if "," in escrito else 0
+    referencia = float(escrito.replace(",", "."))
+    tol = 0.51 * 10.0 ** (-casas)
+    erro = abs(valor - referencia)
+    registro.append(Comparacao(f"nota: {nome}", erro, tol, "nota", erro <= tol))
 
 
 def fmt(x: Optional[float], casas: int = 4) -> str:
-    """Numero com virgula decimal; 'nenhum' para None."""
+    """Numero com virgula decimal; 'nenhum' para None e 'n.d.' para valor indefinido."""
     if x is None:
         return "nenhum"
+    if math.isnan(x):
+        return "n.d."
     return f"{x:.{casas}f}".replace(".", ",")
 
 
@@ -574,55 +648,68 @@ def tabela(cabecalho: Sequence[str], linhas: Sequence[Sequence[str]]) -> list[st
 # ---------------------------------------------------------------------------
 # Analise por cenario
 # ---------------------------------------------------------------------------
-def analisar_cenario(cen: Cenario, registro: list[Comparacao]) -> list[str]:
-    """Roda todas as comparacoes de um cenario e devolve o bloco de texto correspondente."""
+def analisar_limiares(cen: Cenario, registro: list[Comparacao], chi_novo: bool,
+                      chi_k_novo: bool) -> list[str]:
+    """Limiares e interesse do grupo A; o que so depende de chi e conferido uma vez por chi."""
     marca = f"chi={cen.chi}, c={cen.c}, K={cen.k}"
-    texto: list[str] = [f"## Cenario: {cen.rotulo} ($\\chi = {fmt(cen.chi, 2)}$, $c = {fmt(cen.c, 2)}$, $K = {cen.k}$)", ""]
-
-    # Limiares
     lim_num = limiares_numericos(ALPHA, cen.chi, cen.k)
     lim_fec = limiares_fechados(ALPHA, cen.chi, cen.k)
     for chave, valor in lim_fec.items():
-        conferir(f"{marca}: limiar {chave}", lim_num[chave], valor, TOL_COMPARE, "limiar", registro)
-    texto.append("Limiares (numerico): " + "; ".join(
-        f"{chave} = {fmt(lim_num[chave])}" for chave in lim_fec) + ".")
+        depende_de_k = chave.startswith("a_") and chave[2:].isdigit()
+        if (depende_de_k and chi_k_novo) or (not depende_de_k and chi_novo):
+            conferir(f"{marca}: limiar {chave}", lim_num[chave], valor, TOL_COMPARE, "limiar", registro)
+    texto = ["Limiares (numérico): " + "; ".join(
+        f"{chave} = {fmt(lim_num[chave])}" for chave in lim_fec) + "."]
 
-    # Interesse do grupo A na redistribuicao
+    if cen.confere_nota:
+        for chave, escrito in LIMIARES_NOTA.items():
+            conferir_nota(f"limiar {chave}", lim_num[chave], escrito, registro)
+        conferir_nota("Y - w_A em a_chi", folga_de_interesse(lim_num["a_chi"], ALPHA, cen.chi),
+                      FOLGA_EM_A_CHI_NOTA, registro)
+
     grade_fina = [i / 1000.0 for i in range(1, 1000)]
     menor_folga = min(folga_de_interesse(a, ALPHA, cen.chi) for a in grade_fina)
-    corte = ALPHA / (1.0 - ALPHA)
-    if cen.chi < corte:
-        conferir_logico(f"{marca}: Y > w_A em toda a grade de a (chi < alpha/(1-alpha))",
-                        menor_folga > 0.0, "interesse", registro)
-        texto.append(f"Menor valor de $Y - w_A$ na grade de $a$: {fmt(menor_folga, 5)} (positivo: o grupo mantem o interesse).")
+    if cen.chi < ALPHA / (1.0 - ALPHA):
+        if chi_novo:
+            conferir_logico(f"{marca}: Y > w_A em toda a grade de a (chi < alpha/(1-alpha))",
+                            menor_folga > 0.0, "interesse", registro)
+        texto.append(f"Menor valor de $Y - w_A$ na grade de $a$: {fmt(menor_folga, 5)} "
+                     "(positivo: o grupo mantém o interesse).")
     else:
-        a_0 = bissecao(lambda a: -folga_de_interesse(a, ALPHA, cen.chi), 0.01, lim_fec["a_chi"])
-        a_volta = bissecao(lambda a: folga_de_interesse(a, ALPHA, cen.chi), lim_fec["a_chi"], 0.999)
-        conferir(f"{marca}: a_0 (perde o interesse)", a_0, (2.0 * ALPHA - 1.0) / ALPHA,
-                 TOL_COMPARE, "interesse", registro)
-        conferir(f"{marca}: a' (interesse volta)", a_volta, (cen.chi - 1.0) / (ALPHA * (cen.chi + 1.0)),
-                 TOL_COMPARE, "interesse", registro)
-        conferir_logico(f"{marca}: Y < w_A em algum ponto (chi >= alpha/(1-alpha))",
-                        menor_folga < 0.0, "interesse", registro)
-        texto.append(f"O grupo perde o interesse em $a_0 = {fmt(a_0)}$ e o recupera em $a' = {fmt(a_volta)}$.")
+        a_0 = bissecao(lambda a: -folga_de_interesse(a, ALPHA, cen.chi), 0.01, lim_num["a_chi"])
+        a_volta = bissecao(lambda a: folga_de_interesse(a, ALPHA, cen.chi), lim_num["a_chi"], 0.999)
+        if chi_novo:
+            conferir(f"{marca}: a_0 (perde o interesse)", a_0, (2.0 * ALPHA - 1.0) / ALPHA,
+                     TOL_COMPARE, "interesse", registro)
+            conferir(f"{marca}: a' (interesse volta)", a_volta,
+                     (cen.chi - 1.0) / (ALPHA * (cen.chi + 1.0)), TOL_COMPARE, "interesse", registro)
+            conferir_logico(f"{marca}: Y < w_A em algum ponto (chi >= alpha/(1-alpha))",
+                            menor_folga < 0.0, "interesse", registro)
+        texto.append(f"O grupo perde o interesse em $a_0 = {fmt(a_0)}$ e o recupera em "
+                     f"$a' = {fmt(a_volta)}$.")
     texto.append("")
+    return texto
 
-    # Painel em A_GRID
+
+def analisar_painel(cen: Cenario, registro: list[Comparacao], chi_novo: bool) -> list[str]:
+    """Economia, barganha, fronteiras e aliquotas em A_GRID; devolve as tabelas do cenario."""
+    marca = f"chi={cen.chi}, c={cen.c}, K={cen.k}"
     linhas_painel: list[list[str]] = []
     linhas_taxa: list[list[str]] = []
-    razoes_massa: list[float] = []
-    for a in A_GRID:
+    for indice, a in enumerate(A_GRID):
         num = economia_numerica(a, ALPHA, cen.chi)
         fec = economia_fechada(a, ALPHA, cen.chi)
-        for chave in ("y", "l_a", "sigma"):
-            conferir(f"{marca}, a={a}: {chave}", num[chave], fec[chave], TOL_EXATA, "economia", registro)
-        for chave in ("w", "pi", "d", "r"):
-            conferir(f"{marca}, a={a}: {chave}", num[chave], fec[chave], TOL_COMPARE, "barganha", registro)
+        if chi_novo:
+            for chave in ("y", "l_a", "sigma"):
+                conferir(f"{marca}, a={a}: {chave}", num[chave], fec[chave], TOL_EXATA, "economia", registro)
+            for chave in ("w", "pi", "d", "r"):
+                conferir(f"{marca}, a={a}: {chave}", num[chave], fec[chave], TOL_COMPARE, "barganha", registro)
 
         f_num = fronteiras_numericas(num, cen.c, cen.k, MASSA_FIXA)
         f_fec = fronteiras_fechadas(fec, cen.c, cen.k, MASSA_FIXA)
         for chave, valor in f_fec.items():
-            conferir(f"{marca}, a={a}: fronteira {chave}", f_num[chave], valor, TOL_COMPARE, "fronteira", registro)
+            tipo = "fronteira: condição necessária" if chave == "sup_necessaria" else "fronteira"
+            conferir_fronteira(f"{marca}, a={a}: fronteira {chave}", f_num[chave], valor, tipo, registro)
 
         n_num = n_estrela_numerico(num, cen.k)
         conferir_logico(f"{marca}, a={a}: n*", n_num == n_estrela_fechado(fec, cen.k), "n*", registro)
@@ -631,33 +718,33 @@ def analisar_cenario(cen: Cenario, registro: list[Comparacao]) -> list[str]:
 
         grupo, renda = renda_do_mediano(num)
         ideal_num = aliquota_ideal_numerica(renda, num["y"])
-        renda_fec = fec["w"] if fec["l_a"] > 0.5 else 1.0
-        ideal_fec = max(0.0, 1.0 - renda_fec / fec["y"])
-        conferir(f"{marca}, a={a}: ideal do mediano", ideal_num, ideal_fec, TOL_COMPARE, "aliquota", registro)
+        if chi_novo:
+            renda_fec = fec["w"] if fec["l_a"] > 0.5 else 1.0
+            conferir(f"{marca}, a={a}: ideal do mediano", ideal_num,
+                     max(0.0, 1.0 - renda_fec / fec["y"]), TOL_COMPARE, "aliquota", registro)
         taxa_defesa = min(ideal_num, f_num["unida"])
         taxa_contraria = min(ideal_num, f_num["inf_equipes"])
         razao_massa = f_num["inf_massa"] / f_num["unida"] if f_num["unida"] > TAU_MINIMO else math.nan
-        razoes_massa.append(razao_massa)
 
-        if cen.rotulo == "painel da nota":
-            valores = {"y": num["y"], "l_a": num["l_a"], "w": num["w"], "pi": num["pi"], "d": num["d"],
-                       "r": num["r"], "s": s_num, "tau_inf": f_num["inf_equipes"], "tau_sup": f_num["unida"]}
+        if cen.confere_nota:
+            valores = {"y": num["y"], "l_a": num["l_a"], "w": num["w"], "pi": num["pi"],
+                       "d": num["d"], "r": num["r"], "s": s_num,
+                       "tau_inf": f_num["inf_equipes"], "tau_sup": f_num["unida"]}
             for coluna, escrito in zip(COLUNAS_NOTA, TABELA_NOTA[a]):
                 if coluna == "n_estrela":
                     esperado = None if escrito == "nenhum" else int(escrito)
-                    conferir_logico(f"nota, a={a}: n*", n_num == esperado, "nota", registro)
-                    continue
-                referencia, tol = ler_nota(escrito)
-                registro.append(Comparacao(f"nota, a={a}: {coluna}", abs(valores[coluna] - referencia),
-                                           tol, "nota", abs(valores[coluna] - referencia) <= tol))
+                    conferir_logico(f"nota: a={a}, n*", n_num == esperado, "nota", registro)
+                else:
+                    conferir_nota(f"a={a}, {coluna}", valores[coluna], escrito, registro)
             for nome, valor, escrito in zip(("ideal do mediano", "aliquota com defesa", "aliquota contraria"),
                                             (ideal_num, taxa_defesa, taxa_contraria), TAXA_NOTA[a]):
-                referencia, tol = ler_nota(escrito)
-                registro.append(Comparacao(f"nota, a={a}: {nome}", abs(valor - referencia),
-                                           tol, "nota", abs(valor - referencia) <= tol))
-            referencia, tol = ler_nota(RAZAO_MASSA_NOTA[A_GRID.index(a)])
-            registro.append(Comparacao(f"nota, a={a}: razao com massa fixa", abs(razao_massa - referencia),
-                                       tol, "nota", abs(razao_massa - referencia) <= tol))
+                conferir_nota(f"a={a}, {nome}", valor, escrito, registro)
+            conferir_nota(f"a={a}, razao com massa fixa", razao_massa, RAZAO_MASSA_NOTA[indice], registro)
+            # Secao 5 da nota: os tetos de viabilidade nao restringem em nenhuma linha.
+            conferir_logico(f"nota: a={a}, teto de viabilidade nao restringe a fronteira superior",
+                            num["r"] * f_num["unida"] < 1.0 - TOL_COMPARE, "nota", registro)
+            conferir_logico(f"nota: a={a}, teto de viabilidade nao restringe a fronteira inferior",
+                            max(1.0, s_num) * f_num["inf_equipes"] < 1.0 - TOL_COMPARE, "nota", registro)
 
         linhas_painel.append([fmt(a, 2), fmt(num["y"]), fmt(num["l_a"]), fmt(num["w"]), fmt(num["pi"]),
                               fmt(num["d"]), fmt(num["r"], 3), fmt(s_num, 3),
@@ -666,17 +753,23 @@ def analisar_cenario(cen: Cenario, registro: list[Comparacao]) -> list[str]:
                               fmt(razao_massa, 2)])
         linhas_taxa.append([fmt(a, 2), grupo, fmt(ideal_num), fmt(taxa_defesa), fmt(taxa_contraria)])
 
-    if cen.no_painel:
-        texto.extend(tabela(("$a$", "$Y$", "$L_A$", "$w_A$", "$\\Pi$", "$D$", "$r$", "$s$", "$n^*$",
-                             "$\\underline\\tau$", "$\\bar\\tau$ (unido)", "$\\bar\\tau$ (equipes)",
-                             "razao, massa fixa"), linhas_painel))
-        texto.append("")
-        texto.extend(tabela(("$a$", "Mediano", "Ideal do mediano", "Com expectativa de defesa",
-                             "Com expectativa contraria"), linhas_taxa))
-        texto.append("")
+    if not cen.no_painel:
+        return []
+    texto = tabela(("$a$", "$Y$", "$L_A$", "$w_A$", "$\\Pi$", "$D$", "$r$", "$s$", "$n^*$",
+                    "$\\underline\\tau$", "$\\bar\\tau$ (grupo unido)",
+                    "$\\bar\\tau$ (equipes, teste de Nash)", "razão, massa fixa"), linhas_painel)
+    texto.append("")
+    texto.extend(tabela(("$a$", "Mediano", "Ideal do mediano", "Com expectativa de defesa",
+                         "Com expectativa contrária"), linhas_taxa))
+    texto.append("")
+    return texto
 
-    # Testes perfil a perfil e equilibrio misto
+
+def analisar_perfis(cen: Cenario, registro: list[Comparacao]) -> list[str]:
+    """Testes de Nash perfil a perfil e equilibrio misto em A_GRID_PERFIS."""
+    marca = f"chi={cen.chi}, c={cen.c}, K={cen.k}"
     pontos = 0
+    pulados: list[str] = []
     divergencias: list[str] = []
     linhas_misto: list[list[str]] = []
     for a in A_GRID_PERFIS:
@@ -684,6 +777,7 @@ def analisar_cenario(cen: Cenario, registro: list[Comparacao]) -> list[str]:
         fec = economia_fechada(a, ALPHA, cen.chi)
         fronteira = fronteira_fechada(fec, cen.c, fec["r"])
         if fronteira <= TAU_MINIMO:
+            pulados.append(fmt(a, 2))
             continue
         for fracao in FRACOES_TAU:
             tau = fracao * fronteira
@@ -691,7 +785,8 @@ def analisar_cenario(cen: Cenario, registro: list[Comparacao]) -> list[str]:
             previsto = ativas_em_equilibrio_fechado(tau, fec, cen.c, cen.k)
             pontos += 1
             if achado != previsto:
-                divergencias.append(f"a={a}, tau={tau:.6f}: numerico {sorted(achado)}, formula {sorted(previsto)}")
+                divergencias.append(f"a={a}, tau={tau:.6f}: numérico {sorted(achado)}, "
+                                    f"fórmula {sorted(previsto)}")
             conferir_logico(f"{marca}, a={a}, tau={fracao} tau_sup: perfis de defesa em equilibrio",
                             achado == previsto, "perfil", registro)
             if fracao > 1.0:
@@ -700,7 +795,17 @@ def analisar_cenario(cen: Cenario, registro: list[Comparacao]) -> list[str]:
             else:
                 conferir_logico(f"{marca}, a={a}, tau={fracao} tau_sup: existe perfil de defesa",
                                 bool(achado), "perfil", registro)
+
         inferior = fronteira_fechada(fec, cen.c, max(1.0, s_fechado(fec, cen.k)))
+        massa = num["l_a"] / cen.k
+        abaixo, acima = FRACOES_INFERIOR
+        conferir_logico(f"{marca}, a={a}: sem esforco nao e equilibrio em {abaixo} tau_inf",
+                        not e_equilibrio([0.0] * cen.k, abaixo * inferior, num, cen.c, massa),
+                        "perfil", registro)
+        conferir_logico(f"{marca}, a={a}: sem esforco e equilibrio em {acima} tau_inf",
+                        e_equilibrio([0.0] * cen.k, acima * inferior, num, cen.c, massa),
+                        "perfil", registro)
+
         tau_misto = 0.5 * inferior
         misto = misto_numerico(tau_misto, num, cen.c, cen.k)
         conferir_logico(f"{marca}, a={a}: equilibrio misto existe abaixo da fronteira inferior",
@@ -708,44 +813,59 @@ def analisar_cenario(cen: Cenario, registro: list[Comparacao]) -> list[str]:
         if misto is not None:
             x_num, prob_num, desvio = misto
             x_fec, prob_fec = misto_fechado(tau_misto, fec, cen.c, cen.k)
-            conferir(f"{marca}, a={a}: misto, x", x_num, x_fec, TOL_COMPARE, "misto", registro)
-            conferir(f"{marca}, a={a}: misto, probabilidade", prob_num, prob_fec, TOL_COMPARE, "misto", registro)
+            conferir(f"{marca}, a={a}: misto, x", x_num, x_fec, TOL_FRONTEIRA_REL, "misto", registro)
+            conferir(f"{marca}, a={a}: misto, probabilidade", prob_num, prob_fec, TOL_FRONTEIRA_REL,
+                     "misto", registro)
             conferir_logico(f"{marca}, a={a}: misto sem desvio puro lucrativo", desvio <= TOL_PAYOFF,
-                            "misto", registro)
+                            "misto: desvios", registro)
             linhas_misto.append([fmt(a, 2), fmt(tau_misto, 5), fmt(x_num, 4), fmt(prob_num, 4)])
-    texto.append(f"Perfis de defesa testados por melhor resposta em {pontos} pares ($a$, $\\tau$); "
-                 f"divergencias em relacao a secao 4.3 da nota: {len(divergencias)}.")
+
+    texto = [f"Perfis de defesa testados por melhor resposta em {pontos} pares ($a$, $\\tau$); "
+             f"divergências em relação à seção 4.3 da nota: {len(divergencias)}."]
     texto.extend(f"- {item}" for item in divergencias)
+    if pulados:
+        texto.append("Pontos de $a$ pulados nesses testes, porque a fronteira superior é nula: "
+                     + "; ".join(pulados) + ".")
     texto.append("")
     if cen.no_painel and linhas_misto:
-        texto.append("Equilibrio misto simetrico em $\\tau = \\underline\\tau/2$:")
+        texto.append("Equilíbrio misto simétrico em $\\tau = \\underline\\tau/2$:")
         texto.append("")
-        texto.extend(tabela(("$a$", "$\\tau$", "$x$", "Prob. de implementacao"), linhas_misto))
+        texto.extend(tabela(("$a$", "$\\tau$", "$x$", "Prob. de implementação"), linhas_misto))
         texto.append("")
+    return texto
+
+
+def analisar_cenario(cen: Cenario, registro: list[Comparacao], chi_novo: bool,
+                     chi_k_novo: bool) -> list[str]:
+    """Roda todas as comparacoes de um cenario e devolve o bloco de texto correspondente."""
+    texto = [f"## Cenário: {cen.rotulo} ($\\chi = {fmt(cen.chi, 2)}$, $c = {fmt(cen.c, 2)}$, "
+             f"$K = {cen.k}$)", ""]
+    texto.extend(analisar_limiares(cen, registro, chi_novo, chi_k_novo))
+    texto.extend(analisar_painel(cen, registro, chi_novo))
+    texto.extend(analisar_perfis(cen, registro))
     return texto
 
 
 def conferir_misto_da_nota(registro: list[Comparacao]) -> list[str]:
     """Confere o exemplo de equilibrio misto da secao 4.4 da nota."""
     a, tau, x_escrito, prob_escrita = MISTO_NOTA
-    cen = CENARIOS[0]
+    cen = next(item for item in CENARIOS if item.confere_nota)
     misto = misto_numerico(tau, economia_numerica(a, ALPHA, cen.chi), cen.c, cen.k)
     if misto is None:
         conferir_logico("nota: equilibrio misto da secao 4.4 existe", False, "nota", registro)
-        return ["Equilibrio misto da secao 4.4 da nota: nao encontrado."]
-    for nome, valor, escrito in (("x", misto[0], x_escrito), ("probabilidade", misto[1], prob_escrita)):
-        referencia, tol = ler_nota(escrito)
-        registro.append(Comparacao(f"nota: misto em a={a}, tau={tau}, {nome}", abs(valor - referencia),
-                                   tol, "nota", abs(valor - referencia) <= tol))
-    return [f"Equilibrio misto da secao 4.4 da nota ($a = {fmt(a, 2)}$, $\\tau = {fmt(tau, 2)}$): "
-            f"$x = {fmt(misto[0])}$, probabilidade de implementacao {fmt(misto[1])}."]
+        return ["Equilíbrio misto da seção 4.4 da nota: não encontrado."]
+    conferir_nota(f"misto em a={a}, tau={tau}, x", misto[0], x_escrito, registro)
+    conferir_nota(f"misto em a={a}, tau={tau}, probabilidade", misto[1], prob_escrita, registro)
+    return [f"Equilíbrio misto da seção 4.4 da nota ($a = {fmt(a, 2)}$, $\\tau = {fmt(tau, 2)}$): "
+            f"$x = {fmt(misto[0])}$, probabilidade de implementação {fmt(misto[1])}."]
 
 
 def conferir_extremos_da_nota(registro: list[Comparacao]) -> list[str]:
     """Localiza os picos e o vale da fronteira superior no painel da nota e compara com a secao 5."""
-    cen = CENARIOS[0]
+    cen = next(item for item in CENARIOS if item.confere_nota)
 
     def fronteira(a: float) -> float:
+        """Fronteira do grupo unido no grau de automacao a."""
         eco = economia_numerica(a, ALPHA, cen.chi)
         return maior_aliquota(lambda tau: defesa_compensa(tau, eco, cen.c, eco["l_a"]))
 
@@ -757,10 +877,10 @@ def conferir_extremos_da_nota(registro: list[Comparacao]) -> list[str]:
                if valores[i] < valores[i - 1] and valores[i] <= valores[i + 1]]
     conferir_logico("nota: a fronteira superior tem dois maximos locais na grade", len(maximos) == 2,
                     "nota", registro)
-    conferir_logico("nota: a fronteira superior tem um minimo local interior na grade", len(minimos) == 1,
-                    "nota", registro)
-    texto = [f"Extremos locais da fronteira superior na grade de passo 0,02: {len(maximos)} maximos, "
-             f"{len(minimos)} minimo interior."]
+    conferir_logico("nota: a fronteira superior tem um minimo local interior na grade",
+                    len(minimos) == 1, "nota", registro)
+    texto = [f"Extremos locais da fronteira superior na grade de passo 0,02: {len(maximos)} máximos, "
+             f"{len(minimos)} mínimo interior."]
     if len(maximos) != 2 or len(minimos) != 1:
         return texto
     achados = (
@@ -770,68 +890,128 @@ def conferir_extremos_da_nota(registro: list[Comparacao]) -> list[str]:
     )
     for (nome, posicao, tol_posicao, escrito), achado in zip(EXTREMOS_NOTA, achados):
         valor = fronteira(achado)
-        referencia, tol = ler_nota(escrito)
-        registro.append(Comparacao(f"nota: {nome}, posicao", abs(achado - posicao), tol_posicao, "nota",
-                                   abs(achado - posicao) <= tol_posicao))
-        registro.append(Comparacao(f"nota: {nome}, valor", abs(valor - referencia), tol, "nota",
-                                   abs(valor - referencia) <= tol))
-        texto.append(f"- {nome}: $a = {fmt(achado)}$, $\\bar\\tau = {fmt(valor)}$.")
+        erro = abs(achado - posicao)
+        registro.append(Comparacao(f"nota: {nome}, posicao", erro, tol_posicao, "nota", erro <= tol_posicao))
+        conferir_nota(f"{nome}, valor", valor, escrito, registro)
+        texto.append(f"- {nome}: $a = {fmt(achado)}$, $\\bar\\tau = {fmt(valor, 5)}$.")
     return texto
 
 
 # ---------------------------------------------------------------------------
 # Execucao
 # ---------------------------------------------------------------------------
-def rodar() -> int:
-    """Roda todos os cenarios, grava o relatorio e devolve o numero de comparacoes que falharam."""
-    registro: list[Comparacao] = []
-    corpo: list[str] = []
+def validar_parametros() -> None:
+    """Recusa parametros fora do dominio em que as formulas e as bissecoes valem."""
+    if not 0.5 < ALPHA < 1.0:
+        raise ValueError("ALPHA deve estar em (1/2, 1): o mediano precisa poder ser do grupo A")
+    if sum(cen.confere_nota for cen in CENARIOS) != 1:
+        raise ValueError("exatamente um cenario deve conferir a nota")
     for cen in CENARIOS:
-        corpo.extend(analisar_cenario(cen, registro))
-    corpo.append("## Itens da nota fora das tabelas")
-    corpo.append("")
-    corpo.extend(conferir_misto_da_nota(registro))
-    corpo.append("")
-    corpo.extend(conferir_extremos_da_nota(registro))
-    corpo.append("")
+        if cen.chi <= 1.0 or cen.c <= 0.0 or cen.k < 2:
+            raise ValueError(f"cenario '{cen.rotulo}': exige chi > 1, c > 0 e K >= 2")
+        if cen.chi >= (1.0 + ALPHA) / (1.0 - ALPHA):
+            raise ValueError(f"cenario '{cen.rotulo}': com chi >= (1+alpha)/(1-alpha) o interesse nao volta")
 
+
+def protegido(nome: str, bloco: Callable[[], list[str]], registro: list[Comparacao]) -> list[str]:
+    """Roda um bloco de analise; uma excecao vira falha registrada e o relatorio segue."""
+    try:
+        return bloco()
+    except (RuntimeError, ValueError) as erro:
+        conferir_logico(f"{nome}: abortado ({erro})", False, "execução", registro)
+        return [f"{nome}: abortado por exceção: {erro}", ""]
+
+
+def cabecalho(registro: list[Comparacao]) -> list[str]:
+    """Titulo, parametros, alcance das comparacoes e resumo por tipo."""
     falhas = [item for item in registro if not item.ok]
-    tipos = sorted({item.tipo for item in registro})
     linhas_resumo = []
-    for tipo in tipos:
+    for tipo in sorted({item.tipo for item in registro}):
         do_tipo = [item for item in registro if item.tipo == tipo]
+        erros = [item.erro for item in do_tipo if not math.isnan(item.erro)]
         linhas_resumo.append([tipo, str(len(do_tipo)), str(sum(not item.ok for item in do_tipo)),
-                              f"{max(item.erro for item in do_tipo):.2e}",
+                              f"{max(erros):.2e}" if erros else "n.d.",
                               f"{max(item.tol for item in do_tipo):.2e}"])
-
-    cabeca = [
-        "# Verificacao numerica: substituicao por IA e divisao em equipes (passos 1 e 2)",
+    texto = [
+        "# Verificação numérica: substituição por IA e divisão em equipes (passos 1 e 2)",
         "",
         "**Data**: 2026-12-14",
-        "**Script**: `model/verificar_exemplo_substituicao_e_divisao.py` (comando: `python3 -I model/verificar_exemplo_substituicao_e_divisao.py`)",
+        "**Script**: `model/verificar_exemplo_substituicao_e_divisao.py` "
+        "(comando: `python3 -I model/verificar_exemplo_substituicao_e_divisao.py`)",
         "**Nota conferida**: `model/exemplo_substituicao_e_divisao.md`",
+        f"**Parâmetros**: $\\alpha = {fmt(ALPHA, 2)}$; massa fixa $m = {fmt(MASSA_FIXA, 4)}$; grade de "
+        f"alíquotas logarítmica de {TAU_PISO:.0e} a 1 com {TAU_STEPS} pontos ({TAU_STEPS_NASH} na "
+        "varredura com teste de Nash), refinada por bisseção.",
+        f"**Tolerâncias**: {TOL_EXATA:.0e} (só bisseção); {TOL_COMPARE:.0e} (dependem da seção áurea); "
+        f"{TOL_FRONTEIRA_REL:.0e} (fronteiras, erro relativo ao valor; equilíbrio misto, erro absoluto); "
+        "números da nota: 0,51 unidade da última casa escrita.",
         "",
-        "Cada grandeza e obtida das primitivas por metodo numerico (bissecao, secao aurea, varredura de "
-        "aliquotas, teste de melhor resposta) e comparada com a formula fechada da nota. No painel da nota, "
-        "os numeros tambem sao comparados com as tabelas feitas a mao, com tolerancia igual ao arredondamento "
-        "de cada casa escrita. Os testes perfil a perfil usam uma grade de $a$ fora dos limiares $a_n$.",
+        "Cada grandeza é obtida das primitivas por método numérico (bisseção, seção áurea, varredura de "
+        "alíquotas, teste de melhor resposta) e comparada com a fórmula fechada da nota. No painel da "
+        "nota, os números também são comparados com os feitos à mão. Os testes perfil a perfil usam uma "
+        "grade de $a$ fora dos limiares $a_n$.",
+        "",
+        "## Alcance das comparações",
+        "",
+        "- Economia, salário, lucro, $D$, $r$, $a_\\chi$, $a_m$, máximo de $D$, interesse e ideal do "
+        "mediano não dependem de $c$ nem de $K$: são conferidos uma vez por valor de $\\chi$. Os limiares "
+        "$a_n$ são conferidos uma vez por par ($\\chi$, $K$). $s$ e $n^*$ são conferidos em todos os "
+        "cenários, e os do cenário de tetos de viabilidade repetem os do painel da nota.",
+        "- $a_K$ não é comparado em separado: a função cuja raiz o define é a mesma de $a_\\chi$.",
+        "- Tipo \"fronteira: condição necessária\": coincide por construção com a condição do grupo "
+        "unido. A fronteira superior do jogo das equipes é conferida pelo tipo \"fronteira\" na chave "
+        "`sup_equipes`, obtida do teste de Nash sobre perfis com $j$ equipes de esforço igual.",
+        "- Tipo \"fronteira nula\": zero contra zero, nos pontos em que o grupo não tem interesse.",
+        "- Tipo \"misto: desvios\": passa por construção, salvo erro nos pesos binomiais ou na integral "
+        "da oposição.",
+        "- Tipo \"perfil\": cobre perfis com $j$ equipes de esforço igual e o perfil sem esforço; perfis "
+        "de defesa com esforços diferentes não são testados.",
+        "- A coluna \"Maior erro\" do resumo é relativa ao valor no tipo \"fronteira\"; nos demais tipos "
+        "de fórmula é dividida por $\\max\\{1, |\\text{referência}|\\}$, isto é, absoluta para grandezas "
+        "menores que 1; é absoluta no tipo \"nota\" e vale 0 ou 1 nas checagens lógicas.",
         "",
         "## Resumo",
         "",
-        f"Comparacoes: {len(registro)}. Falhas: {len(falhas)}.",
+        f"Comparações: {len(registro)}. Falhas: {len(falhas)}.",
         "",
     ]
-    cabeca.extend(tabela(("Tipo", "Comparacoes", "Falhas", "Maior erro", "Maior tolerancia"), linhas_resumo))
-    cabeca.append("")
+    texto.extend(tabela(("Tipo", "Comparações", "Falhas", "Maior erro", "Maior tolerância"), linhas_resumo))
+    texto.append("")
     if falhas:
-        cabeca.append("### Falhas")
-        cabeca.append("")
-        cabeca.extend(f"- {item.nome}: erro {item.erro:.3e}, tolerancia {item.tol:.1e} ({item.tipo})"
-                      for item in falhas)
-        cabeca.append("")
+        texto.append("### Falhas")
+        texto.append("")
+        texto.extend(f"- {item.nome}: erro {item.erro:.3e}, tolerância {item.tol:.1e} ({item.tipo})"
+                     for item in falhas)
+        texto.append("")
+    return texto
 
+
+def rodar() -> int:
+    """Roda todos os cenarios, grava o relatorio e devolve o numero de comparacoes que falharam."""
+    validar_parametros()
+    registro: list[Comparacao] = []
+    corpo: list[str] = []
+    chis_vistos: set[float] = set()
+    pares_vistos: set[tuple[float, int]] = set()
+    for cen in CENARIOS:
+        chi_novo = cen.chi not in chis_vistos
+        chi_k_novo = (cen.chi, cen.k) not in pares_vistos
+        chis_vistos.add(cen.chi)
+        pares_vistos.add((cen.chi, cen.k))
+        corpo.extend(protegido(
+            f"Cenário {cen.rotulo}",
+            lambda cen=cen, a=chi_novo, b=chi_k_novo: analisar_cenario(cen, registro, a, b),
+            registro))
+    corpo.append("## Itens da nota fora das tabelas")
+    corpo.append("")
+    corpo.extend(protegido("Equilíbrio misto da nota", lambda: conferir_misto_da_nota(registro), registro))
+    corpo.append("")
+    corpo.extend(protegido("Extremos da fronteira", lambda: conferir_extremos_da_nota(registro), registro))
+    corpo.append("")
+
+    falhas = [item for item in registro if not item.ok]
     SAIDA.parent.mkdir(parents=True, exist_ok=True)
-    SAIDA.write_text("\n".join(cabeca + corpo) + "\n", encoding="utf-8")
+    SAIDA.write_text("\n".join(cabecalho(registro) + corpo) + "\n", encoding="utf-8")
     print(f"Comparacoes: {len(registro)}. Falhas: {len(falhas)}. Relatorio: {SAIDA.relative_to(RAIZ)}")
     for item in falhas:
         print(f"FALHA: {item.nome}: erro {item.erro:.3e}, tolerancia {item.tol:.1e}")

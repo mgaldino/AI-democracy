@@ -368,3 +368,219 @@ Nesses pontos $\underline\tau$ é o termo de dissuasão, e $x = c\,m^2/(Y + 2c\,
 - **Valores esperados.** Contas à mão, com quatro a seis casas.
 - **Tempo de execução.** Estimo de 15 a 40 segundos (cerca de 8 milhões de avaliações de `oposicao`); a primeira opção de correção de M2(a) acrescenta de 5 a 20 milhões, conforme a grade.
 - **Modelagem da nota.** Conferi o script contra a nota. As escolhas de desenho da seção 9 e as objeções da seção 8 da nota ficam fora desta revisão.
+
+## Segunda rodada
+
+**Data**: 2026-12-14
+**Método**: leitura estática integral da versão reescrita (as 1019 linhas, sem me apoiar na lista de mudanças informada), com a skill `review-python`, anterior à primeira execução. O script não foi executado, nem trechos dele, e nenhum arquivo do projeto foi editado além deste parecer. As contas foram feitas à mão. As conferências por máquina leram o arquivo como texto, sem executá-lo; estão descritas na seção "O que não pude verificar nesta rodada".
+**Versão revisada**: SHA-256 `6cafdaf8c36f348b316fe44867dd847329130c77d8030530251be5b346d61ad3` (1019 linhas).
+**Nota conferida**: SHA-256 `871ade13911f356b29d9afa2a2a042bedef2970b50870c19ab8946c3c5fb5c64`. Mudaram, em relação à primeira rodada, a fronteira inferior da seção 4.3 (linhas 91 e 93), o segundo pico da seção 5 (linha 127) e duas linhas da tabela de comparação da seção 8. As duas tabelas da seção 5 estão iguais.
+**Arquivo de resultados**: `quality_reports/2026-12-14_substituicao-divisao-resultados.md` não existe; o script continua sem ter sido rodado.
+
+### Resumo
+
+Os doze achados da primeira rodada (C1, M1, as cinco partes de M2, m1 a m5) foram tratados. Dez estão resolvidos; M2(d) e m3 estão resolvidos no essencial e deixam um resíduo cada (n4 e n3, abaixo). A reescrita não introduziu bug de domínio, exceção nem falha espúria que eu tenha encontrado. As respostas às três perguntas desta rodada são: sim, nenhuma, sim. `TOL_PAYOFF = 1e-11` não gera reprovação espúria nos pontos testados (o ganho numérico de desvio chega a 1,3e-13). A conta do comentário de `TOL_FRONTEIRA_REL` está certa como limite superior e imprecisa na redação (n2).
+
+Restam quatro problemas menores. Três são de registro (o que o relatório e um comentário afirmam) e um é de robustez a mudança de parâmetros. Nenhum altera o resultado de qualquer comparação com os parâmetros atuais.
+
+### Nota geral: A (96/100)
+
+**LIBERADO PARA RODAR.**
+
+| # | Severidade | Problema | Dedução |
+|---|---|---|---|
+| n1 | Minor | O relatório descreve como relativo um erro que o código calcula em termos absolutos: $x$ e probabilidade do equilíbrio misto, e a coluna "Maior erro" (linhas 593-597, 815-817, 944-946, 967-968) | -1 |
+| n2 | Minor | Comentário de `TOL_FRONTEIRA_REL`: o limite de 1,1e-6 combina grandezas de pontos diferentes e não vale para $x$ do equilíbrio misto, que herda até o dobro (linhas 57-59) | -1 |
+| n3 | Minor | `protegido` só captura `RuntimeError` e `ValueError`; `validar_parametros` não confere a estrutura de que as tabelas transcritas dependem, e um `KeyError` encerraria a execução sem relatório (linhas 915-921, 902-912, 664-665, 732) | -1 |
+| n4 | Minor | $s$ e $n^*$ são conferidos nos seis cenários; o texto "Alcance das comparações" diz que a barganha é conferida uma vez por $\chi$, e 16 entradas do cenário 6 repetem as do cenário 1 (linhas 713-716, 955-957) | -1 |
+| | | **Total** | **-4** |
+
+Itens listados na rubrica de scripts Python: nenhuma dedução. `ast.parse` aceita o arquivo; só há imports da biblioteca padrão, em ordem e todos usados; não há caminho absoluto; não há aleatoriedade; as 51 funções (incluídas as internas) têm anotação de retorno e docstring; o relatório sai em tabelas Markdown; nenhum bug de domínio encontrado.
+
+**Escolha que fica com quem coordena**, com os lados de cada opção:
+
+- **Rodar a versão atual.** Ganha: resultado imediato, com a versão exatamente como revisada (hash acima). Perde: o arquivo de resultados sai com três frases imprecisas no cabeçalho (n1 e n4). Nenhum número muda. Corrigir depois exige rodar de novo, cerca de um minuto, para regravar o cabeçalho.
+- **Corrigir antes só os textos e rodar.** São três literais do cabeçalho e um comentário (linhas 944-946, 955-957, 967-968 e 57-59; redações sugeridas em n1, n2 e n4). Nenhuma conta muda. Ganha: um único arquivo de resultados, com cabeçalho exato. Perde: a versão executada deixa de ser a do hash revisado, e quem coordena precisa confirmar que só essas linhas mudaram.
+- **Corrigir os quatro, com mudança de código em n1 e n3, e pedir terceira rodada.** Ganha robustez a mudanças futuras de parâmetros. Perde mais um ciclo, por problemas que não se manifestam com os parâmetros atuais.
+
+Recomendo a segunda. A primeira é aceitável pela rubrica (nota acima de 90).
+
+### Situação de cada achado da primeira rodada
+
+| Achado | Situação | Evidência no arquivo |
+|---|---|---|
+| C1. Exceção em $\chi = 4$, $a = 0{,}8$ | **Resolvido** | `interesse` sem cancelamento (linhas 291-297): o sinal de $V_A$ segue o de $Y - w_A$ numérico em qualquer $\tau$. `protegido` (linhas 915-921) envolve cada cenário e os dois itens fora das tabelas (linhas 998-1001, 1004, 1006); a gravação (linhas 1010-1011) é alcançada depois de `RuntimeError` ou `ValueError`. Resíduo: n3. |
+| M1. Frações sobre o teto | **Resolvido** | `FRACOES_TAU = (0.20, 0.45, 0.90, 1.05)` (linha 46). Com a fronteira no teto, $e_j = fK/j$ vale 0,2 a 4,2 e nunca 1 para $K \in \{2, 3, 4\}$; o valor mais próximo de 1 é 0,9. O comentário das linhas 43-45 está correto. |
+| M2(a). Fronteira superior com equipes | **Resolvido** | `existe_defesa_equipes` (linhas 465-473) varrida por `maior_aliquota` com 60 pontos (linha 500). A condição necessária ficou na chave `sup_necessaria` (linha 499), com tipo próprio (linha 710). |
+| M2(b). Fórmula de $r$ | **Resolvido** | `r = 1.0` no gargalo (linha 254) e $2a/((\chi-1)(1-a)) - 1$ na substituição (linha 259), como na seção 3.1. |
+| M2(c). Desvios do equilíbrio misto | **Resolvido por declaração** | Tipo "misto: desvios" (linhas 818-819) e item no "Alcance das comparações" (linhas 963-964). |
+| M2(d). Repetições entre cenários | **Parcial** | Economia, barganha, limiares que só dependem de $\chi$, interesse e ideal do mediano entram uma vez por $\chi$ (linhas 656-659, 672, 680, 701-705, 720-723); $a_n$ uma vez por par ($\chi$, $K$); $a_K$ saiu (linhas 556-557, 570, 582). Restam $s$ e $n^*$: n4. |
+| M2(e). Zero contra zero | **Resolvido** | Tipo "fronteira nula" (linhas 606-609), dez entradas em $\chi = 4$, $a = 0{,}7$ e $0{,}8$. |
+| m1. Seção 5 sem conferência | **Resolvido** | `LIMIARES_NOTA` e `FOLGA_EM_A_CHI_NOTA` (linhas 122-124, 663-667); $a_m$ por bisseção de $L_A = 1/2$ (linhas 572, 584); tetos de viabilidade (linhas 742-746). |
+| m2. $\chi = 4$ sem regime de substituição nos perfis | **Resolvido** | 0,90 em `A_GRID_PERFIS` (linha 42); pontos pulados registrados (linhas 778-780, 825-827). |
+| m3. Parâmetros sem validação | **Resolvido, com resíduo** | `validar_parametros` (linhas 902-912), chamada na linha 988. Resíduo: n3. |
+| m4. Variável morta e `nan` | **Resolvido** | `razoes_massa` saiu; `fmt` devolve "n.d." (linhas 635-636); o máximo ignora `nan` (linhas 930-932). |
+| m5. Unidades de `FOLGA_LIMIAR`; tolerância das fronteiras | **Resolvido** | `n_estrela_numerico` testa $\Pi/\delta \le n + $ folga (linhas 382-385); `conferir_fronteira` usa erro relativo ao valor fechado (linhas 600-611). |
+| N1 e N2 (nota do modelo) | **Corrigidos na nota** | Linha 127: "segundo pico em $a \approx 0{,}693$ (0,1086)"; linha 91: desigualdade estrita. `EXTREMOS_NOTA` acompanha (linha 129). Ver N4 abaixo. |
+
+Sugestões de estilo da primeira rodada adotadas: `conferir_nota` (linhas 619-628); campo `confere_nota` (linha 81); cabeçalho com parâmetros e tolerâncias (linhas 941-946); enquadramento de $a_0$ e $a'$ com `lim_num["a_chi"]` (linhas 678-679); teste de Nash do perfil sem esforço (linhas 798-806); `analisar_cenario` dividida (linhas 650, 693, 767, 837); docstrings nas funções internas. Não adotadas: linhas longas (68 passam de 99 colunas), amostra de perfis assimétricos, ponto com $L_A < m$ na massa fixa.
+
+### Respostas às três perguntas desta rodada
+
+#### 1. O conjunto verdadeiro de `existe_defesa_equipes` é intervalo inicial na grade de 60 pontos?
+
+Sim, nos 48 pares (cenário, $a$), pela análise à mão. A grade vai de 1e-9 a 1 com razão $10^{9/59} = 1{,}42$ entre pontos.
+
+**Abaixo da fronteira, o perfil com $j^* = \min\{K, n^*\}$ equipes ativas é aprovado em todos os pontos da grade.** Passo a passo:
+
+- `esforco_comum` devolve $e = \tau r$ com erro de até 2,8e-14 (a bisseção em $[0, 1]$ para depois de 44 divisões, com largura 5,7e-14). $Z$ fica a menos de 6e-14 do ganho, e `retirada` é verdadeira pela folga de 1e-11.
+- Cada equipe ativa é pivotal já no primeiro ponto da grade. Sem ela faltam $\tau\,\Pi\rho$ de oposição, com $\rho = [\ell(j^*) - \ell(j^*-1)]/\ell(j^*)$. O menor $\Pi\rho$ nos 48 pontos é 0,0268 ($\chi = 2{,}5$, $K = 4$, $a = 0{,}40$, onde $s = 1{,}143$), o que dá 2,7e-11 em $\tau = 10^{-9}$, acima de `FOLGA_VIAVEL`. Nos demais pontos $\Pi\rho \ge 0{,}046$.
+- O melhor desvio da equipe pivotal é o esforço mínimo recalculado, que difere de $e$ só pelo erro de bisseção (conta na seção seguinte). `melhor > atual + TOL_PAYOFF` é falso.
+- Para as equipes inativas, `oposicao([0.0, *outros])` recebe o mesmo multiconjunto de esforços do perfil e devolve o mesmo número; `melhor` e `atual` são iguais.
+- Se a pivotalidade falhasse pela folga em algum ponto baixo da grade, o perfil ainda seria aprovado enquanto $\tfrac{c}{2}e^2 \le 10^{-11}$. Uma faixa de reprovação exigiria $\Pi\rho < 2{,}2 \cdot 10^{-6}\sqrt{c}\,r$, o que só ocorre sobre um limiar exato.
+
+**Acima da fronteira nenhum perfil é aprovado.** Quando o termo de dissuasão é o que vale, $V_A - \tfrac{c}{2}e^2 = -\tau (Y - w_A)(\tau/\bar\tau - 1)$ e a reprovação começa em $\bar\tau + 10^{-11}/(Y - w_A)$, deslocamento de no máximo 4,4e-10 (2,9e-8 em termos relativos, em $\chi = 4$, $a = 0{,}65$). Quando o teto é o que vale (cenário com $c = 0{,}01$, $a = 0{,}8$ e $0{,}9$), `esforco_comum` devolve `None` a partir de $1/r + 10^{-11}/\Pi$. Perfis com menos equipes exigem mais esforço e caem antes. Com $V_A \le 0$ a guarda da linha 471 devolve falso.
+
+**Pontos especiais.**
+
+- $a = 0{,}5 = a_2$ ($\chi = 2{,}5$, $K = 4$; cenários 1 e 6). $\Pi - 2\delta$ numérico vale $-\eta/2$, com $\eta$ o erro do prêmio na seção áurea: módulo de até 2,4e-9 e sinal desconhecido. Nos dois sinais o perfil com duas equipes tem $\rho \approx 1/2$ e é aprovado até $\bar\tau(1 - 6 \cdot 10^{-9})$ ou mais. O perfil com três equipes é aprovado ou reprovado conforme o ruído, sem efeito sobre a união.
+- $a = 0{,}6 = a_\chi$ ($K = 4$ e $K = 3$). $\Pi - K\delta = \Sigma - (\chi-1)L_A$ não depende do prêmio e vale zero a menos de 1e-16; $\rho = 1/K$.
+- $\chi = 4$, $a = 0{,}7$. $Y - w_A = -0{,}061$; o indicador é falso em toda a grade, a fronteira sai 0 e a comparação "fronteira nula" tem erro 0.
+- $\chi = 4$, $a = 0{,}8$. $Y - w_A$ numérico tem módulo de até 2,4e-8 e sinal desconhecido. Se for negativo ou nulo, tudo falso e fronteira 0. Se for positivo, igual a $\Delta$, o indicador é verdadeiro exatamente onde `interesse > 0`, isto é, para $\tau < 0{,}8\,\Delta \le 1{,}9 \cdot 10^{-8}$: ali os ganhos são menores que 1e-15 e `TOL_PAYOFF` aprova todo perfil viável. O conjunto é intervalo inicial (vazio se $\Delta < 1{,}25 \cdot 10^{-9}$), e o valor devolvido, de até 1,9e-8, passa pela tolerância absoluta de 1e-6. Ver O1.
+
+Os outros quatro indicadores (`defesa_compensa` com três massas e `defesa_possivel_equipes`) também dão intervalo inicial na grade de 400 pontos, inclusive em $\chi = 4$, $a = 0{,}8$: com a forma nova de `interesse`, a razão entre interesse e custo cai pelo menos 5% a cada passo da grade (razão 1,053), e o ruído que a bisseção do esforço põe no custo é de 6e-5, em termos relativos, no pior ponto ($\tau = 10^{-9}$).
+
+#### 2. Nova exceção, falha espúria ou aprovação de erro real?
+
+Nenhuma encontrada.
+
+**Exceções.** As bisseções novas têm troca de sinal garantida: $a_m$ (linha 572) vale $-0{,}25$ em 1e-6 e $+0{,}5$ em $1 - 10^{-6}$, com $L_A$ decrescente em $a$; $a_0$ e $a'$ com `lim_num["a_chi"]` (linhas 678-679) mantêm os sinais conferidos na primeira rodada. Não há divisão por zero: `conferir_fronteira` só divide por `fechado` acima de 1e-6; `razao_massa` é protegida. As chaves de `LIMIARES_NOTA` existem em `lim_num` para $K = 4$. Tabelas com o mesmo número de colunas no cabeçalho e nas linhas (13, 5, 4, 5). `conferir_nota` com `nan` registra falha sem exceção.
+
+**Falhas espúrias.** Conferi quatro fontes possíveis.
+
+- Empates de teto com as frações novas: resolvidos (M1).
+- Empates de custo. O perfil com $j$ ativas é equilíbrio até $f = R_j = (Y + c\,r^2)/(Y + c\,m_j^2)$, com $m_j = \max\{s/j, 1\}$. Calculei $R_j$ nos 41 pontos testados, para todo $j$. Os mais próximos de uma fração testada: 0,9042 contra 0,90 (cenário 1, $a = 0{,}58$, $j = 3$); 0,4525 contra 0,45 (cenário 4, $a = 0{,}80$, $j = 2$); 0,4460 contra 0,45 (cenário 4, $a = 0{,}90$, $j = 2$); 0,4425 contra 0,45 (cenário 2, $a = 0{,}45$, $j = 2$); 0,2066 e 0,2064 contra 0,20 (cenários 1 e 4, $a = 0{,}58$, $j = 1$). A margem mínima é 0,5% em $\tau$, o que corresponde a 1,9e-5 em ganho, contra ruído relativo da ordem de 1e-6.
+- Tolerância relativa das fronteiras: o maior erro relativo previsto é 7e-7 ($\chi = 4$, $a = 0{,}65$), contra 1e-5.
+- Números novos da nota: limiares com erro da ordem de 1e-8 contra 5,1e-5; $a_m$ com 3,3e-4 contra 5,1e-4; $Y - w_A$ em $a_\chi$ com 1,8e-4 contra 5,1e-4; tetos com $r\,\bar\tau \le 0{,}31$ e $\max\{1,s\}\,\underline\tau \le 0{,}09$ contra 1; segundo pico com posição a 3e-4 de 0,693 (tolerância 2e-3) e valor 0,108553, a 4,7e-5 de 0,1086 (tolerância 5,1e-5).
+
+**Aprovação de erro real.** Nenhuma via nova. `conferir_fronteira` reprova fronteira numérica nula contra fórmula positiva (erro relativo 1) e fronteira numérica positiva contra fórmula nula (erro absoluto acima de 1e-6). A tolerância relativa de 1e-5 fecha o exemplo que dei em m5: trocar $Y + cs^2$ por $cs^2$ em $\chi = 1{,}8$, $K = 4$, $a = 0{,}9$ muda a fronteira inferior em 4,2e-4 relativo e agora falha. No cenário com $c = 0{,}01$, nos pontos em que o termo de dissuasão vale, a fronteira do teste de Nash fica de 0,5% a 2% abaixo do limite de interesse $2(Y - w_A)/Y$, de modo que a tolerância distingue as duas. Três limites de alcance continuam, todos declarados no relatório ou apontados abaixo: só perfis com $j$ equipes de esforço igual; a verificação de intervalo inicial com 60 pontos é mais fraca que com 400 (O2); $x$ do equilíbrio misto é comparado em termos absolutos (n1).
+
+#### 3. O perfil sem esforço é equilíbrio em $1{,}1\,\underline\tau$ nos pontos de `A_GRID_PERFIS` dos seis cenários?
+
+Sim, nos 41 pontos testados (sete por cenário; em $\chi = 4$ o ponto $a = 0{,}80$ é pulado, com registro). O teste complementar em $0{,}9\,\underline\tau$ dá "não é equilíbrio" nos mesmos 41 pontos.
+
+No perfil sem esforço, `retirada` é falsa ($\tau\Pi$ é muito maior que a folga) e o único desvio candidato é dissuadir sozinha, com esforço $\tau\max\{1, s\}$.
+
+- **Termo de dissuasão vale** (38 pontos). Em $1{,}1\,\underline\tau$: $V_A - \tfrac{c}{2}e^2 = -0{,}1\,\tau\,(Y - w_A)$, de módulo 2,2e-5 ou mais; o desvio não é lucrativo e o teste dá verdadeiro. Em $0{,}9\,\underline\tau$: o esforço é viável ($e \le 0{,}9$) e o ganho é $+0{,}1\,\tau\,(Y - w_A)$, no mínimo 1,8e-5 ($\chi = 4$, $a = 0{,}65$), muito acima de `TOL_PAYOFF`.
+- **Teto vale** (cenário com $c = 0{,}01$, em $a = 0{,}65$, $0{,}80$ e $0{,}90$). Em $1{,}1\,\underline\tau = 1{,}1/s$ o esforço exigido é 1,1: `falta(1.0)` vale $-0{,}1\,\delta$, `esforco_minimo` devolve `None`, e o perfil sem esforço é equilíbrio. Em $0{,}9/s$ o esforço é 0,9 e o ganho de dissuadir é 0,0040, 0,0315 e 0,0225 nos três pontos.
+- **Interesse negativo em $1{,}1\,\underline\tau$.** É um subcaso do primeiro item: no cenário com $c = 0{,}01$, nos quatro pontos de gargalo ($a = 0{,}30$ a $0{,}58$), $1{,}1\,\underline\tau$ passa de $2(Y - w_A)/Y$ (em $a = 0{,}30$, 0,1286 contra 0,1178) e $V_A$ é negativo. `melhor` fica em 0 e o teste dá verdadeiro.
+
+A alíquota vem da fórmula fechada e o teste usa a economia numérica; a margem de 10% dos dois lados é ordens de grandeza maior que o ruído.
+
+### Conferências pedidas
+
+**`TOL_PAYOFF = 1e-11` e a bisseção a 1e-13.** Não há reprovação espúria nos pontos testados. O esforço comum sai da bisseção com erro $\xi$, $|\xi| \le 2{,}8 \cdot 10^{-14}$. O esforço mínimo recalculado para uma equipe pivotal vale $e - \xi/\rho$ quando $\xi \ge 0$ e $e + |\xi|\,\ell(j)/\ell(1)$ quando $\xi < 0$, mais um segundo erro de bisseção do mesmo tamanho. O ganho numérico de desvio é no máximo $c\,e \cdot 2{,}8 \cdot 10^{-14}\,(1 + 1/\rho)$. Nos pontos testados os piores casos são 1,3e-13 (cenário 4, $a = 0{,}55$, $j = 3$, $\rho = 0{,}030$) e 9e-14 (cenário 3, $a = 0{,}55$, $j = 2$, $\rho = 0{,}023$), 77 vezes abaixo da tolerância. Uma reprovação espúria exigiria $\rho < c\,e/350$. Como $c\,e \le \sqrt{2 V_A c} \le 1{,}5$ nos seis cenários, isso pede $s$ menos de 0,5% acima de um inteiro, isto é, um ponto colado a um limiar $a_n$. Fora dos pontos de `A_GRID` que caem sobre limiares ($a = 0{,}5$ e $a = 0{,}6$ em $\chi = 2{,}5$, tratados na resposta 1), o $s$ mais próximo de um inteiro por cima nas grades é 1,023. No teste de desvios do equilíbrio misto o ganho numérico em $e = 0$ é de até 2,6e-14.
+
+**Comentário de `TOL_FRONTEIRA_REL`.** A divisão está certa: $2{,}4 \cdot 10^{-8}/0{,}0226 = 1{,}06 \cdot 10^{-6}$. O menor $Y - w_A$ positivo das grades é de fato 0,0226 ($\chi = 4$, $a = 0{,}65$). O número é um limite superior que não é atingido, e não cobre $x$: n2. A tolerância de 1e-5 tem folga de 9 vezes nas fronteiras e de 5 vezes em $x$.
+
+### Problemas novos
+
+#### n1. O relatório chama de relativo um erro calculado em termos absolutos (linhas 593-597, 815-817, 944-946, 967-968) — Minor, -1
+
+**Erro real de registro.** `conferir` divide o erro por $\max\{1, |\text{referência}|\}$. As comparações de $x$ e da probabilidade do equilíbrio misto passam por `conferir` com `TOL_FRONTEIRA_REL` (linhas 815-817); como $x$ fica entre 0,008 e 0,5, o erro é absoluto. O cabeçalho diz "1e-05 relativo (fronteiras e equilíbrio misto)" (linhas 944-946) e "A coluna 'Maior erro' do resumo é relativa nos tipos de fórmula" (linhas 967-968); isso só vale para o tipo "fronteira". No ponto de menor $x$ (cenário 6, $a = 0{,}30$, $x = 0{,}0076$), 1e-5 absoluto equivale a 1,3e-3 relativo. Um erro de fórmula em $x$ ainda seria apanhado, porque mudaria o valor em fração da ordem de 1.
+
+Duas correções possíveis:
+
+- **Só o texto.** Linhas 944-946: "1e-05 relativo ao valor fechado (fronteiras); 1e-05 sobre max(1, |referência|) ($x$ e probabilidade do equilíbrio misto)". Linhas 967-968: "A coluna 'Maior erro' é relativa ao valor fechado no tipo 'fronteira'; nos demais tipos de fórmula é dividida por max(1, |referência|), absoluta para referências menores que 1; é absoluta nos tipos 'nota' e 'fronteira nula' e vale 0 ou 1 nas checagens lógicas." Não muda nenhuma conta.
+- **O código.** Comparar $x$ e a probabilidade com erro relativo ao valor fechado. O erro relativo previsto é de até 2,1e-6 e passa em 1e-5. Aperta a conferência; muda uma via de cálculo depois da revisão.
+
+Recomendo a primeira agora; a segunda quando o script for editado por outro motivo.
+
+#### n2. Comentário de `TOL_FRONTEIRA_REL` (linhas 57-59) — Minor, -1
+
+**Erro real em comentário; a tolerância está adequada.** O comentário diz que o erro relativo herdado de $w_A$ "chega a 2,4e-8 / 0,0226 = 1,1e-6". Os dois números vêm de pontos diferentes: 2,4e-8 é o limite do erro de $w_A$ no regime de substituição com $\chi = 4$, e 0,0226 é $Y - w_A$ em $\chi = 4$, $a = 0{,}65$, que está no regime de gargalo, onde o limite do erro de $w_A$ é $8 \cdot 10^{-9}\,a/(1-a) = 1{,}5 \cdot 10^{-8}$. Nesse ponto o erro relativo herdado é de até 6,6e-7. Além disso, $x$ depende de $2(Y - w_A) - \tau Y$, que em $\tau = \underline\tau/2$ vale entre uma e duas vezes $Y - w_A$ com erro $2\,\delta w_A$: o erro relativo de $x$ é de até o dobro do das fronteiras.
+
+Correção: "Fronteiras e equilíbrio misto dependem de Y - w_A, cujo menor valor positivo nas grades é 0,0226 (chi = 4, a = 0,65). O erro de w_A é no máximo 2,4e-8 (1,5e-8 naquele ponto): o erro relativo herdado é no máximo 1,1e-6 nas fronteiras e o dobro em x."
+
+#### n3. `protegido` e `validar_parametros` deixam um caminho para execução sem relatório (linhas 915-921, 902-912, 664-665, 732) — Minor, -1
+
+**Erro real de robustez, sem efeito com os parâmetros atuais.** `protegido` captura `RuntimeError` e `ValueError`. `LIMIARES_NOTA` tem a chave `a_3`, que só existe em `lim_num` com $K \ge 4$ (linha 665), e `TABELA_NOTA[a]` exige que `A_GRID` tenha as oito chaves transcritas (linha 732). Trocar o $K$ do cenário marcado com `confere_nota`, ou um ponto de `A_GRID`, produz `KeyError`, que passa por `protegido` e encerra a execução antes da gravação: a consequência de C1 por outra via. `validar_parametros` também aceita $\chi = \alpha/(1-\alpha)$ exato, em que o enquadramento de $a_0$ e de $a'$ degenera ($a_0 = a_\chi$); esse caso pode levantar `ValueError`, que é capturado.
+
+Correção em duas partes. Em `validar_parametros`: exigir que o cenário com `confere_nota` tenha $(\chi, c, K) = (2{,}5;\ 1;\ 4)$, os parâmetros a que os números transcritos se referem, e que `set(A_GRID) == set(TABELA_NOTA)`. Em `protegido`, há duas opções. Capturar `(ArithmeticError, LookupError, RuntimeError, ValueError)` cobre divisão por zero e chave ausente e deixa erros de programação (`TypeError`, `NameError`) aparecerem com o rastro completo. Capturar `Exception` garante o relatório em qualquer caso e esconde o rastro desses erros atrás de uma linha de falha. Recomendo a primeira.
+
+#### n4. $s$ e $n^*$ conferidos nos seis cenários; o "Alcance" diz outra coisa (linhas 713-716, 955-957) — Minor, -1
+
+**Erro real de registro; resíduo de M2(d).** As linhas 713-716 registram $n^*$ (tipo "n*") e $s$ (tipo "barganha") em todo cenário. O texto das linhas 955-957 diz que a barganha é conferida uma vez por valor de $\chi$. Das 144 entradas do tipo "barganha", 48 são de $s$, uma por ponto e por cenário. No cenário 6, que tem os mesmos $\chi$ e $K$ do cenário 1, as 8 de $s$ e as 8 de $n^*$ repetem as do painel da nota.
+
+Correção, uma das duas: passar `chi_k_novo` a `analisar_painel` e condicionar a ele os dois registros (o cálculo de `n_num` e `s_num` continua, porque a tabela e a conferência com a nota os usam); ou só ajustar o texto: "Economia, barganha ($w_A$, $\Pi$, $D$, $r$), $a_\chi$, $a_m$, máximo de $D$, interesse e ideal do mediano: uma vez por valor de $\chi$. Limiares $a_n$: uma vez por par ($\chi$, $K$). $s$ e $n^*$ dependem de $K$ e entram em todos os cenários; no cenário com $c = 0{,}01$ repetem os do painel da nota (16 entradas)."
+
+### Observações sem dedução
+
+- **O1. $\chi = 4$, $a = 0{,}8$.** Se o ruído deixar $Y - w_A$ positivo, `sup_equipes` sai em $0{,}8\,\Delta$ (o limite de interesse) e `unida` em $0{,}379\,\Delta$. As duas passam como "fronteira nula", e a coluna "Maior erro" desse tipo pode mostrar algo da ordem de 1e-8. O item "zero contra zero" do "Alcance" continua adequado.
+- **O2. Grade de 60 pontos.** Com razão 1,42 entre pontos, a verificação de intervalo inicial de `maior_aliquota` não veria uma lacuna estreita de alíquotas sem equilíbrio de defesa abaixo de $\bar\tau$. Os testes perfil a perfil em 0,20, 0,45 e 0,90 da fronteira acrescentam três pontos por valor de $a$.
+- **O3. Margens estreitas, todas previstas para passar.** Valor do segundo pico: erro de 4,7e-5 contra 5,1e-5. Razão com massa fixa em $a = 0{,}9$: 0,3549 contra "0,35", erro de 0,0049 contra 0,0051. Conjuntos de perfis: as margens de 0,5% a 3% listadas na resposta 2. Pivotalidade no primeiro ponto da grade: 2,7 vezes a folga.
+- **O4. Coincidência conferida.** No cenário com $c = 0{,}01$, em $a = 0{,}65$, $0{,}80$ e $0{,}90$, $\tau = \underline\tau/2 = 0{,}5/s$ põe o esforço de dissuadir sozinha em 0,5, que é o ponto 200 da grade de desvios (`PASSOS_DESVIO = 400`). Se $s$ numérico superar o fechado por menos de $2 \cdot 10^{-11}/\delta$, a folga conta esse ponto como dissuasão a custo menor; o ganho é de no máximo 1,2e-12, abaixo de `TOL_PAYOFF`. Com `PASSOS_DESVIO = 401` a coincidência some.
+- **Estilo.** 68 linhas passam de 99 colunas. Os nomes das comparações saem sem acento ("aliquota", "nao", "equilibrio") num relatório acentuado e aparecem assim na lista de falhas. A data do cabeçalho do relatório é um literal. O "menor valor de $Y - w_A$ na grade" impresso para $\chi < 3$ é o da borda $a = 0{,}001$ (cerca de 0,00025), que informa pouco; o mínimo relevante é o do vale em $a_\chi$.
+
+### Observações sobre a nota (fora da nota do script)
+
+- **N4. Fronteira inferior quando o teto é o que vale.** A linha 91 da nota diz que todo equilíbrio em estratégias puras é de defesa se e só se $\tau < \underline\tau$. Quando o segundo termo do mínimo é o que vale ($\underline\tau = 1/\max\{1,s\}$), em $\tau = \underline\tau$ a equipe sozinha dissuade com esforço 1 e ganho estritamente positivo, o perfil sem esforço deixa de ser equilíbrio, e a equivalência vale com $\tau \le \underline\tau$. A minha sugestão N2 da primeira rodada não separou os dois casos. A frase da linha 93 já restringe a indiferença ao primeiro termo; falta dizer que no outro caso a desigualdade é fraca. Custa meia frase; sem ela, o enunciado erra num único ponto, num caso que não ocorre no painel da seção 5. O script não depende disso (testa em 0,9 e 1,1 da fronteira).
+- A linha 169 da nota ainda diz "Script: não escrito"; atualizar depois da execução.
+
+### Valores esperados na execução (contas à mão)
+
+Substituem os da primeira rodada.
+
+**Contagem**: 1275 comparações, nenhuma falha esperada.
+
+| Tipo | Entradas |
+|---|---|
+| economia | 72 |
+| barganha | 144 |
+| aliquota | 24 |
+| n* | 48 |
+| fronteira | 184 |
+| fronteira: condição necessária | 46 |
+| fronteira nula | 10 |
+| limiar | 24 |
+| interesse | 5 |
+| perfil | 410 |
+| misto | 123 |
+| misto: desvios | 41 |
+| nota | 144 |
+| execução | 0 |
+
+Por cenário, na ordem de `CENARIOS`: 360, 226, 214, 156, 155, 154; mais 10 dos itens fora das tabelas. Pares ($a$, $\tau$) nos testes perfil a perfil: 28 por cenário e 24 em $\chi = 4$, com $a = 0{,}80$ listado como pulado.
+
+**Painel da nota**: as duas tabelas devem repetir as da seção 5 em todas as casas. A coluna nova "$\bar\tau$ (equipes, teste de Nash)" deve coincidir com a do grupo unido nas quatro casas: 0,0664; 0,0784; 0,0769; 0,0484; 0,0974; 0,1083; 0,0705; 0,0214.
+
+**Limiares**: os da tabela da primeira rodada, sem a coluna $a_4$; $a_m = 0{,}6667$ nos três valores de $\chi$; em $\chi = 4$, $a_0 = 0{,}6667$ e $a' = 0{,}8000$.
+
+**Extremos de $\bar\tau$**: primeiro pico em 0,4444 com 0,0800; vale em 0,6000 com 0,0484; segundo pico em 0,6927 com 0,10855.
+
+**Perfis de defesa, painel da nota** (equipes ativas em equilíbrio):
+
+| $a$ | $0{,}20\,\bar\tau$ | $0{,}45\,\bar\tau$ | $0{,}90\,\bar\tau$ | $1{,}05\,\bar\tau$ |
+|---|---|---|---|---|
+| 0,30 | 1 | 1 | 1 | nenhum |
+| 0,45 | 1, 2 | 1, 2 | 2 | nenhum |
+| 0,55 | 1, 2, 3 | 2, 3 | 3 | nenhum |
+| 0,58 | 1, 2, 3, 4 | 2, 3, 4 | 3, 4 | nenhum |
+| 0,65 | 2, 3, 4 | 3, 4 | 4 | nenhum |
+| 0,80 | 2, 3, 4 | 3, 4 | 4 | nenhum |
+| 0,90 | 2, 3, 4 | 3, 4 | 4 | nenhum |
+
+No cenário com $c = 0{,}01$, em $a = 0{,}80$ e $0{,}90$ (fronteira no teto): 1, 2, 3, 4; depois 2, 3, 4; depois 4; depois nenhum.
+
+**Equilíbrio misto, painel da nota**: as seis linhas da tabela da primeira rodada, mais $a = 0{,}90$ com $\tau = 0{,}00068$, $x = 0{,}4996$ e probabilidade 0,3964.
+
+**Tempo**: estimo de meio minuto a dois minutos (cerca de 10 milhões de avaliações de `oposicao`, 6 milhões delas no painel com a varredura de Nash).
+
+### O que não pude verificar nesta rodada
+
+- **Execução.** O script não foi rodado. As respostas 1 a 3 são análise à mão do código e de contas com quatro a seis casas.
+- **Sinal do ruído.** O sinal do erro da seção áurea em $a = 0{,}5$ ($\chi = 2{,}5$) e em $a = 0{,}8$ ($\chi = 4$) só a execução revela. Analisei os dois sinais nos dois pontos, e em todos a comparação passa.
+- **Limite de erro da seção áurea.** O valor de 8e-9 da largura do intervalo vem do teste em isolamento da revisão de 12/12 do script anterior, cuja rotina é a mesma. Com o triplo desse erro, o pior erro relativo de fronteira seria 2,5e-6, ainda abaixo de 1e-5.
+- **Conferências por máquina.** `shasum -a 256` e `wc -l` sobre o script e a nota. Dois comandos `python3 -I -c` que leem o script como texto e chamam `ast.parse`, sem importar nem executar nada dele: o primeiro confirmou ausência de erro de sintaxe, 51 funções, todas com docstring e anotação de retorno, e 68 linhas com mais de 99 colunas; o segundo percorreu a árvore sintática e não achou nome lido sem definição, variável atribuída e nunca lida (fora os campos de `Cenario` e `Comparacao`, lidos como atributos) nem import sem uso. `ruff`, `pyflakes` e `mypy` não estão instalados; erros de tipo foram procurados só por leitura.
+- **Tempo de execução.** Estimativa por contagem de chamadas.
+- **Modelagem da nota.** Fora desta revisão, como na primeira rodada.

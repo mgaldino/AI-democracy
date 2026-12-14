@@ -1,7 +1,7 @@
 # Exemplo: substituição por IA a um custo, grupo unido e grupo dividido em equipes
 
 **Data**: 2026-12-12
-**Status**: primeira passagem à mão do agente, conferida por derivação analítica independente (seção 8). Sem verificação numérica por script. Decisões de desenho da seção 9 não confirmadas pelo autor. A objeção mais séria da conferência atinge o jogo político herdado (seção 6, item 7).
+**Status**: primeira passagem à mão do agente, conferida por derivação analítica independente e por solução numérica (seção 8; 1275 comparações sem falha em 14/12/2026). Decisões de desenho da seção 9 não confirmadas pelo autor. A objeção mais séria da conferência atinge o jogo político herdado (seção 6, item 7).
 **Origem**: decisão do autor de 12/12/2026 (caminho A e sequência em quatro passos), em `quality_reports/plans/2026-12-12_programa-interesses-materiais.md`. Esta nota cobre os passos 1 (modelo unido) e 2 (divisão dos trabalhadores).
 **Base**: `model/exemplo_capacidade_disruptiva.md`, cujas fórmulas conferidas são usadas ponto a ponto.
 **Enunciado da derivação independente**: `quality_reports/2026-12-12_substituicao-divisao-prompt-derivacao.md`.
@@ -88,7 +88,9 @@ Fronteiras:
 
 $$\text{existe equilíbrio de defesa} \iff \tau \le \bar\tau(a) \quad\text{(a fronteira do grupo unido)},$$
 
-$$\text{todo equilíbrio em estratégias puras é de defesa} \iff \tau \le \underline\tau(a) = \min\Big\{\frac{2(Y - w_A)}{Y + c\,\max\{1,s\}^2},\ \frac{1}{\max\{1,s\}}\Big\}.$$
+$$\text{todo equilíbrio em estratégias puras é de defesa} \iff \tau < \underline\tau(a) = \min\Big\{\frac{2(Y - w_A)}{Y + c\,\max\{1,s\}^2},\ \frac{1}{\max\{1,s\}}\Big\}.$$
+
+Em $\tau = \underline\tau$ há dois casos. Se vale o primeiro termo do mínimo, a equipe que dissuadiria sozinha está indiferente, e o perfil sem esforço também é equilíbrio. Se vale o teto $1/\max\{1,s\}$, ela dissuade com esforço 1 e ganho estrito, e a equivalência vale também na igualdade.
 
 Três intervalos de automação, com $K$ fixo:
 
@@ -122,7 +124,7 @@ $\alpha = 0{,}75$, $c = 1$, $\chi = 2{,}5$, $K = 4$. Limiares: $a_1 = 0{,}375$; 
 | 0,80 | 2,5000 | 0,3750 | 1,7500 | 1,2188 | 0,2813 | 4,333 | 17,33 | nenhum | 0,0050 | 0,0705 |
 | 0,90 | 3,0769 | 0,2308 | 1,7500 | 1,9038 | 0,1731 | 11,00 | 44,00 | nenhum | 0,0014 | 0,0214 |
 
-- $\bar\tau$ tem dois picos e um vale: pico em $a = 4/9$ (0,080), vale em $a_\chi$ (0,048), segundo pico perto de $a = 0{,}69$ (0,1085). O vale vem de $\chi$ estar perto de $\alpha/(1-\alpha)$: em $a_\chi$ o salário quase alcança a renda média ($Y - w_A = 0{,}068$).
+- $\bar\tau$ tem dois picos e um vale: pico em $a = 4/9$ (0,080), vale em $a_\chi$ (0,048), segundo pico em $a \approx 0{,}693$ (0,1086). O vale vem de $\chi$ estar perto de $\alpha/(1-\alpha)$: em $a_\chi$ o salário quase alcança a renda média ($Y - w_A = 0{,}068$).
 - Os tetos de viabilidade não restringem em nenhuma linha.
 - Dois pontos da grade caem em cima de limiares ($a = 0{,}5 = a_2$ e $a = 0{,}6 = a_\chi$); ali $n^*$ depende de ler "preferir parar" em sentido fraco.
 
@@ -164,7 +166,26 @@ Alíquota de equilíbrio, $\min\{\text{ideal do mediano}, \text{fronteira}\}$, c
 ## 8. Verificação
 
 - **Derivação analítica independente**: agente Claude distinto, a partir do enunciado, sem acesso a esta nota, ao exemplo conferido nem aos planos, sem código. Arquivo: `quality_reports/2026-12-12_substituicao-divisao-verificacao-analitica.md`.
-- **Script**: não escrito. Pendente, com revisão por agente distinto antes de rodar.
+- **Script**: `model/verificar_exemplo_substituicao_e_divisao.py`, só biblioteca padrão. Resolve a economia, a barganha e os jogos a partir das primitivas (bisseção, seção áurea, varredura de alíquotas, teste de melhor resposta perfil a perfil) e compara com as fórmulas fechadas e com os números feitos à mão. Revisado por agente distinto antes de rodar, em duas rodadas (65/100 e 96/100): `quality_reports/2026-12-14_substituicao-divisao-revisao-python.md`. Entre a segunda rodada e a execução mudaram só um comentário e três frases do cabeçalho do relatório.
+- **Resultado** (14/12/2026): 1275 comparações, nenhuma falha. Tabelas em `quality_reports/2026-12-14_substituicao-divisao-resultados.md`. Seis cenários: o painel desta nota, $\chi = 1{,}8$, $\chi = 4$ e três só de verificação ($c \ne 1$, $K \ne 4$, tetos de viabilidade ativos).
+- **Alcance**: os dois lados da comparação partem das mesmas hipóteses de modelagem; o script atesta a álgebra a partir delas. O teste perfil a perfil cobre perfis com $j$ equipes de esforço igual e o perfil sem esforço. Pendência menor da revisão: o script não valida mudanças de parâmetros que desalinhem as tabelas transcritas.
+
+### O que os outros custos de substituição mostram
+
+Alíquota sustentada com $K = 4$, $c = 1$ (primeira linha de cada par: expectativa de defesa; segunda: expectativa contrária):
+
+| $\chi$ | $a = 0{,}30$ | 0,40 | 0,50 | 0,60 | 0,65 | 0,70 | 0,80 | 0,90 |
+|---|---|---|---|---|---|---|---|---|
+| 1,8 | 0,0589 | 0,0667 | 0,1039 | 0,0892 | 0,0724 | 0,0554 | 0,0263 | 0,0072 |
+| | 0,0443 | 0,0199 | 0,0106 | 0,0068 | 0,0051 | 0,0038 | 0,0017 | 0,0005 |
+| 2,5 | 0,0589 | 0,0667 | 0,0625 | 0,0375 | 0,0974 | 0,1083 | 0,0705 | 0,0214 |
+| | 0,0589 | 0,0667 | 0,0357 | 0,0077 | 0,0109 | 0,0097 | 0,0050 | 0,0014 |
+| 4,0 | 0,0589 | 0,0667 | 0,0625 | 0,0375 | 0,0116 | 0 | 0 | 0,0411 |
+| | 0,0589 | 0,0667 | 0,0625 | 0,0375 | 0,0088 | 0 | 0 | 0,0029 |
+
+- Com $\chi = 1{,}8$ ($a_\chi = 0{,}444$) a alíquota com expectativa de defesa tem, na grade, um só pico, em $a = 0{,}5$, e cai daí em diante. O vale do painel desta nota vem de $\chi = 2{,}5$ estar perto de $\alpha/(1-\alpha) = 3$.
+- Com $\chi = 1{,}8$ a faixa entre as duas expectativas abre já em $a = 0{,}30$ ($a_1 = 0{,}242$), e a alíquota com expectativa contrária cai de forma monótona na grade.
+- Com $\chi = 4$ o grupo perde o interesse entre $a_0 = 0{,}667$ e $a' = 0{,}8$, como a seção 3.3 prevê, e nenhuma alíquota se sustenta nesse intervalo.
 
 ### Comparação
 
@@ -180,6 +201,8 @@ Alíquota de equilíbrio, $\min\{\text{ideal do mediano}, \text{fronteira}\}$, c
 | Razão entre as fronteiras com $K$ fixo | Coincide |
 | Razão com massa fixa | A conta do agente dizia que a razão sobe depois de $a_\chi$; a derivação independente mostra o formato de U com mínimo dentro do regime de substituição. Conferido pelo agente em três pontos; corrigido na seção 4.3 |
 | Tabela da seção 5, oito pontos | Coincide em todas as casas reportadas |
+| Segundo pico de $\bar\tau$ | A nota trazia 0,1085 em $a \approx 0{,}69$, que é o valor em $a = 0{,}69$; o máximo fica em $a \approx 0{,}693$ e vale 0,1086. Apontado na revisão do script de 14/12/2026 e conferido pelo agente em dois pontos; corrigido na seção 5 |
+| Fronteira inferior na igualdade | A nota trazia $\tau \le \underline\tau$; em $\tau = \underline\tau$ o perfil sem esforço também é equilíbrio. Apontado na mesma revisão; corrigido na seção 4.3 |
 
 ### Objeções da derivação independente
 
@@ -195,7 +218,7 @@ Conferidas pelo agente contra as primitivas, salvo indicação.
 | Todo equilíbrio de defesa tem $Z = G$ exato | Confirmada. Seção 7 |
 | Resultados mecânicos ou que repetem hipótese | Confirmada. Seção 6, item 6 |
 | $\bar\tau$ não é monótona no regime de substituição | Confirmada. Seções 3.2 e 5 |
-| Exemplo numérico perto da fronteira $\chi = \alpha/(1-\alpha)$; pontos da grade sobre limiares | Confirmada. Seção 5. Falta repetir com outro $\chi$ |
+| Exemplo numérico perto da fronteira $\chi = \alpha/(1-\alpha)$; pontos da grade sobre limiares | Confirmada. Seção 5. Repetido com $\chi = 1{,}8$ e $\chi = 4$ pelo script (seção 8): o vale some com $\chi = 1{,}8$ |
 | Barganha conjunta com ação política dividida | Confirmada. Seção 7 |
 | Ponto de desacordo contra opção externa | Confirmada como leitura alternativa. Seções 7 e 9 |
 | Magnitudes de bases diferentes ($G$ e $Z$ de um período; economia com $\tau = 0$) | Confirmada. Seção 7 |
