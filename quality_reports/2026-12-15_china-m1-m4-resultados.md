@@ -1,6 +1,6 @@
 # China e abertura dos pesos em M1 a M4
 
-15/12/2026. Exercícios sintéticos. Reproduzir da raiz com `Rscript --vanilla model/verificar_china_m1_m4_boxcox.R`.
+15/12/2026. Exercícios sintéticos. Reproduzir da raiz com `LC_ALL=pt_BR.UTF-8 LANG=pt_BR.UTF-8 Rscript --vanilla model/verificar_china_m1_m4_boxcox.R`.
 
 M2 reúne M1 e M2 sem disputa. M3a, M3b e M3c usam ρ = 1/2 e α igual a 0, 1/4 e 1. Há compra e acordo em ambas as políticas. F mantém os pesos fechados e O publica. Cada coluna de política é condicional à sua implementação.
 
@@ -83,45 +83,50 @@ A tabela 3 contém H = 1. Os contratos são reotimizados.
 | M2 | 2,000000 | 2,000000 | 0,128896 | 0,999865 | 0,000000 | -0,870969 | F |
 | M3b | 2,000000 | 2,000000 | 0,173912 | 0,999865 | 0,375000 | -0,450953 | F |
 
-## Tabela 6. M4 com H = 1 e custo unitário de controle γ
+## Tabela 6. M4 sem restrição doméstica
 
-Livre e Piso são perdas adicionais sobre o fechamento, com acesso y ou reduzido a 0,2. O menor custo determina o acesso η sob publicação. V F e V O já incorporam a perda doméstica total. A escolha e os valores usam log e α = 1/4.
+Em M3b com log e H = 1, G = 0,058964. A probabilidade de informação pública verificável é 0,2 em F e y em O. Dada a informação, σ é a chance de impedir ou reverter o abuso. O titular perde Rσ(y − 0,2), com R = 1.
 
-| γ | y | Livre | Piso | η | Adicional | V F | V O | G líquido | Escolha |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 7,000000 | 0,300000 | 0,600000 | 0,700000 | 0,300000 | 0,600000 | -6,395859 | -6,936896 | -0,541036 | F |
-| 7,000000 | 0,500000 | 1,800000 | 2,100000 | 0,500000 | 1,800000 | -6,395859 | -8,136896 | -1,741036 | F |
-| 7,000000 | 0,800000 | 0,300000 | 4,200000 | 0,800000 | 0,300000 | -6,395859 | -6,636896 | -0,241036 | F |
-| 7,000000 | 1,000000 | -0,200000 | 5,600000 | 1,000000 | -0,200000 | -6,395859 | -6,136896 | 0,258964 | O |
-| 3,000000 | 0,300000 | 0,600000 | 0,300000 | 0,200000 | 0,300000 | -6,395859 | -6,636896 | -0,241036 | F |
-| 3,000000 | 0,500000 | 1,800000 | 0,900000 | 0,200000 | 0,900000 | -6,395859 | -7,236896 | -0,841036 | F |
-| 3,000000 | 0,800000 | 0,300000 | 1,800000 | 0,800000 | 0,300000 | -6,395859 | -6,636896 | -0,241036 | F |
-| 3,000000 | 1,000000 | -0,200000 | 2,400000 | 1,000000 | -0,200000 | -6,395859 | -6,136896 | 0,258964 | O |
+Em y = 0,5, o titular abre com σ = 0,1 e fecha com σ = 1. Abre abaixo de σ = 0,196546 e fecha no limiar e acima dele.
 
-## Tabela 7. Ganho líquido em M4 sob outras hipóteses
+| σ | y | Perda do titular | Ganho líquido | Escolha |
+| --- | --- | --- | --- | --- |
+| 0,000000 | 0,200000 | 0,000000 | 0,058964 | O |
+| 0,000000 | 0,500000 | 0,000000 | 0,058964 | O |
+| 0,000000 | 1,000000 | 0,000000 | 0,058964 | O |
+| 0,100000 | 0,200000 | 0,000000 | 0,058964 | O |
+| 0,100000 | 0,500000 | 0,030000 | 0,028964 | O |
+| 0,100000 | 1,000000 | 0,080000 | -0,021036 | F |
+| 1,000000 | 0,200000 | 0,000000 | 0,058964 | O |
+| 1,000000 | 0,500000 | 0,300000 | -0,241036 | F |
+| 1,000000 | 1,000000 | 0,800000 | -0,741036 | F |
 
-Nas colunas linear e ν = 2, α = 1/4. A China abre apenas com ganho positivo.
+## Tabela 7. Restrição opcional com σ = 1 e y = 0,5
 
-| γ | y | Linear | Log α = 0 | Log α = 1/4 | Log α = 1 | ν = 2 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 7,000000 | 0,300000 | 0,400000 | -0,629329 | -0,541036 | 0,159129 | -1,072190 |
-| 7,000000 | 0,500000 | -0,800000 | -1,829329 | -1,741036 | -1,040871 | -2,272190 |
-| 7,000000 | 0,800000 | 0,700000 | -0,329329 | -0,241036 | 0,459129 | -0,772190 |
-| 7,000000 | 1,000000 | 1,200000 | 0,170671 | 0,258964 | 0,959129 | -0,272190 |
-| 3,000000 | 0,300000 | 0,700000 | -0,329329 | -0,241036 | 0,459129 | -0,772190 |
-| 3,000000 | 0,500000 | 0,100000 | -0,929329 | -0,841036 | -0,140871 | -1,372190 |
-| 3,000000 | 0,800000 | 0,700000 | -0,329329 | -0,241036 | 0,459129 | -0,772190 |
-| 3,000000 | 1,000000 | 1,200000 | 0,170671 | 0,258964 | 0,959129 | -0,272190 |
+Sob abertura, reduzir a probabilidade a η custa γ(y − η). O custo total inclui a perda do titular. Em empate ele prefere não restringir.
 
-## Tabela 8. Intervalos de fechamento em M4 sob log e α = 1/4
+| γ | η sob O | Restrição | Custo total | Ganho líquido | Escolha |
+| --- | --- | --- | --- | --- | --- |
+| 0,000000 | 0,200000 | 0,000000 | 0,000000 | 0,058964 | O |
+| 0,100000 | 0,200000 | 0,030000 | 0,030000 | 0,028964 | O |
+| 1,000000 | 0,500000 | 0,000000 | 0,300000 | -0,241036 | F |
+| 7,000000 | 0,500000 | 0,000000 | 0,300000 | -0,241036 | F |
 
-Sem controle, as raízes são 0,209827 e 0,885362. Incluem-se os extremos. Na última linha só há fechamento no ponto de empate. Abaixo desse γ crítico a China sempre abre.
+## Tabela 8. Valor do cargo com benefício R = 1 e dano rival S = 1
 
-| γ | Início | Fim |
-| --- | --- | --- |
-| 7,000000 | 0,209827 | 0,885362 |
-| 3,000000 | 0,219655 | 0,885362 |
-| 0,086033 | 0,885362 | 0,885362 |
+O abuso é impedido ou revertido com probabilidade q = ση. Fora do cargo, o titular de hoje sofreria o dano causado pelo rival. Esse dano entra na diferença entre posições. Apenas R entra na decisão de publicar.
+
+| σ | η | q | No cargo | Fora do cargo | Diferença |
+| --- | --- | --- | --- | --- | --- |
+| 0,000000 | 0,000000 | 0,000000 | 1,000000 | -1,000000 | 2,000000 |
+| 0,000000 | 0,500000 | 0,000000 | 1,000000 | -1,000000 | 2,000000 |
+| 0,000000 | 1,000000 | 0,000000 | 1,000000 | -1,000000 | 2,000000 |
+| 0,500000 | 0,000000 | 0,000000 | 1,000000 | -1,000000 | 2,000000 |
+| 0,500000 | 0,500000 | 0,250000 | 0,750000 | -0,750000 | 1,500000 |
+| 0,500000 | 1,000000 | 0,500000 | 0,500000 | -0,500000 | 1,000000 |
+| 1,000000 | 0,000000 | 0,000000 | 1,000000 | -1,000000 | 2,000000 |
+| 1,000000 | 0,500000 | 0,500000 | 0,500000 | -0,500000 | 1,000000 |
+| 1,000000 | 1,000000 | 1,000000 | 0,000000 | -0,000000 | 0,000000 |
 
 ## Tabela 9. Segunda oferta após recusa em M2 sob log e H = 1
 
@@ -135,6 +140,6 @@ A firma compara a abertura com F financiado. O ganho privado futuro é 4 em O e 
 
 Em 74 contratos, os maiores desvios entre a raiz projetada e a maximização direta com extremos foram 1,006e-07 no subsídio e 1,776e-15 no valor.
 
-Passaram as verificações de participação, vendas, concessões, caso linear, solução analítica logarítmica, cancelamento de H, decomposição dos ganhos, custos incrementais e empates nos limites de M4. As decisões usam valores sem arredondamento de exibição e tolerância de 10⁻¹⁰ para empate entre políticas.
+Passaram as verificações de participação, vendas, concessões, caso linear, solução logarítmica, cancelamento de H e decomposição dos ganhos. Em M4 foram conferidos monotonicidade, limiares, empates, informação sem ação e q = 1. As decisões usam valores sem arredondamento de exibição e tolerância de 10⁻¹⁰ para empate entre políticas.
 
 R version 4.6.1 (2026-06-24)
