@@ -1,29 +1,23 @@
-# Pode a China alcançar a fronteira financiando a abertura dos pesos?
+# M1–M2. Pode a China alcançar a fronteira financiando a abertura dos pesos?
 
-14/12/2026. Primeira proposta para M1 e M2. Os países representam papéis hipotéticos. Os números são sintéticos. A escolha dos objetivos é do autor. Contratos, tecnologias de investimento e parâmetros são hipóteses de trabalho.
+15/12/2026. O autor adotou capacidade logarítmica como base e Box–Cox como generalização. $H$ mede computação efetiva por dólar na China em relação aos EUA. O contrato estatal condiciona o pagamento à política escolhida. Países e parâmetros são ilustrativos. A [versão linear](linear_2026-12-15/ia_china_m1_m2_financiamento.md) é um caso particular.
 
-## Exemplo antes do modelo
+**Resultado.** Com a tecnologia logarítmica, importa quanto o investimento de cada lado encolhe proporcionalmente. Uma melhora do hardware chinês reduz a distância tecnológica nas duas políticas. Por si só, ela não muda a escolha de abrir os pesos, mesmo com transferências ótimas.
 
-Uma empresa brasileira valoriza o serviço americano em 16. Sua melhor alternativa vale 4 com o serviço chinês fechado e 10 com pesos abertos que consegue executar. A firma americana conhece esses valores e oferece um preço individual. Sua melhor oferta cai de 12 para 6 quando a China abre. O Brasil continua comprando o serviço americano. Descontado o custo de 2, o lucro que pode financiar o próximo modelo cai de 10 para 4.
+## 1. Exemplo antes do modelo
 
-A firma chinesa também perde receita. Tinha 8 em caixa e fica com 3 porque perde 5 em licenças em outros mercados. Espera ganhar 4 mais tarde em serviços complementares à abertura. Não consegue antecipar esse recebimento. Cada unidade investida hoje rende duas amanhã, em valor presente, até o limite de 14 unidades investidas. Portanto, a empresa investe todo o caixa disponível até esse limite. A transferência estatal chega hoje.
+Uma empresa brasileira valoriza o serviço americano em 16. A alternativa chinesa líquida vale 4 com pesos fechados e 10 com pesos abertos. O vendedor americano conhece esses valores. O Brasil segue comprando dele, mas o preço cai de 12 para 6. Descontado o custo de 2, o financiamento americano disponível para o próximo modelo cai de 10 para 4.
 
-Se recusar o acordo, a firma mantém os pesos fechados e recebe 16, investindo os 8. Com abertura e uma transferência de 3, investe 6 e recebe 12 mais os 4 futuros. Aceita em empate. **Três bastam para publicar, mas faltam dois para preservar o investimento que faria sem apoio com pesos fechados.**
+A empresa chinesa dispõe de 8 se mantiver os pesos fechados e 3 se abrir, porque perde licenças em outros mercados. A publicação gera um retorno futuro de 4 em serviços complementares. A firma não pode antecipá-lo. Cada unidade investida rende duas em valor presente até um teto de 14. Sem acordo, a firma recebe 16 investindo 8. Para aceitar abrir, exige pelo menos 3 de transferência. Então investe 6 e recebe 12 mais 4. Repor integralmente o investimento original exigiria 5.
 
-Os EUA começam três unidades de qualidade à frente. Quando o hardware chinês estiver disponível, cada unidade de investimento acrescentará uma unidade de qualidade em cada país. Uma distância positiva indica liderança americana. A China valoriza cada ponto de posição relativa e paga um custo de mobilizar fundos públicos igual ao quadrado da transferência dividido por 9.
+**Tabela 1. Mesma economia monetária com tecnologias diferentes.** Use $\beta=1$, $H=1$, $D_0=3$, $\kappa=4{,}5$. Cada par mostra fechamento e abertura, nessa ordem. A distância é a capacidade americana menos a chinesa.
 
-**Tabela 1. Investimento e distância tecnológica ao fim do segundo período.** Cada linha usa a mesma economia. Os investimentos e a transferência estão em unidades monetárias. A última coluna mede a qualidade americana menos a chinesa.
+| Tecnologia | Subsídio ótimo | Investimento chinês | Distância final | Escolha |
+|---|---|---|---|---|
+| Linear, comparação | 4,5 e 4,5 | 12,5 e 7,5 | 0,5 e −0,5 | Abre |
+| Logarítmica | 0,528 e 3 | 8,528 e 6 | 3,159 e 2,595 | Fecha |
 
-| Política | Transferência | Investimento EUA | Investimento China | Distância final |
-|---|---:|---:|---:|---:|
-| Fechados, sem apoio | 0 | 10 | 8 | 5 |
-| Abertos, sem apoio, se impostos à firma | 0 | 4 | 3 | 4 |
-| Abertos, mínimo para aceitar | 3 | 4 | 6 | 1 |
-| Abertos, mínimo para alcançar | 4 | 4 | 7 | 0 |
-| Fechados, apoio ótimo condicional | 4,5 | 10 | 12,5 | 0,5 |
-| Abertos, apoio ótimo condicional | 4,5 | 4 | 7,5 | −0,5 |
-
-A segunda linha é um contrafactual de abertura obrigatória. Com publicação voluntária e sem recursos estatais, a firma recusa e prevalece a primeira linha. Nas duas últimas linhas o governo gasta o mesmo. Abrir reduz o investimento americano em 6 e o chinês em 5. A vantagem líquida de um ponto é suficiente para inverter a liderança. Na solução, a firma chinesa investe menos que os 8 originais, mas alcança uma fronteira que passou a avançar mais devagar.
+Com os investimentos antigos mantidos fixos, o ganho tecnológico seria $\ln(1{,}5)$. Reotimizando, o governo gastaria mais para abrir do que para fechar. O benefício tecnológico é positivo, porém o custo fiscal adicional o supera. O requisito da firma é vinculante na abertura. O governo escolhe fechar. A escala da capacidade e o intercepto são convenções do exemplo. O contraste não calibra uma unidade de capacidade em nenhuma das tecnologias. Veja as [contas reproduzíveis](../quality_reports/2026-12-15_china-m1-m4-resultados.md).
 
 ## M1. Preço e financiamento
 
@@ -44,50 +38,70 @@ $$
 
 Existe porque $P$ é contínua, estritamente crescente e $s=r$ sempre basta. Se $W\le\bar I$, então $s_O^{part}=[r-B/2]_+$, onde $[x]_+=\max\{x,0\}$. Condicional à publicação, o mínimo de caixa adicional para preservar o investimento fechado sem subsídio é $s_O^{rep}=[J(W)-(W-r)]_+$. Com adesão voluntária, o mínimo que atende às duas exigências é $\max\{s_O^{part},s_O^{rep}\}$. Para preservar o investimento fechado com o mesmo subsídio seria necessário que ambos já atingissem o teto, dado $r>0$. Se $B=0$ e $W\le\bar I$, aceitar abrir já exige repor toda a perda de caixa. O retorno futuro não antecipável separa os dois limiares no exemplo.
 
-## M2. Hardware, distância e decisão do governo
+Em M1, a decisão privada continua sendo determinada pelo retorno monetário do projeto. A capacidade tecnológica em M2 entra na utilidade do governo. A hipótese de retorno privado constante isola o efeito do caixa e pode ser relaxada depois. A importância da distinção entre firma compradora e governo importador aparece em [M3](ia_china_m3_coercao.md).
 
-Seja $d_0>0$ a vantagem inicial americana. A China prepara o investimento agora e precisa esperar o segundo período para usar o novo hardware. Normalize o ganho americano por unidade investida em um. Seja $H>0$ a produtividade do investimento chinês quando o hardware fica disponível. Ao variar $H$, mantém-se fixo o retorno financeiro privado $2I$ para isolar a produtividade tecnológica. A distância final assinada é
+## M2. Gasto, computação e capacidade
 
+Em uma janela comum de treinamento, normalize o gasto e a computação por unidades de referência fixas. Escreva $A_j=J(L+\pi_j)$ para investimento americano e $N_j(s)=J(W_j+s)$ para investimento chinês. As quantidades de computação efetiva são números adimensionais $C_{US}=A_j$ e $C_{CN}=H N_j(s)$, com $H>0$. Um $H$ menor que 1 significa que um dólar compra menos computação efetiva na China. Para realizar o mesmo treinamento, o país precisa de mais recursos, mais tempo ou ambos. Aqui o tempo é comum. O hardware fica disponível no segundo período, sem escolha endógena de sua data.
+
+Para distinguir curvatura de risco diplomático $\rho$ e interceptos da incidência $\alpha$, use $\nu$ e $a_i$. A capacidade de cada nova geração é um **nível** $Q_i=a_i+\beta f_\nu(C_i)$, com $\beta>0$, $\nu\ge0$ e
 $$
-d_j(s)=d_0+A_j-HJ(W_j+s).
+f_\nu(C)=
+\begin{cases}
+\ln C,&\nu=1,\\
+(C^{1-\nu}-1)/(1-\nu),&\nu\ne1.
+\end{cases}
 $$
-
-O momento de disponibilidade e $H$ são exógenos. A distância entre as capacidades das duas firmas resulta do equilíbrio. A idade e a qualidade da versão efetivamente publicada ainda não são escolhas em M2.
-
-Se $d_0+A_j>H\bar I$, alcançar a fronteira é inviável sob $j$ para qualquer transferência. Nos demais casos o financiamento mínimo para alcançar a fronteira com adesão voluntária é
-
+Com $D_0=a_{US}-a_{CN}>0$, a distância é
 $$
-s_j^{alc}=\max\{s_j^{part},(d_0+A_j)/H-W_j\}.
+D_j(s)=D_0+\beta[f_\nu(A_j)-f_\nu(HN_j(s))].
 $$
+$D_0$ é a vantagem a igual computação. Não se acrescenta o nível de uma geração à capacidade já acumulada. Para comparar datas em M5, deve-se usar a diferença de níveis ou modelar a evolução dos interceptos. Em $\nu=0$ a constante cancela. As comparações analíticas usam computação estritamente positiva. Se uma firma não investe, conserva um nível anterior $Q_i^{ant}$ dado e finito, sem treinar uma geração. Essa regra completa histórias fora do caminho de equilíbrio, inclusive recusa de uma licença americana. Quando não há treino em equilíbrio, comparar o nível herdado diretamente em vez de extrapolar as fórmulas de razão a zero. Assumimos $W>r$ e, se o lucro americano for zero, exigimos $L>0$ para usar as expressões de treinamento. No exemplo com $L=0$, as vendas de equilíbrio são estritamente lucrativas nas duas políticas. Não substituímos $\ln C$ por $\ln(1+C)$.
 
-Assim, quando a paridade é tecnicamente viável, o apoio é indispensável para alcançá-la com abertura se $s_O^{alc}>0$. Mesmo com abertura compulsória, a restrição financeira impede a paridade sem apoio quando $H J(W-r)<d_0+A_O$. Essas condições são distintas da decisão de gastar.
+### Transferência e opção de recusa
 
-O governo maximiza $-d_j(s)-s^2/(2\kappa)$, com $\kappa>0$ medindo a facilidade de mobilizar recursos. O custo fiscal é uma perda de oportunidade reduzida a uma função convexa. Ganhar posição continua valioso após a paridade. Não se adiciona o lucro americano perdido como um segundo benefício. Até atingir o teto de investimento, uma unidade de apoio rende $H$ e custa na margem $s/\kappa$. Depois do teto só aumenta o custo. Logo,
-
+A China maximiza $-D_j(s)-s^2/(2\kappa)$, $\kappa>0$. Ganhar liderança também tem valor. A condição de participação de M1 continua valendo porque o retorno privado foi mantido. Antes do teto, o benefício marginal do gasto é $\beta H^{1-\nu}(W_j+s)^{-\nu}$ e o custo marginal é $s/\kappa$. Acima do teto o benefício marginal é zero. A concavidade estrita pelo custo fiscal dá um ótimo único. Escreva $h_j=[\bar I-W_j]_+$ e $\tilde s_j$ para a raiz positiva de
 $$
-s_j^*=\max\{s_j^{part},\min\{\kappa H,[\bar I-W_j]_+\}\}.
+\tilde s_j(W_j+\tilde s_j)^\nu=\kappa\beta H^{1-\nu}.
 $$
-
-O governo escolhe abrir se, e somente se,
-
+O lado esquerdo parte de zero e cresce sem limite. Para cada política,
 $$
-A_F-A_O >
-H[J(W+s_F^*)-J(W-r+s_O^*)]
-+\frac{(s_O^*)^2-(s_F^*)^2}{2\kappa}.
+s_j^*=\max\{s_j^{part},\min\{h_j,\tilde s_j\}\},\qquad
+\tilde s_j^{\log}=\frac{\sqrt{W_j^2+4\kappa\beta}-W_j}{2}.
 $$
+Se o piso exceder o teto de investimento adicional, o governo transfere o piso para obter a adesão. Na solução logarítmica o subsídio não depende de $H$.
 
-Em empate mantém fechado. O status quo está incluído no conjunto de contratos fechados. A solução por indução retroativa compara políticas com a mesma oportunidade de apoio industrial. A firma antecipa os retornos privados e o governo internaliza a posição relativa.
+Por decisão do autor, a oferta para abrir não é seguida por financiamento fechado após recusa. No contrafactual com segunda oferta, a firma compara o acordo a $P(W+s_F^*)$. Assim substitui-se o piso por $\min\{s\ge0:P(W-r+s)+B\ge P(W+s_F^*)\}$ e repete-se a maximização. No exemplo logarítmico o piso passa a $3+s_F^*$, também vinculante. A China continua preferindo fechar em M2. Não vale o empate do exemplo linear.
 
-**Quando abrir ajuda a alcançar?** Na região em que ambas as políticas têm o mesmo subsídio ótimo interior, o ganho de posição ao abrir é $A_F-A_O-Hr$. A abertura é escolhida se esse valor é positivo. Ela é decisiva para a paridade quando ainda vale $d_O(s_O^*)\le0<d_F(s_F^*)$. A primeira condição, sozinha, só garante menor distância. Se o financiamento externo americano já cobre o investimento desejado sob abertura, $A_F=A_O$. Nesse caso qualquer contrato aberto pode ser igualado ou superado pelo contrato fechado com o mesmo gasto. O governo mantém os pesos fechados.
+### Paridade
 
-No exemplo, $H=1$ e $\kappa=4{,}5$. Em ambas as políticas o gasto ótimo é 4,5. Alcançar com pesos fechados exigiria 5, esforço tecnicamente possível que o governo prefere não fazer. Para $3\le\kappa\le6$, com os outros parâmetros mantidos, as transferências ótimas coincidem em $\kappa$. As distâncias são $4-\kappa$ com abertura e $5-\kappa$ com fechamento. Apenas com abertura a China alcança a fronteira para $4\le\kappa<5$.
+Defina $t_j=f_\nu(A_j)+D_0/\beta$. Para alcançar a fronteira é necessário e suficiente que $f_\nu(H\bar I)\ge t_j$ para alguma transferência finita em regime $j$. Quando viável, o mínimo com adesão voluntária é
+$$
+s_j^{alc}=\max\{s_j^{part}, f_\nu^{-1}(t_j)/H-W_j\}.
+$$
+A inversa vale $\exp(t)$ na log e $[1+(1-\nu)t]^{1/(1-\nu)}$ para $\nu\ne1$ no interior da imagem. Se $\nu>1$ e $t_j\ge1/(\nu-1)$ nem computação finita arbitrariamente alta basta. Na log, alcançar em equilíbrio exige
+$$
+H\ge H_j^{alc}=\frac{A_j e^{D_0/\beta}}{N_j(s_j^*)}.
+$$
+Com $H=1$ no exemplo log, nem investir até o teto permite a paridade. Isso decorre dos parâmetros ilustrativos, sobretudo da relação $D_0/\beta$.
 
-## Duas condições que podem mudar a escolha
+### Benefício tecnológico e valor líquido
 
-**O governo pode voltar à mesa?** O contrato único exige que uma recusa encerre a rodada de financiamento, por exemplo porque terminou o prazo de investimento. Suponha agora que, após a recusa da abertura, ainda seja possível oferecer o contrato fechado ótimo. Esse segundo contrato é crível, pois a China prefere investir com pesos fechados a perder a rodada. No exemplo a firma passa a comparar o acordo de abertura com $2(8+4{,}5)=25$. Portanto, $2(3+s)+4\ge25$ exige $s\ge7{,}5$. A melhor oferta aberta é então 7,5. Seu valor para o governo é $3{,}5-7{,}5^2/9=-2{,}75$, igual ao do contrato fechado com 4,5. Pelo desempate o governo mantém fechado. O empate é particular aos valores escolhidos. Se apenas o ganho futuro $B$ subir de 4 para 5, a exigência cai para 7, o governo obtém $3-49/9>-2{,}75$ e volta a preferir abrir. A opção de financiar mesmo após uma recusa pode elevar o custo da abertura, sem inviabilizá-la em geral.
+Use $N_j=N_j(s_j^*)$ e $\Delta T=[(s_O^*)^2-(s_F^*)^2]/(2\kappa)$. A China abre em M2 se e somente se $\Gamma-\Delta T>0$, com $\Gamma=D_F(s_F^*)-D_O(s_O^*)$. Em empate fecha. Para a log,
+$$
+D_j=D_0+\beta\ln\frac{A_j}{HN_j},\qquad
+\Gamma=\beta\ln\frac{A_F/A_O}{N_F/N_O}.
+$$
+O benefício tecnológico bruto é positivo se a queda proporcional do investimento americano exceder a chinesa. O termo $\beta\ln H$ na utilidade é comum às políticas. Como os conjuntos factíveis e os retornos privados não mudam com $H$, ele cancela também depois da otimização. A conclusão vale com segunda oferta logarítmica porque o piso de participação também permanece constante em $H$.
 
-**Hardware.** De volta ao contrato único, mantenha $\kappa=4{,}5$. Se $H<1/2$, nem a política aberta consegue alcançar a fronteira, pois $14H<7$. A fechada exigiria $14H\ge13$. Na faixa em que $3\le4{,}5H\le6$, a vantagem de abrir é $6-5H$. Nesse intervalo, uma produtividade acima de $6/5$ inverte a escolha em favor dos pesos fechados. À medida que o hardware rende mais, aumenta o custo tecnológico de cada unidade que a firma chinesa deixa de reinvestir. Isso é uma comparação entre economias, ainda sem uma trajetória temporal de abertura e fechamento.
+Mantendo investimentos fixos na Box–Cox,
+$$
+\frac{\partial\Gamma}{\partial H}=-\beta H^{-\nu}(N_F^{1-\nu}-N_O^{1-\nu}).
+$$
+Com oferta única, a mesma expressão é a derivada do **valor líquido otimizado** pelo teorema do envelope. Para o benefício bruto reotimizado, seria preciso incluir as respostas dos investimentos. Com $N_F>N_O$, o sinal é negativo para $\nu<1$, nulo na log e positivo para $\nu>1$. Se $N_F=N_O$, a expressão é zero. Uma segunda oferta com piso que muda com $H$ requer ajustar o envelope.
 
-## Alcance
+Logo o corte $H=1{,}2$ do exemplo linear não se aplica à base logarítmica. Em M5, uma eventual mudança de política com a aproximação da fronteira precisa de outro canal, por exemplo uma alternativa comercial que dependa da distância ou um prêmio por alcançar a liderança.
 
-A economia do exemplo permite estudar o canal de financiamento isoladamente. O governo escolhe financiar inclusive com pesos fechados. A abertura pode valer a pena mesmo sem restaurar todo o investimento chinês, mas precisa reduzir o avanço americano o suficiente para compensar o que se perde na China. Preços de hardware, reação da oferta de crédito e o tempo necessário para desenvolver GPUs alternativas permanecem exógenos. A coerção econômica entra em M3, o custo político doméstico em M4 e a decisão de quais versões divulgar ao longo do tempo em M5. A [nota anterior sobre renovação](ia_abertura_china.md) usa um benefício de adoção dado e serve como comparação.
+### Escopo da evidência
+
+[Ruan et al., figura 3](https://arxiv.org/html/2405.10938v1#S3) documentam associação da primeira componente de capacidade com o log da computação dentro de famílias comparáveis. [Kaplan et al.](https://openai.com/index/scaling-laws-for-neural-language-models/) estudam a perda de entropia cruzada, outra variável. Consultas em 15/12/2026. Esses trabalhos não identificam o retorno causal de gasto total em pesquisa e desenvolvimento. Não foram usados para calibrar $\beta$.

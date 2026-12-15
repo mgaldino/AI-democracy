@@ -1,139 +1,77 @@
-# M3. Quanto vale para a China limitar a coerção americana?
+# M3. Coerção econômica e investimento com capacidade logarítmica
 
-15/12/2026. Extensão de [M1 e M2](ia_china_m1_m2_financiamento.md). O autor escolheu o financiamento condicionado à abertura, sem segunda oferta após recusa. A negociação internacional abaixo é uma proposta. Países e números ilustram o jogo. Os valores não são estimativas.
+15/12/2026. Extensão de [M1 e M2](ia_china_m1_m2_financiamento.md). A empresa importadora compra a licença. O governo importador decide depois se cede à exigência diplomática. Essa separação, escolhida pelo autor, é o caso-base. A [solução linear anterior](linear_2026-12-15/ia_china_m3_coercao.md) é uma referência para $\nu=0$, com comprador unitário em seu primeiro exemplo.
 
-**Resultado.** Se um país antecipa que precisará fazer concessões para conservar o acesso à IA, aceita pagar menos pela licença. Uma alternativa aberta pode reduzir o tamanho da concessão e, com isso, diminuir a queda de lucro que a abertura provoca nos EUA. O efeito líquido para a China depende de quanto ela valoriza impedir a concessão e de quem paga a licença.
+**Resultado.** Uma concessão antecipada reduz o preço da licença na medida em que a compradora paga o custo político. No exemplo, a abertura diminui o investimento americano em menos dólares à medida que a empresa absorve mais desse custo. Ao mesmo tempo, ele cai mais em termos proporcionais. Com a logarítmica, o segundo efeito determina a perda de capacidade relativa dos EUA.
 
-## 1. O Brasil continua comprando dos EUA nas duas políticas
+## 1. Exemplo antes da derivação
 
-O Brasil vale-se de uma tecnologia americana que lhe rende 16. A alternativa chinesa líquida vale 4 com pesos fechados ($F$) e 10 com pesos abertos ($O$). A licença americana já terá sido paga quando surgir uma possível disputa diplomática. Sem reembolso, trocar de tecnologia custaria ao Brasil 12 em $F$ e 6 em $O$ em valor de uso perdido.
+O serviço americano vale 16. A alternativa líquida vale 4 com pesos chineses fechados ($F$) e 10 com pesos abertos ($O$). Washington exige até 9 quando há disputa, que ocorre com probabilidade $\rho=1/2$. Uma suspensão após recusa lhe rende 1. O governo brasileiro aceita perder até o valor do serviço sobre a alternativa. Cede 9 em $F$ e 6 em $O$. A empresa brasileira suporta uma fração $\alpha$ do custo político. As licenças foram pagas antes da disputa. O custo da firma americana é 2.
 
-Suponha que a disputa ocorra com probabilidade de 1/2. Washington pode pedir uma concessão política de até 9, medida pelo custo para o Brasil. Por exemplo, o Brasil pode reduzir em diferentes graus a cooperação com a China. Se o Brasil recusar, Washington ganha 1 ao suspender o serviço em vez de mantê-lo. Nos dois casos, prefere um acordo à suspensão. Pede 9 quando o Brasil perderia 12 com a retirada, mas só consegue 6 quando a perda seria 6. O Brasil cede em empate.
+**Tabela 1. Preços e investimentos condicionais à política chinesa.** Unidades monetárias e razões entre investimentos. Os três pares de políticas atendem ao mesmo comprador. A incidência de um quarto é hipotética.
 
-**Tabela 1. Equilíbrios condicionais com o mesmo financiamento chinês ótimo de 4,5.** Preços e investimentos em unidades monetárias. Concessões em custo monetário equivalente para o comprador. Distância em unidades de qualidade americana menos chinesa. As duas primeiras colunas reproduzem M2.
+| $\alpha$ | Preço F | Preço O | Investimento EUA F | Investimento EUA O | Queda absoluta | Razão F/O |
+|---|---:|---:|---:|---:|---:|---:|
+| 0 | 12 | 6 | 10 | 4 | 6 | 2,5 |
+| 1/4 | 10,875 | 5,25 | 8,875 | 3,25 | 5,625 | 2,731 |
+| 1 | 7,5 | 3 | 5,5 | 1 | 4,5 | 5,5 |
 
-| Resultado | Sem disputa, F | Sem disputa, O | Com risco, F | Com risco, O |
-|---|---:|---:|---:|---:|
-| Vantagem de uso dos EUA | 12 | 6 | 12 | 6 |
-| Custo esperado da concessão | 0 | 0 | 4,5 | 3 |
-| Preço da licença americana | 12 | 6 | 7,5 | 3 |
-| Investimento americano após custo de 2 | 10 | 4 | 5,5 | 1 |
-| Investimento chinês | 12,5 | 7,5 | 12,5 | 7,5 |
-| Distância final | 0,5 | −0,5 | −4 | −3,5 |
-
-O fornecedor americano mantém a venda em todas as colunas. Sem disputa, abrir reduz o investimento americano em 6 e o chinês em 5. Com risco, a queda americana é de 4,5. O Brasil aceita pagar menos pela licença nas duas políticas, mas o desconto por risco é maior quando os pesos estão fechados. Abertura agora custa à China meio ponto de liderança tecnológica e evita 1,5 unidade de concessão esperada. Se a China valoriza cada unidade evitada em mais de um terço de ponto de qualidade, prefere abrir mesmo sacrificando parte da liderança.
+O ganho diplomático esperado da China é $0{,}375$ em todas as linhas. O governo evita $4{,}5-3=1{,}5$ unidade de concessão e atribui a cada unidade evitada valor $\lambda=1/4$. Antes de adicionar o custo doméstico de M4, fecha na primeira linha e abre nas duas seguintes. A [verificação em R](../quality_reports/2026-12-15_china-m1-m4-resultados.md) inclui o subsídio ótimo e o valor líquido sob as duas tecnologias.
 
 ## 2. Jogo
 
-Os termos monetários estão em valor presente. Os jogadores são neutros ao risco e conhecem os parâmetros. Uma transferência política de intensidade $x$ custa $x$ ao importador e beneficia o governo americano em $x$ por normalização. Não entra no caixa da firma. O dano à China por unidade é $\lambda\ge0$, em unidades de posição tecnológica. O governo americano e a firma americana tomam decisões distintas.
+Todos conhecem os parâmetros. Os termos monetários estão em valor presente. Há neutralidade ao risco. A China escolhe o contrato verificável de M2. A autorização para abrir é estatal. Após recusa do contrato, a firma chinesa permanece fechada sem nova oferta. O governo pode financiar um programa fechado desde o início.
 
-1. A China escolhe um contrato $(j,s)$, com $j\in\{F,O\}$ e transferência $s\ge0$ pela política verificável. Se oferece financiamento para abrir, a firma só o recebe se publicar. Se recusa, fica em $F$ sem apoio e o governo não reabre a negociação. A China continua livre para financiar $F$ desde o início, como em M2. Isso mantém a comparação entre duas estratégias industriais. A firma aceita em empate.
-2. A firma americana observa $j$ e escolhe entre não servir e oferecer um preço individual $p\ge0$. O importador compra ou usa a alternativa $b_j$. Ao comprar, paga de imediato e a firma incorre no custo irrecuperável $c$. O contrato não indeniza uma suspensão estatal. Em empate, há oferta e compra. As firmas investem com a receita disponível.
-3. Se há compra, a natureza sorteia uma disputa com probabilidade $\rho\in[0,1]$. Sem disputa, o serviço rende $v$. Em disputa, Washington escolhe uma exigência $x\in[0,X]$, com $X>0$. Pedir zero significa manter o acesso sem concessão. Se o importador aceita, recebe $v-p-x$ e Washington recebe $x$. Se recusa, Washington decide se mantém o acesso, com retornos $(v-p,0)$, ou se suspende, com retornos $(b_j-p,\theta)$. Em cada par o primeiro valor é do importador. O importador aceita em empate, Washington mantém em empate na decisão de suspender e prefere acordo em empate ao escolher a exigência.
-4. No segundo período os investimentos determinam a distância tecnológica. Não há nova oferta comercial. Sem compra americana, o importador recebe $b_j$ e não há instrumento de pressão por essa licença. A disponibilidade de $b_j$ após o corte é idêntica à de antes da compra. Os ganhos privados chineses de outros mercados são dados, inclusive quando o importador usa essa alternativa. Não há fluxo marginal de caixa desse uso para a firma chinesa nesta rodada.
+1. A empresa americana faz uma oferta individual à empresa importadora. A compradora escolhe entre a licença americana de preço $p$ e a alternativa líquida $b_j$. O governo importador não veta a compra. A firma incorpora todo o valor de uso. Se compra, paga antecipadamente. O fornecedor incorre no custo irrecuperável $c$. Ambos preferem transacionar em empate.
+2. Após a compra e o investimento, há uma disputa com probabilidade $\rho$. Washington pede uma concessão $x\in[0,X]$, que rende $x$ ao governo americano e custa $x$ ao país importador. A empresa compradora suporta $\alpha x$, o restante recai sobre outros atores. Se o governo importador aceita, o serviço é mantido. Se recusa, Washington escolhe entre manter o serviço por zero ou suspendê-lo por $\theta<X$, benefício líquido da suspensão. A licença não é reembolsada e a alternativa $b_j$ continua operacional. Aceita-se a exigência em empate, Washington mantém em empate após recusa e prefere acordo em empate ao escolher a proposta.
+3. Sem venda não há pressão via essa licença. Os pagamentos chineses em outros mercados, que entram no financiamento de M2, independem dessa venda. No segundo período os investimentos produzem as novas capacidades.
 
-O ganho líquido $\theta<X$ mede o benefício para Washington de interromper uma atividade indesejada na disputa, descontados os custos diplomáticos e econômicos da suspensão. É uma primitiva. A suspensão é possível porque o fornecedor está sujeito à ordem estatal. A China perde com uma concessão efetiva. No caso-base não atribui ganho ou perda direta à suspensão. Cada extensão dessa hipótese requer distinguir o dano de uma concessão do dano de um corte.
+O governo importador compara o custo integral da concessão à perda total de serviço, pois o preço já é irrecuperável. Os interesses da compradora e da autoridade diplomática podem divergir. Com veto prévio de uma autoridade que internalizasse tudo, o governo poderia rejeitar compras que a empresa aceitaria.
 
-## 3. Solução por indução retroativa
+## 3. Solução comercial e diplomática
 
-Defina $u_j=v-b_j$, com $0\le b_F<b_O<v-c$ e $c\ge0$. Assim $u_F>u_O>c$. Resolva primeiro o subjogo político após uma compra, inclusive se ela não ocorrer em equilíbrio.
+Sejam $u_j=v-b_j>c$ e $q_j=\min\{X,u_j\}$. A interpretação da ameaça segue do que Washington prefere fazer após uma recusa. Se $\theta\le0$, o país rejeita qualquer exigência positiva e Washington mantém o acesso. Pedir zero é ótimo. Se $\theta>0$, a suspensão é crível. O governo importador cede até $u_j$. Washington compara o maior acordo possível $q_j$ com a suspensão. Quando o corte lhe rende mais, pode induzir recusa pedindo $X$.
 
-**Credibilidade.** Se $\theta\le0$, Washington mantém o acesso após recusa. O importador rejeita toda exigência positiva. Tome $x=0$ como uma estratégia ótima nesse caso. Se $0<\theta<X$, a suspensão é ótima após recusa. Como o preço já foi pago, o importador cede se e somente se $x\le u_j$. A maior concessão aceitável é $q_j=\min\{X,u_j\}$. Washington pede $q_j$ quando $q_j\ge\theta$. Se $q_j<\theta$, prefere provocar recusa, por exemplo pedindo $X$. Nesse caso $u_j=q_j<X$, e há corte.
-
-**Custo para o importador.** Seja $m_j$ a perda de utilidade na disputa, condicional à compra, e $y_j$ a concessão realizada na disputa.
-
-| Condição | Desfecho | $m_j$ | $y_j$ |
+| Condição após venda e disputa | Resultado | Perda da compradora $m_j^E$ | Concessão realizada $y_j$ |
 |---|---|---:|---:|
 | $\theta\le0$ | Acesso sem concessão | 0 | 0 |
-| $0<\theta\le q_j$ | Acordo | $q_j$ | $q_j$ |
+| $0<\theta\le q_j$ | Acordo | $\alpha q_j$ | $q_j$ |
 | $q_j<\theta<X$ | Suspensão | $u_j$ | 0 |
 
-Com ameaça crível, $m_j=q_j$ inclusive no corte. O custo de perder o acesso não equivale a uma concessão política realizada. No exemplo, $X=9$ e $\theta=1$. Não ocorre suspensão em equilíbrio.
-
-**Preço e decisão de compra.** O valor esperado do contrato para o importador é $v-p-\rho m_j$. Logo, o preço máximo é $\hat p_j=u_j-\rho m_j$. A firma obtém lucro crescente no preço enquanto vende. Com $z_j=\mathbf1\{\hat p_j\ge c\}$, o equilíbrio tem venda a $p_j=\hat p_j$ se $z_j=1$ e nenhuma venda se $z_j=0$. Assim,
-
+O maior preço aceito é $\hat p_j=u_j-\rho m_j^E$. A firma americana cobra esse valor se cobrir o custo. Se $\hat p_j<c$, prefere não oferecer. Como em M2, $J(x)=\min\{\bar I,x\}$ e $L$ é o caixa americano independente da licença. Defina a concessão esperada $Y_j$ e o investimento americano $A_j$ por
 $$
-\pi_j=[u_j-\rho m_j-c]_+,\qquad
-C_j=z_j\rho y_j,\qquad
-A_j=J(L+\pi_j),\qquad J(x)=\min\{\bar I,x\}.
+Y_j=\rho y_j\mathbf1\{\hat p_j\ge c\},\qquad
+A_j=J(L+[\hat p_j-c]_+).
 $$
+A concessão afeta o lucro por meio do preço. Subtraí-la outra vez do caixa duplicaria a perda. Com venda e acordo, $p_j+\alpha Y_j=u_j$. Sem venda, ou com corte em vez de acordo, $Y_j=0$. A concessão política é um dano para a China e não é uma receita da firma americana. Com $\theta\le0$ ou $\rho=0$ recupera-se M2.
 
-$C_j$ é a concessão esperada antes da venda. $A_j$ é investimento americano, com caixa externo $L\ge0$ e teto $\bar I>0$. A firma recebe o preço antes do sorteio e não paga a concessão. Quando há venda e acordo, $p_j+C_j=u_j$. Quando há venda e corte em disputa, $p_j+\rho u_j=u_j$ e $C_j=0$. Essas identidades impedem contar o mesmo excedente duas vezes. Com a alternativa disponível nos dois momentos, o comprador unitário obtém $b_j$ em expectativa quando a firma extrai todo o excedente comercial disponível.
+Como $u_F>u_O$ e $m_j^E$ depende do resultado da disputa, as condições de venda devem ser verificadas política a política. A venda sob $O$ implica venda sob $F$. Com acordo em ambas, $\hat p$ cresce fracamente com $u$. Com corte nas duas, vale $(1-\rho)u$. Na transição de corte para acordo, a perda da compradora cai ou fica igual no limiar. Como $y_F\ge y_O$, vale $Y_F\ge Y_O$. Isso não exclui suspensão sob $O$ e acordo sob $F$.
 
-**Escolha chinesa.** Em M2, $W_F=W$, $W_O=W-r\ge0$, $r>0$, e $B\ge0$ é o ganho futuro da abertura que não pode ser antecipado. A firma chinesa vale $P(W_j+s)+B\mathbf1\{j=O\}$, com $P(x)=x+J(x)$. O mínimo para aceitar é $s_F^{part}=0$ e $s_O^{part}=\min\{s\ge0:P(W-r+s)+B\ge P(W)\}$. A comparação é com o fechamento sem apoio após recusa.
+## 4. Subsídio e escolha de política
 
-Escreva $d_j(s)=d_0+A_j-HJ(W_j+s)$ para a distância final, com vantagem americana inicial $d_0>0$ e produtividade chinesa $H>0$. O governo maximiza
-
+Sejam $N_j=J(W_j+s_j^*)$, $\Delta T=[(s_O^*)^2-(s_F^*)^2]/(2\kappa)$ e $\Gamma=D_F-D_O$, com as capacidades de M2. A China maximiza $-D_j(s)-s^2/(2\kappa)-\lambda Y_j$, com $\lambda\ge0$. O subsídio de hoje só afeta a capacidade futura, portanto a solução para $s_j^*$ de M2 é válida. A vantagem de abrir antes de M4 é
 $$
-U_j(s)=-d_j(s)-\frac{s^2}{2\kappa}-\lambda C_j,\qquad \kappa>0.
+G=\Gamma-\Delta T+\lambda(Y_F-Y_O)
+=\beta[f_\nu(A_F)-f_\nu(A_O)]-K_\nu+\lambda(Y_F-Y_O),
 $$
-
-O subsídio afeta o próximo modelo, enquanto a opção disponível hoje depende de $j$. Por isso $C_j$ e $A_j$ são constantes em $s$ dentro de cada política. Vale a mesma solução de M2, com benefício marginal $H$ até o teto e zero depois, e custo marginal $s/\kappa$.
-
 $$
-s_j^*=\max\{s_j^{part},\min\{\kappa H,[\bar I-W_j]_+\}\}.
+K_\nu=\beta[f_\nu(HN_F)-f_\nu(HN_O)]+\Delta T.
 $$
+A China abre se $G>0$. O desempate favorece $F$. Essas escolhas, a decisão da firma chinesa em M2 e as estratégias de preço, suspensão e concessão descritas acima resolvem o jogo por indução retroativa.
 
-Seja $K=H[J(W+s_F^*)-J(W-r+s_O^*)]+[(s_O^*)^2-(s_F^*)^2]/(2\kappa)$. O governo escolhe $O$ se e somente se
+Na base $\nu=1$, temos $K_1=\beta\ln(N_F/N_O)+\Delta T$. O efeito de $H$ cancela. Valores de equilíbrio com investimento zero exigem a regra de continuação de M2 ou um $L>0$ explícito. Para a tabela, $L=0$ e as vendas são estritamente lucrativas sob ambas as políticas para todo $\alpha\in[0,1]$. No exemplo a condição de venda sob ambas é $\alpha\rho\le2/3$, e a fórmula logarítmica com $L=0$ exige desigualdade estrita.
 
+## 5. Quando a incidência muda de sinal
+
+**Proposição.** Com vendas estritamente lucrativas ($\hat p_j>c$), acordos críveis em ambas as políticas ($0<\theta\le q_O$) e investimentos americanos positivos estritamente abaixo do teto,
 $$
-\Delta U\equiv U_O(s_O^*)-U_F(s_F^*)=(A_F-A_O)-K+\lambda(C_F-C_O)>0.
+\frac{\partial G}{\partial\alpha}
+=\beta\rho\left(\frac{q_O}{A_O^\nu}-\frac{q_F}{A_F^\nu}\right),\qquad
+\frac{\partial G}{\partial\rho}
+=\beta\alpha\left(\frac{q_O}{A_O^\nu}-\frac{q_F}{A_F^\nu}\right)+\lambda(q_F-q_O).
 $$
+Isso decorre de $A_j=L+u_j-c-\alpha\rho q_j$, da derivada $f'_\nu(C)=C^{-\nu}$ e da independência de $K_\nu$ em relação a $\alpha,\rho$. Vale enquanto nenhuma restrição muda de regime. No caso linear $\partial G/\partial\alpha=-\beta\rho(q_F-q_O)$. No log, o sinal depende das concessões relativamente ao caixa que financia investimento.
 
-O desempate favorece $F$. O primeiro termo é o efeito da queda do investimento rival. O último mede o dano político evitado pela China. O lucro perdido não aparece como benefício adicional. Essas estratégias, com as decisões após recusa e não venda acima, sustentam um equilíbrio perfeito em subjogos.
+Com os números da tabela, a diferença $6/A_O-9/A_F$ é $24/(A_FA_O)>0$. Assim, elevar a incidência sobre a compradora **aumenta** o incentivo da China para abrir no modelo logarítmico. A redução adicional do lucro é proporcionalmente maior quando a opção chinesa já comprimiu as margens. Com fundos externos comuns $L$, o numerador vira $24-3L$, desde que nenhum teto vincule. Na tabela, $L>8$ já violaria a condição de interior, de modo que o sinal nessa faixa exigiria rever o teto. O sinal não é uma lei geral. A força do canal pode desaparecer se ambos os investimentos atingirem o teto.
 
-## 4. Quando os dois objetivos entram em tensão
-
-**Proposição 1.** Suponha venda e acordo nas duas políticas, ameaça crível e investimento americano limitado pelo caixa em ambas, com $L+\pi_j\le\bar I$. Então
-
-$$
-\Delta U=(b_O-b_F)-K+(\lambda-1)\rho(q_F-q_O).
-$$
-
-**Demonstração.** Subtraindo os preços, $A_F-A_O=(b_O-b_F)-\rho(q_F-q_O)$. Subtraindo as concessões, $C_F-C_O=\rho(q_F-q_O)$. A substituição dá o resultado. O coeficiente unitário é consequência da conversão de uma unidade de lucro em uma unidade de qualidade americana. A interpretação do limiar depende dessa normalização.
-
-Se $q_F>q_O$, mais risco aumenta o incentivo a abrir quando $\lambda>1$ e o reduz quando $\lambda<1$, enquanto as condições da proposição continuarem válidas. Em $\lambda=1$, os dois efeitos se compensam. Se $X\le u_O$, o importador cede o máximo sob as duas políticas, de modo que a abertura reduz sua vulnerabilidade potencial sem reduzir a concessão realizada. Se o investimento americano já atingiu o teto nas duas políticas, o efeito financeiro desaparece. A China ainda pode abrir se $\lambda(C_F-C_O)>K$. Por fim, $\rho=0$ ou $\theta\le0$ recupera M2.
-
-No exemplo $d_0=3$, $H=1$, $\kappa=4{,}5$, $W=8$, $r=5$, $B=4$, $L=0$ e $\bar I=14$. Portanto $s_O^{part}=3$, $s_F^*=s_O^*=4{,}5$ e $K=5$. A vantagem de abrir é $-0{,}5+1{,}5\lambda$ em $\rho=1/2$. Em $\lambda=1/4$ fecha e em $\lambda=1/2$ abre. Em $\lambda=1/3$ fecha por empate.
-
-**Proposição 2.** A concessão esperada é fracamente menor com a alternativa aberta no jogo básico. Para $\theta>0$, $u-\rho\min\{X,u\}$ é não decrescente em $u$. Assim $z_F\ge z_O$. Também $y_F\ge y_O$, pois $q$ cresce fracamente com $u$ e não há acordo abaixo de $\theta$. Logo $C_F\ge C_O$. Isso não garante menor probabilidade de corte. Se $u_O<\theta\le q_F$ e o serviço é comprado nas duas políticas, há acordo em $F$ e corte em $O$ quando surge a disputa.
-
-## 5. Duas verificações do mecanismo
-
-### Um comprador privado e uma autoridade diplomática
-
-Mantenha $0<\theta\le q_O$ e suponha que o comprador que controla a licença internalize uma fração $\alpha\in[0,1]$ do custo da concessão. Ele paga a licença e recebe o valor de uso. A autoridade diplomática decide depois, levando em conta o custo político integral e a perda doméstica integral do serviço. O preço pago é irrecuperável. A aceitação de $q_j$ na disputa continua ótima. O comprador compara $v-p-\alpha\rho q_j$ com $b_j$. Se ambas as vendas continuam ocorrendo e o investimento não atinge o teto, então
-
-$$
-p_j=u_j-\alpha\rho q_j,\qquad
-\Delta U=(b_O-b_F)-K+(\lambda-\alpha)\rho(q_F-q_O).
-$$
-
-O restante do custo político recai sobre outros atores domésticos. A concessão efetiva continua integral. Com $\rho=1/2$ e $\lambda=1/4$, a vantagem de abrir é $-0{,}125$ se $\alpha=1$ e $1{,}375$ se $\alpha=0$. A mesma China e a mesma tecnologia geram escolhas diferentes conforme a incidência do custo no país comprador. A conclusão vale sob a hipótese de que a autoridade diplomática não pode vetar a compra inicial. O parâmetro $\alpha$ não identifica o regime político desse país.
-
-### O risco pode inviabilizar a venda
-
-No exemplo com comprador unitário, mantenha $\lambda=1/4$ e varie apenas $\rho$. O contrato fechado permite venda americana para todo $\rho\in[0,1]$. O aberto permite venda se e somente se $6-6\rho\ge2$, isto é, $\rho\le2/3$. Portanto
-
-$$
-\Delta U=
-\begin{cases}
-1-\frac94\rho,&0\le\rho\le2/3,\\
-5-\frac{27}{4}\rho,&2/3<\rho\le1.
-\end{cases}
-$$
-
-**Tabela 2. Política ótima e fornecedor em função do risco de disputa no exemplo.**
-
-| Risco de disputa | Política chinesa | Fornecedor escolhido |
-|---|---|---|
-| $[0,4/9)$ | Abre | Americano |
-| $[4/9,2/3]$ | Fecha | Americano |
-| $(2/3,20/27)$ | Abre | Alternativa chinesa |
-| $[20/27,1]$ | Fecha | Americano |
-
-Logo acima de $2/3$, abrir torna inviável a venda americana e extingue a concessão sob $O$. O lucro já se aproximava de zero, mas ainda havia concessão positiva. O salto vem da decisão discreta de compra. A localização do ponto fechado depende da venda a lucro zero. A sequência de reversões é um exemplo, não uma previsão geral.
-
-## 6. O que falta
-
-As implicações dependem da capacidade de fixar preço individual, do pagamento antecipado sem indenização, de o importador poder executar a cópia após uma suspensão e da ausência de outras formas de pressão. A China recebe valor por evitar certas concessões, sem obter automaticamente benefício por uma interrupção. A produção do hardware e a idade dos pesos permanecem dadas. M4 deverá tratar do custo político doméstico para o governante chinês. M5 deverá ligar as decisões de hoje à qualidade das versões futuras. Este exercício não estabelece a preferência das elites entre democracia e autocracia.
+Esta proposição qualifica a interpretação anterior. A diferença entre comprador e governo continua central. A hipótese sobre a produção de capacidade determina como a perda de lucro comercial se traduz em posição tecnológica. Os intervalos de não venda da [referência linear](linear_2026-12-15/ia_china_m3_coercao.md) não devem ser transportados para a log. A aplicação com controle político está em [M4](ia_china_m4_controle.md).

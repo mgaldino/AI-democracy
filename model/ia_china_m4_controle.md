@@ -1,12 +1,12 @@
 # M4. Quando a abertura dos pesos ajuda o governo a controlar seus próprios agentes?
 
-15/12/2026. Extensão de [M3](ia_china_m3_coercao.md). O autor escolheu separar a empresa que compra IA do governo que responde à pressão externa. O mecanismo doméstico proposto aqui é uma hipótese para discussão. Os números são sintéticos.
+15/12/2026. Extensão de [M3](ia_china_m3_coercao.md) sob capacidade logarítmica. O autor escolheu separar a empresa que compra IA do governo que responde à pressão externa. O jogo de fiscalização é uma hipótese para discussão. Os números são sintéticos. A [versão linear](linear_2026-12-15/ia_china_m4_controle.md) é uma comparação, com outros contratos e limiares.
 
 **Resultado.** A abertura pode facilitar a descoberta de irregularidades sem mudar de imediato a conduta dos agentes locais. Se a exposição pública for especialmente custosa para o governo central, ele pode preferir manter os pesos fechados. Quando a fiscalização independente se torna mais provável, os agentes têm incentivo para cometer menos irregularidades. O mesmo governo pode então preferir publicar os pesos. A comparação é entre ambientes com diferentes condições de uso da IA, mantendo as demais primitivas fixas.
 
 ## 1. Exemplo à mão
 
-Uma empresa brasileira compra IA. Se houver uma disputa com Washington, o governo brasileiro decide se faz uma concessão para preservar o serviço. A empresa suporta um quarto do custo dessa concessão. Nos valores de M3, a abertura dos pesos vale **um ponto** para o governo chinês antes de contabilizar as consequências domésticas. A seção 2 mostra a conta.
+Uma empresa brasileira compra IA. Se houver uma disputa com Washington, o governo brasileiro decide se faz uma concessão para preservar o serviço. A empresa suporta um quarto do custo dessa concessão. Nos valores de M3, a abertura dos pesos vale **0,058964 ponto** para o governo chinês antes de contabilizar as consequências domésticas. A seção 2 mostra a conta.
 
 Na China, uma associação de empresas pode usar a IA para conferir se uma autoridade local favoreceu um fornecedor em uma licitação. A autoridade sabe quão provável é que a associação tenha condições de verificar o procedimento, mas não sabe se ela poderá fazê-lo naquele caso nem quanto lhe custará. Uma prova torna a irregularidade pública, reverte a adjudicação e gera uma penalidade para o responsável. O centro perde 1 com uma irregularidade encoberta e 7 com uma irregularidade comprovada, já descontado o benefício da correção. Supomos por ora que a repercussão política de uma prova seja alta.
 
@@ -17,10 +17,11 @@ Com pesos fechados, a associação tem meios de verificar 20% dos casos. Com pub
 | Possibilidade de verificar | Irregularidade | Prova pública | Perda do centro | Ganho líquido de abrir | Escolha |
 |---|---:|---:|---:|---:|---|
 | 20% com pesos fechados | 100% | 20% | 2,2 | Referência | — |
-| 30% com pesos abertos | 100% | 30% | 2,8 | +0,4 | Abre |
-| 50% com pesos abertos | 100% | 50% | 4,0 | −0,8 | Fecha |
-| 80% com pesos abertos | 62,5% | 31,25% | 2,5 | +0,7 | Abre |
-| 100% com pesos abertos | 50% | 25% | 2,0 | +1,2 | Abre |
+| 20,5% com pesos abertos | 100% | 20,5% | 2,23 | +0,029 | Abre |
+| 30% com pesos abertos | 100% | 30% | 2,8 | −0,541 | Fecha |
+| 50% com pesos abertos | 100% | 50% | 4,0 | −1,741 | Fecha |
+| 80% com pesos abertos | 62,5% | 31,25% | 2,5 | −0,241 | Fecha |
+| 100% com pesos abertos | 50% | 25% | 2,0 | +0,259 | Abre |
 
 Na última linha, a abertura produz mais provas que no fechamento (25% contra 20%), mas reduz pela metade as irregularidades e diminui a perda doméstica do centro. A comparação entre 50% e 80% mostra outro efeito. Melhor capacidade de fiscalização pode reduzir o número de escândalos observados. Para que essa comparação ocorra sob abertura efetiva nos dois ambientes, o ganho externo deve bastar para que o governo também abra no primeiro.
 
@@ -40,32 +41,29 @@ Para $j\in\{F,O\}$, fechamento ou abertura, escreva $u_j=v-b_j$ para a vantagem 
 
 O governo importador cede em empate. A empresa paga o custo integral de perder o serviço se houver corte. A firma americana cobra $p_j=u_j-\rho m_j^E$ se esse preço cobrir o custo $c$, com compra e venda em empate. Senão não vende. A concessão esperada é $C_j=\rho y_j\mathbf1\{p_j\ge c\}$, interpretando $p_j$ como preço máximo mesmo sem venda. O investimento americano é $A_j=\min\{\bar I,L+[p_j-c]_+\}$, com teto $\bar I$ e recursos externos $L$. O custo diplomático não se subtrai novamente do lucro.
 
-Defina o ganho externo líquido de abertura, antes da etapa doméstica, como
+Defina o ganho externo líquido de abertura antes do custo doméstico. Sejam $A_j$ o investimento americano e $N_j$ o chinês, $D_j$ a distância, $Y_j=C_j$ a concessão esperada de M3 e $\Delta T=[(s_O^*)^2-(s_F^*)^2]/(2\kappa)$ o gasto fiscal adicional em utilidade. Na base logarítmica,
 
 $$
-G=A_F-A_O-K+\lambda(C_F-C_O).
+G=\underbrace{\beta\ln\frac{A_F/A_O}{N_F/N_O}}_{D_F-D_O}
+-\Delta T+\lambda(Y_F-Y_O).
 $$
 
-Como em M3, $K$ é o avanço chinês sacrificado ao abrir acrescido da diferença de custo fiscal, ambos avaliados nos respectivos contratos ótimos. O parâmetro $\lambda$ mede o dano à China de uma unidade de concessão. Com venda, acordo crível e investimento americano abaixo do teto nas duas políticas,
+Na generalização Box–Cox substitui-se o logaritmo ponderado pela diferença de distâncias de M2. O modelo doméstico precisa apenas do escalar $G$. Não se deve substituir capacidade por investimento bruto. O subsídio já foi reotimizado. Neste jogo o ganho externo e a perda doméstica são separáveis.
 
-$$
-G=(b_O-b_F)-K+(\lambda-\alpha)\rho(q_F-q_O).
-$$
+Mantêm-se $v=16$, $(b_F,b_O)=(4,10)$, $c=2$, $X=9$, $\theta=1$, $\rho=1/2$, $\lambda=1/4$, $L=0$, $\bar I=14$, $H=\beta=1$, $D_0=3$ e $\kappa=4{,}5$. O valor $\alpha=1/4$ é ilustrativo.
 
-Mantêm-se os valores de [M1 e M2](ia_china_m1_m2_financiamento.md) e M3. Em particular, $v=16$, $(b_F,b_O)=(4,10)$, $c=2$, $X=9$, $\theta=1$, $\rho=1/2$, $\lambda=1/4$, $L=0$ e $\bar I=14$. O valor $\alpha=1/4$ é ilustrativo.
-
-**Tabela 2. Continuação internacional de M3 com empresa e autoridade diplomática separadas.** Valores monetários em valor presente. A distância mede a qualidade americana menos a chinesa.
+**Tabela 2. Continuação de M3 com empresa e autoridade diplomática separadas.** As distâncias medem a qualidade americana menos a chinesa. Os arredondamentos da tabela não entram nos testes.
 
 | Resultado | Fechamento | Abertura |
 |---|---:|---:|
 | Preço americano | 10,875 | 5,25 |
 | Concessão esperada integral | 4,5 | 3 |
 | Investimento americano | 8,875 | 3,25 |
-| Subsídio chinês | 4,5 | 4,5 |
-| Investimento chinês | 12,5 | 7,5 |
-| Distância final | −0,625 | −1,25 |
+| Subsídio chinês | 0,527693 | 3 |
+| Investimento chinês | 8,527693 | 6 |
+| Distância final | 3,039920 | 2,386896 |
 
-A diferença tecnológica vale 0,625 ponto e o ganho diplomático vale 0,375. O gasto fiscal é igual. Logo $G=1$. Para os mesmos parâmetros com $\alpha$ variável, $G=11/8-3\alpha/2$. A parcela do custo diplomático que a empresa internaliza não determina a capacidade de fiscalização chinesa.
+O benefício tecnológico vale 0,653024 ponto. O custo fiscal adicional vale 0,969060 e o ganho diplomático 0,375. Logo $G\simeq0{,}058964$. A China abre por uma margem pequena antes de contabilizar os efeitos domésticos. Com o mesmo hardware nas duas políticas, o nível de $H$ cancela nesse cálculo logarítmico. Consulte os [resultados em R](../quality_reports/2026-12-15_china-m1-m4-resultados.md).
 
 ## 3. Quem vigia a autoridade local?
 
@@ -143,18 +141,20 @@ $$
 
 vazio se o limite inferior exceder o superior. Para haver largura positiva exige-se $\gamma>G/(y_2-\eta_F)$. As igualdades selecionam fechamento nos pontos de indiferença. O resultado é estática comparativa na capacidade potencial de uso doméstico, sem mudança de política no tempo dentro de uma mesma partida.
 
-No exemplo, $g=f=D=1$, $R=7$ e $\eta_F=1/5$. A perda vale $1+6\eta$ até $1/2$ e $2/\eta$ depois. Com $G=1$, $T=16/5$. Os valores de $\gamma$ geram as seguintes escolhas.
+No exemplo, $g=f=D=1$, $R=7$ e $\eta_F=1/5$. A perda vale $1+6\eta$ até $1/2$ e $2/\eta$ depois. Com $G\simeq0{,}058964$, $T\simeq2{,}258964$. Os limites a seguir estão arredondados. As igualdades referem-se às expressões exatas.
 
 **Tabela 3. Decisão do centro conforme o custo de separar os mercados.** O governo abre fora da faixa indicada.
 
 | Custo unitário de restringir o acesso | Faixa de fechamento em $y$ |
 |---|---|
-| 7 | $[11/30,5/8]$ |
-| 3 | $[8/15,5/8]$ |
-| $40/17$ | Apenas $5/8$, por empate |
-| Menor que $40/17$ | Nenhuma |
+| 7 | $[0{,}209827,\ 0{,}885362]$ |
+| 3 | $[0{,}219655,\ 0{,}885362]$ |
+| $G/(y_2-\eta_F)\simeq0{,}086033$ | Apenas $y_2$, por empate |
+| Menor que o custo crítico | Nenhuma |
 
-Em $y=1/2$, restringir a capacidade ao piso custa $0{,}3\gamma$. Com $\gamma=7$, custa 2,1 e expor-se custa 1,8 a mais que no fechamento. O centro fecha. Com $\gamma=3$, custa 0,9. O centro abre no exterior e preserva a capacidade doméstica de 20%. A vantagem líquida equivale a 0,1. Com o mesmo custo de controle e $\alpha=1/2$ em lugar de $1/4$, o ganho externo cai para 0,625 e o governo fecha. A incidência do custo diplomático no país comprador altera o incentivo a pagar pelo controle doméstico na China.
+Em $y=1/2$, preservar o piso custa $0{,}3\gamma$. Com $\gamma=7$, custa 2,1 e expor-se custa 1,8 a mais que no fechamento. Com $\gamma=3$, o controle é preferível se houver publicação, mas ainda custa 0,9. O governo fecha nos dois casos. A conclusão de abertura com controle em $\gamma=3$ pertencia à tecnologia linear. A opção de restringir ainda muda a escolha para $y$ entre os dois limites inferiores da tabela 3.
+
+A incidência importa. Em $y=0{,}3$ e $\gamma=7$, o custo incremental é 0,6. Com $\alpha=1/4$, a China fecha. Com $\alpha=1$, o ganho de M3 é aproximadamente 0,759129 e a China abre. As autoridades diplomáticas continuam respondendo pelo custo integral nos dois casos. A mudança vem da precificação da licença e do retorno tecnológico do investimento.
 
 ## 6. A conclusão depende de autoridades locais idênticas?
 
@@ -168,9 +168,9 @@ $$
 
 Agora a dissuasão começa imediatamente. Um máximo interior em $(0,1)$ requer $R>2D$. A substituição também muda a perda de base. É preciso refazer a conta de controle para essa distribuição.
 
-Com $D=1$, $R=7$, $\eta_F=1/5$ e $\gamma=7$, a derivada da perda é no máximo $25/12$ nessa faixa. Restringir nunca compensa. A perda sobe de $5/3$ até $49/24$ em $5/7$ e depois cai para 2 em $y=1$. O custo incremental máximo é $3/8$. Com $G=1$, a China abre em toda a faixa. A não monotonicidade do custo não basta para inverter a política.
+Com $D=1$, $R=7$, $\eta_F=1/5$ e $\gamma=7$, a derivada da perda é no máximo $25/12$ nessa faixa. Restringir nunca compensa. A perda sobe de $5/3$ até $49/24$ em $5/7$ e depois cai para 2 em $y=1$. O custo incremental máximo é $3/8$. No caso logarítmico com $\alpha=1/4$, o ganho externo é menor que $1/3$. Há uma mudança de abertura para fechamento na parte crescente. A China não volta a abrir na parte decrescente.
 
-Com os mesmos parâmetros domésticos e $\alpha=41/60$, a conta de M3 dá $G=7/20$. Como $1/3<7/20<3/8$, a política volta a mudar duas vezes. Fecha entre $(89-6\sqrt{15})/121$ e $(89+6\sqrt{15})/121$, inclusive, e abre fora. A inversão pode sobreviver à heterogeneidade, mas a região de parâmetros muda.
+Para que haja duas inversões estritas, basta $1/3<G<3/8$. Esse intervalo é atingível. Na economia da tabela 2, $G(\alpha)$ cresce continuamente de cerca de $-0{,}029329$ a $0{,}759129$, como mostra M3. Para obter exatamente $G=7/20$, defina $\xi=\exp(K_1-1/40)$ com $K_1$ de M3 e escolha $\alpha=(4\xi-10)/(3\xi-9/2)$. A China fecha entre $(89-6\sqrt{15})/121$ e $(89+6\sqrt{15})/121$, inclusive, e abre fora. O exemplo é uma construção analítica. A derivação dessa variante não faz parte da grade numérica do script.
 
 ## 7. Interpretação e limites
 
