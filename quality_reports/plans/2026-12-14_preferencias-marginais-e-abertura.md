@@ -73,6 +73,14 @@ A figura 3 de [Ruan et al.](https://arxiv.org/html/2405.10938v1#S3) dá motivaç
 
 ## Estado
 
+### Coerção internacional, estoque e fluxo • 16/12/2026
+
+**Decisão do autor.** Prosseguir com dois períodos. Os EUA procuram restringir hoje a disseminação da tecnologia chinesa para preservar a capacidade de obter concessões de terceiros amanhã. Derivar a diferença de eficácia da fiscalização a partir da necessidade de acesso recorrente à API e da possibilidade de executar localmente os pesos já obtidos. Manter os dois casos comerciais em discussão, inclusive aquele em que a abertura pela seguidora não reduz a renda americana. Comparar financiar o mesmo modelo fechado e aberto.
+
+**Extensão indicada pelo autor, fora do modelo atual.** Impedir a difusão de uma geração nova pode custar menos aos EUA do que retirar de uso cópias já distribuídas. No exemplo hipotético, restringir a distribuição pelo Hugging Face deslocaria os novos lançamentos para plataformas menos conhecidas. A dificuldade de encontrá-las e o receio de cópias falsas com software malicioso poderiam reduzir a adoção mesmo sem um bloqueio completo. Não se investiga agora a escolha de plataforma nem o custo de retirar instalações locais.
+
+**Proposta para discussão.** Na primeira data, uma parcela da atividade pode obter os pesos antes de as restrições entrarem em vigor. A restrição adotada hoje persiste durante a disputa e atinge a mesma fração de quem ainda precisa de acesso externo nas duas modalidades. Na segunda data, o uso anterior da API não preserva o serviço, enquanto a instalação local utilizável preserva a geração recebida. Distinguir a capacidade técnica da cópia pública da parcela da atividade que consegue operá-la. Sem instalação prévia, essa diferença desaparece. É uma hipótese de sequência a avaliar, sem decisão do autor sobre a cronologia ou a função de custo.
+
 ### Demanda por licenças e competição em preços • 15/12/2026
 
 **Decisão do autor.** A convexidade do valor comercial basta para investigar a abertura dos pesos. A pergunta imediata é como mudam preços, receitas e perdas ao publicar quando a distância técnica entre as firmas é a mesma em diferentes níveis de automação. Começar pelas [seções 1–3 da nota sobre tarefas](../../model/ia_china_tarefas.md). A [seção 5 da nota bilateral](../../model/ia_china_rendas.md) distingue capacidade técnica e valor comercial. O bônus $J$ daquela seção fica descartado. As notas, os scripts e os resultados numéricos anteriores ainda usam a demanda linear. A formulação abaixo foi discutida analiticamente, sem nova simulação, calibração ou prova em Lean.
