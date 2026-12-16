@@ -73,6 +73,14 @@ A figura 3 de [Ruan et al.](https://arxiv.org/html/2405.10938v1#S3) dá motivaç
 
 ## Estado
 
+### Jogo de publicação e restrição da disseminação • 16/12/2026
+
+**Decisão do autor.** Resolver as duas ações mantendo a especificação simples e encaminhar o fechamento. [Nota de solução](../../model/ia_china_jogo_disseminacao.md) com financiamentos ótimos já resolvidos, decisão chinesa primeiro e restrição americana a novos pesos antes da adoção e da eleição. Ordem, observabilidade, incidência e empates são propostas de modelagem, sem aprovação autoral específica.
+
+**Solução.** $s$ é a probabilidade de chegada sob restrição, independente da eleição e ainda não conhecida como realização por Washington. Não é a participação de clientes no mercado. EUA restringem após publicação se $(1-s)(U_F-U_O)>k$, onde $k>0$ é o custo da medida. Se o ganho chinês total é $G$ com acesso e $G_0$ sem acesso, publicar requer $G>0$ sem restrição ou $sG+(1-s)G_0>0$ sob restrição. Perda integral da exclusividade mesmo sob bloqueio dá $G=B-C$ e $G_0=-C$. Recuperação integral dá $G_0=0$ e elimina a dissuasão para $s>0$. Não confundir resposta fora do caminho e restrição realizada. No exemplo com adoção única, alcance de 50%, 90% e 99% dá respectivamente dissuasão, publicação com restrição e publicação sem restrição. Quando Washington ganha com a confiança, pode preferir deixar circular mesmo com fiscalização muito eficaz. Cálculos manuais e indução conferidos por revisão independente, sem calibração.
+
+**Para fechar.** Conservar o jogo binário e a forma geral dos pagamentos. Fixar se o prejuízo da publicação frustrada é total, parcial ou nulo e se os EUA conhecem apenas a probabilidade de chegada ao decidir. Usar adoção única no exemplo principal, multiplicidade como resultado separado. Ler a nota de solução e, para as continuações, ia_eua_preferencia_abertura_chinesa.md, ia_china_financiar_confianca.md e ia_china_confianca.md em model/. Não integrar novas gerações, preços endógenos ou mais atores sem decisão substantiva.
+
 ### Quando Washington prefere a publicação chinesa • 16/12/2026
 
 **Resultado analítico condicional.** Ver [nota americana](../../model/ia_eua_preferencia_abertura_chinesa.md), [financiamento chinês](../../model/ia_china_financiar_confianca.md) e [confiança](../../model/ia_china_confianca.md). EUA mantêm pesos próprios fechados, margem constante e treino de ambos no teto. Antes da adoção, a preferência americana pela publicação chinesa é equivalente a $m(n_O-n_F)>V_F-V_O$, onde $V$ é o ganho líquido esperado de poder condicionar o fornecimento depois da eleição. Com a base fixa, reduzir a perda do parceiro na suspensão nunca beneficia Washington nesse exercício. Quando a adoção responde, o compromisso externo pode valer mais que a discricionariedade diplomática. Preferência não equivale a uma decisão americana de permitir ou impedir a publicação.
