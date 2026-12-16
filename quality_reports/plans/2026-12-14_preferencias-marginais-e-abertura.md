@@ -73,6 +73,14 @@ A figura 3 de [Ruan et al.](https://arxiv.org/html/2405.10938v1#S3) dá motivaç
 
 ## Estado
 
+### Fechamento do modelo • 16/12/2026
+
+**Recorte escolhido por Manoel.** Como a possibilidade de coerção transforma a relação entre liderança tecnológica, participação de mercado e poder internacional? A abertura de pesos pela China é a aplicação que muda a alternativa disponível ao parceiro. Centrar o artigo apenas em por que a China financia a abertura deixaria em segundo plano o mecanismo geral de confiança no fornecedor e a distinção entre participação de mercado e dependência estratégica.
+
+**Primeira hipótese em discussão.** É mais custoso para Washington reverter a condicionalidade do que estabelecê-la? A proposta atual usa uma decisão ordinária antes do sinal e uma exceção urgente depois. Distinguir instituição, revogação geral e dispensa pontual. Depois de uma divergência, o custo de instituir a regra já foi incorrido. O que importa então é comparar o custo da via mais barata para preservar os contratos a tempo com o custo americano da suspensão, $nm$. A necessidade e a justificativa da assimetria seguem abertas.
+
+**Retomada.** Ler [o modelo mínimo](../../model/ia_modelo_minimo.tex), em especial as páginas 2, 3 e 6 da [nota](../../output/pdf/ia_modelo_minimo.pdf), e a subseção “Licença condicional e exceção por via de urgência” abaixo. Primeiro testar a execução após o sinal ruim, inclusive com dispensa gratuita. Depois verificar como um custo positivo de instituir a regra afeta a escolha anterior. Só então avaliar qual instituição mínima preserva a possibilidade de exceção e o efeito da adoção sobre a credibilidade. O mecanismo institucional ainda depende de decisão do autor.
+
 ### Consolidação mínima • 16/12/2026
 
 **Pedido e proposta.** Consolidar o jogo para decidir o que simplificar. Fonte canônico desta proposta em [ia_modelo_minimo.tex](../../model/ia_modelo_minimo.tex), [nota em seis páginas](../../output/pdf/ia_modelo_minimo.pdf), [contas](../2026-12-16_ia_minimo_contas.md) e [reprodução](../2026-12-16_ia_minimo_reproducao.md). Ainda não foi incorporada a paper.Rmd nem aprovada como especificação final. As subseções anteriores abaixo preservam os mecanismos e parametrizações de origem.
@@ -81,7 +89,7 @@ A figura 3 de [Ruan et al.](https://arxiv.org/html/2405.10938v1#S3) dá motivaç
 
 **Verificação.** Nova parametrização comum. Em F, a média bilateral 1,20 dá 40%, 54,4371% e 62,8%. Em O, 56% apenas. As médias 0,35, 1,50 e 1,80 têm raiz única em ambos os regimes, permitindo separar concorrência, convergência de interesses e conflito governo–firma. O script Python aprovado antes da execução, a revisão analítica independente e a conferência das páginas sustentam a nota. Nenhuma calibração. As hipóteses e os números são propostas.
 
-**Próximos passos.** Ler páginas 1, 2 e 6 para decidir o recorte. Validar o custo de exceção depois de uma divergência e a incidência do sacrifício chinês caso os pesos não cheguem. Considerar o jogo de disseminação como corolário e a prova da multiplicidade como apêndice. Retomar as notas de financiamento e preços apenas se for preciso explicar a escolha de investimento ou a origem das margens. Não presumir autorização para reescrever o paper.
+**Após a discussão institucional.** Verificar a incidência do sacrifício chinês caso os pesos não cheguem. Considerar o jogo de disseminação como corolário e a prova da multiplicidade como apêndice. Retomar as notas de financiamento e preços apenas se for preciso explicar a escolha de investimento ou a origem das margens. Não presumir autorização para reescrever o paper.
 
 ### Jogo de publicação e restrição da disseminação • 16/12/2026
 
