@@ -73,6 +73,14 @@ A figura 3 de [Ruan et al.](https://arxiv.org/html/2405.10938v1#S3) dá motivaç
 
 ## Estado
 
+### Quando Washington prefere a publicação chinesa • 16/12/2026
+
+**Resultado analítico condicional.** Ver [nota americana](../../model/ia_eua_preferencia_abertura_chinesa.md), [financiamento chinês](../../model/ia_china_financiar_confianca.md) e [confiança](../../model/ia_china_confianca.md). EUA mantêm pesos próprios fechados, margem constante e treino de ambos no teto. Antes da adoção, a preferência americana pela publicação chinesa é equivalente a $m(n_O-n_F)>V_F-V_O$, onde $V$ é o ganho líquido esperado de poder condicionar o fornecimento depois da eleição. Com a base fixa, reduzir a perda do parceiro na suspensão nunca beneficia Washington nesse exercício. Quando a adoção responde, o compromisso externo pode valer mais que a discricionariedade diplomática. Preferência não equivale a uma decisão americana de permitir ou impedir a publicação.
+
+**Exemplos sintéticos.** A partir da baixa confiança, Washington ganha 0,08125 e Pequim 0,035 em suas próprias escalas. A alta confiança sob retenção inverte a preferência de ambos. No segundo exercício com equilíbrios únicos, ambos ganham e um compromisso americano gratuito e vinculante de serviço ordinário sob retenção seria ainda melhor para Washington. No contrafactual de participação americana de 54% depois da publicação, a firma ganha mas o governo americano perde em expectativa. Contabilidade e exemplos conferidos por revisão analítica independente, sem estimação ou simulação.
+
+**Limites e retomada.** A condição não soma o custo das suspensões duas vezes. Preservar a seleção dos governos que condicionam ao tomar esperanças. O calendário importa se Washington puder restringir a disseminação antes da adoção ou revisar a política depois dela. Faltam uma regra de ação americana sobre a distribuição chinesa e a integração do reinvestimento quando o treino não está no teto. Nenhuma das duas extensões foi adotada aqui.
+
 ### Quando Pequim financia a abertura apesar do lucro americano • 16/12/2026
 
 **Resultado condicional.** Ver [derivação e exemplos](../../model/ia_china_financiar_confianca.md), [confiança](../../model/ia_china_confianca.md) e [renda](../../model/ia_china_rendas.md). A China seguidora compara publicar e reter a mesma geração enquanto os EUA retêm. O governo otimiza o subsídio ao próximo treino em ambos. Publica se o valor da redução do alinhamento dos parceiros com Washington supera a perda de renda externa chinesa ponderada, o custo interno líquido reotimizado e o avanço tecnológico americano adicional. O lucro americano não entra como perda direta da China. O dano chinês por unidade de alinhamento depende da pauta e pode ser zero. A margem da firma chinesa e esse dano são hipóteses propostas, não estimativas ou decisões aprovadas.
