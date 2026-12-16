@@ -73,6 +73,14 @@ A figura 3 de [Ruan et al.](https://arxiv.org/html/2405.10938v1#S3) dá motivaç
 
 ## Estado
 
+### Quando Pequim financia a abertura apesar do lucro americano • 16/12/2026
+
+**Resultado condicional.** Ver [derivação e exemplos](../../model/ia_china_financiar_confianca.md), [confiança](../../model/ia_china_confianca.md) e [renda](../../model/ia_china_rendas.md). A China seguidora compara publicar e reter a mesma geração enquanto os EUA retêm. O governo otimiza o subsídio ao próximo treino em ambos. Publica se o valor da redução do alinhamento dos parceiros com Washington supera a perda de renda externa chinesa ponderada, o custo interno líquido reotimizado e o avanço tecnológico americano adicional. O lucro americano não entra como perda direta da China. O dano chinês por unidade de alinhamento depende da pauta e pode ser zero. A margem da firma chinesa e esse dano são hipóteses propostas, não estimativas ou decisões aprovadas.
+
+**Exemplo sintético.** Fixada a continuação de baixa confiança na retenção e na recusa, a adoção americana sobe de 50% para 63,75%, a margem operacional esperada sobe de 0,3125 para 0,6375 e o alinhamento adicional cai de 0,25 para zero. Com o treino americano no teto, os apoios chineses ótimos F/O são 0,10 e 0,20. Custo incremental 0,115 e limiar de valor político 0,46. Com valor 0,60 abre, ganho 0,035. Sob alta confiança na retenção fecha. A segunda comparação da nota confirma abertura, maior adoção e maior lucro americano com equilíbrio único em cada política. Conferência analítica independente das contas, sem calibração nem simulação.
+
+**Pendências.** Separar incentivo a treinar de pagar especificamente pela publicação. Se o caixa americano limita o treino e Washington internaliza o progresso, recalcular o custo de cortar e a adoção. Comparar a abertura global agregando interesses diplomáticos e margens antes de otimizar os subsídios. Mantêm-se em discussão a instituição e as margens comerciais.
+
 ### Confiança autorrealizável e abertura • 16/12/2026
 
 **Nova hipótese do autor para investigação.** A hesitação das empresas pode tornar o fornecimento menos seguro. Preservar a multiplicidade como possível resultado substantivo. Ver [prova e exemplos sintéticos](../../model/ia_china_confianca.md). Na instituição abaixo, a adoção pode ser múltipla mesmo quando a política americana é determinada para cada base instalada e cada governo eleito. Nos exemplos, a escolha de condicionar o contrato reage à adoção e é essencial para a multiplicidade. Só permitir mais exceções à medida que cresce a participação não basta.
