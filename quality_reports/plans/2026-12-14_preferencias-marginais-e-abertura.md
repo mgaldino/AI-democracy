@@ -73,6 +73,12 @@ A figura 3 de [Ruan et al.](https://arxiv.org/html/2405.10938v1#S3) dá motivaç
 
 ## Estado
 
+### Dependência tecnológica e credibilidade do corte • 16/12/2026
+
+**Decisão do autor.** A orientação do futuro governo americano depende de uma eleição cujo resultado o governante atual, as empresas de IA e os compradores desconhecem. Não tratar o governante atual como alguém que conhece privadamente o tipo do sucessor. Deixar a eleição para depois. Resolver primeiro um governo americano de preferências conhecidas e incerteza sobre a resposta do Brasil. Explicar o incentivo americano a interromper o serviço depois de uma recusa, quando os investimentos específicos brasileiros já foram feitos.
+
+**Proposta analítica para discussão.** Isolar uma exigência de redução de exportações brasileiras à China. Se o serviço americano for insumo da atividade exportadora, sua suspensão pode realizar parte do objetivo dos EUA mesmo sob recusa. Comparar esse efeito com a margem americana ainda em risco e os custos de suspender. Verificar também se os EUA manteriam o serviço após uma concessão. Com custo político brasileiro privado, comparar uma exigência segura e uma mais ambiciosa, sujeita a recusa. A adoção privada anterior depende do risco de corte resultante. Esse canal se limita a disputas nas quais a interrupção interfere no resultado desejado pelos EUA. Não explica, por si, represálias em temas independentes da tecnologia.
+
 ### Coerção internacional, estoque e fluxo • 16/12/2026
 
 **Decisão do autor.** Prosseguir com dois períodos. Os EUA procuram restringir hoje a disseminação da tecnologia chinesa para preservar a capacidade de obter concessões de terceiros amanhã. Derivar a diferença de eficácia da fiscalização a partir da necessidade de acesso recorrente à API e da possibilidade de executar localmente os pesos já obtidos. Manter os dois casos comerciais em discussão, inclusive aquele em que a abertura pela seguidora não reduz a renda americana. Comparar financiar o mesmo modelo fechado e aberto.
