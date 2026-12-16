@@ -2,6 +2,13 @@
 title: "The Prosperity Trap: AI Automation and the Crossed Fragility of Democracies and Autocracies"
 author: "Manoel Galdino^[University of São Paulo. Corresponding author: mgaldino@usp.br], Umberto Mignozzetti^[University of California, San Diego]"
 date: "`r Sys.Date()`"
+header-includes: |
+  \AddToHook{env/abstract/before}{%
+    \begin{quote}\small
+    \textbf{Author's note.} This draft was written entirely by AI for the sole purpose of helping the authors organize their thinking.
+    It is preliminary and \textbf{should not be cited} or treated as a statement of the authors' settled views.
+    \end{quote}%
+  }
 output:
   pdf_document:
     number_sections: true
