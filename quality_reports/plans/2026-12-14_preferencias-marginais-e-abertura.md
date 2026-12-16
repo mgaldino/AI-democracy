@@ -73,6 +73,14 @@ A figura 3 de [Ruan et al.](https://arxiv.org/html/2405.10938v1#S3) dá motivaç
 
 ## Estado
 
+### Confiança autorrealizável e abertura • 16/12/2026
+
+**Nova hipótese do autor para investigação.** A hesitação das empresas pode tornar o fornecimento menos seguro. Preservar a multiplicidade como possível resultado substantivo. Ver [prova e exemplos sintéticos](../../model/ia_china_confianca.md). Na instituição abaixo, a adoção pode ser múltipla mesmo quando a política americana é determinada para cada base instalada e cada governo eleito. Nos exemplos, a escolha de condicionar o contrato reage à adoção e é essencial para a multiplicidade. Só permitir mais exceções à medida que cresce a participação não basta.
+
+**Resultado analítico.** Com $m=1$, $c=0{,}5$, $Z$ uniforme em $[0,1]$, $\beta$ uniforme em $[1{,}2;1{,}5]$, $(b_F,\ell_F)=(0{,}6875,0{,}50)$, há exatamente três equilíbrios, 50%, entre 59,7% e 59,8%, e 68,75%. A mudança proposta para $(b_O,\ell_O)=(0{,}6375,0{,}45)$ deixa só 63,75%. Comparação estática de +13,75 pp a partir da baixa confiança e −5 pp a partir da alta. Com apenas a queda de $b$, resta a raiz baixa. A seção 5 da nota separa a heterogeneidade entre países com equilíbrio único da seleção entre raízes no mesmo país. Prova analítica e checagem manual, sem calibração nem simulação.
+
+**Limites.** Estabilidade só sob uma dinâmica de revisão de expectativas adicional. A adoção original já instalada é fixa. Avaliar a origem do ponto de partida e a plausibilidade da instituição antes de interpretar trajetórias. A mudança de $b$ e $\ell$ ainda é um cenário, sem derivação dos preços. Não houve decisão de adotar esses parâmetros nem a dinâmica particular.
+
 ### Licença condicional e exceção por via de urgência • 16/12/2026
 
 **Decisão do autor.** Explorar a alternativa institucional. O desenho abaixo é uma proposta para discussão, sem aprovação das regras específicas. Não se presume uma instituição americana real. A formulação anterior com reputação fica como comparação.
