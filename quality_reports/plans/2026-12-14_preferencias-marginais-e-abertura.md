@@ -73,6 +73,16 @@ A figura 3 de [Ruan et al.](https://arxiv.org/html/2405.10938v1#S3) dá motivaç
 
 ## Estado
 
+### Consolidação mínima • 16/12/2026
+
+**Pedido e proposta.** Consolidar o jogo para decidir o que simplificar. Fonte canônico desta proposta em [ia_modelo_minimo.tex](../../model/ia_modelo_minimo.tex), [nota em seis páginas](../../output/pdf/ia_modelo_minimo.pdf), [contas](../2026-12-16_ia_minimo_contas.md) e [reprodução](../2026-12-16_ia_minimo_reproducao.md). Ainda não foi incorporada a paper.Rmd nem aprovada como especificação final. As subseções anteriores abaixo preservam os mecanismos e parametrizações de origem.
+
+**Núcleo proposto.** Uma geração, uma relação bilateral por vez, contrato pela publicação, restrição a novos pesos, adoção antes da eleição, autorização e exceção depois da adoção. Técnica e contratos comerciais resumidos em vantagem normal, perda durante suspensão e margem. Treino igual nas políticas. Pagamento mínimo recompõe renda externa de exclusividade, com custo fiscal adicional. Não é uma solução da corrida tecnológica. Jogo reputacional repetido fica fora por exigir seleção de continuações após perdão. A instituição torna a revisão onerosa e preserva o teste de execução. Escolher a mesma raiz por acesso em histórias equivalentes evita que anúncios ou o valor da transferência coordenem raízes distintas.
+
+**Verificação.** Nova parametrização comum. Em F, a média bilateral 1,20 dá 40%, 54,4371% e 62,8%. Em O, 56% apenas. As médias 0,35, 1,50 e 1,80 têm raiz única em ambos os regimes, permitindo separar concorrência, convergência de interesses e conflito governo–firma. O script Python aprovado antes da execução, a revisão analítica independente e a conferência das páginas sustentam a nota. Nenhuma calibração. As hipóteses e os números são propostas.
+
+**Próximos passos.** Ler páginas 1, 2 e 6 para decidir o recorte. Validar o custo de exceção depois de uma divergência e a incidência do sacrifício chinês caso os pesos não cheguem. Considerar o jogo de disseminação como corolário e a prova da multiplicidade como apêndice. Retomar as notas de financiamento e preços apenas se for preciso explicar a escolha de investimento ou a origem das margens. Não presumir autorização para reescrever o paper.
+
 ### Jogo de publicação e restrição da disseminação • 16/12/2026
 
 **Decisão do autor.** Resolver as duas ações mantendo a especificação simples e encaminhar o fechamento. [Nota de solução](../../model/ia_china_jogo_disseminacao.md) com financiamentos ótimos já resolvidos, decisão chinesa primeiro e restrição americana a novos pesos antes da adoção e da eleição. Ordem, observabilidade, incidência e empates são propostas de modelagem, sem aprovação autoral específica.
