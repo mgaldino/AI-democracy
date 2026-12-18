@@ -18,6 +18,8 @@ e713221a2c33c423cc686b0e8d15470e271dfdb8e1507db8a813d8d8d12abc0c  output/pdf/ia_
 
 **Edmans, segunda rodada.** [Síntese em PDF](../../output/pdf/ia_diffusion_carta_edmans_2.pdf) e [carta com os três pareceres completos](../../reports/edmans_review_ia_diffusion_2026-12-18_2/carta_editorial.md). Leitura independente de contribuição (8,0), execução (8,2) e exposição (8,5). Julgamento editorial simulado de 8,1/10, revisão menor condicionada à interpretação do benefício após o corte. A [primeira rodada](../../reports/edmans_review_ia_diffusion_2026-12-18/carta_editorial.md) avaliou dez páginas, 7,5/10, revisão maior. Não confundir com a revisão de modelo formal da versão aeac0f15a667. Os pareceres são recomendações. O manuscrito permaneceu intacto após a segunda avaliação.
 
+**Retomada.** Manoel pediu para entender por que uma firma contrataria o serviço americano se soubesse que o corte é certo. A [nova sessão de discussão](codex://threads/01a28a63-cba6-7453-8056-6e821bc0b37e) começa por essa questão. Separar o teste contrafactual de corte certo da probabilidade de equilíbrio e o benefício líquido de ter contratado nos EUA daquilo que a firma poderia obter escolhendo a alternativa chinesa desde o início. Nenhuma alteração do modelo foi solicitada.
+
 **Próximos passos para discussão com Manoel, em ordem.**
 
 1. Ler a carta e o [parecer de execução](../../reports/edmans_review_ia_diffusion_2026-12-18_2/parecer_execution.md) junto das pp. 3 e 12. Discutir o que a firma preserva quando há suspensão. Migração sem qualquer ganho residual exigiria rever a demanda. Nenhuma interpretação nova foi adotada.
