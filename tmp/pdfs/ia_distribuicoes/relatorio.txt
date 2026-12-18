@@ -1,0 +1,324 @@
+ECONOMIA POLÍTICA DA IA                                                     Custo da exceção e incerteza eleitoral
+
+
+
+1 Quando a concorrência aumenta as vendas americanas
+
+  A abertura chinesa pode ampliar a clientela americana mesmo quando os EUA já atendem
+  76,30% das firmas. A restrição econômica é que a queda no risco de corte compense a melhora
+  da opção chinesa. Quanto risco isso exige depende do tamanho dessa melhora e de como os
+  governos reagem.
+
+Uma seguradora que decide antes da eleição
+A seguradora pode começar a usar o serviço americano hoje. Se perder o acesso amanhã, pode
+migrar imediatamente. Nesse caso perde o ganho de experiência que teria se continuasse com o
+fornecedor americano. Quando a China abre os pesos, a alternativa chinesa melhora e o país da
+seguradora fica menos disposto a ceder a uma exigência americana. Se Washington desistir de
+exigir, a seguradora pode preferir começar com os EUA justamente porque o acesso ficou mais
+seguro.
+Tabela 1. Um mercado com muitos clientes americanos. Participação entre todas as firmas e probabilidades antes
+da eleição, em porcentagem.
+
+
+Pesos chineses            Clientes EUA           Exigência          Alinhamento               Corte por cliente
+Fechados (F)                        76,30           100,00                   22,71                         19,32
+Abertos (O)                         77,00             0,00                    0,00                          0,00
+
+
+A pressão doméstica torna caro recuar em um quarto dos casos. Diante da exigência o parceiro
+cede com probabilidade 0,2271. O cliente perde acesso com probabilidade 0,25(1 − 0,2271) =
+0,1932. A exigência é certa em F, mas o corte depende de duas decisões posteriores.
+Como se construiu o exemplo
+O custo político da exceção Z vem com probabilidade 0,75 de uma uniforme entre 0,30 e 0,40 e
+com probabilidade 0,25 de outra entre 0,90 e 1. Sua média é 0,50. O valor americano do alinha-
+mento β é uniforme entre 1,55 e 1,65. Usamos ( BF , BO , h, c) = (0,84, 0,77, 0,72, 0,99), definidos na
+p. 2. Há um único equilíbrio de adoção por regime. Com os mesmos parâmetros e Z uniforme
+entre zero e um, a participação fechada é 84% e todas as três participações abertas são inferiores.
+Os dois governos ganham na Tabela 1. O saldo de Pequim é 0,01624. O de Washington é só
+0,00103. Ele passa a −0,00124 quando a média eleitoral sobe de 1,60 para 1,61, sem mudar a
+adoção. Os exemplos são construções teóricas para testar limites. Não estimam a frequência
+desses resultados.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                    1
+ECONOMIA POLÍTICA DA IA                                                          Custo da exceção e incerteza eleitoral
+
+
+
+2 O que cada distribuição determina
+A firma e a margem comercial
+A vantagem líquida americana por período é Bj − x para uma firma com x permanente e uniforme
+em [0, 1]. Repetir o fornecedor rende h em ambas as tecnologias, com 0 < h < BO < BF < 1.
+Defina d = BF − BO . No primeiro período, o ganho de comparar os dois planos para a firma
+marginal é 2( Bj − x ) − q j ( Bj − x + h), incluindo a continuação. O risco q j é o de um cliente
+americano perder o acesso. Logo a fração inicial de clientes e a perda agregada do parceiro se
+houver corte são
+                                                       Z n
+                                 qj
+                n j = Bj − h          ,    L j (n) =         ( Bj − x + h) dx = n( Bj + h) − n2 /2.
+                               2 − qj                   0
+
+O custo comum de comparar fornecedores já foi pago. A troca é livre. Para a firma marginal
+que escolheu o serviço americano, a vantagem corrente Bj − n j é positiva quando q j > 0 e nula
+quando q j = 0.
+As decisões depois da eleição
+Suprima j. Washington observa β e decide se exige alinhamento. Se exigir, o parceiro escolhe
+uma probabilidade de alinhamento a a custo ca2 /2. Se o alinhamento falhar, os EUA comparam
+o custo doméstico de recuar, Z, com a margem futura perdida, n. A margem da primeira data já
+foi recebida. Para Z contínuo, não negativo e independente de β, defina
+                                                                                 Z n
+                      p(n) = Pr( Z > n),         D (n) = E[min( Z, n)] =               p(u) du.
+                                                                                  0
+
+O parceiro minimiza ca2 /2 + (1 − a) pL. O ganho líquido de exigir é aβ − (1 − a) D. Com T = +∞
+quando a = 0, temos
+
+a = min{1, pL/c},        T = D (1 − a)/a,      π = Pr( β > T ),            Q = p (1 − a ),    q = πQ,       A = πa.
+
+Q é o risco condicional à exigência e A a probabilidade de alinhamento antes da eleição. Sem
+exigência o parceiro escolhe zero. A adoção resolve n = M(n) com M (n) = B − hq(n)/(2 − q(n)).
+Como avaliar a abertura
+Com margens unitárias em cada data, o valor americano é U = 2n + aE[( β − T )+ ]. A parcela
+política vale zero se a = 0. Escreva ∆U = UO − UF . Para que o parceiro sozinho justifique a
+despesa chinesa, o saldo ∆C = 0,60( A F − AO ) − 0,12 deve ser positivo. Avaliamos a expansão
+∆n = nO − n F > 0 separadamente desses dois testes.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                         2
+ECONOMIA POLÍTICA DA IA                                                Custo da exceção e incerteza eleitoral
+
+
+
+3 Duas restrições que sobrevivem
+1. Quanto risco precisa desaparecer?
+Escreva f (q) = q/(2 − q). A equação da firma dá exatamente ∆n = h[ f (q F ) − f (qO )] − d. Como
+qO ≥ 0, obter expansão estrita exige
+
+                           2d                                                 2( d + y )
+                   qF >       .        Para ganhar pelo menos y > 0,   qF ≥              .
+                          h+d                                                 h+d+y
+
+Vale para quaisquer distribuições. Por exemplo, com d = 0,06 e h = 0,16 a expansão exige mais
+de 54,55% de risco, aproximadamente. Com d = 0,07 e h = 0,72 o piso cai para 17,72%. Como
+q F ≤ p(n F ), a cauda de Z precisa comportar esse risco. Para Z uniforme em [0, z] isso implica
+n F < z[1 − 2d/(h + d)].
+2. Quanto a política precisa reagir?
+Suponha adoção única em cada regime e densidade eleitoral limitada por m. Ponha e∗ = 1/(2m),
+igual à meia largura e na uniforme. Para n = n F , q = q F , t = BF − n e K = h + t + n/2, a expansão
+implica t > d. Como MO (s) − s é contínuo, não negativo em BO − h e não positivo em BO , é
+positivo em n < nO . Logo, comparando os regimes na mesma base n,
+
+                  2hd              2( t − d )
+                              = q−            < q − qO (n) ≤ p(1 − a F )m [ TO (n) − TF (n)].
+           (h + t)(h + t − d)      h+t−d
+
+O último passo usa QO (n) ≥ Q F e limita a massa eleitoral entre os limiares. Como q > 0, 0 <
+a F < 1, aO (n) = a F (K − d)/K e TO (n) − TF (n) = Dd/[ a F (K − d)]. Cancelando d,
+
+                        4e∗ h(K − d)                       n (2 − q )
+                                                                     
+             pTF >                      ≥ 2e∗ (2 − q) 1 +               > e∗ (2 − q)(3 − q).
+                     (h + t)(h + t − d)                        4h
+
+A última desigualdade usa BF > h, ou n/h > 2(1 − q)/(2 − q). Como Dq = A F pTF , obtemos o
+segundo teste necessário
+                             D (n F )q F > e∗ A F (2 − q F )(3 − q F ).
+A massa eleitoral no intervalo de mudança de decisão é o objeto relevante. Uma densidade má-
+xima maior enfraquece o limite, mas pode ocorrer longe desse intervalo.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                               3
+ECONOMIA POLÍTICA DA IA                                                     Custo da exceção e incerteza eleitoral
+
+
+
+4 O custo político de abrir uma exceção
+Enquanto 0 < a < 1, uma mudança na distribuição de Z, mantendo n e L fixos, produz
+
+                                     1−a      D
+                              dT =       dD −    dp,         dQ = (1 − 2a) dp.
+                                      a       ap
+
+Aumentar o custo de recuar eleva o custo esperado da falha, o que desestimula a exigência. Tam-
+bém torna o corte mais crível e induz concessões. Mesmo que p e D subam juntos, o efeito
+em T depende de quanto sobe cada um. Na uniforme [0, z], para n < z, D = n(1 + p)/2 e
+T = cn(1 + 1/p)/(2L) − n(1 + p)/2. Assim T cai com z nessa região. Já Q cai se a > 1/2.
+Se θ altera a lei de Z e f β é a densidade eleitoral, a reação direta é qθ = πQθ − Q f β ( T ) Tθ . Na raiz
+única regular, dn/dθ = −2hqθ /[(2 − q)2 (1 − Mn )]. A adoção reage em sentido oposto ao efeito
+direto sobre o risco.
+Tabela 2. Mudando somente a distribuição de Z. Usam-se ( BF , BO , h, c, µ) = (0,27, 0,21, 0,16, 0,22, 0,63) e
+eleição uniforme com e = 0,05. Adoção única nos dois regimes.
+
+
+Lei de Z                       n F (%)         nO (%)           q F (%)                 ∆U                    ∆C
+Uniforme até 0,80               27,00           21,00              0,00           −0,1200               −0,1200
+Uniforme até 1                  20,01           21,00             60,78            0,0053                0,0240
+Uniforme até 1,25               19,59           21,00             63,30            0,0066                0,0296
+Uniforme até 2                  18,97           20,99             66,84            0,0090                0,0367
+P+                              19,90           21,00             61,50            0,0024                0,0257
+P−                              27,00           21,00              0,00           −0,1200               −0,1200
+
+
+As duas últimas densidades são 1 ± P4 (2z − 1) em [0, 1], com P4 ( x ) = (35x4 − 30x2 + 3)/8. São
+não negativas. Pela ortogonalidade do polinômio de Legendre aos de grau menor, preservam
+média, variância e suporte da uniforme unitária. Só a forma já inverte o resultado. Com P− ,
+Washington nunca exige em nenhum dos regimes.
+O que resta dos limites anteriores?
+Com Z uniforme unitário, p = 1 − n cai ponto por ponto. A prova anterior de n F < 60% explorava
+essa queda. Na Tabela 1, entre 0,40 e 0,90, p = 0,25 e D = 0,2625 + 0,25n. Ganhar clientes nesse
+intervalo aumenta o que está em jogo sem reduzir a probabilidade de executar o corte após a
+falha. Caem o teto de 60% e o piso de risco de 23,67% sob exigência certa.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                    4
+ECONOMIA POLÍTICA DA IA                                                        Custo da exceção e incerteza eleitoral
+
+
+
+5 O papel da incerteza eleitoral
+Escreva β = µ + eX com X simétrico, de densidade g e suporte [−1, 1]. Para u = ( T − µ)/e, nos
+pontos diferenciáveis, a reação direta e a total em equilíbrio único regular são
+
+                        ∂π         T−µ              dn          2hQ          ∂π
+                             = g(u) 2 ,                =−                         .
+                        ∂e n        e               de    (2 − q)2 (1 − Mn ) ∂e n
+
+Como o resíduo atravessa zero de cima para baixo, 1 − Mn > 0 na raiz regular. Se o governo
+médio exigiria, mais incerteza pode trazer governos que se abstêm e elevar a adoção. Se o médio
+se absteria, o efeito se inverte. Mantida a base, o valor da opção de exigir cresce fracamente com
+a dispersão por convexidade de ( β − T )+ . O efeito total em U inclui a mudança de base.
+Tabela 3. Mudando somente e na linha destacada da Tabela 2. As duas primeiras colunas registram a meia largura
+e a contagem de equilíbrios por regime.
+
+
+e                      F/O            n F (%)        nO (%)          q F (%)                ∆U                   ∆C
+0,005 e 0,015          3/1                        Sinais distintos conforme o equilíbrio fechado
+0,025 e 0,040          1/1             20,01           21,00           60,78          0,0053                0,0240
+0,050 e 0,055          1/1             20,01           21,00           60,78          0,0053                0,0240
+0,075                  1/1             22,82           21,00           41,44        −0,0462                −0,0109
+0,100                  1/1             23,55           21,00           35,49        −0,0609                −0,0244
+0,150                  1/1             23,95           20,32           32,04        −0,0845                −0,0478
+
+
+Com exigência certa em F e nenhuma em O, n F resolve a equação com π F = 1 e nO = BO . Esses
+candidatos independem de e. Para sustentá-los é preciso
+
+                                        TF (n F ) + e ≤ µ ≤ TO ( BO ) − e.
+
+Mais dispersão encolhe essa faixa. Menos dispersão pode criar outros equilíbrios, como na pri-
+meira linha. As linhas agrupam valores testados, sem afirmar que cobrem intervalos inteiros.
+Mudar a forma mantendo a variância
+Para e = 0,05, substituir a uniforme de X por (1 ± P4 ( x ))/2 preserva o resultado destacado. Já
+com ( BF , BO , h, c, µ) = (0,47, 0,44, 0,38, 0,40, 0,5345) e e = 0,05, a uniforme dá expansão de 43,25%
+para 44% com risco inicial de 17,97%. A versão com sinal negativo dá três raízes em F e uma em
+O. A positiva dá três em cada regime. Nenhum peso foi atribuído a essas raízes.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                       5
+ECONOMIA POLÍTICA DA IA                                                   Custo da exceção e incerteza eleitoral
+
+
+
+6 Até onde o risco pode cair?
+Mantendo a incerteza e a média do custo político
+Se EZ = 0,50 e a eleição é uniforme com e = 0,05, temos D ≤ 0,50. Se um só mercado paga a
+abertura, A F > 0,20. Pela p. 3,
+                                                               √
+                                                           55 − 3001
+               0,50q F > 0,01(2 − q F )(3 − q F ) =⇒ q F >           ≃ 0,1093.
+                                                               2
+O piso anterior de 12,80% usava também D < 0,42, consequência do teto de 60% na uniforme
+unitária. Para testar se os 12,80% ainda são necessários, ponha 85% da massa de Z uniformemente
+entre 0,41 e 0,50 e o restante entre 0,75 e 0,76. A média segue em 0,50. Escolha ( BF , BO , h, c, µ) =
+(0,7446, 0,7001, 0,699, 0,571, 2,006).
+
+    O risco cai de 11,9834% para zero, a participação sobe de 70,0049% para 70,0100% e o saldo
+    chinês é positivo em 0,000666. Washington perde 0,01046. Há adoção única nos dois regimes.
+    O menor risco compatível com expansão financiada nessas condições, entendido como ínfimo,
+    fica entre 10,93% e 11,99%, com arredondamento.
+
+Se a incerteza também puder encolher
+Com Z uniforme unitário, faça h = 0,20, c = 0,0735, BF = 0,30 − s, BO = 0,30 − 1,15s e µ = 0,93s.
+A p. 7 prova que, para s pequeno e e = 0,03s, o risco pode ficar arbitrariamente baixo mesmo com
+ganhos para os dois governos. O parceiro quase sempre cede em F. O corte é raro justamente
+porque a ameaça funciona.
+Tabela 4. Dentro de cada par, muda somente a dispersão eleitoral. Adoção única nos dois regimes. A variação
+de participação está em pontos percentuais.
+
+
+s                         e             q F (%)        ∆n (p.p.)                     ∆U                     ∆C
+0,010             0,00030               2,4954          0,10269              0,001700                  0,45899
+0,010             0,00100               1,7997         −0,01425             −0,000774                  0,20802
+0,001             0,00003               0,2422          0,00925              0,000136                  0,47793
+0,001             0,00010               0,1875         −0,00219             −0,000100                  0,21535
+
+
+Entre pares também encolhem a vantagem comercial que a China recupera e a média eleitoral.
+Para d/h fixo e positivo, reduzir apenas e jamais elimina o piso comercial. E, quando q F tende a
+zero, o ganho de participação também tem de tender a zero se houver expansão.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                  6
+ECONOMIA POLÍTICA DA IA                                                        Custo da exceção e incerteza eleitoral
+
+
+
+7 Prova para riscos arbitrariamente pequenos
+1. Delimitar todas as candidatas
+Use a família da p. 6 com e = 0,03s e b = 0,30. No limite s = 0, considere primeiro o problema au-
+xiliar em que sempre se exige. A resposta antes do truncamento é a = n(1 − n)2 /0,147. Cresce em
+[b − h, b] até a(b) = 1. Para s > 0 pequeno a resposta continua crescente no intervalo admissível
+e fica abaixo de um, pois B e o extremo superior caem. Escreva
+
+                                 H (n, B) = 2( B − n) − (h + B − n) Q(n, B).
+
+Com exigência certa, H = 0. Com exigência facultativa, toda raiz satisfaz H ≤ 0. No limite,
+
+                                            (h + b − n)(1 − n)(n2 − 1,7n + 0,49)
+                                                                                
+                     H (n, b) = (b − n) 2 −                                        .
+                                                           0,147
+
+O colchete excede um, pois o numerador é no máximo 0,4 · 0,9 · 0,33. Portanto a única raiz é sim-
+ples em b usando a expressão sem truncamento. Por continuidade, compacidade e função implí-
+cita, para s > 0 pequeno existe uma única raiz auxiliar r j em cada regime. De fato, H ( Bj , Bj ) < 0
+e H ( Bj − h, Bj ) > 0. Toda candidata está em [r j , Bj ], que converge a b.
+2. Confirmar quais governos exigem
+Em (n, B) = (b, b) as derivadas da resposta sem truncamento são an = 10/21 e a B = 20/7. Em F,
+com x = b − n, temos Q = 2s + x/3 + O((s + x )2 ). Substituir em H = 0 dá
+                                                   2                               2
+                             b − r F = 36
+                                       29 s + O ( s ),    Q F (r F ) = 70
+                                                                       29 s + O ( s ).
+
+Como D (b) = 0,255 e Tn (b, b) = − D (b) an < 0, o limiar decresce nos dois intervalos de candida-
+tas. Nos extremos relevantes,
+
+               TF (r F ) = 25,5         2
+                            29 s + O ( s ) < 0,90s,      TO ( BO ) = 0,9775s + O(s2 ) > 0,96s.
+
+Logo π F = 1 e πO = 0 em todas as candidatas. Restam n F = r F e nO = BO . Temos ∆n =
+(36/29 − 1,15)s + O(s2 ) > 0, ∆C → 0,48 e ∆U = 2∆n − a F (µ − TF ) = (0,132 . . .)s + O(s2 ) > 0.
+Verificação dos exemplos
+O script ia_distribuicoes.py isola raízes de polinômios por trechos com coeficientes racionais, ve-
+rifica fronteiras e testa o resíduo da equação original abaixo de 10−12 . As tabelas apresentam
+casos escolhidos. O arquivo de contas registra todas as combinações encontradas, sem seleção de
+equilíbrio.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                       7
+

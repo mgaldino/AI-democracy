@@ -1,0 +1,231 @@
+% A partir da raiz: sh model/compilar_ia_distribuicoes.sh
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=0.93]{helvet}
+\usepackage[a4paper,left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt,headsep=9mm]{geometry}
+\usepackage{booktabs,tabularx,graphicx,xcolor,colortbl,fancyhdr}
+\usepackage[unicode,hidelinks,pdftitle={Distribuições e coerção}]{hyperref}
+\definecolor{navy}{HTML}{183452}
+\definecolor{sea}{HTML}{00695E}
+\definecolor{fog}{HTML}{EBF4F2}
+\definecolor{ink}{HTML}{1F2934}
+\definecolor{muted}{HTML}{485D70}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{sea}\sffamily\footnotesize\bfseries ECONOMIA POLÍTICA DA IA}
+\fancyhead[R]{\color{muted}\sffamily\footnotesize Custo da exceção e incerteza eleitoral}
+\fancyfoot[L]{\sffamily\color{muted}\footnotesize Relatório analítico \enspace / \enspace 18 de dezembro de 2026}
+\fancyfoot[R]{\sffamily\color{sea}\bfseries\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\setlength\parindent{0pt}
+\setlength\parskip{4pt}
+\setlength\emergencystretch{2em}
+\renewcommand{\arraystretch}{1.18}
+\raggedbottom
+\newcommand{\titlepagex}[2]{\phantomsection\pdfbookmark[1]{#2}{p#1}{\sffamily\bfseries\Large\color{navy}\textcolor{sea}{#1}\enspace #2\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\smallskip{\sffamily\color{sea}\bfseries #1\par}\nopagebreak}
+\newcommand{\capx}[1]{\par{\sffamily\small\color{muted}#1\par}\nopagebreak}
+\newcommand{\boxx}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\colorbox{fog}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{navy}#1}}\par\endgroup\smallskip}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\pr}{\Pr}
+\begin{document}
+\color{ink}
+\titlepagex{1}{Quando a concorrência aumenta as vendas americanas}
+\boxx{A abertura chinesa pode ampliar a clientela americana mesmo quando os EUA já atendem 76,30\% das firmas. A restrição econômica é que a queda no risco de corte compense a melhora da opção chinesa. Quanto risco isso exige depende do tamanho dessa melhora e de como os governos reagem.}
+
+\sub{Uma seguradora que decide antes da eleição}
+A seguradora pode começar a usar o serviço americano hoje. Se perder o acesso amanhã, pode migrar imediatamente. Nesse caso perde o ganho de experiência que teria se continuasse com o fornecedor americano. Quando a China abre os pesos, a alternativa chinesa melhora e o país da seguradora fica menos disposto a ceder a uma exigência americana. Se Washington desistir de exigir, a seguradora pode preferir começar com os EUA justamente porque o acesso ficou mais seguro.
+
+\capx{Tabela 1. Um mercado com muitos clientes americanos. Participação entre todas as firmas e probabilidades antes da eleição, em porcentagem.}
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Pesos chineses & Clientes EUA & Exigência & Alinhamento & Corte por cliente\\
+\midrule
+Fechados ($F$) &76,30 &100,00 &22,71 &19,32\\
+\rowcolor{fog} Abertos ($O$) &77,00 &0,00 &0,00 &0,00\\
+\bottomrule
+\end{tabular*}
+\end{center}
+A pressão doméstica torna caro recuar em um quarto dos casos. Diante da exigência o parceiro cede com probabilidade 0,2271. O cliente perde acesso com probabilidade $0{,}25(1-0{,}2271)=0{,}1932$. A exigência é certa em $F$, mas o corte depende de duas decisões posteriores.
+
+\sub{Como se construiu o exemplo}
+O custo político da exceção $Z$ vem com probabilidade 0,75 de uma uniforme entre 0,30 e 0,40 e com probabilidade 0,25 de outra entre 0,90 e 1. Sua média é 0,50. O valor americano do alinhamento $\beta$ é uniforme entre 1,55 e 1,65. Usamos $(B_F,B_O,h,c)=(0{,}84,0{,}77,0{,}72,0{,}99)$, definidos na p.~2. Há um único equilíbrio de adoção por regime. Com os mesmos parâmetros e $Z$ uniforme entre zero e um, a participação fechada é 84\% e todas as três participações abertas são inferiores.
+
+Os dois governos ganham na Tabela 1. O saldo de Pequim é 0,01624. O de Washington é só 0,00103. Ele passa a $-0{,}00124$ quando a média eleitoral sobe de 1,60 para 1,61, sem mudar a adoção. Os exemplos são construções teóricas para testar limites. Não estimam a frequência desses resultados.
+\newpage
+\titlepagex{2}{O que cada distribuição determina}
+\sub{A firma e a margem comercial}
+A vantagem líquida americana por período é $B_j-x$ para uma firma com $x$ permanente e uniforme em $[0,1]$. Repetir o fornecedor rende $h$ em ambas as tecnologias, com $0<h<B_O<B_F<1$. Defina $d=B_F-B_O$. No primeiro período, o ganho de comparar os dois planos para a firma marginal é $2(B_j-x)-q_j(B_j-x+h)$, incluindo a continuação. O risco $q_j$ é o de um cliente americano perder o acesso. Logo a fração inicial de clientes e a perda agregada do parceiro se houver corte são
+\[
+ n_j=B_j-h\frac{q_j}{2-q_j},\qquad
+ L_j(n)=\int_0^n (B_j-x+h)\,dx=n(B_j+h)-n^2/2 .
+\]
+O custo comum de comparar fornecedores já foi pago. A troca é livre. Para a firma marginal que escolheu o serviço americano, a vantagem corrente $B_j-n_j$ é positiva quando $q_j>0$ e nula quando $q_j=0$.
+
+\sub{As decisões depois da eleição}
+Suprima $j$. Washington observa $\beta$ e decide se exige alinhamento. Se exigir, o parceiro escolhe uma probabilidade de alinhamento $a$ a custo $ca^2/2$. Se o alinhamento falhar, os EUA comparam o custo doméstico de recuar, $Z$, com a margem futura perdida, $n$. A margem da primeira data já foi recebida. Para $Z$ contínuo, não negativo e independente de $\beta$, defina
+\[
+ p(n)=\pr(Z>n),\qquad D(n)=\E[\min(Z,n)]=\int_0^n p(u)\,du.
+\]
+O parceiro minimiza $ca^2/2+(1-a)pL$. O ganho líquido de exigir é $a\beta-(1-a)D$. Com $T=+\infty$ quando $a=0$, temos
+\[
+ a=\min\{1,pL/c\},\quad T=D(1-a)/a,\quad \pi=\pr(\beta>T),
+ \qquad Q=p(1-a),\quad q=\pi Q,\quad A=\pi a .
+\]
+$Q$ é o risco condicional à exigência e $A$ a probabilidade de alinhamento antes da eleição. Sem exigência o parceiro escolhe zero. A adoção resolve $n=M(n)$ com $M(n)=B-hq(n)/(2-q(n))$.
+
+\sub{Como avaliar a abertura}
+Com margens unitárias em cada data, o valor americano é $U=2n+a\E[(\beta-T)_+]$. A parcela política vale zero se $a=0$. Escreva $\Delta U=U_O-U_F$. Para que o parceiro sozinho justifique a despesa chinesa, o saldo $\Delta_C=0{,}60(A_F-A_O)-0{,}12$ deve ser positivo. Avaliamos a expansão $\Delta n=n_O-n_F>0$ separadamente desses dois testes.
+\newpage
+\titlepagex{3}{Duas restrições que sobrevivem}
+\sub{1. Quanto risco precisa desaparecer?}
+Escreva $f(q)=q/(2-q)$. A equação da firma dá exatamente $\Delta n=h[f(q_F)-f(q_O)]-d$. Como $q_O\ge0$, obter expansão estrita exige
+\[
+ \boxed{q_F>\frac{2d}{h+d}.}
+ \qquad
+ \text{Para ganhar pelo menos }y>0,\quad q_F\ge\frac{2(d+y)}{h+d+y}.
+\]
+Vale para quaisquer distribuições. Por exemplo, com $d=0{,}06$ e $h=0{,}16$ a expansão exige mais de 54,55\% de risco, aproximadamente. Com $d=0{,}07$ e $h=0{,}72$ o piso cai para 17,72\%. Como $q_F\le p(n_F)$, a cauda de $Z$ precisa comportar esse risco. Para $Z$ uniforme em $[0,z]$ isso implica $n_F<z[1-2d/(h+d)]$.
+
+\sub{2. Quanto a política precisa reagir?}
+Suponha adoção única em cada regime e densidade eleitoral limitada por $m$. Ponha $e_*=1/(2m)$, igual à meia largura $e$ na uniforme. Para $n=n_F$, $q=q_F$, $t=B_F-n$ e $K=h+t+n/2$, a expansão implica $t>d$. Como $M_O(s)-s$ é contínuo, não negativo em $B_O-h$ e não positivo em $B_O$, é positivo em $n<n_O$. Logo, comparando os regimes na \emph{mesma} base $n$,
+\[
+ \frac{2hd}{(h+t)(h+t-d)}
+ =q-\frac{2(t-d)}{h+t-d}
+ < q-q_O(n)\le p(1-a_F)m\,[T_O(n)-T_F(n)] .
+\]
+O último passo usa $Q_O(n)\ge Q_F$ e limita a massa eleitoral entre os limiares. Como $q>0$, $0<a_F<1$, $a_O(n)=a_F(K-d)/K$ e $T_O(n)-T_F(n)=Dd/[a_F(K-d)]$. Cancelando $d$,
+\[
+ pT_F>\frac{4e_*h(K-d)}{(h+t)(h+t-d)}
+ \ge 2e_*(2-q)\left(1+\frac{n(2-q)}{4h}\right)>e_*(2-q)(3-q).
+\]
+A última desigualdade usa $B_F>h$, ou $n/h>2(1-q)/(2-q)$. Como $Dq=A_F pT_F$, obtemos o segundo teste necessário
+\[
+ \boxed{D(n_F)q_F>e_* A_F(2-q_F)(3-q_F).}
+\]
+A massa eleitoral no intervalo de mudança de decisão é o objeto relevante. Uma densidade máxima maior enfraquece o limite, mas pode ocorrer longe desse intervalo.
+\newpage
+\titlepagex{4}{O custo político de abrir uma exceção}
+Enquanto $0<a<1$, uma mudança na distribuição de $Z$, mantendo $n$ e $L$ fixos, produz
+\[
+ dT=\frac{1-a}{a}\,dD-\frac{D}{ap}\,dp,\qquad dQ=(1-2a)\,dp .
+\]
+Aumentar o custo de recuar eleva o custo esperado da falha, o que desestimula a exigência. Também torna o corte mais crível e induz concessões. Mesmo que $p$ e $D$ subam juntos, o efeito em $T$ depende de quanto sobe cada um. Na uniforme $[0,z]$, para $n<z$, $D=n(1+p)/2$ e $T=cn(1+1/p)/(2L)-n(1+p)/2$. Assim $T$ cai com $z$ nessa região. Já $Q$ cai se $a>1/2$.
+
+Se $\theta$ altera a lei de $Z$ e $f_\beta$ é a densidade eleitoral, a reação direta é $q_\theta=\pi Q_\theta-Q f_\beta(T)T_\theta$. Na raiz única regular, $dn/d\theta=-2h q_\theta/[(2-q)^2(1-M_n)]$. A adoção reage em sentido oposto ao efeito direto sobre o risco.
+
+\capx{Tabela 2. Mudando somente a distribuição de $Z$. Usam-se $(B_F,B_O,h,c,\mu)=(0{,}27,0{,}21,0{,}16,0{,}22,0{,}63)$ e eleição uniforme com $e=0{,}05$. Adoção única nos dois regimes.}
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Lei de $Z$ & $n_F$ (\%) & $n_O$ (\%) & $q_F$ (\%) & $\Delta U$ & $\Delta_C$\\
+\midrule
+Uniforme até 0,80 &27,00 &21,00 &0,00 &$-0{,}1200$ &$-0{,}1200$\\
+\rowcolor{fog} Uniforme até 1 &20,01 &21,00 &60,78 &0,0053 &0,0240\\
+Uniforme até 1,25 &19,59 &21,00 &63,30 &0,0066 &0,0296\\
+Uniforme até 2 &18,97 &20,99 &66,84 &0,0090 &0,0367\\
+$P_+$ &19,90 &21,00 &61,50 &0,0024 &0,0257\\
+$P_-$ &27,00 &21,00 &0,00 &$-0{,}1200$ &$-0{,}1200$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+As duas últimas densidades são $1\pm P_4(2z-1)$ em $[0,1]$, com $P_4(x)=(35x^4-30x^2+3)/8$. São não negativas. Pela ortogonalidade do polinômio de Legendre aos de grau menor, preservam média, variância e suporte da uniforme unitária. Só a forma já inverte o resultado. Com $P_-$, Washington nunca exige em nenhum dos regimes.
+
+\sub{O que resta dos limites anteriores?}
+Com $Z$ uniforme unitário, $p=1-n$ cai ponto por ponto. A prova anterior de $n_F<60\%$ explorava essa queda. Na Tabela 1, entre 0,40 e 0,90, $p=0{,}25$ e $D=0{,}2625+0{,}25n$. Ganhar clientes nesse intervalo aumenta o que está em jogo sem reduzir a probabilidade de executar o corte após a falha. Caem o teto de 60\% e o piso de risco de 23,67\% sob exigência certa.
+\newpage
+\titlepagex{5}{O papel da incerteza eleitoral}
+Escreva $\beta=\mu+eX$ com $X$ simétrico, de densidade $g$ e suporte $[-1,1]$. Para $u=(T-\mu)/e$, nos pontos diferenciáveis, a reação direta e a total em equilíbrio único regular são
+\[
+ \left.\frac{\partial\pi}{\partial e}\right|_n=g(u)\frac{T-\mu}{e^2},
+ \qquad \frac{dn}{de}=-\frac{2hQ}{(2-q)^2(1-M_n)}
+ \left.\frac{\partial\pi}{\partial e}\right|_n .
+\]
+Como o resíduo atravessa zero de cima para baixo, $1-M_n>0$ na raiz regular. Se o governo médio exigiria, mais incerteza pode trazer governos que se abstêm e elevar a adoção. Se o médio se absteria, o efeito se inverte. Mantida a base, o valor da opção de exigir cresce fracamente com a dispersão por convexidade de $(\beta-T)_+$. O efeito total em $U$ inclui a mudança de base.
+
+\capx{Tabela 3. Mudando somente $e$ na linha destacada da Tabela 2. As duas primeiras colunas registram a meia largura e a contagem de equilíbrios por regime.}
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcrrrrr@{}}
+\toprule
+$e$ & $F/O$ & $n_F$ (\%) & $n_O$ (\%) & $q_F$ (\%) & $\Delta U$ & $\Delta_C$\\
+\midrule
+0,005 e 0,015 & 3/1 & \multicolumn{5}{c}{Sinais distintos conforme o equilíbrio fechado}\\
+0,025 e 0,040 & 1/1 &20,01 &21,00 &60,78 &0,0053 &0,0240\\
+\rowcolor{fog} 0,050 e 0,055 &1/1 &20,01 &21,00 &60,78 &0,0053 &0,0240\\
+0,075 &1/1 &22,82 &21,00 &41,44 &$-0{,}0462$ &$-0{,}0109$\\
+0,100 &1/1 &23,55 &21,00 &35,49 &$-0{,}0609$ &$-0{,}0244$\\
+0,150 &1/1 &23,95 &20,32 &32,04 &$-0{,}0845$ &$-0{,}0478$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Com exigência certa em $F$ e nenhuma em $O$, $n_F$ resolve a equação com $\pi_F=1$ e $n_O=B_O$. Esses candidatos independem de $e$. Para sustentá-los é preciso
+\[
+ T_F(n_F)+e\le\mu\le T_O(B_O)-e .
+\]
+Mais dispersão encolhe essa faixa. Menos dispersão pode criar outros equilíbrios, como na primeira linha. As linhas agrupam valores testados, sem afirmar que cobrem intervalos inteiros.
+
+\sub{Mudar a forma mantendo a variância}
+Para $e=0{,}05$, substituir a uniforme de $X$ por $(1\pm P_4(x))/2$ preserva o resultado destacado. Já com $(B_F,B_O,h,c,\mu)=(0{,}47,0{,}44,0{,}38,0{,}40,0{,}5345)$ e $e=0{,}05$, a uniforme dá expansão de 43,25\% para 44\% com risco inicial de 17,97\%. A versão com sinal negativo dá três raízes em $F$ e uma em $O$. A positiva dá três em cada regime. Nenhum peso foi atribuído a essas raízes.
+\newpage
+\titlepagex{6}{Até onde o risco pode cair?}
+\sub{Mantendo a incerteza e a média do custo político}
+Se $\E Z=0{,}50$ e a eleição é uniforme com $e=0{,}05$, temos $D\le0{,}50$. Se um só mercado paga a abertura, $A_F>0{,}20$. Pela p.~3,
+\[
+ 0{,}50q_F>0{,}01(2-q_F)(3-q_F)
+ \quad\Longrightarrow\quad q_F>\frac{55-\sqrt{3001}}2\simeq 0{,}1093 .
+\]
+O piso anterior de 12,80\% usava também $D<0{,}42$, consequência do teto de 60\% na uniforme unitária. Para testar se os 12,80\% ainda são necessários, ponha 85\% da massa de $Z$ uniformemente entre 0,41 e 0,50 e o restante entre 0,75 e 0,76. A média segue em 0,50. Escolha $(B_F,B_O,h,c,\mu)=(0{,}7446,0{,}7001,0{,}699,0{,}571,2{,}006)$.
+
+\boxx{O risco cai de 11,9834\% para zero, a participação sobe de 70,0049\% para 70,0100\% e o saldo chinês é positivo em 0,000666. Washington perde 0,01046. Há adoção única nos dois regimes. O menor risco compatível com expansão financiada nessas condições, entendido como ínfimo, fica entre 10,93\% e 11,99\%, com arredondamento.}
+
+\sub{Se a incerteza também puder encolher}
+Com $Z$ uniforme unitário, faça $h=0{,}20$, $c=0{,}0735$, $B_F=0{,}30-s$, $B_O=0{,}30-1{,}15s$ e $\mu=0{,}93s$. A p.~7 prova que, para $s$ pequeno e $e=0{,}03s$, o risco pode ficar arbitrariamente baixo mesmo com ganhos para os dois governos. O parceiro quase sempre cede em $F$. O corte é raro justamente porque a ameaça funciona.
+
+\capx{Tabela 4. Dentro de cada par, muda somente a dispersão eleitoral. Adoção única nos dois regimes. A variação de participação está em pontos percentuais.}
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+$s$ &$e$ & $q_F$ (\%) & $\Delta n$ (p.p.) & $\Delta U$ & $\Delta_C$\\
+\midrule
+\rowcolor{fog} 0,010 &0,00030 &2,4954 &0,10269 &0,001700 &0,45899\\
+0,010 &0,00100 &1,7997 &$-0{,}01425$ &$-0{,}000774$ &0,20802\\
+\rowcolor{fog} 0,001 &0,00003 &0,2422 &0,00925 &0,000136 &0,47793\\
+0,001 &0,00010 &0,1875 &$-0{,}00219$ &$-0{,}000100$ &0,21535\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Entre pares também encolhem a vantagem comercial que a China recupera e a média eleitoral. Para $d/h$ fixo e positivo, reduzir apenas $e$ jamais elimina o piso comercial. E, quando $q_F$ tende a zero, o ganho de participação também tem de tender a zero se houver expansão.
+\newpage
+\titlepagex{7}{Prova para riscos arbitrariamente pequenos}
+\sub{1. Delimitar todas as candidatas}
+Use a família da p.~6 com $e=0{,}03s$ e $b=0{,}30$. No limite $s=0$, considere primeiro o problema auxiliar em que sempre se exige. A resposta antes do truncamento é $a=n(1-n)^2/0{,}147$. Cresce em $[b-h,b]$ até $a(b)=1$. Para $s>0$ pequeno a resposta continua crescente no intervalo admissível e fica abaixo de um, pois $B$ e o extremo superior caem. Escreva
+\[
+ H(n,B)=2(B-n)-(h+B-n)Q(n,B).
+\]
+Com exigência certa, $H=0$. Com exigência facultativa, toda raiz satisfaz $H\le0$. No limite,
+\[
+ H(n,b)=(b-n)\left[2-
+ \frac{(h+b-n)(1-n)(n^2-1{,}7n+0{,}49)}{0{,}147}\right].
+\]
+O colchete excede um, pois o numerador é no máximo $0{,}4\cdot0{,}9\cdot0{,}33$. Portanto a única raiz é simples em $b$ usando a expressão sem truncamento. Por continuidade, compacidade e função implícita, para $s>0$ pequeno existe uma única raiz auxiliar $r_j$ em cada regime. De fato, $H(B_j,B_j)<0$ e $H(B_j-h,B_j)>0$. Toda candidata está em $[r_j,B_j]$, que converge a $b$.
+
+\sub{2. Confirmar quais governos exigem}
+Em $(n,B)=(b,b)$ as derivadas da resposta sem truncamento são $a_n=10/21$ e $a_B=20/7$. Em $F$, com $x=b-n$, temos $Q=2s+x/3+O((s+x)^2)$. Substituir em $H=0$ dá
+\[
+ b-r_F=\tfrac{36}{29}s+O(s^2),\qquad
+ Q_F(r_F)=\tfrac{70}{29}s+O(s^2).
+\]
+Como $D(b)=0{,}255$ e $T_n(b,b)=-D(b)a_n<0$, o limiar decresce nos dois intervalos de candidatas. Nos extremos relevantes,
+\[
+ T_F(r_F)=\tfrac{25{,}5}{29}s+O(s^2)<0{,}90s,\qquad
+ T_O(B_O)=0{,}9775s+O(s^2)>0{,}96s.
+\]
+Logo $\pi_F=1$ e $\pi_O=0$ em todas as candidatas. Restam $n_F=r_F$ e $n_O=B_O$. Temos $\Delta n=(36/29-1{,}15)s+O(s^2)>0$, $\Delta_C\to0{,}48$ e $\Delta U=2\Delta n-a_F(\mu-T_F)=(0{,}132\ldots)s+O(s^2)>0$.
+
+\sub{Verificação dos exemplos}
+O script \textsf{ia\_distribuicoes.py} isola raízes de polinômios por trechos com coeficientes racionais, verifica fronteiras e testa o resíduo da equação original abaixo de $10^{-12}$. As tabelas apresentam casos escolhidos. O arquivo de contas registra todas as combinações encontradas, sem seleção de equilíbrio.
+\end{document}
