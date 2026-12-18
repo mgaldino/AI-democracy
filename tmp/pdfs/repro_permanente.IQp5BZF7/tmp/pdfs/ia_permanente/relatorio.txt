@@ -1,0 +1,364 @@
+ECONOMIA POLÍTICA DA IA                                                            Tarefas permanentes e coerção
+
+
+
+1 Quando a ameaça afasta os compradores
+
+  A abertura chinesa ainda pode aumentar a clientela americana e reduzir o alinhamento do
+  parceiro. A janela política mudou. Nos dois mercados em que o artigo previa publicação,
+  agora Pequim retém os pesos.
+
+Um mercado em que o mecanismo sobrevive
+Considere um parceiro com valor estratégico médio µ = 0,70 para Washington. Com os pesos
+chineses fechados, 55,38% das firmas contratam o serviço americano. O governo exige alinha-
+mento. O parceiro concede 0,421 e o serviço é interrompido com probabilidade de 25,85%. Se
+Pequim publicar, Washington abandona a exigência. O risco cai a zero, a concessão desaparece e
+a participação americana sobe a 56%.
+O ganho com acesso seguro é de 7,42 pontos percentuais em relação aos 55,38% iniciais se a
+rival continuar tão atraente quanto antes. A concorrência chinesa retira 6,80 pontos. Sobram
+0,62 ponto. Se Washington mantivesse a exigência, a parcela americana cairia para 50,58%. A
+mudança da decisão política determina o sinal.
+Os mercados originais e um novo exemplo
+
+
+                  µ          nF         nO        ∆Π         ∆U         ∆C    Escolha chinesa
+                 0,35   62,80%     56,00%      −0,1360   −0,1360   −0,1200             Reter
+                 0,70   55,38%     56,00%      +0,1556   −0,0500   +0,1324           Publicar
+                 1,50   55,38%     50,58%      −0,1332   −0,3498   −0,0347             Reter
+                 1,80   55,38%     50,58%      −0,1332   −0,3925   −0,0347             Reter
+
+
+Tabela 1. Cada linha representa uma economia bilateral distinta. As parcelas iniciais usam todas as firmas como
+denominador. Diferenciais de abrir em vez de reter para fornecedores americanos, Washington e Pequim. A
+coluna aberta é contrafactual quando Pequim retém.
+
+O que mudou em relação ao artigo
+A firma que mais ganha com a tecnologia americana também tem mais a perder se o serviço parar.
+Por isso o parceiro aceita uma concessão maior sob ameaça. Com pesos fechados e exigência certa,
+o alinhamento passa de 0,24 para 0,421. O risco cai de 45,6% para 25,85%. Mais clientes ficam
+com os EUA antes da abertura. A própria alternativa aberta ainda deixa o parceiro vulnerável,
+de modo que em µ = 1,50 e 1,80 Washington mantém a exigência.
+Critério de comparação
+Conservamos a adoção original com risco zero e com risco um em cada regime. Assim ( BF , h F ) =
+(0,628, 0,50) e ( BO , hO ) = (0,56, 0,25). É uma normalização para comparar modelos. A perda por
+cliente passa a variar. A margem por cliente servido é um em cada período. Os resultados são
+exemplos teóricos, sem calibração empírica.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                  1
+ECONOMIA POLÍTICA DA IA                                                                Tarefas permanentes e coerção
+
+
+
+2 O que a firma arrisca ao escolher o fornecedor
+A firma usa a tecnologia nas duas datas
+Em cada regime j ∈ { F, O}, uma massa unitária de firmas enfrenta dois períodos de produção de
+igual peso. As necessidades de cada firma são permanentes. Com x uniforme em [0, 1], a firma
+precisa automatizar 9 − x unidades de tarefas aninhadas nas duas datas. O serviço americano
+cobre nove e o chinês oito. Cada unidade automatizada poupa um. A diferença entre preços de
+assinatura é Pj , dados os preços. A vantagem americana corrente sem experiência é
+
+                  g = min{9 − x, 9} − min{9 − x, 8} − Pj = Bj − x,                 Bj = 1 − Pj .
+
+A firma escolhe um fornecedor por data. A comparação inicial já foi paga. O uso dá um ganho
+específico h j ao repetir o fornecedor. O restante do aprendizado é transferível. A tecnologia
+alternativa pode ser usada imediatamente e sem pagar para mudar. Uma cópia adaptável pode
+reduzir a parcela específica. Supomos 0 < h j < Bj < 1 e omitimos j a seguir.
+Escolha ótima em ambas as direções
+A firma enfrenta risco q de perder acesso aos EUA apenas na segunda data. Subtraia de todos os
+pagamentos o valor do serviço chinês sem experiência.
+
+            Escolha inicial     Primeira data         Segunda com acesso      Segunda sem acesso
+            Americana                   g                 max{ g + h, 0}                   0
+            Chinesa                     0                  max{ g, h}                      h
+
+Tabela 2. Os máximos permitem mudar de fornecedor. A parcela específica da experiência só rende com a
+tecnologia que a gerou.
+Para | g| ≤ h, a diferença esperada entre as duas linhas é (2 − q) g − qh. Para g > h ela é g + (1 −
+2q)h > 0, e para g < −h é g − h < 0. Assim, salvo empates de massa zero,
+
+                                         hq                                 hq
+                                  g≥                ⇐⇒      x ≤ n = B−         .
+                                        2−q                                2−q
+
+Mesmo com corte certo, contrata quem ganha hoje mais que a experiência chinesa sacrificada. Se
+h = 0, a escolha inicial independe do risco. Com acesso, quem escolheu os EUA tem g ≥ 0 e fica.
+Quem escolheu a China tem g ≤ h e também fica.
+A perda do parceiro
+A interrupção custa g + h a cada cliente americano, comparada à continuação sem corte. Os
+demais nada perdem. Integrar os clientes de tipos x ≤ n dá
+                                        Z n
+                              L(n) =            ( B − x + h) dx = n( B + h) − n2 /2.
+                                            0
+
+Quando n diminui, a perda média B + h − n/2 aumenta, mas a total diminui, pois L′ (n) =
+B + h − n > 0. Sai primeiro a firma menos dependente. No caso geral, duas tecnologias de
+mesma participação podem ter perdas muito diferentes.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                      2
+ECONOMIA POLÍTICA DA IA                                                             Tarefas permanentes e coerção
+
+
+
+3 Política depois do investimento
+A última decisão americana
+A eleição revela β = µ + ε, com ε uniforme em [−e, e], e = 0,05 e µ ≥ e. Washington decide se
+exige alinhamento para manter o acesso. O parceiro escolhe a ∈ [0, 1]. A certificação falha com
+probabilidade 1 − a. Só então Washington observa o custo político doméstico Z de abrir uma
+exceção, independente da eleição.
+A margem inicial m1 n já entrou na renda americana. Uma suspensão sacrifica m2 n na segunda
+data. Washington abre exceção se Z ≤ m2 n. Para Z uniforme em [0, 1] e m2 = 1, a probabilidade
+condicional de executar a ameaça e o custo esperado após falha são
+
+                          p(n) = 1 − n,           D (n) = E[min{ Z, n}] = n − n2 /2.
+
+Resposta brasileira e escolha de Washington
+Sem exigência, a = 0. Sob exigência, o parceiro minimiza ca2 /2 + (1 − a) pL. Logo
+
+                                                                        (1 − a(n)) D (n)
+                       a(n) = min{1, p(n)L(n)/c},             T (n) =                    .
+                                                                              a(n)
+
+Com a = 0, tome T = ∞. O ganho incremental da exigência é βa − (1 − a) D. Washington exige
+se β > T. No empate mantém o acesso ordinário. A probabilidade de exigência, o alinhamento
+médio e o risco de corte são
+
+                              µ+e−T 1
+                                  
+                       π=              ,  A = πa,     q = π (1 − a) p,
+                                2e   0
+
+com truncamento no intervalo unitário. A perda na página anterior usa a composição por limiar,
+conhecida em equilíbrio. Cada firma é atomística e toma q como dado.
+Histórias fora do caminho
+Uma participação arbitrária sozinha não identifica os tipos. Para completar as estratégias, após
+uma massa inicial inesperada n pode-se atribuir aos adotantes os tipos x ≤ n. Para qualquer
+composição, use os máximos da Tabela 2 para calcular a massa N que usaria os EUA com acesso
+e a soma das diferenças de continuação com e sem acesso. Use m2 N na decisão americana e essa
+soma na resposta do parceiro. No caminho N = n. Nenhum desvio de uma firma muda a massa.
+Essa especificação de crenças fora do caminho não seleciona uma raiz.
+Lucros e renda americana
+
+
+          Π = m1 n + m2 n (1 − q ),            U = (m1 + m2 )n + V,       V = aπ (µ + e − eπ − T ).
+Aqui V = E max{0, a( β − T )}, zero se não há exigência. A integral já desconta as vendas perdi-
+das. Somar Π a V descontaria a suspensão duas vezes. A margem inicial só desloca o resultado
+ex ante, dados os preços e a margem posterior.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                   3
+ECONOMIA POLÍTICA DA IA                                                              Tarefas permanentes e coerção
+
+
+
+4 Todas as continuações de adoção
+Como localizar cada equilíbrio
+Defina I = [ B − h, B] e Q(n) = (1 − a(n)) p(n). A demanda contínua leva I em si nas para-
+metrizações estudadas, com 0 < a < 1 e p > 0. Há ao menos um ponto fixo. Na raiz n deve
+valer
+                                         2( B − n )
+                              qreq (n) =            = π ( n ) Q ( n ).
+                                         h+B−n
+Com exigência certa, isole a raiz r de H (n) = ( B − n)(2 − Q(n)) − hQ(n) = 0. Nos cenários da
+tabela abaixo H tem uma única raiz em I e passa de positivo a negativo. Assim qreq > Q abaixo
+de r, o que exclui outras soluções nessa região. Com serviço ordinário, n = B.
+
+                                                                                       qreq (n)
+                   L = T (r ) + e,    K = T ( B) − e,         M (n) = T (n) − e + 2e            .
+                                                                                        Q(n)
+
+A raiz r existe como equilíbrio se µ ≥ L e B se µ ≤ K. Para r < n < B a probabilidade requerida
+está entre zero e um. Inverter a distribuição eleitoral dá exatamente µ = M (n). Nos casos abaixo,
+M é crescente de L a K. Há três raízes dentro da faixa, duas nas extremidades e uma fora dela.
+
+            Cenário                            rF       rO         LF        KF         LO          KO
+            Referência                  0,55377     0,50576    0,60155   0,65192   1,02879     1,09054
+            Só BO = 0,605               0,55377     0,55802    0,60155   0,65192   1,06372     1,12604
+            Alternativo                 0,52252     0,54220    1,09203   1,33156   1,85507     2,07545
+            Alternativo, hO = 0,36      0,52252     0,51615    1,09203   1,33156   1,41468     1,65121
+
+
+Tabela 3. Fronteiras do valor estratégico médio. A referência usa c = 0,50. O alternativo usa c = 0,80 e
+BO = 0,60. Ambos usam hO = 0,25 salvo indicação. Fronteiras arredondadas.
+
+Resultados com adoção única nas duas políticas
+                                               
+                                                BO − BF
+                                                               e ≤ µ < LF ,
+                                     nO − n F = BO − r F        K F < µ < LO ,
+                                               
+                                                 rO − r F       KO < µ.
+                                               
+
+Na referência, a variação é −6,80, +0,62 e −4,80 pontos percentuais. Se a exigência persiste, a
+concessão cai de 0,421 para 0,279, mas o risco sobe de 25,85% para 35,66%. A redução da perda
+por corte não garante uma expansão comercial.
+Multiplicidade sem seleção
+Em µ = 0,62 na referência, n F pode ser 55,38%, 58,41% ou 62,80%. Com nO = 56%, Pequim
+publica nas duas primeiras continuações e retém na terceira. Na segunda, publica mesmo com
+queda da parcela americana. Não se atribuem probabilidades às raízes. Uma recusa da oferta e a
+retenção sem oferta levam à mesma previsão fechada.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                    4
+ECONOMIA POLÍTICA DA IA                                                               Tarefas permanentes e coerção
+
+
+
+5 Quem quer a abertura e quem paga por ela
+Antes da eleição
+A desenvolvedora chinesa abre se compensada pela perda de exclusividade R = 0,10. Com
+aceitação no empate, Pequim oferece R se a publicação compensar. Com custo fiscal ϕ = 0,20 e
+valor do alinhamento evitado v = 0,60, o ganho líquido é
+
+                                        ∆C = v( A F − AO ) − (1 + ϕ) R.
+
+Pequim publica se ∆C > 0 e retém no empate. Washington não tem veto e prefere a abertura
+quando ∆U = (m1 + m2 )(nO − n F ) + VO − VF > 0. Os testes valem para cada par de continuações.
+Em particular, na faixa intermediária
+
+                                                                      (m1 + m2 )( BO − r F )
+                      ∆C = va F (r F ) − 0,12,     µ∗ = TF (r F ) +                          .
+                                                                            a F (r F )
+
+Nessa faixa Washington ganha quando µ < µ∗ . As firmas americanas ganham se a adoção sobe,
+pois além dos novos contratos deixam de perder vendas por corte.
+Por que o acordo desaparece na referência
+O limiar µ∗ sobe de 0,56635 para 0,58116 quando se inclui a margem inicial unitária. Continua
+abaixo de K F = 0,65192. A abertura não conta com a preferência dos dois governos em nenhuma
+faixa bilateral de unicidade. Na faixa baixa falta ganho para Pequim. Na alta o ganho líquido chi-
+nês é −0,0347. Na intermediária Washington perde mais valor político do que ganha em vendas.
+Se as faixas continuarem ordenadas como na Tabela 3, basta BO > 0,55377 para expansão na faixa
+intermediária, mas é preciso BO > 0,57488 para existir nela um intervalo em que Washington
+ganhe. O segundo limite é r F + a F (r F )[K F − TF (r F )]/(m1 + m2 ). Alterando apenas BO para 0,605,
+ambos ganham em µ = 0,70, e Washington perde em 0,80. Pequim publica nos dois.
+Recuperando os sinais nos mesmos mercados do artigo
+No exemplo alternativo, o alinhamento custa mais ao parceiro e o efeito competitivo da abertura
+é menor. A primeira mudança reduz a concessão sob ameaça, a segunda preserva mais clientes
+americanos. Com c = 0,80 e BO = 0,60, µ∗ = 1,61529.
+
+                  µ          nF         nO        ∆Π         ∆U            ∆C    Escolha chinesa
+                 0,35    62,80%    60,00%      −0,0560   −0,0560      −0,1200              Reter
+                 1,50    52,25%    60,00%      +0,3370   +0,0312      +0,0422            Publicar
+                 1,80    52,25%    60,00%      +0,3370   −0,0499      +0,0422            Publicar
+
+Tabela 4. Exemplo de existência escolhido após examinar os resultados. As comparações da Tabela 1 são
+mantidas. Não há estimação dos parâmetros.
+A µ = 1,50, desconsiderar a margem inicial daria ∆U = −0,0463. A margem de indiferença é
+0,598. A µ = 1,80, sobe a 1,644. Assim, o contraste entre os governos vale para um intervalo de
+margens que contém um.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                     5
+ECONOMIA POLÍTICA DA IA                                                             Tarefas permanentes e coerção
+
+
+
+6 Uma publicação e dois mercados
+Alterar a exigência pode mudar o sinal mundial
+Compare parceiros de tamanho igual, com µ A = 0,35 e µ B = 1,38, como na Tabela 2 do artigo. A
+decisão chinesa é única, com custo mundial pago uma vez. Somam-se os alinhamentos evitados e
+os ganhos americanos, sem dividir o custo por país. Um choque eleitoral comum não altera essas
+esperanças aditivas.
+
+
+               Cenário        Mercado      Fechado      Aberto, regra anterior   Aberto, discrição
+               Referência     A                62,80%                 56,00%               56,00%
+                              B                55,38%                 50,58%               50,58%
+                              Mundo            59,09%                 53,29%               53,29%
+               Alternativo    A                62,80%                 60,00%               60,00%
+                              B                52,25%                 54,22%               60,00%
+                              Mundo            57,53%                 57,11%               60,00%
+
+
+Tabela 5. Firmas que adotam a tecnologia americana na primeira data, como fração de todas as firmas no mercado
+ou nos dois mercados reunidos. Ambas as colunas abertas condicionam à publicação. A regra anterior mantém
+serviço ordinário em A e exigência em B. As respostas posteriores são recalculadas.
+Na referência, B é de alto valor político e a exigência persiste. Pequim retém, pois ∆C = −0,0347.
+A parcela observada no equilíbrio do modelo seria 59,09%.
+No alternativo, B é intermediário. Pequim retém se antecipar a regra anterior (−0,0656) e publica
+sob discrição (+0,0422). Washington ganha 0,0076 no conjunto sob discrição. Com margem inicial
+abaixo de 0,8464, deixaria de ganhar. O sinal das compras em cada país é o mesmo nas duas
+colunas abertas relativamente à retenção. A amplitude do ganho em B inverte o sinal agregado.
+Só a última coluna aberta seria realizada nesse exemplo.
+Condição geral
+Defina d = BF − BO , g = rO − r F e s = BO − rO . Com frações de compradores w L , w M , w H nos
+três intervalos de unicidade, a regra anterior produz −w L d + (w M + w H ) g. A discrição adiciona
+w M s. Para transformar queda ou empate em expansão é necessário e suficiente que
+
+                                (w M + w H ) g ≤ w L d < (w M + w H ) g + w M s.
+
+No alternativo, g = 0,01968 < d = 0,028 < g + s = 0,07748. Se apenas hO subir a 0,36, a parcela
+sob exigência cai para 51,62%. Em µ = 1,38 abandonar a exigência passa a ser decisivo até para o
+sinal bilateral, pois 51,62 < 52,25 < 60. Em µ = 1,80 a exigência persiste e a parcela cai se houver
+publicação.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                   6
+ECONOMIA POLÍTICA DA IA                                                      Tarefas permanentes e coerção
+
+
+
+7 Como verificar e interpretar os resultados
+Teste de sinal sem resolver novamente a abertura
+Escreva Hj (n) = ( Bj − n)(2 − Q j (n)) − h j Q j (n). Quando a exigência sai de cena com a publicação,
+há expansão se BO > r F . Para BO no intervalo fechado de previsões de F, isso equivale a HF ( BO ) <
+0 se a raiz for única e o sinal passar de positivo a negativo. A condição para a mudança de política
+ser indispensável é rO ≤ r F < BO . Se r F pertence ao intervalo de O, a primeira desigualdade
+equivale a HO (r F ) ≤ 0 sob as mesmas condições. Essas são as versões dos testes de adoção que
+incorporam as escolhas permanentes.
+Não se deve igualar mais compradores a lucros maiores quando a exigência continua. No cenário
+de BO = 0,605, c = 0,50, hO = 0,25 e µ = 1,50, a abertura elevaria a adoção de 55,38% a 55,80%
+e reduziria os lucros em 0,02491. O risco subiria de 25,85% para 31,64%. Pequim não financiaria
+essa abertura isoladamente.
+O antigo limiar de 0,314 não se transfere
+Na referência, para todo hO ∈ [0,25, 0,36], a exigência certa implica nO < r F . Se 0,553 ≤ nO ≤ 0,56,
+então LO ≤ 0,3584 e 0,44 ≤ p ≤ 0,447. Logo a < 0,321 e Q > 0,298. Mas qreq ≤ 2(0,007)/0,25 =
+0,056. A contradição exclui esse intervalo de adoção e r F > 0,553.
+O que se verificou
+Para cada linha da Tabela 3, o programa verifica 0 < a < 1 no intervalo, a unicidade de r e a
+ausência de zeros de M′ entre r e B. Com L < K, a continuidade e a ausência de pontos críticos dão
+a monotonicidade usada na página 4. Para os valores pontuais de µ, o programa também resolve
+M (n) = µ no interior, acrescenta as raízes de fronteira admissíveis e testa a equação original de
+adoção. Não se conclui monotonicidade para todo parâmetro entre os valores calculados.
+O algoritmo escreve M = N/J, com J = a(h + B − n) Q > 0, e procura zeros de N ′ J − N J ′ . Para
+um polinômio f de grau k no intervalo (u, w), conta as variações de sinais dos coeficientes de
+                                                       
+                                            k    u + wt
+                                    (1 + t ) f            .
+                                                  1+t
+
+Zero ou uma variação dá a contagem exata de raízes positivas por Descartes. Acima disso subdi-
+vide, contabilizando separadamente a fronteira. Usa coeficientes racionais e bisseção até largura
+10−16 . A tolerância para o resíduo da adoção é 10−12 . Extremos políticos exatos são tratados pela
+condição analítica da página 4. O script recusa coincidências numéricas não separadas.
+Reprodução a partir da raiz
+
+python3 model/ia_permanente.py
+sh model/compilar_ia_permanente.sh
+
+
+Python 3.10 ou superior, biblioteca padrão, sem a opção de otimização. A compilação usa pdfLa-
+TeX e Poppler. Contas em
+quality_reports/2026-12-18_ia_permanente_contas.md. As tabelas desta nota transcrevem valores
+arredondados. A grade adicional documenta os testes de sensibilidade. A análise preserva o
+manuscrito e não substitui seus resultados originais.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                            7
+
