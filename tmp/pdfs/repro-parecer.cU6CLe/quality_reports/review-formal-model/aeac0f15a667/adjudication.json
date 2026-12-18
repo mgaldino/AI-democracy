@@ -1,0 +1,495 @@
+{
+  "schema_version": "1.0",
+  "adjudication_id": "ia_diffusion:aeac0f15a667:round1",
+  "source": {
+    "reviewed_artifact": "ia_diffusion.Rmd",
+    "sha256": "aeac0f15a6672a2d7342bb83b46001e4f1e5abdb67a1181526a3d8cd477f4d19",
+    "artifact_intact": true
+  },
+  "contract": {
+    "required": true,
+    "path": "quality_reports/argument_contracts/ia_diffusion/aeac0f15a667/argument_contract.json",
+    "sha256": "1e829531151289108269a39aace66821a6082569a3b8e432317c9857602b6bc2",
+    "contract_id": "ia_diffusion:aeac0f15a667:round1",
+    "artifact_sha256": "aeac0f15a6672a2d7342bb83b46001e4f1e5abdb67a1181526a3d8cd477f4d19",
+    "status": "PASS",
+    "stale": false
+  },
+  "review_sources": [
+    {
+      "review_id": "D",
+      "path": "quality_reports/review-formal-model/aeac0f15a667/design.md",
+      "sha256": "5eb6bc0e7275c95659f0e19cea84fa5b8d0ac236fca9eced2b9eb2a9b53e9d28"
+    },
+    {
+      "review_id": "T",
+      "path": "quality_reports/review-formal-model/aeac0f15a667/technical.md",
+      "sha256": "8feecf052f38367373d84ffc8c64c4f77766f998516ee0f0a7ba686114187d00"
+    },
+    {
+      "review_id": "X",
+      "path": "quality_reports/review-formal-model/aeac0f15a667/exposition.md",
+      "sha256": "a598a2ad9ab0a905c2c45c40729eeead5b47587b8677f6210cdd4797adf4323f"
+    }
+  ],
+  "findings": [
+    {
+      "finding_id": "D1",
+      "source_review": "D",
+      "quoted_finding": "The insurer vignette invites an individual reading of a market response.",
+      "type": "scope_or_consistency",
+      "severity": "moderate",
+      "scientific_dimension": "mechanism",
+      "held_decision": true,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L25–29,47,80–82,111,323–334"
+      ],
+      "defect_evidence": [
+        "The last sentence in L25 attributes the contract to the insurer’s backup alone. At zero common risk the private contrast is −.068."
+      ],
+      "refuting_evidence": [
+        "L327–334 explicitly separates the contrasts. At positive common risk above .272 the private effect can be positive in this example."
+      ],
+      "mechanical_checks": [
+        "checks.md, compare .456 and zero common risk."
+      ],
+      "reasoning": "The ambiguity is local. A single atomless firm cannot change political risk.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Name the adoption of usable backups by other firms in the deterrence example."
+    },
+    {
+      "finding_id": "D2",
+      "source_review": "D",
+      "quoted_finding": "Explain why reversing a failed certification is politically costly.",
+      "type": "scope_or_consistency",
+      "severity": "moderate",
+      "scientific_dimension": "mechanism",
+      "held_decision": true,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L109–123,389–405"
+      ],
+      "defect_evidence": [
+        "What outsiders can verify about failure and continued supply remains implicit."
+      ],
+      "refuting_evidence": [
+        "L109 already specifies a public condition, domestic pressure, the cheapest way to preserve service and no renegotiation."
+      ],
+      "mechanical_checks": [
+        "At Z=0 almost surely, p=D=a=0 and the tie rule gives ordinary service."
+      ],
+      "reasoning": "The remaining scope question is observability. The cost itself is an explicit primitive.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "A limiting case may help. Keep the existing domestic rationale."
+    },
+    {
+      "finding_id": "D3",
+      "source_review": "D",
+      "quoted_finding": "Distinguish the strict sign-preserving subset of Corollary 2.",
+      "type": "exposition",
+      "severity": "moderate",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L22,272–280,549–560"
+      ],
+      "defect_evidence": [
+        "The weak inequality includes stagnation and the criterion allows g≤0. The precise narrower case is implicit."
+      ],
+      "refuting_evidence": [
+        "L22 restricts this result to an example, and Table 2 establishes it. A.9 correctly handles equality."
+      ],
+      "mechanical_checks": [
+        "checks.md, .25 and .36 cases and weight bounds."
+      ],
+      "reasoning": "A one-line implication would bridge two different claims. No proof error.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Explain why unchanged strict national signs require g>0 and a strict world decline requires a strict left inequality. Keep the corollary’s broader scope."
+    },
+    {
+      "finding_id": "D4",
+      "source_review": "D",
+      "quoted_finding": "The country exercise lacks a concrete discriminator for low and intermediate stakes.",
+      "type": "method",
+      "severity": "minor",
+      "scientific_dimension": "measurement",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L31,286–290,315,321–336"
+      ],
+      "defect_evidence": [
+        "There is no operational measure for whether a partner would cooperate absent a demand."
+      ],
+      "refuting_evidence": [
+        "L286 and L336 already specify the required political and procurement comparisons. L315 rules out voting distance as a proxy."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "A measurement example could help. A before/after comparison cannot itself identify coercion.",
+      "proposed_fix_assessment": "needs_design",
+      "disposition": "Consider documenting prior requests, a viable backup and changes in terms for the same task. Leave causal identification open."
+    },
+    {
+      "finding_id": "T1",
+      "source_review": "T",
+      "quoted_finding": "Sales can mean signatures or served contracts.",
+      "type": "scope_or_consistency",
+      "severity": "moderate",
+      "scientific_dimension": "measurement",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L35,80,147,155,193,413–418"
+      ],
+      "defect_evidence": [
+        "L155 asks about sales while the corollary compares n. L193 and A.2 value realized service."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "checks.md, .30 gives .40819 signed but .20163 served against .40 and .21760."
+      ],
+      "reasoning": "Opposite signs within the illustrated family make this material even though the formulas are correct.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Use share signing at procurement for n and expected served share for n(1−q)."
+    },
+    {
+      "finding_id": "T2",
+      "source_review": "T",
+      "quoted_finding": "The verbal deterrence prediction can be read as unconditional.",
+      "type": "overclaim",
+      "severity": "moderate",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L22,35,141–147,219–228,541"
+      ],
+      "defect_evidence": [
+        "The sentence beginning Where the copy deters omits the competitive loss condition."
+      ],
+      "refuting_evidence": [
+        "The abstract opens with a possibility. Proposition 1 gives the exact test and the example satisfies it."
+      ],
+      "mechanical_checks": [
+        "checks.md, change only bO to .35. Release still deters and is funded, but share falls."
+      ],
+      "reasoning": "Only the local phrasing overreaches. The conditional theory survives the counterexample.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Tie that sentence to the example or require savings greater than substitution."
+    },
+    {
+      "finding_id": "T3",
+      "source_review": "T",
+      "quoted_finding": "Offer an explicit buyer-weight interval for the sign-preserving case.",
+      "type": "exposition",
+      "severity": "enhancement",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "REFUTED",
+      "source_locations": [
+        "L22,272–280,549–558"
+      ],
+      "defect_evidence": [],
+      "refuting_evidence": [
+        "The abstract claims an example, Table 2 supplies it and A.9 proves precisely the stated broader condition."
+      ],
+      "mechanical_checks": [
+        "checks.md verifies both boundaries. At fixed N only feasible shares apply."
+      ],
+      "reasoning": "The added interval is correct and optional. No missing theorem is needed for validity. D3 handles the narrower exposition issue.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Use the interval as an illustration if space permits. The lower endpoint allows stagnation."
+    },
+    {
+      "finding_id": "T4",
+      "source_review": "T",
+      "quoted_finding": "Temporary symbols collide across proofs.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "notation",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L213–228,274,394,459,497–520,549–554"
+      ],
+      "defect_evidence": [
+        "d denotes competition and a cost ratio, s an exposure and an increment, L a loss and later a threshold."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [],
+      "reasoning": "Local definitions work but the symbols change roles across linked arguments.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Reserve d,g,s for aggregation and use the indexed loss and a different ratio symbol."
+    },
+    {
+      "finding_id": "T5",
+      "source_review": "T",
+      "quoted_finding": "The first identity suppresses risk evaluation points.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "notation",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L119–145,157–163,413–418"
+      ],
+      "defect_evidence": [
+        "L133 shows q without arguments just before two different evaluation conventions."
+      ],
+      "refuting_evidence": [
+        "L131 says subtract the two fixed points and A.2 spells out own-root evaluation."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The text can clarify the first display without changing the result.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Show qF(nF) and qO(nO) once."
+    },
+    {
+      "finding_id": "T6",
+      "source_review": "T",
+      "quoted_finding": "The primitives for Proposition 2 are dispersed.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L149,165–170,211–233,268,517–541,556"
+      ],
+      "defect_evidence": [
+        "Figure 2 inherits Table 1, Figure 3 uses .36 and Table 2 reverts to .25."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "ia_mu_limites.csv places 1.80 below LO at .25 but in the open multiplicity band at .36."
+      ],
+      "reasoning": "The cross-references are accurate. Reconstructing the band for a national comparison requires several jumps.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Collect fixed primitives and mark the switch in open loss."
+    },
+    {
+      "finding_id": "T7",
+      "source_review": "T",
+      "quoted_finding": "Uniform individual types and a uniform cross section differ.",
+      "type": "scope_or_consistency",
+      "severity": "minor",
+      "scientific_dimension": "assumptions",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L80,127–131,409"
+      ],
+      "defect_evidence": [
+        "L80 states an individual marginal distribution. Correlated uniform draws need not yield a uniform mass."
+      ],
+      "refuting_evidence": [
+        "L129 and A.2 use the conventional deterministic mass interpretation for a continuum."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The intended population is clear from the solution. This is a precision issue.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "State that the mass of firms with type at most x is x on the unit interval."
+    },
+    {
+      "finding_id": "T8",
+      "source_review": "T",
+      "quoted_finding": "Define what stays fixed in the random offer comparison.",
+      "type": "method",
+      "severity": "minor",
+      "scientific_dimension": "identification",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L321–336"
+      ],
+      "defect_evidence": [
+        "L323 leaves assignment saturation and any dependence on peers’ identities unspecified."
+      ],
+      "refuting_evidence": [
+        "L323 treats an offer effect. L327 explicitly imposes common risk for the numerical illustration and L336 separates deterrence."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The design-specific contrast can be defined without a pure private interpretation. The latter requires stronger assumptions.",
+      "proposed_fix_assessment": "needs_design",
+      "disposition": "Specify a fixed quota and common exposure under reassignment if a private contrast is intended. Do not assume a tested intervention."
+    },
+    {
+      "finding_id": "X1",
+      "source_review": "X",
+      "quoted_finding": "Why B changes from 1.50 to 1.38 becomes apparent only in A.9.",
+      "type": "exposition",
+      "severity": "moderate",
+      "scientific_dimension": "mechanism",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L57–68,260–280,556–558"
+      ],
+      "defect_evidence": [
+        "L280 reports +.004 without bridging the first example to the worldwide payoff calculation."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "checks.md gives −.0248 versus +.0040 in total."
+      ],
+      "reasoning": "The difference is politically consequential even though purchases stay fixed.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Contrast 1.50 and 1.38 alongside Table 2."
+    },
+    {
+      "finding_id": "X2",
+      "source_review": "X",
+      "quoted_finding": "The verbal three-case partition omits the excluded bands.",
+      "type": "scope_or_consistency",
+      "severity": "moderate",
+      "scientific_dimension": "scope",
+      "held_decision": true,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L35,111,205,219–233,537–541"
+      ],
+      "defect_evidence": [
+        "L35 gives an unqualified sequence of stakes."
+      ],
+      "refuting_evidence": [
+        "L111, Proposition 2, Figure 3 and A.8 explicitly separate multiplicity and limit the family."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The opening needs a scope cue only. Selection remains outside the model.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Qualify the sequence by the family and unique shares under both policies."
+    },
+    {
+      "finding_id": "X3",
+      "source_review": "X",
+      "quoted_finding": "Move the electoral timing into the introductory vignette.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "timing",
+      "held_decision": false,
+      "status": "REFUTED",
+      "source_locations": [
+        "L25–37,84–106,111"
+      ],
+      "defect_evidence": [],
+      "refuting_evidence": [
+        "The opening already contrasts present integration and future suspension. Figure 1 explicitly locates procurement before the election."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "A valid alternative order alone does not establish a defect.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Optional sentence if shortening other introductory material."
+    },
+    {
+      "finding_id": "X4",
+      "source_review": "X",
+      "quoted_finding": "Terminology switches between adoption, signing and service.",
+      "type": "scope_or_consistency",
+      "severity": "moderate",
+      "scientific_dimension": "measurement",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L35,47,147,155,193,413–418,474"
+      ],
+      "defect_evidence": [
+        "Sales denotes the purchase comparison in L155 and lost service elsewhere. L47 calls the outcome adoption without the supplier."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "See T1."
+      ],
+      "reasoning": "This repeats T1. The denominator is explicit at L29 and in the model.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Use supplier choice consistently. Count the issue once."
+    },
+    {
+      "finding_id": "X5",
+      "source_review": "X",
+      "quoted_finding": "d switches meanings.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "notation",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L274,459–465,532–535,549–552"
+      ],
+      "defect_evidence": [
+        "The ratio c/ℓ and loss bF−bO share d in adjacent arguments."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [],
+      "reasoning": "This is the same issue as T4.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Use a different symbol for the ratio."
+    },
+    {
+      "finding_id": "X6",
+      "source_review": "X",
+      "quoted_finding": "The empirical column labels could suggest continuous shares.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "measurement",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L290–315"
+      ],
+      "defect_evidence": [
+        "The short labels omit the events to which the coefficients refer."
+      ],
+      "refuting_evidence": [
+        "The note specifies both events and the text correctly reads the estimates."
+      ],
+      "mechanical_checks": [
+        "modelos.csv confirms all six estimates, confidence limits and sample counts after rounding."
+      ],
+      "reasoning": "Only standalone legibility is at issue. No change in outcome or inference.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Name the binary events in the headers."
+    },
+    {
+      "finding_id": "X7",
+      "source_review": "X",
+      "quoted_finding": "The funding consequence is separated from the middle column.",
+      "type": "exposition",
+      "severity": "moderate",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L263–280,549–560"
+      ],
+      "defect_evidence": [
+        "The stand-alone table does not say Beijing would decline under an anticipated rule."
+      ],
+      "refuting_evidence": [
+        "The note conditions both columns on release and L280 gives retention explicitly."
+      ],
+      "mechanical_checks": [
+        "checks.md verifies the funding comparison."
+      ],
+      "reasoning": "Repositioning improves portable interpretation. No missing counterfactual in the text.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Include 51.40% under anticipated retention in the note without turning 49.82% into an equilibrium outcome."
+    }
+  ],
+  "summary": {
+    "total": 19,
+    "held_decisions": 3,
+    "confirmed": 6,
+    "partial": 11,
+    "refuted": 2,
+    "unresolved": 0
+  },
+  "adjudication": {
+    "verdict": "READY_FOR_IMPLEMENTATION",
+    "checked_at": "2026-12-18T17:45:26.728Z",
+    "reasons": [
+      "The current source and contract match. Only supported defects count. Optional extensions remain with the author. Review carries no authorization to edit."
+    ]
+  }
+}

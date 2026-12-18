@@ -1,0 +1,276 @@
+1
+00:00:00,480 --> 00:00:04,497
+A China acaba de abrir um modelo
+de inteligência artificial.
+
+2
+00:00:04,667 --> 00:00:10,751
+Em dois países, o serviço americano
+termina com 56% do mercado.
+
+3
+00:00:10,921 --> 00:00:14,891
+Mas, em um deles,
+os americanos perderam clientes.
+
+4
+00:00:15,061 --> 00:00:20,124
+No outro, ganharam. Como a mesma
+abertura produziu efeitos opostos?
+
+5
+00:00:21,154 --> 00:00:25,914
+Imagine uma seguradora brasileira
+que já usa inteligência artificial.
+
+6
+00:00:26,084 --> 00:00:31,122
+Ela precisa escolher um fornecedor
+para analisar pedidos de indenização.
+
+7
+00:00:31,292 --> 00:00:35,635
+O serviço americano é melhor,
+mas a integração leva meses.
+
+8
+00:00:35,805 --> 00:00:40,170
+Se Washington cortar o acesso,
+quem vai processar os pedidos?
+
+9
+00:00:41,200 --> 00:00:46,169
+A China publica os pesos do modelo,
+os parâmetros que permitem rodá-lo.
+
+10
+00:00:46,339 --> 00:00:51,424
+Com equipamento próprio, a seguradora
+testa o modelo em pedidos antigos.
+
+11
+00:00:51,594 --> 00:00:56,842
+Mesmo que contrate o serviço americano,
+ela pode guardar a cópia chinesa.
+
+12
+00:00:57,012 --> 00:01:02,144
+Mudar às pressas custa dinheiro.
+Mas agora há uma saída se o serviço parar.
+
+13
+00:01:02,314 --> 00:01:07,399
+Ter essa reserva pode convencer
+a seguradora a assinar o contrato americano.
+
+14
+00:01:08,429 --> 00:01:12,423
+Vamos comparar dois países
+hipotéticos do mesmo tamanho.
+
+15
+00:01:12,593 --> 00:01:17,284
+Os preços, a tecnologia e o perfil
+das empresas são idênticos.
+
+16
+00:01:17,454 --> 00:01:22,423
+Só muda quanto Washington valoriza
+uma concessão adicional de cada país.
+
+17
+00:01:22,593 --> 00:01:26,471
+Pense em negar a um rival
+o acesso a um porto estratégico.
+
+18
+00:01:26,641 --> 00:01:31,354
+Se o país A já faria isso de qualquer
+modo, pressionar rende pouco.
+
+19
+00:01:31,524 --> 00:01:34,868
+No país B, a pressão pode fazer diferença.
+
+20
+00:01:35,898 --> 00:01:40,194
+As empresas escolhem o fornecedor
+antes da eleição americana.
+
+21
+00:01:40,364 --> 00:01:45,333
+Depois da eleição, Washington pode
+exigir uma prova de apoio político.
+
+22
+00:01:45,503 --> 00:01:50,309
+Se o país falhar, a licença expira,
+a menos que haja uma exceção.
+
+23
+00:01:50,479 --> 00:01:55,867
+Suspender o serviço custa vendas.
+Abrir uma exceção tem custo político.
+
+24
+00:01:56,037 --> 00:02:00,959
+Quando escolhem o fornecedor,
+as empresas já levam esse risco em conta.
+
+25
+00:02:01,989 --> 00:02:07,446
+Veja a parcela das empresas que escolhem
+o serviço americano para a tarefa.
+
+26
+00:02:07,616 --> 00:02:14,907
+No país A, o acesso já era seguro.
+A fatia americana era de 62,8%.
+
+27
+00:02:15,077 --> 00:02:21,950
+A cópia torna a alternativa chinesa
+mais atraente. A fatia cai para 56%.
+
+28
+00:02:22,120 --> 00:02:29,411
+No país B, o risco de corte afastava
+clientes. Só 40% escolhiam os americanos.
+
+29
+00:02:29,581 --> 00:02:34,852
+Com a cópia, o país tem menos a perder
+e oferece menos em troca do acesso.
+
+30
+00:02:35,022 --> 00:02:39,783
+Exigir apoio deixa de compensar.
+Washington desiste da exigência.
+
+31
+00:02:39,953 --> 00:02:45,502
+Com o acesso seguro,
+a fatia americana sobe para 56%.
+
+32
+00:02:46,532 --> 00:02:51,362
+Para entender o papel de Washington,
+vamos manter a abertura chinesa.
+
+33
+00:02:51,532 --> 00:02:55,851
+E se Washington mantivesse a exigência
+em B e o acesso livre em A?
+
+34
+00:02:56,021 --> 00:03:01,756
+Em A, a queda continuaria a mesma,
+de 6,8 pontos percentuais.
+
+35
+00:03:01,926 --> 00:03:06,594
+Em B, mesmo com a exigência,
+a cópia já protege as empresas.
+
+36
+00:03:06,764 --> 00:03:13,079
+A fatia americana subiria
+de 40 para 43,64%.
+
+37
+00:03:13,249 --> 00:03:17,986
+Esse ganho ainda seria pequeno demais
+para compensar a perda no país A.
+
+38
+00:03:19,016 --> 00:03:23,010
+Nesse mundo de dois países,
+cada mercado pesa metade.
+
+39
+00:03:23,180 --> 00:03:29,171
+Com os pesos fechados,
+a média americana é de 51,40%.
+
+40
+00:03:29,341 --> 00:03:35,843
+Com a abertura e as exigências
+de antes, cai para 49,82%.
+
+41
+00:03:36,013 --> 00:03:41,679
+Quando Washington desiste da exigência
+em B, o ganho lá chega a 16 pontos.
+
+42
+00:03:41,849 --> 00:03:47,955
+Agora o ganho supera a perda em A.
+A média mundial sobe para 56%.
+
+43
+00:03:48,125 --> 00:03:51,980
+A resposta americana muda
+o sentido do efeito mundial.
+
+44
+00:03:52,150 --> 00:03:55,912
+Em cada país, o sentido
+do efeito continua o mesmo.
+
+45
+00:03:56,942 --> 00:03:59,891
+Mas quem decide se haverá abertura? Pequim.
+
+46
+00:04:00,061 --> 00:04:06,888
+A média de 49,82% pressupõe
+que a China já publicou os pesos.
+
+47
+00:04:07,058 --> 00:04:11,911
+Se Pequim previsse que a exigência
+seria mantida, evitaria esse gasto.
+
+48
+00:04:12,081 --> 00:04:19,186
+Os pesos ficariam fechados
+e a participação americana seria de 51,40%.
+
+49
+00:04:19,356 --> 00:04:24,557
+Com a mudança de Washington, vale a pena
+pagar para evitar a concessão de B.
+
+50
+00:04:24,727 --> 00:04:29,627
+E Washington também prefere a abertura,
+porque as vendas extras compensam.
+
+51
+00:04:30,657 --> 00:04:35,487
+Uma foto do mercado depois da abertura
+mostraria dois países iguais.
+
+52
+00:04:35,657 --> 00:04:40,533
+Para testar a explicação, precisamos
+saber o que mudou em cada país.
+
+53
+00:04:40,703 --> 00:04:44,697
+Que fornecedor as empresas
+escolheram para a mesma tarefa?
+
+54
+00:04:44,867 --> 00:04:48,512
+Antes de contratar, quanto
+temiam perder com um corte?
+
+55
+00:04:48,682 --> 00:04:51,562
+E que exigência Washington deixou de fazer?
+
+56
+00:04:51,732 --> 00:04:56,538
+O tráfego nos sites, sozinho,
+não responde a essas perguntas.

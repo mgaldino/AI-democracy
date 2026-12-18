@@ -1,0 +1,3 @@
+build/*
+!build/tempos.json
+!build/voz.pcm

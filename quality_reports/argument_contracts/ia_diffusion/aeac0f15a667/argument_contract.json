@@ -1,0 +1,477 @@
+{
+  "schema_version": "1.0",
+  "contract_id": "ia_diffusion:aeac0f15a667:round1",
+  "profile": "formal",
+  "source": {
+    "reviewed_artifact": "ia_diffusion.Rmd",
+    "sha256": "aeac0f15a6672a2d7342bb83b46001e4f1e5abdb67a1181526a3d8cd477f4d19",
+    "editable_sources": [
+      {
+        "path": "ia_diffusion.Rmd",
+        "sha256": "aeac0f15a6672a2d7342bb83b46001e4f1e5abdb67a1181526a3d8cd477f4d19"
+      },
+      {
+        "path": "model/render_ia_diffusion.R",
+        "sha256": "8364f545081736de76c1590ad6b45424fd2a3c05007b76fe9ec082ca0d750994"
+      },
+      {
+        "path": "model/figura_ia_reacao.R",
+        "sha256": "2720c019829df73a71f82d81c48b02e6104f646fa9a3967bd194bcd30c8f9876"
+      },
+      {
+        "path": "model/figura_ia_mu.R",
+        "sha256": "a8c0919ef44fce4717a4963489734902bfb4e1cdbf7c02b8bd1ef32d5748b8ad"
+      },
+      {
+        "path": "model/verificar_ia_df3.R",
+        "sha256": "94002a8efe7c4285349ad7a700694cc93b2b58be087cc4fd156ff9c6ccf02be3"
+      },
+      {
+        "path": "model/verificar_ia_reacao_indispensavel.R",
+        "sha256": "03676ffc8ad370f51508c89321dc29f91cad4f9550cabb1767dff03339a89cd7"
+      },
+      {
+        "path": "figures/ia_reacao.csv",
+        "sha256": "f75617a3bdfd155ce042910ec8f9ccd6589cae7e8eeffff6bed2b5c142c4bbdd"
+      },
+      {
+        "path": "figures/ia_mu.csv",
+        "sha256": "b8d378e477b54b1424a8a0d2fdd292886cc99068a761d09f6d5e707a0314e8df"
+      },
+      {
+        "path": "figures/ia_df3.csv",
+        "sha256": "3e4cee9573f9b4c11ccc0135d0dd121d4fdaa2d1831459b2a6e0d8d640cfd4b2"
+      },
+      {
+        "path": "figures/ia_mu_limites.csv",
+        "sha256": "5d0999c6f178747deacfe7f138c2401c043ada1b130f5a9efceacd827074b350"
+      },
+      {
+        "path": "data/difusao_ia/processed/modelos.csv",
+        "sha256": "7890d8b1be32e2545a13ec2887ad06c938313888e91744d916f3cf0883ff198c"
+      }
+    ],
+    "pdf": {
+      "path": "output/pdf/ia_diffusion.pdf",
+      "sha256": "31c5921f41eba0bb89779e4b21de99d3f78e776f5f6795a19cd642174023f5fb"
+    }
+  },
+  "document": {
+    "title": "AI Diffusion under the Threat of Economic Coercion",
+    "language": "en",
+    "format": "Rmd",
+    "word_count": 7086,
+    "page_count": 17,
+    "substantive_sections": 8
+  },
+  "section_map": [
+    {
+      "section_id": "S01",
+      "reader_id": "frame",
+      "locator": "1–73, 338–384, pp. 1–2, 10–11",
+      "title": "Puzzle, insurer, Table 1, literature, conclusion. Uses S02–S05, S07–S08.",
+      "function": "Puzzle, insurer, Table 1, literature, conclusion. Uses S02–S05, S07–S08.",
+      "claims": [
+        "C01",
+        "C05",
+        "C10",
+        "C12"
+      ],
+      "evidence": [
+        "L22–41,76–82,338–344",
+        "L45–70,149, Table 1, A.5 457–474",
+        "L209–235, Figure 3, A.8 515–541",
+        "LTable 2 249–280,342, A.9 556–560"
+      ],
+      "non_claims": [
+        "No overall AI uptake or observed national treatment effect."
+      ],
+      "ambiguities": []
+    },
+    {
+      "section_id": "S02",
+      "reader_id": "game",
+      "locator": "74–136, pp. 3–4",
+      "title": "Information, Figure 1, game, demand identity. S06 supplies proof.",
+      "function": "Information, Figure 1, game, demand identity. S06 supplies proof.",
+      "claims": [
+        "C01",
+        "C02",
+        "C04"
+      ],
+      "evidence": [
+        "L22–41,76–82,338–344",
+        "L113–135, A.1–2 387–418",
+        "L181–203, A.4 433–453"
+      ],
+      "non_claims": [
+        "No endogenous training, further Chinese hosting margins or separate retention investment."
+      ],
+      "ambiguities": []
+    },
+    {
+      "section_id": "S03",
+      "reader_id": "results",
+      "locator": "137–208, pp. 4–6",
+      "title": "Proposition 1, Corollary 1, Figure 2, government payoffs and multiplicity. Uses S02, S06–S07.",
+      "function": "Proposition 1, Corollary 1, Figure 2, government payoffs and multiplicity. Uses S02, S06–S07.",
+      "claims": [
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07"
+      ],
+      "evidence": [
+        "L139–149, A.3 422–431",
+        "L181–203, A.4 433–453",
+        "L45–70,149, Table 1, A.5 457–474",
+        "L155–179,203, Figure 2, A.7 488–511",
+        "L111,205, A.6 476–484"
+      ],
+      "non_claims": [
+        "Washington has no veto. More customers need not mean higher profits."
+      ],
+      "ambiguities": []
+    },
+    {
+      "section_id": "S04",
+      "reader_id": "markets",
+      "locator": "209–283, pp. 7–8",
+      "title": "Proposition 2, Figure 3, world game, Table 2 and Corollary 2. Uses S02–S03 and S08.",
+      "function": "Proposition 2, Figure 3, world game, Table 2 and Corollary 2. Uses S02–S03 and S08.",
+      "claims": [
+        "C10",
+        "C11",
+        "C12"
+      ],
+      "evidence": [
+        "L209–235, Figure 3, A.8 515–541",
+        "L238–280, A.9 545–554",
+        "LTable 2 249–280,342, A.9 556–560"
+      ],
+      "non_claims": [
+        "No probabilities or selection across equilibria."
+      ],
+      "ambiguities": []
+    },
+    {
+      "section_id": "S05",
+      "reader_id": "evidence",
+      "locator": "284–337, pp. 9–10",
+      "title": "Table 3, limits of country comparisons and proposed randomized offer. Uses S02 and S04.",
+      "function": "Table 3, limits of country comparisons and proposed randomized offer. Uses S02 and S04.",
+      "claims": [
+        "C08",
+        "C09"
+      ],
+      "evidence": [
+        "L284–315, Table 3",
+        "L319–336"
+      ],
+      "non_claims": [
+        "No causal mechanism from votes, current availability or traffic. No completed experiment."
+      ],
+      "ambiguities": []
+    },
+    {
+      "section_id": "S06",
+      "reader_id": "proofs",
+      "locator": "385–456, pp. 12–13",
+      "title": "A.1–A.4 derive S02–S03 and government criteria.",
+      "function": "A.1–A.4 derive S02–S03 and government criteria.",
+      "claims": [
+        "C02",
+        "C03",
+        "C04"
+      ],
+      "evidence": [
+        "L113–135, A.1–2 387–418",
+        "L139–149, A.3 422–431",
+        "L181–203, A.4 433–453"
+      ],
+      "non_claims": [
+        "No unconditional uniqueness."
+      ],
+      "ambiguities": []
+    },
+    {
+      "section_id": "S07",
+      "reader_id": "cases",
+      "locator": "457–514, pp. 14–15",
+      "title": "A.5–A.7 verify examples, counterexample, root count and certification comparison. Depends on S06.",
+      "function": "A.5–A.7 verify examples, counterexample, root count and certification comparison. Depends on S06.",
+      "claims": [
+        "C05",
+        "C06",
+        "C07"
+      ],
+      "evidence": [
+        "L45–70,149, Table 1, A.5 457–474",
+        "L155–179,203, Figure 2, A.7 488–511",
+        "L111,205, A.6 476–484"
+      ],
+      "non_claims": [
+        "Fixed risk is accounting. Mandatory certification permits exceptions."
+      ],
+      "ambiguities": []
+    },
+    {
+      "section_id": "S08",
+      "reader_id": "world",
+      "locator": "515–560, pp. 16–17",
+      "title": "A.8–A.9 prove partition and aggregation using S06–S07.",
+      "function": "A.8–A.9 prove partition and aggregation using S06–S07.",
+      "claims": [
+        "C10",
+        "C11",
+        "C12"
+      ],
+      "evidence": [
+        "L209–235, Figure 3, A.8 515–541",
+        "L238–280, A.9 545–554",
+        "LTable 2 249–280,342, A.9 556–560"
+      ],
+      "non_claims": [
+        "No claim that the prior-policy release would be funded."
+      ],
+      "ambiguities": []
+    }
+  ],
+  "synthesis": {
+    "thesis": "The same release can move US supplier shares in opposite directions across otherwise identical markets.",
+    "research_question": "Is the global diffusion of artificial intelligence shaped by the expectation of future economic coercion?",
+    "contribution": "A rival funds a fallback to limit concessions while Washington retains discretion. Political stakes alone can change local signs and the response can decide global expansion (22–41,340–344).",
+    "claim_type": "Formal, illustrative and descriptive claims separated below.",
+    "core_claims": [
+      {
+        "claim_id": "C01",
+        "text": "A usable local copy can attract US contracts for the same task.",
+        "strength": "possibility"
+      },
+      {
+        "claim_id": "C02",
+        "text": "Loss savings compete with substitution. Profits depend on service delivered.",
+        "strength": "identity"
+      },
+      {
+        "claim_id": "C03",
+        "text": "Proposition 1 ensures uniqueness and eliminates alignment. Expansion implies higher US profit.",
+        "strength": "conditional theorem"
+      },
+      {
+        "claim_id": "C04",
+        "text": "Beijing can pay for protection that Washington welcomes.",
+        "strength": "preference tests"
+      },
+      {
+        "claim_id": "C05",
+        "text": "Identical US firm gains can accompany opposite US government preferences.",
+        "strength": "illustration"
+      },
+      {
+        "claim_id": "C06",
+        "text": "Corollary 1 characterizes when dropping the demand is necessary for bilateral expansion.",
+        "strength": "equivalence"
+      },
+      {
+        "claim_id": "C07",
+        "text": "Expectations can affect funding.",
+        "strength": "enumeration"
+      },
+      {
+        "claim_id": "C08",
+        "text": "Voting distance predicts traffic gains descriptively.",
+        "strength": "association"
+      },
+      {
+        "claim_id": "C09",
+        "text": "Early assistance may reduce US purchases while release increases them.",
+        "strength": "proposed design"
+      },
+      {
+        "claim_id": "C10",
+        "text": "Proposition 2 separates countries differing only in mean political stakes.",
+        "strength": "family-specific theorem"
+      },
+      {
+        "claim_id": "C11",
+        "text": "Corollary 2 isolates a global sign switch given release.",
+        "strength": "equivalence"
+      },
+      {
+        "claim_id": "C12",
+        "text": "One worldwide release can benefit both governments while local signs differ.",
+        "strength": "illustration"
+      }
+    ],
+    "evidence_map": [
+      {
+        "claim_id": "C01",
+        "source_locator": "L22–41,76–82,338–344",
+        "evidence": "Insurer tests a rival, retains weights and know-how, can keep working after a cutoff.",
+        "scope": "One generation. Evaluation already paid, retention negligible, emergency switching costly."
+      },
+      {
+        "claim_id": "C02",
+        "source_locator": "L113–135, A.1–2 387–418",
+        "evidence": "n=b−ℓq, Δn=ℓF qF−ℓO qO−(bF−bO), Π=mn(1−q).",
+        "scope": "Any pair of own-policy roots. Continuous p on [b−ℓ,b] suffices for existence."
+      },
+      {
+        "claim_id": "C03",
+        "source_locator": "L139–149, A.3 422–431",
+        "evidence": "Expansion iff bO belongs to IF and QF(bO)>bF−bO.",
+        "scope": "Uniform Z, mbF below its upper bound, certification always F and never O at every feasible forecast, 1+QF′>0 inside IF."
+      },
+      {
+        "claim_id": "C04",
+        "source_locator": "L181–203, A.4 433–453",
+        "evidence": "Release iff v(AF−AO)>(1+φ)R. Washington favors it iff mΔn>VF−VO. V=E max(0,βa−(1−a)D) includes lost sales.",
+        "scope": "Per continuation pair. Under Proposition 1, μ*=TF(nF)+m(bO−nF)/aF while policy patterns persist."
+      },
+      {
+        "claim_id": "C05",
+        "source_locator": "L45–70,149, Table 1, A.5 457–474",
+        "evidence": "At μ=1.50 and 1.80, 40% becomes 56%, alignment .24 becomes zero, ΔΠ=.3424. Washington breaks even at 1.68. At .35 release is counterfactual.",
+        "scope": "Separate bilateral games, ℓO=.25. Local robustness. At μ=3 and bO=.54 share can rise while profits fall."
+      },
+      {
+        "claim_id": "C06",
+        "source_locator": "L155–179,203, Figure 2, A.7 488–511",
+        "evidence": "nC≤nF<nO iff QF(nF)−QO(nF)≤bF−bO<QF(nF). At loss .36 mandatory gives 37.19%, fixed risk 39.58%, discretion 56%. Anticipated mandate yields retention at 40%.",
+        "scope": "Release given for the first three. Unique shares, universal F and no O demand at roots, nF in IO, continuous strictly increasing n+QO−bO."
+      },
+      {
+        "claim_id": "C07",
+        "source_locator": "L111,205, A.6 476–484",
+        "evidence": "At μ=1.20 only .40 of the three F roots .40, .5444 and .628 induces publication. O unique at .56.",
+        "scope": "Table 1 technology. No selection."
+      },
+      {
+        "claim_id": "C08",
+        "source_locator": "L284–315, Table 3",
+        "evidence": "One SD, RAND +23.1 points (109), +17.7 without Russia and Belarus (107, CI includes zero). Microsoft above 5% +8.2 (136, imprecise).",
+        "scope": "Linear probability models controlling for log GDP per capita and continent. SD on 105 common countries. HC3 omits map uncertainty."
+      },
+      {
+        "claim_id": "C09",
+        "source_locator": "L319–336",
+        "evidence": "Randomize help before vs after procurement. Same task and prices. At common zero risk −6.8 points vs +16 across policies.",
+        "scope": "Offer effect at prevailing coverage. Illustration requires effective early backup only, no other private effects. Deterrence needs separate political evidence."
+      },
+      {
+        "claim_id": "C10",
+        "source_locator": "L209–235, Figure 3, A.8 515–541",
+        "evidence": "For μ≥h, changes −.068 below LF, +.16 between KF and LO, rO−rF above KO. Last sign positive below loss .31399, negative above. Two roots at each band edge, three inside by increasing inverse M.",
+        "scope": "Figure 2, h=.05, fixed ℓO in [.25,.36]. Uniform extension under A.8 sufficient bounds retains formulas. Signs depend on technology."
+      },
+      {
+        "claim_id": "C11",
+        "source_locator": "L238–280, A.9 545–554",
+        "evidence": "Prior change P=−wL d+(wM+wH)g. Discretion adds wM s. Necessary iff P≤0<P+wM s. d=bF−bO, g=rO−rF, s=bO−rO.",
+        "scope": "Buyer weights in the three uniqueness regions. Prior holds certification policy, allows concessions and exceptions to adjust."
+      },
+      {
+        "claim_id": "C12",
+        "source_locator": "LTable 2 249–280,342, A.9 556–560",
+        "evidence": "A .628→.56. B .40→.436436 under prior or .56 with discretion. World .514→.498218 or .56. Anticipating prior, Beijing retains at .514. Discretion pays China .024 and US .004.",
+        "scope": "Equal markets μ=.35 and 1.38, ℓO=.25. C=.12 once. US gain local to the specified range with A fixed."
+      }
+    ],
+    "scope_conditions": [
+      "One generation. Evaluation already paid, retention negligible, emergency switching costly.",
+      "Any pair of own-policy roots. Continuous p on [b−ℓ,b] suffices for existence.",
+      "Uniform Z, mbF below its upper bound, certification always F and never O at every feasible forecast, 1+QF′>0 inside IF.",
+      "Per continuation pair. Under Proposition 1, μ*=TF(nF)+m(bO−nF)/aF while policy patterns persist.",
+      "Separate bilateral games, ℓO=.25. Local robustness. At μ=3 and bO=.54 share can rise while profits fall.",
+      "Release given for the first three. Unique shares, universal F and no O demand at roots, nF in IO, continuous strictly increasing n+QO−bO.",
+      "Table 1 technology. No selection.",
+      "Linear probability models controlling for log GDP per capita and continent. SD on 105 common countries. HC3 omits map uncertainty.",
+      "Offer effect at prevailing coverage. Illustration requires effective early backup only, no other private effects. Deterrence needs separate political evidence.",
+      "Figure 2, h=.05, fixed ℓO in [.25,.36]. Uniform extension under A.8 sufficient bounds retains formulas. Signs depend on technology.",
+      "Buyer weights in the three uniqueness regions. Prior holds certification policy, allows concessions and exceptions to adjust.",
+      "Equal markets μ=.35 and 1.38, ℓO=.25. C=.12 once. US gain local to the specified range with A fixed."
+    ],
+    "non_claims": [
+      "No overall AI uptake or observed national treatment effect.",
+      "No endogenous training, further Chinese hosting margins or separate retention investment.",
+      "Washington has no veto. More customers need not mean higher profits.",
+      "No probabilities or selection across equilibria.",
+      "No causal mechanism from votes, current availability or traffic. No completed experiment.",
+      "No unconditional uniqueness.",
+      "Fixed risk is accounting. Mandatory certification permits exceptions.",
+      "No claim that the prior-policy release would be funded."
+    ],
+    "terminology": [
+      {
+        "preferred": "supplier choice",
+        "avoid": [
+          "overall AI adoption"
+        ],
+        "reason": "Task already uses AI (29)"
+      },
+      {
+        "preferred": "additional alignment",
+        "avoid": [
+          "general affinity"
+        ],
+        "reason": "Concession induced by pressure (31,78)"
+      },
+      {
+        "preferred": "share",
+        "avoid": [
+          "dependence"
+        ],
+        "reason": "Exposure requires knowing losses after a cutoff (344)"
+      }
+    ],
+    "ambiguities": [],
+    "profile_fields": {
+      "players": "Beijing, developer, unit mass of buyers per country, Washington and partner governments (76–84,240).",
+      "timing": "Offer and acceptance, procurement, election, certification decision, alignment and signal, exception upon failure (Figure 1).",
+      "information": "Private uniform x, public access and installed n, continuous mean-zero electoral shock yields β=μ+ε≥0, Z observed by Washington only after failure. Independent shocks and types. Common election across countries (80–111,240).",
+      "actions_strategies": "Accept t≥R. Given failure except iff Z≤mn. p=Pr(Z>mn), D=E min(Z,mn). Certification induces a=nℓp/c, otherwise zero. Demand iff βa>(1−a)D. With probability π of demand, A=πa, q=π(1−a)p. US chosen iff x≤b−ℓq. Q=ℓp(1−a) (113–139,183).",
+      "equilibrium_concept": "Sequential optimality after public histories and correct aggregate forecasts taken as given. Same access, same forecast even upon refusal or no offer. Beijing retains at indifference, picks smallest successful transfer among ties (111,201).",
+      "assumptions": "US lead, expected payoffs, 0<ℓ<b<1, bO≤bF, ℓO<ℓF≤c, m,R>0, v,φ≥0, alignment cost ca²/2. No renegotiation. Worldwide decisions simultaneous by stage, additive, unconstrained and separable. Aggregate C04 by summing benefits and paying cost once (76–111,240–247).",
+      "propositions": "C03, C06, C10 and C11. C07 separate from uniqueness comparisons.",
+      "mechanisms": "A lower loss at fixed n reduces induced concessions weakly, strictly when np>0. Conditional failure may rise. Washington may stop requiring alignment (139,191–201).",
+      "comparative_statics": "Table 1 varies μ bilaterally. Figure 2 varies ℓO at μ=1.50. Figure 3 varies μ at .36. Table 2 combines national markets at .25."
+    },
+    "not_applicable": {
+      "preferred_specification": "Descriptive table only, no preferred causal estimator."
+    }
+  },
+  "reconciliation": {
+    "questions": [
+      "Is 1.80 high in Proposition 2?",
+      "Are both policy responses indispensable locally?",
+      "Is release guaranteed under prior certification?",
+      "Does the experiment isolate deterrence?"
+    ],
+    "responses": [
+      "No. At .25 the upper band starts near 2.48322 (556). Table 1 row three concerns government preferences.",
+      "No. Contrast C06 with C11–C12 (165,272).",
+      "No. Compare conditional purchases with the earlier offer decision in C06 and C12 (203,280,560).",
+      "No. C09 compares groups sharing coverage (325–336)."
+    ],
+    "unresolved": []
+  },
+  "gate": {
+    "status": "PASS",
+    "round": 1,
+    "checked_at": "2026-12-18T17:41:01.504Z",
+    "checks": {
+      "coverage": true,
+      "anchors": true,
+      "scope": true,
+      "nonclaims": true,
+      "preferred_specification": true,
+      "ambiguities": true,
+      "source_hash": true
+    },
+    "reasons": [
+      "Full reading and reconciliation documented in revalidation.md. All sources match."
+    ]
+  }
+}
