@@ -1,0 +1,41 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{mathpazo}
+\usepackage[scaled=.94]{helvet}
+\usepackage[left=23mm,right=23mm,top=23mm,bottom=22mm,headheight=15pt,headsep=8mm]{geometry}
+\usepackage{amsmath,amssymb,xcolor,graphicx,booktabs,array,longtable,calc,fancyhdr}
+\definecolor{navy}{HTML}{183452}
+\definecolor{sea}{HTML}{00675E}
+\definecolor{ink}{HTML}{222E3B}
+\definecolor{muted}{HTML}{465B70}
+\usepackage[colorlinks,urlcolor=sea,linkcolor=navy,bookmarksopen=true,pdftitle={Difusão da IA e risco de coerção}]{hyperref}
+\usepackage{bookmark}
+\urlstyle{same}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea}ECONOMIA POLÍTICA DA IA}
+\fancyhead[R]{\small\sffamily\color{muted}Difusão internacional e coerção}
+\fancyfoot[L]{\small\sffamily\color{muted}Revisão de literatura\enspace / \enspace 18 de dezembro de 2026}
+\fancyfoot[R]{\sffamily\bfseries\color{sea}\thepage}
+\renewcommand{\headrulewidth}{.4pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.4pt}
+\setlength{\emergencystretch}{4em}
+\setcounter{secnumdepth}{-1}
+\raggedbottom
+\widowpenalty=9000\clubpenalty=9000
+\providecommand{\tightlist}{\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{0pt}{-10pt}{6pt}{\sffamily\bfseries\color{navy}\LARGE\raggedright}}
+\renewcommand\subsection{\@startsection{subsection}{2}{0pt}{-9pt}{3pt}{\sffamily\bfseries\color{navy}\large\raggedright}}
+\renewcommand\subsubsection{\@startsection{subsubsection}{3}{0pt}{-8pt}{2pt}{\sffamily\bfseries\color{sea}\normalsize\raggedright}}
+\makeatother
+\begin{document}
+\color{ink}
+\input{tmp/pdfs/ia_literatura/abertura.tex}
+\setlength{\parskip}{8pt}
+\interlinepenalty=10000
+\fancyhead[R]{\small\sffamily\color{muted}Revisão independente}
+\input{tmp/pdfs/ia_literatura/revisao.tex}
+\end{document}

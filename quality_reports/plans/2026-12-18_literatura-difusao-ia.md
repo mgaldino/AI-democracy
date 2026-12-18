@@ -1,0 +1,9 @@
+# Literatura sobre difusão da IA e risco de coerção
+
+## Estado
+
+O autor fixou a pergunta “Is the global diffusion of artificial intelligence shaped by the expectation of future economic coercion?”. A [revisão independente](../../notes/ia_lit_review_independente_2026-12-18.md) contém 20 trabalhos. A [nota complementar](../../notes/ia_literatura_leitura_2026-12-18.md) inclui organização industrial, dados sobre demanda e as referências de Ian Reynolds. [PDF](../../output/pdf/ia_literatura.pdf) de nove páginas, com revisão independente nas pp. 5–9. O pacote de [fontes](../../output/ia_literatura_fontes.zip) reproduziu o PDF byte a byte com `sh notes/compilar_ia_literatura.sh` na raiz extraída. Conferência visual independente concluída.
+
+**Avaliação para discussão, sem decisão autoral de reenquadramento.** A distinção entre o fornecedor escolhido e o total de novos usuários de IA é central. Afirmar novidade só por antecipação da coerção, benefício de uma segunda fonte ou perda de influência com abertura seria frágil diante de Clayton e coautores, Farrell e Gallini e Bessler. A hipótese de contribuição é que a alternativa financiada pelo rival atraia compradores para o próprio serviço do líder ao reduzir o alinhamento adicional obtido por seu governo. A revisão dirigida não demonstra ineditismo. Continuam vigentes a alternativa A e os limites do modelo bilateral.
+
+**Retomada.** Ler primeiro a revisão e o [fechamento analítico](2026-12-18_fechamento-analitico.md), depois o registro de [contato e pergunta](2026-12-18_pergunta-e-contato-hugging-face.md). Próximos passos possíveis, sob decisão do autor, são delimitar o desfecho de difusão, cotejar os antecedentes mais próximos com as proposições 3 e 4 e avaliar dados que distingam seguro e substituição. A minuta de e-mail permanece fora do escopo de envio. Sem alterações ao artigo ou coleta de dados de uso.
