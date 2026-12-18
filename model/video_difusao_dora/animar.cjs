@@ -4,7 +4,8 @@ process.chdir(__dirname)
 const {createCanvas}=require(require.resolve('@napi-rs/canvas',{paths:[__dirname,os.homedir()+'/.cache/codex-runtimes/codex-primary-runtime/dependencies/node']}))
 const seq=require('./build/tempos.json')
 const duration=seq.at(-1).end, fps=24, W=1920,H=1080
-const out='../../output/video/ia_difusao'
+const out='../../output/video/ia_difusao_dora_legendado'
+const captions=require('./build/legendas.json')
 const c=createCanvas(W,H),g=c.getContext('2d')
 g.scale(W/1600,H/900)
 const paper='#F9F6EE', navy='#1B2B3D', blue='#2763A3',red='#BA483B',gold='#DBA03E',deep='#966318',muted='#526170',line='#CBC8BB', pale='#E9E5D9',teal='#197767'
@@ -133,11 +134,11 @@ function draw(t){
    header('Uma abertura, dois efeitos opostos',68)
    mid('Empresas que escolhem o serviço americano',800,282,34,muted)
    for(const [i,col,x] of [[0,A,442],[1,B,1158]]){
-     let p=q(1,.5,2.8),v=q(2+i,.5,1.4)
+     let p=q(1,2.7,3.25),v=q(4+i,i?.93:1.55,1.15)
      fade(q(0,.2+i*.35),()=>{
       mid('País '+(i?'B':'A'),x,367,41,col,true)
       marks(x-191,428,p,blue)
-      fade(p,()=>num('56%',x+120,553,85,blue))
+      fade(q(2,0,.65),()=>num('56%',x+120,553,85,blue))
       fade(v,()=>{
        const y=i?740:697
        arrow(x-110,y,x-110,y+(i?-1:1)*43*v,col,6,18)
@@ -266,6 +267,10 @@ function draw(t){
   } else if(idx===8){
    header('Pequim pagaria pela abertura?',66)
    const alt=q(2),other=q(4)
+   fade((1-q(1,-.38,.5))*q(0,-.3,.6),()=>{
+     globe(800,437,1.25,blue,t)
+     mid('Uma decisão para os dois países',800,665,39,blue,true)
+   })
    for(const [x,col,i] of [[451,A,0],[1150,B,1]]){
     fade(i?other:q(1),()=>{
      mid(i?'Washington retira':'Washington mantém',x,303,38,col,true)
@@ -281,7 +286,7 @@ function draw(t){
      })
     })
    }
-   path([[800,250],[800,665]],line,2)
+   fade(q(1),()=>path([[800,250],[800,665]],line,2))
    fade(q(5),()=>mid('Neste exemplo, os dois governos preferem a abertura.',800,740,37,teal,true))
   } else {
    header('O que os 56% escondem?',70)
@@ -307,6 +312,14 @@ function draw(t){
    })
   }
  })
+ // Faixa reservada às legendas. Não há lacuna entre falas nem nas transições.
+ const cue=captions.findLast(cue=>cue.start<=t)
+ const lines=cue.txt.split('\n')
+ box(90,762,1420,94,navy,'',10)
+ for(const [i,line] of lines.entries()){
+   mid(line,800,lines.length===1?821:800+40*i,34,'#ffffff',true)
+   if(g.measureText(line).width>1360)throw Error('Legenda longa: '+line)
+ }
  for(const z of seq){
   const x=90+1420*z.start/duration,y=90+1420*z.end/duration-9
   hline(x,866,y,line,3)
@@ -323,7 +336,7 @@ async function render(){
    }
    return
  }
- const ff=spawn('ffmpeg',['-hide_banner','-loglevel','error','-y','-f','rawvideo','-pixel_format','rgba','-video_size',W+'x'+H,'-framerate',String(fps),'-i','pipe:0','-f','s16le','-ar','24000','-ac','1','-i','build/voz.pcm','-i',out+'.srt','-map','0:v','-map','1:a','-map','2:s','-c:v','libx264','-threads','6','-preset','veryfast','-crf','16','-pix_fmt','yuv420p','-c:a','aac','-b:a','112k','-ar','48000','-c:s','mov_text','-metadata:s:s:0','language=por','-metadata:s:a:0','language=por','-metadata','title=Uma abertura, dois efeitos opostos','-movflags','+faststart',out+'.mp4'],{stdio:['pipe','inherit','inherit']})
+ const ff=spawn('ffmpeg',['-hide_banner','-loglevel','error','-y','-f','rawvideo','-pixel_format','rgba','-video_size',W+'x'+H,'-framerate',String(fps),'-i','pipe:0','-f','s16le','-ar','24000','-ac','1','-i','build/voz.pcm','-map','0:v','-map','1:a','-c:v','libx264','-threads','6','-preset','veryfast','-crf','16','-pix_fmt','yuv420p','-c:a','aac','-b:a','144k','-ar','48000','-metadata:s:a:0','language=por','-metadata','title=Uma abertura, dois efeitos opostos | Dora · legendas permanentes','-movflags','+faststart',out+'.mp4'],{stdio:['pipe','inherit','inherit']})
  const finished=once(ff,'close')
  for(let n=0;n<Math.ceil(fps*duration);n++){
    draw(n/fps)

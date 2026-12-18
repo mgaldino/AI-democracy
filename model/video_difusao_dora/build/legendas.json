@@ -1,0 +1,302 @@
+[
+  {
+    "start": 0,
+    "txt": "Imagine que a China acaba de abrir um modelo\nde inteligência artificial.",
+    "end": 5.059541666666667
+  },
+  {
+    "start": 5.059541666666667,
+    "txt": "Em dois países, o serviço americano\ntermina com exatamente a mesma fatia do mercado.",
+    "end": 10.827791666666666
+  },
+  {
+    "start": 10.827791666666666,
+    "txt": "56%.",
+    "end": 13.608375
+  },
+  {
+    "start": 13.608375,
+    "txt": "Será que a abertura\nteve o mesmo efeito nos dois países?",
+    "end": 17.859875
+  },
+  {
+    "start": 17.859875,
+    "txt": "Em um desses países,\nos americanos perderam clientes.",
+    "end": 21.996416666666665
+  },
+  {
+    "start": 21.996416666666665,
+    "txt": "No outro país, eles ganharam clientes!",
+    "end": 25.54158333333333
+  },
+  {
+    "start": 25.54158333333333,
+    "txt": "Como é que a mesma decisão da China\nproduziu efeitos tão diferentes?",
+    "end": 30.47
+  },
+  {
+    "start": 30.47,
+    "txt": "Imagine uma seguradora brasileira\nque já usa inteligência artificial.",
+    "end": 35.01266666666667
+  },
+  {
+    "start": 35.01266666666667,
+    "txt": "Ela precisa escolher um fornecedor\npara analisar pedidos de indenização.",
+    "end": 39.733333333333334
+  },
+  {
+    "start": 39.733333333333334,
+    "txt": "O serviço americano é melhor,\nmas a integração leva meses.",
+    "end": 43.85
+  },
+  {
+    "start": 43.85,
+    "txt": "Se Washington cortar o acesso,\nquem vai processar os pedidos?",
+    "end": 48.524
+  },
+  {
+    "start": 48.524,
+    "txt": "A China publica os pesos do modelo,\nos parâmetros que permitem rodá-lo.",
+    "end": 52.894666666666666
+  },
+  {
+    "start": 52.894666666666666,
+    "txt": "Com equipamento próprio, a seguradora\ntesta o modelo em pedidos antigos.",
+    "end": 57.714666666666666
+  },
+  {
+    "start": 57.714666666666666,
+    "txt": "Mesmo que contrate o serviço americano,\nela pode guardar a cópia chinesa.",
+    "end": 62.528
+  },
+  {
+    "start": 62.528,
+    "txt": "Mudar às pressas custa dinheiro.\nMas agora há uma saída se o serviço parar.",
+    "end": 67.50533333333334
+  },
+  {
+    "start": 67.50533333333334,
+    "txt": "Ter essa reserva pode convencer\na seguradora a assinar o contrato americano.",
+    "end": 73.31733333333334
+  },
+  {
+    "start": 73.31733333333334,
+    "txt": "Vamos comparar dois países\nhipotéticos do mesmo tamanho.",
+    "end": 76.98266666666666
+  },
+  {
+    "start": 76.98266666666666,
+    "txt": "Os preços, a tecnologia e o perfil\ndas empresas são idênticos.",
+    "end": 81.38933333333334
+  },
+  {
+    "start": 81.38933333333334,
+    "txt": "Só muda quanto Washington valoriza\numa concessão adicional de cada país.",
+    "end": 86.61866666666667
+  },
+  {
+    "start": 86.61866666666667,
+    "txt": "Pense em negar a um rival\no acesso a um porto estratégico.",
+    "end": 90.41066666666667
+  },
+  {
+    "start": 90.41066666666667,
+    "txt": "Se o país A já faria isso de qualquer modo,\npressionar rende pouco.",
+    "end": 94.54666666666667
+  },
+  {
+    "start": 94.54666666666667,
+    "txt": "No país B, a pressão pode fazer diferença.",
+    "end": 98.58933333333333
+  },
+  {
+    "start": 98.58933333333333,
+    "txt": "As empresas escolhem o fornecedor\nantes da eleição americana.",
+    "end": 102.74266666666666
+  },
+  {
+    "start": 102.74266666666666,
+    "txt": "Depois da eleição, Washington\npode exigir uma prova de apoio político.",
+    "end": 107.432
+  },
+  {
+    "start": 107.432,
+    "txt": "Se o país falhar, a licença expira,\na menos que haja uma exceção.",
+    "end": 111.422
+  },
+  {
+    "start": 111.422,
+    "txt": "Suspender o serviço custa vendas.\nAbrir uma exceção tem custo político.",
+    "end": 116.436
+  },
+  {
+    "start": 116.436,
+    "txt": "Quando escolhem o fornecedor,\nas empresas já levam esse risco em conta.",
+    "end": 121.622
+  },
+  {
+    "start": 121.622,
+    "txt": "Veja a parcela das empresas que escolhem\no serviço americano para a tarefa.",
+    "end": 126.20066666666666
+  },
+  {
+    "start": 126.20066666666666,
+    "txt": "No país A, o acesso já era seguro.\nA fatia americana era de 62,8%.",
+    "end": 132.84333333333333
+  },
+  {
+    "start": 132.84333333333333,
+    "txt": "A cópia torna a alternativa chinesa\nmais atraente. A fatia cai para 56%.",
+    "end": 139.33866666666665
+  },
+  {
+    "start": 139.33866666666665,
+    "txt": "No país B, o risco de corte afastava clientes.\nSó 40% escolhiam os americanos.",
+    "end": 145.78933333333333
+  },
+  {
+    "start": 145.78933333333333,
+    "txt": "Com a cópia, o país tem menos a perder\ne oferece menos em troca do acesso.",
+    "end": 150.382
+  },
+  {
+    "start": 150.382,
+    "txt": "Exigir apoio deixa de compensar.\nWashington desiste da exigência.",
+    "end": 155.02333333333334
+  },
+  {
+    "start": 155.02333333333334,
+    "txt": "Com o acesso seguro,\na fatia americana sobe para 56%.",
+    "end": 160.84133333333332
+  },
+  {
+    "start": 160.84133333333332,
+    "txt": "Para entender o papel de Washington,\nvamos manter a abertura chinesa.",
+    "end": 165.14533333333333
+  },
+  {
+    "start": 165.14533333333333,
+    "txt": "E se Washington mantivesse a exigência em B\ne o acesso livre em A?",
+    "end": 169.54666666666665
+  },
+  {
+    "start": 169.54666666666665,
+    "txt": "Em A, a queda continuaria a mesma,\nde 6,8 pontos percentuais.",
+    "end": 174.948
+  },
+  {
+    "start": 174.948,
+    "txt": "Em B, mesmo com a exigência,\na cópia já protege as empresas.",
+    "end": 179.184
+  },
+  {
+    "start": 179.184,
+    "txt": "A fatia americana subiria de 40 para 43,64%.",
+    "end": 185.77866666666668
+  },
+  {
+    "start": 185.77866666666668,
+    "txt": "Esse ganho ainda seria pequeno demais\npara compensar a perda no país A.",
+    "end": 190.878
+  },
+  {
+    "start": 190.878,
+    "txt": "Nesse mundo de dois países,\ncada mercado pesa metade.",
+    "end": 194.71
+  },
+  {
+    "start": 194.71,
+    "txt": "Com os pesos fechados,\na média americana é de 51,40%.",
+    "end": 200.49533333333332
+  },
+  {
+    "start": 200.49533333333332,
+    "txt": "Com a abertura e as exigências de antes,\ncai para 49,82%.",
+    "end": 207.05333333333334
+  },
+  {
+    "start": 207.05333333333334,
+    "txt": "Quando Washington desiste da exigência em B,\no ganho lá chega a 16 pontos.",
+    "end": 212.01866666666666
+  },
+  {
+    "start": 212.01866666666666,
+    "txt": "Agora o ganho supera a perda em A.\nA média mundial sobe para 56%.",
+    "end": 217.81
+  },
+  {
+    "start": 217.81,
+    "txt": "A resposta americana muda\no sentido do efeito mundial.",
+    "end": 221.62066666666666
+  },
+  {
+    "start": 221.62066666666666,
+    "txt": "Em cada país,\no sentido do efeito continua o mesmo.",
+    "end": 226.04466666666667
+  },
+  {
+    "start": 226.04466666666667,
+    "txt": "Mas quem decide se haverá abertura?",
+    "end": 228.98266666666666
+  },
+  {
+    "start": 228.98266666666666,
+    "txt": "A decisão é de Pequim.",
+    "end": 231.274
+  },
+  {
+    "start": 231.274,
+    "txt": "A média de 49,82% pressupõe\nque a China já publicou os pesos.",
+    "end": 237.898
+  },
+  {
+    "start": 237.898,
+    "txt": "Se Pequim previsse que a exigência seria mantida,\nevitaria esse gasto.",
+    "end": 242.394
+  },
+  {
+    "start": 242.394,
+    "txt": "Os pesos ficariam fechados\ne a participação americana seria de 51,40%.",
+    "end": 249.30866666666665
+  },
+  {
+    "start": 249.30866666666665,
+    "txt": "Com a mudança de Washington,\nvale a pena pagar para evitar a concessão de B.",
+    "end": 254.13333333333333
+  },
+  {
+    "start": 254.13333333333333,
+    "txt": "E Washington também prefere a abertura,\nporque as vendas extras compensam.",
+    "end": 259.6693333333333
+  },
+  {
+    "start": 259.6693333333333,
+    "txt": "Uma foto do mercado depois da abertura\nmostraria dois países iguais.",
+    "end": 264.33666666666664
+  },
+  {
+    "start": 264.33666666666664,
+    "txt": "Para testar a explicação,\nprecisamos saber o que mudou em cada país.",
+    "end": 268.88866666666667
+  },
+  {
+    "start": 268.88866666666667,
+    "txt": "Que fornecedor as empresas\nescolheram para a mesma tarefa?",
+    "end": 272.79466666666667
+  },
+  {
+    "start": 272.79466666666667,
+    "txt": "Antes de contratar,\nquanto temiam perder com um corte?",
+    "end": 276.328
+  },
+  {
+    "start": 276.328,
+    "txt": "E que exigência Washington deixou de fazer?",
+    "end": 279.72
+  },
+  {
+    "start": 279.72,
+    "txt": "O tráfego nos sites, sozinho,\nnão responde a essas perguntas.",
+    "end": 285.4583333333333
+  }
+]

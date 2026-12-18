@@ -1,3 +1,5 @@
 build/*
 !build/tempos.json
 !build/voz.pcm
+!build/pequim.json
+!build/legendas.json
