@@ -1,0 +1,200 @@
+[
+  {
+    "start": 0,
+    "cues": [
+      {
+        "txt": "Por que a China pagaria para que mais empresas comprassem inteligência artificial dos Estados Unidos?",
+        "start": 0.48,
+        "end": 7.329958333333334
+      },
+      {
+        "txt": "A resposta tem a ver com o poder de conseguir concessões de outros países.",
+        "start": 7.499958333333334,
+        "end": 12.608416666666667
+      }
+    ],
+    "end": 13.058416666666666
+  },
+  {
+    "start": 13.058416666666666,
+    "cues": [
+      {
+        "txt": "Imagine uma fábrica no Brasil. Ela prefere a tecnologia americana.",
+        "start": 13.638416666666666,
+        "end": 18.468249999999998
+      },
+      {
+        "txt": "Mas adaptar a produção e treinar a equipe custa caro.",
+        "start": 18.63825,
+        "end": 22.167749999999998
+      },
+      {
+        "txt": "E se, depois de todo esse investimento, o próximo governo americano fizer uma exigência?",
+        "start": 22.33775,
+        "end": 28.537541666666666
+      },
+      {
+        "txt": "Para manter o serviço, o Brasil teria que apoiar a posição americana numa disputa com a China.",
+        "start": 28.707541666666668,
+        "end": 35.325291666666665
+      }
+    ],
+    "end": 35.77529166666667
+  },
+  {
+    "start": 35.77529166666667,
+    "cues": [
+      {
+        "txt": "A ameaça só funciona se o Brasil tiver algo a perder.",
+        "start": 36.355291666666666,
+        "end": 40.000875
+      },
+      {
+        "txt": "E há um problema para Washington. Se cortar o serviço, as empresas americanas perdem receita.",
+        "start": 40.170875,
+        "end": 46.997625
+      },
+      {
+        "txt": "Quanto maior a clientela, mais caro cumprir a ameaça.",
+        "start": 47.167625,
+        "end": 50.906083333333335
+      },
+      {
+        "txt": "Só que, depois de anunciar a exigência, voltar atrás também tem um custo político em casa.",
+        "start": 51.07608333333334,
+        "end": 57.7635
+      }
+    ],
+    "end": 58.2135
+  },
+  {
+    "start": 58.2135,
+    "cues": [
+      {
+        "txt": "As empresas brasileiras antecipam esse dilema antes de escolher a tecnologia.",
+        "start": 58.7935,
+        "end": 64.0645
+      },
+      {
+        "txt": "Vamos colocar números nessa história. É um exemplo hipotético.",
+        "start": 64.2345,
+        "end": 68.78566666666666
+      },
+      {
+        "txt": "Cada ponto representa um comprador. Com o serviço garantido, quase sessenta e três por cento escolheriam a tecnologia americana.",
+        "start": 68.95566666666666,
+        "end": 77.87220833333333
+      },
+      {
+        "txt": "Mas existe o risco de um corte. E, com esse risco, só quarenta por cento compram dos Estados Unidos.",
+        "start": 78.04220833333333,
+        "end": 85.26366666666667
+      }
+    ],
+    "end": 85.71366666666667
+  },
+  {
+    "start": 85.71366666666667,
+    "cues": [
+      {
+        "txt": "Agora a China publica os pesos do seu modelo.",
+        "start": 86.29366666666667,
+        "end": 89.42841666666666
+      },
+      {
+        "txt": "Com esses arquivos, a fábrica pode rodar uma cópia da tecnologia chinesa nas próprias máquinas.",
+        "start": 89.59841666666667,
+        "end": 96.19295833333334
+      },
+      {
+        "txt": "Mesmo que o serviço americano seja interrompido, a produção pode continuar.",
+        "start": 96.36295833333334,
+        "end": 101.77329166666667
+      },
+      {
+        "txt": "A fábrica ganhou uma alternativa. Para o Brasil, ficou menos custoso contrariar Washington.",
+        "start": 101.94329166666667,
+        "end": 108.3985
+      }
+    ],
+    "end": 108.8485
+  },
+  {
+    "start": 108.8485,
+    "cues": [
+      {
+        "txt": "Nesse exemplo, já não compensa para Washington exigir o apoio brasileiro.",
+        "start": 109.4285,
+        "end": 114.606625
+      },
+      {
+        "txt": "A cópia chinesa atrai alguns compradores que prefeririam a tecnologia americana se o serviço fosse garantido nos dois casos.",
+        "start": 114.776625,
+        "end": 123.25195833333333
+      },
+      {
+        "txt": "Mas também elimina, aqui, o risco de corte. E esse segundo efeito é maior.",
+        "start": 123.42195833333334,
+        "end": 129.04125
+      },
+      {
+        "txt": "A fatia americana sobe de quarenta para cinquenta e seis por cento.",
+        "start": 129.21124999999998,
+        "end": 133.9249583333333
+      },
+      {
+        "txt": "Os Estados Unidos conquistam mais clientes. E a ameaça deixa de render concessões.",
+        "start": 134.0949583333333,
+        "end": 140.24829166666663
+      }
+    ],
+    "end": 140.69829166666662
+  },
+  {
+    "start": 140.69829166666662,
+    "cues": [
+      {
+        "txt": "Pequim paga pela abertura porque, nesse caso, reduzir a influência americana vale mais do que o custo de publicar.",
+        "start": 141.27829166666663,
+        "end": 149.1267083333333
+      },
+      {
+        "txt": "E Washington também pode querer a abertura. O ganho comercial compensa a perda de influência.",
+        "start": 149.2967083333333,
+        "end": 155.6358333333333
+      },
+      {
+        "txt": "Agora mude uma coisa só. Imagine que o apoio desse parceiro valha mais para Washington.",
+        "start": 155.80583333333328,
+        "end": 162.0288333333333
+      },
+      {
+        "txt": "As empresas americanas ganham exatamente o mesmo. Mas o governo americano agora preferiria que os pesos continuassem fechados.",
+        "start": 162.19883333333328,
+        "end": 171.2779166666666
+      }
+    ],
+    "end": 171.7279166666666
+  },
+  {
+    "start": 171.7279166666666,
+    "cues": [
+      {
+        "txt": "Nada disso exige que a China ultrapasse os Estados Unidos em tecnologia.",
+        "start": 172.3079166666666,
+        "end": 177.34670833333328
+      },
+      {
+        "txt": "Para saber quanto poder a liderança dá a um país, contar clientes é só o começo.",
+        "start": 177.51670833333327,
+        "end": 183.15920833333328
+      },
+      {
+        "txt": "Quanto esses clientes perderiam se o serviço fosse cortado? E quanto o próprio fornecedor perderia?",
+        "start": 183.32920833333327,
+        "end": 189.94695833333327
+      }
+    ],
+    "end": 192.11695833333326
+  }
+]

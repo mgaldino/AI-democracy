@@ -1,0 +1,3 @@
+# Áudios intermediários e prévias recriáveis. O PCM combinado e os tempos são fontes.
+build/*.aiff
+build/*.png
