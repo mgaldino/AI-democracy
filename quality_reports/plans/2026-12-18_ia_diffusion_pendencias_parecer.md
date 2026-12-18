@@ -1,8 +1,38 @@
-# Difusão de IA e coerção econômica | Discussão do parecer após quatro ajustes
+# Difusão de IA e coerção econômica | Decisões sobre o parecer
 
 ## Estado
 
-Manoel autorizou e foram implementados os quatro pontos enumerados na resposta da sessão do parecer. O restante fica para discussão. A tarefa seguinte é apresentar as pendências e discuti-las com o autor, sem aplicar outras mudanças automaticamente.
+O [artigo](../../ia_diffusion.Rmd) de [17 páginas](../../output/pdf/ia_diffusion.pdf) incorpora 17 dos 19 comentários do parecer formal. Após os quatro ajustes iniciais, Manoel aprovou os blocos 1 a 6 e 8 e as sugestões T3 e X3. Ver [diff desde a versão 37b08dc552cf](2026-12-18_ia_diffusion_parecer_final.diff). O bloco 7 (D4 e T8) foi reservado porque o autor considera retirar a seção. Mantidas as duas seções empíricas, com mudança apenas nos cabeçalhos da Tabela 3. A retirada não foi decidida. Preservadas as [decisões de modelo](2026-12-14_preferencias-marginais-e-abertura.md#estado) sobre multiplicidade, motivação de $Z$ e decisão de publicação de Pequim.
+
+**Resultados e escopo.** A abertura explicita a condição de ganho comercial e o momento da eleição. O exemplo da p. 2 e A.5 mostra a queda de 40% para 35% mesmo com publicação e dissuasão. A Proposição 2 reúne os parâmetros da comparação e situa a mudança de faixa em $\mu=1{,}80$. O intervalo estrito de T3, dados publicação, $w_H=0$ e $g>0$, é $g/(d+g)<w_L<(g+s)/(d+g+s)$. Os limites com a tecnologia da Tabela 2 são aproximadamente 34,89% e 70,18%. A fração precisa ser atingível com $N$ mercados e o intervalo não implica financiamento. Ver [contas já registradas](../review-formal-model/aeac0f15a667/checks.md) e [limites](../../figures/ia_mu_limites.csv).
+
+**Conferência.** Revisão independente do diff e dos resultados afetados, seguida de inspeção visual independente das 17 páginas. O [pacote atualizado](../../output/ia_diffusion_fontes.zip) contém os mesmos insumos, salvo o Rmd. Em diretório limpo, criar `output/pdf` e `tmp/pdfs/ia_diffusion` e executar `LC_ALL=en_US.UTF-8 Rscript --vanilla model/render_ia_diffusion.R`. Reprodução conferida por igualdade do texto extraído e das 17 páginas rasterizadas a 1250 px. Nenhuma alteração nos scripts R revisados, dados ou figuras. Sem nova estimação, experimento, envio ou publicação.
+
+SHA-256 da versão atual
+
+~~~
+dba30e3f1db6050abddc4e62db2c14b2de79b7ed37a71947cde5deed47e2c5dc  ia_diffusion.Rmd
+e713221a2c33c423cc686b0e8d15470e271dfdb8e1507db8a813d8d8d12abc0c  output/pdf/ia_diffusion.pdf
+60a24661100e315c8f459d9d926c088fe12004e4d20a0541ca6a6e180618e392  output/ia_diffusion_fontes.zip
+~~~
+
+**Edmans, segunda rodada.** [Síntese em PDF](../../output/pdf/ia_diffusion_carta_edmans_2.pdf) e [carta com os três pareceres completos](../../reports/edmans_review_ia_diffusion_2026-12-18_2/carta_editorial.md). Leitura independente de contribuição (8,0), execução (8,2) e exposição (8,5). Julgamento editorial simulado de 8,1/10, revisão menor condicionada à interpretação do benefício após o corte. A [primeira rodada](../../reports/edmans_review_ia_diffusion_2026-12-18/carta_editorial.md) avaliou dez páginas, 7,5/10, revisão maior. Não confundir com a revisão de modelo formal da versão aeac0f15a667. Os pareceres são recomendações. O manuscrito permaneceu intacto após a segunda avaliação.
+
+**Próximos passos para discussão com Manoel, em ordem.**
+
+1. Ler a carta e o [parecer de execução](../../reports/edmans_review_ia_diffusion_2026-12-18_2/parecer_execution.md) junto das pp. 3 e 12. Discutir o que a firma preserva quando há suspensão. Migração sem qualquer ganho residual exigiria rever a demanda. Nenhuma interpretação nova foi adotada.
+2. Distinguir a ampliação do ganho em B na Tabela 2 da mudança de sinal bilateral na Figura 2. Consultar pp. 1–2 e 5–8, depois os pareceres de contribuição e exposição.
+3. Decidir se ficam a análise descritiva da p. 9 e a proposta de experimento da p. 10. A menção de retirada pelo autor não autoriza excluir o texto. A vinheta da seguradora sem cópia também envolve cobertura parcial.
+
+Para reproduzir o PDF da síntese a partir da raiz do projeto, usar o comando abaixo. Os três pareceres integrais estão no Markdown, após o delimitador.
+
+~~~sh
+sed '/^<!-- PARECERES -->/,$d' reports/edmans_review_ia_diffusion_2026-12-18_2/carta_editorial.md | pandoc -f markdown -V lang=pt-BR -V papersize=a4 -V geometry:margin=25mm -V fontsize=11pt -V fontfamily=mathpazo -V colorlinks=true -o output/pdf/ia_diffusion_carta_edmans_2.pdf
+~~~
+
+## Registro anterior à decisão sobre os oito blocos (37b08dc552cf)
+
+Os quatro ajustes iniciais foram implementados antes da discussão abaixo. Os hashes ao fim deste registro e as pendências da pauta original são históricos.
 
 **Ler na retomada.** [Decisões do modelo](2026-12-14_preferencias-marginais-e-abertura.md#estado), [artigo atual](../../ia_diffusion.Rmd), [PDF](../../output/pdf/ia_diffusion.pdf), [mudanças aprovadas](2026-12-18_ia_diffusion_quatro_ajustes.diff), [parecer e relatórios originais](../2026-12-18_review-formal-model_ia_diffusion_17p.md) e [adjudicação por ID](../review-formal-model/aeac0f15a667/adjudication.md). Os localizadores do parecer remetem à versão anterior aeac0f15a667, também de 17 páginas, preservada no [pacote da revisão](../../output/ia_diffusion_parecer_17p_fontes.zip). A avaliação 8,5/10 e o contrato antigo pertencem àquela versão. Não confundir com o parecer anterior de 12 páginas ou com paper.Rmd.
 

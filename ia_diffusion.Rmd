@@ -19,12 +19,12 @@ header-includes:
   - \clubpenalty=10000
   - \raggedbottom
 abstract: |
-  Is the global diffusion of artificial intelligence shaped by the expectation of future economic coercion? I show how the same Chinese model release can raise the share of firms choosing American AI in one country and shrink it in another with identical prices, technology and buyers. The countries differ only in how much Washington values an additional concession. Where access is already secure, a local copy draws buyers away from American suppliers. Where the copy deters Washington from conditioning access on alignment, it attracts them. Holding release fixed in a two-country example, Washington's response turns a worldwide decline into an increase without changing the direction of either national effect. Beijing pays for release to limit concessions. Washington welcomes it for the additional business.
+  Is the global diffusion of artificial intelligence shaped by the expectation of future economic coercion? I show how the same Chinese model release can raise the share of firms choosing American AI in one country and shrink it in another with identical prices, technology and buyers. The countries differ only in how much Washington values an additional concession. Where access is already secure, a local copy draws buyers away from American suppliers. Where the copy deters Washington from demanding alignment, US suppliers gain buyers if the savings from secure access outweigh the competitive loss. Holding release fixed in a two-country example, Washington's response turns a worldwide decline into an increase without changing the direction of either national effect. Beijing pays for release to limit concessions. Washington welcomes it for the additional business.
 ---
 
-Suppose a Brazilian insurer is choosing an AI model to process claims. The American service performs best, but integration takes months. If Washington suspends access, payments could stop. To see whether the service is worth its price, the insurer downloads a Chinese model and tests it on past claims. Its own copy would keep claims moving during a suspension. The copies other firms keep may prevent one.
+Suppose a Brazilian insurer is choosing an AI model to process claims. The American service performs best, but integration takes months. The insurer must commit before the US election reveals how much Washington values Brazil's alignment. A cutoff could halt payments. The insurer tests a Chinese model on past claims. Its own copy would keep claims moving during a suspension. The copies other firms keep may prevent one.
 
-In this example, many firms have a backup. Brazil has less to lose from a cutoff and would concede less to avert it. Washington drops its demand. The insurer signs the American contract. Even a firm without a copy would enjoy the same secure access.
+In this example, many firms have a backup. Brazil has less to lose from a cutoff and would concede less to avert it. Anticipating that Washington will drop its demand, the insurer signs the American contract. Even a firm without a copy would enjoy the same secure access.
 
 Where buyers already expect uninterrupted service, the same release costs American suppliers business. In the example below, the US share rises from 40% to 56% in one country and falls from 62.8% to 56% in the other. The two markets end up looking identical.
 
@@ -34,7 +34,7 @@ The politics of alliances suggests why. A patron can arm a state without promisi
 
 Beijing can pay a developer to release its model weights, the parameters that let firms with suitable equipment run the model themselves. Unlike a second subscription, a local copy can keep claims moving even if both suppliers suspend service.
 
-At low political stakes the copy simply improves a competing product. At intermediate stakes it limits what the partner will concede to avert a suspension. Washington drops its demand and the American service becomes safer to buy. At high stakes Washington persists, and the effect on the US share of buyers depends on the cost of switching in an emergency.
+In Proposition 2's family of markets, three ranges of political stakes yield unique adoption under both policies. Two bands of multiple equilibria separate these ranges. At low stakes the copy simply improves a competing product. At intermediate stakes Washington drops its demand because the partner would concede too little. More firms choose American AI when the savings from secure access outweigh the appeal of the Chinese alternative. At high stakes Washington persists, and the effect on the US share depends on the cost of switching in an emergency.
 
 Beijing can finance a worldwide release to prevent a concession in just one country. If Washington drops its demand there, the new business can outweigh both commercial losses elsewhere and the value of the concession Washington forgoes.
 
@@ -44,7 +44,7 @@ Open models may limit American leverage by taking over routine tasks while firms
 
 ## A market in which both governments favor release
 
-Consider a market where, given secure access, 62.8% of buyers would choose the American service over a Chinese subscription. Once buyers can run the Chinese model locally, that share falls to 56%.
+With secure access, 62.8% of buyers prefer American AI to a Chinese subscription. Letting buyers run the Chinese model locally cuts that share to 56%.
 
 Now allow Washington to demand a concession. With the weights closed, buyers anticipate a 45.6% chance of suspension. At a loss of 0.50 per buyer, that risk reduces the share signing American contracts by 22.8 percentage points under the uniform demand specification below. The American share falls to 40%. With a local copy, a suspension would cost each buyer only 0.25. The partner would concede so little that Washington drops the demand. The American service attracts 56% of buyers. The partner's aggregate loss in a suspension falls from $0.40(0.50)=0.20$ to $0.56(0.25)=0.14$.
 
@@ -69,7 +69,9 @@ Each row is a separate game. Only Washington's mean valuation of alignment varie
 
 The example describes the middle row of Table 1. In the first, Washington never makes a demand. In the last two, US firms gain equally, but at 1.80 Washington values the lost concession more than the new business.
 
-Would the US share still rise if Washington kept demanding alignment? In the middle row it would. With a costlier emergency switch, the same increase depends on dropping the demand.
+Now change only the appeal of the local model in the middle row. If it leaves just 35% preferring American AI with secure access, Beijing still pays and Washington still drops its demand. Yet the US share falls from 40% to 35% (Appendix A.5).
+
+Back in Table 1, would the US share still rise if Washington kept demanding alignment? In the middle row it would. With a costlier emergency switch, the same increase depends on dropping the demand.
 
 \newpage
 
@@ -79,7 +81,7 @@ Would the US share still rise if Washington kept demanding alignment? In the mid
 
 **Preferences.** All players maximize expected payoffs. Let $a\in[0,1]$ denote the partner government's additional alignment with Washington. Each unit is worth $\beta$ to Washington and costs Beijing $v\geq0$. Washington also values the margin $m>0$ on each American contract served. China's commercial cost is the developer's forgone foreign exclusivity income $R>0$, fixed across adoption levels. I omit any further change in Chinese hosting margins. The transfer stays in China, but raising it costs $\phi t$, with $\phi\geq0$.
 
-A unit mass of firms chooses suppliers for one task. Under access $j\in\{F,O\}$, a firm earns $b_j-x$ from the American service relative to its best Chinese alternative and loses $\ell_j$ if service stops. Each firm privately observes its cost disadvantage $x$, uniform on $[0,1]$. Assume $0<\ell_j<b_j<1$. A local copy can improve the Chinese alternative ($b_O\leq b_F$) and reduces the loss from a cutoff ($\ell_O<\ell_F$). If a share $n$ signs American contracts, suspension costs the partner government $n\ell_j$. Alignment costs it $ca^2/2$, with $c\geq\ell_F$.
+A unit mass of firms chooses suppliers for one task. Under access $j\in\{F,O\}$, a firm earns $b_j-x$ from the American service relative to its best Chinese alternative and loses $\ell_j$ if service stops. Each firm privately observes its cost disadvantage $x$. The mass with $x\le y$ is $y$ for every $y\in[0,1]$. Assume $0<\ell_j<b_j<1$. A local copy can improve the Chinese alternative ($b_O\leq b_F$) and reduces the loss from a cutoff ($\ell_O<\ell_F$). When a share $n$ signs US contracts, suspension costs the partner $n\ell_j$. Alignment costs it $ca^2/2$, with $c\geq\ell_F$.
 
 **Supplier evaluation.** Firms test open models locally as part of procurement. By the time they choose, evaluation costs are sunk. All players know that firms can retain the weights and know-how at negligible cost for this generation. Switching on short notice remains costly.
 
@@ -108,13 +110,13 @@ A unit mass of firms chooses suppliers for one task. Under access $j\in\{F,O\}$,
 \caption{Timing of AI procurement and political conditionality. Firms commit before the election. Only a failed certification brings Washington to the final decision.}
 \end{figure}
 
-**Political conditionality.** Washington can authorize ordinary service or publicly require certification of the partner's alignment at no initial cost. The partner then chooses $a$. Under certification it fails with probability $1-a$. Failure triggers suspension unless Washington grants an exception. Only then does Washington learn the domestic political cost $Z\geq0$ of backing down. A public condition makes it easier for advocates of containing China to hold the administration to its word. The cost $Z$ is the lowest across ways of maintaining service after failure. There is no time to renegotiate. The shocks are independent of each other and of buyer types.
+**Political conditionality.** Washington allows ordinary service or publicly requires certification at no initial cost. The partner chooses $a$ and fails any required certification with probability $1-a$. Failure triggers suspension unless Washington grants an exception. Only then does Washington learn the domestic political cost $Z\geq0$ of backing down. Advocates of containing China can verify failure and continued service and hold Washington to its word. The cost $Z$ is the lowest across ways of maintaining service after failure. There is no time to renegotiate. The shocks are independent of each other and of buyer types.
 
 **Equilibrium.** Actions are sequentially optimal after every public history. Firms take aggregate adoption as given and forecast it correctly. Identical access entails identical forecasts, including after refusal and no offer. In ties the developer accepts and Washington favors ordinary service or, after failure, an exception. Beijing retains exclusivity if indifferent and breaks ties among successful offers in favor of the smallest. I compare policies where adoption is unique under both and treat multiplicity separately without selecting an equilibrium.
 
 ## How buyers anticipate a suspension
 
-**Enforcement.** Work backward from a failed certification. Alignment is sunk. An exception costs Washington $Z$ and suspension sacrifices $mn$ in commercial earnings. Washington therefore grants an exception if $Z\leq mn$. The conditional probability of a cutoff and Washington's expected cost at this stage are
+**Enforcement.** After failure, alignment is sunk. Washington grants an exception if its political cost is at most the margin at risk, $Z\leq mn$. The conditional probability of a cutoff and Washington's expected cost at this stage are
 $$
 p(n)=\Pr(Z>mn),\qquad D(n)=\mathbb E[\min\{Z,mn\}].
 $$
@@ -124,15 +126,15 @@ Under certification the partner minimizes $ca^2/2+(1-a)n\ell_jp(n)$, choosing $a
 $$
 A_j=\pi_j a_j,\qquad q_j=\pi_j(1-a_j)p.
 $$
-Successful pressure can produce a concession without a suspension.
+Successful pressure can produce a concession without a suspension. If exceptions are always free, $p=D=a_j=0$ and Washington chooses ordinary service by the tie rule.
 
-**Investment.** Firms sign American contracts if $x\leq b_j-\ell_jq_j(n)$. With uniform costs and correct forecasts, the share signing is
+**Investment.** Firms sign American contracts if $x\leq b_j-\ell_jq_j(n)$. Correct forecasts require
 $$
 n_j=b_j-\ell_jq_j(n_j),\qquad n_j\in I_j=[b_j-\ell_j,b_j].
 $$
 For continuous $p$ on $I_j$, the right side maps $I_j$ continuously into itself and has a fixed point (at $p=0$, use $q_j\leq p$). Subtracting the two fixed points gives
 $$
-n_O-n_F=\underbrace{\ell_F q_F-\ell_O q_O}_{\text{reduction in expected losses}}
+n_O-n_F=\underbrace{\ell_F q_F(n_F)-\ell_O q_O(n_O)}_{\text{reduction in expected losses}}
             -\underbrace{(b_F-b_O)}_{\text{competitive loss}}.
 $$
 
@@ -146,7 +148,7 @@ $$
 $$
 Assume also $1+Q_F'(n)>0$ on the interior of $I_F$, so $n+Q_F(n)$ increases strictly. Adoption is unique under both policies. Release eliminates additional alignment. It raises the American share if and only if $b_O\in I_F$ and $Q_F(b_O)>b_F-b_O$. In that case US firms earn more.
 
-If expected losses under closed weights at $b_O$ exceed the competitive loss, more firms sign after release. US suppliers earn their margin only on contracts served. With suspensions gone, the expected share served, $n_j[1-q_j(n_j)]$, also rises. Elsewhere it can fall even as more firms sign (Appendices A.3, A.5 and A.7).
+The identity uses each regime's own share. Proposition 1 tests the closed regime's expected loss at the open share $n_O=b_O$. US suppliers earn their margin only on contracts served. With suspensions gone, the expected share served, $n_j[1-q_j(n_j)]$, also rises. Elsewhere it can fall even as more firms sign (Appendices A.3, A.5 and A.7).
 
 Table 1 uses $m=\bar z=1$, $c=0.50$, $\varepsilon$ uniform on $[-0.05,0.05]$, and $(b_j,\ell_j)$ equal to $(0.628,0.50)$ under $F$ and $(0.56,0.25)$ under $O$. In the first row access is certain. In the last two, Proposition 1 applies. At $n_F=0.40$, the partner chooses $a_F=0.24$, so $q_F=0.76(0.60)=0.456$. Appendix A.5 verifies local robustness within the uniform family.
 
@@ -162,7 +164,7 @@ n^C\le n_F<n_O
 \quad\Longleftrightarrow\quad
 Q_F(n_F)-Q_O(n_F)\le b_F-b_O<Q_F(n_F).
 $$
-The middle term is the competitive loss from release. The left inequality says that, at the initial share, any savings under continued certification at most offset that loss. Expected losses could even rise if the partner concedes less. The right inequality says that removing the entire initial risk saves buyers more than the competitive loss. That is when dropping the demand makes the difference (Appendix A.7).
+Corollary 1 evaluates both losses at the initial share $n_F$. On the left, any savings under continued certification at most offset the competitive loss. Expected losses could even rise if the partner concedes less. The right inequality says that removing the entire initial risk saves buyers more than the competitive loss. That is when dropping the demand makes the difference (Appendix A.7).
 
 In Table 1's middle market, mandatory certification still leaves US suppliers with 43.64%, up from 40%. Now raise only the loss per cutoff after release from 0.25 to 0.36. The insurer can test a local model cheaply yet find it costly to move all claims processing to it at short notice. At the initial share the corollary now reads $0.0493\le0.068<0.228$, up to rounding.
 
@@ -218,7 +220,7 @@ L_j=T_j(r_j)+h,\qquad K_j=T_j(b_j)-h.
 $$
 At $L_j$ the least demanding administration is indifferent at the smaller share. At $K_j$ the most demanding one is indifferent at the larger share.
 
-**Proposition 2 (Political stakes and supplier choice).** Take the parameters of Figure 2 with $h=0.05$ and any fixed $\ell_O\in[0.25,0.36]$. Vary only $\mu\ge h$. Then $h<L_F<K_F<L_O<K_O$. Comparing release with retention,
+**Proposition 2 (Political stakes and supplier choice).** Let $m=1$, $c=0.50$, $(b_F,\ell_F)=(0.628,0.50)$ and $b_O=0.56$. Let $Z$ be uniform on $[0,1]$ and $\varepsilon$ uniform on $[-h,h]$ with $h=0.05$. Fix $\ell_O\in[0.25,0.36]$. Vary only $\mu\ge h$. Then $h<L_F<K_F<L_O<K_O$. Comparing release with retention,
 $$
 n_O-n_F=
 \begin{cases}
@@ -228,6 +230,8 @@ r_O-r_F & K_O<\mu.
 \end{cases}
 $$
 These are exactly the intervals with unique adoption under both policies. In the last, the change is negative above $\ell_O^*\simeq0.314$, positive below it and zero at equality. The threshold solves $0.60\ell_O^*(1-0.48\ell_O^*)=0.16$ in the stated range (Appendix A.8).
+
+As switching becomes costlier, both ends of the open band move down. At $\mu=1.80$ the market is intermediate in Table 1 ($\ell_O=0.25$) but admits multiple open shares in Figure 3 ($\ell_O=0.36$).
 
 \begin{figure}[!ht]
 \centering
@@ -267,7 +271,7 @@ World & 51.40\% & 49.82\% & 56.00\% \\
 \end{tabular}
 \par\smallskip
 \begin{minipage}{0.96\linewidth}\footnotesize
-The two markets use Table 1's technology ($\ell_O=0.25$) and have equal weight. Both open columns assume release. The first keeps ordinary service in A and requires certification in B. Partners still choose alignment and Washington still decides on exceptions. The last lets Washington reconsider certification.
+The two markets have equal weight. Table 2 returns to Table 1's technology ($\ell_O=0.25$). Both open columns assume release. The prior policy keeps ordinary service in A and certification in B, allowing alignment and exceptions to adjust. Washington can reconsider certification in the last column. The 49.82\% is conditional on release. If Beijing anticipated the prior policy, it would withhold funding and the world share would remain 51.40\%.
 \end{minipage}
 \end{table}
 
@@ -287,7 +291,7 @@ g>0,\qquad (w_M+w_H)g < w_Ld < (w_M+w_H)g+w_Ms .
 $$
 US suppliers already gain in intermediate markets under the prior rule (Appendix A.9).
 
-The 49.82% in Table 2 assumes release. If Beijing anticipated the prior demand policy, it would withhold funding and the worldwide US share would remain 51.40%.
+With $w_H=0$ and $g>0$, this reduces to $g/(d+g)<w_L<(g+s)/(d+g+s)$. The bounds are 34.89% and 70.18% in Table 2. At the lower bound the prior policy leaves the world share unchanged. Only multiples of $1/N$ are feasible.
 
 \clearpage
 
@@ -305,7 +309,7 @@ Can country data distinguish insurance from substitution? Consider a pattern tha
 \small
 \begin{tabular}{@{}lrr rr@{}}
 \toprule
-& \multicolumn{2}{c}{RAND: Chinese traffic gains} & \multicolumn{2}{c}{Microsoft: DeepSeek share} \\
+& \multicolumn{2}{c}{\shortstack{Moderate or large gain in\\Chinese traffic share (RAND)}} & \multicolumn{2}{c}{\shortstack{DeepSeek share above 5\%\\(Microsoft)}} \\
 \cmidrule(lr){2-3}\cmidrule(l){4-5}
 Sample & Estimate [95\% CI] & $N$ & Estimate [95\% CI] & $N$ \\
 \midrule
@@ -401,12 +405,12 @@ $$
 D(n)=mn\,p(n)+\mathbb E[Z\mathbf 1_{\{Z\le mn\}}]\le mn.
 $$
 
-Ordinary service leaves the partner only the cost of alignment, minimized at zero. Under certification, put $s=n\ell p(n)$. The partner minimizes
+Ordinary service leaves the partner only the cost of alignment, minimized at zero. Under certification, put $e=n\ell p(n)$. The partner minimizes
 $$
-\frac{c}{2}a^2+(1-a)s
-=\frac{c}{2}\left(a-\frac{s}{c}\right)^2+s-\frac{s^2}{2c}.
+\frac{c}{2}a^2+(1-a)e
+=\frac{c}{2}\left(a-\frac{e}{c}\right)^2+e-\frac{e^2}{2c}.
 $$
-The unique minimizer $a=s/c$ is feasible because $0\le s\le\ell\le c$. The decision on an exception remains specified even if failure has probability zero.
+The unique minimizer $a=e/c$ is feasible because $0\le e\le\ell\le c$. The decision on an exception remains specified even if failure has probability zero.
 
 Washington receives $mn$ under ordinary service. Certification adds $\beta a-(1-a)D$. This increment is nonpositive at $a=0$ and otherwise positive exactly when $\beta>T=(1-a)D/a$. Ordinary service wins a tie. With $\pi=\Pr(\beta>T)$, independence of $Z$ and the electoral shock gives
 $$
@@ -416,7 +420,7 @@ Here $A$ measures expected additional alignment. The cutoff probability $q$ also
 
 ### A.2. Adoption and the general comparison
 
-For a forecast $n$, the expected advantage of the American service for type $x$ is $b_j-x-\ell_j q_j(n)$. The marginal type lies in $I_j\subset(0,1)$. Uniformity implies that its value equals the mass of buyers choosing the service. Thus $n=B_j(n)=b_j-\ell_j q_j(n)$ is necessary. It is sufficient because the buyers' threshold rule reproduces the forecast share and A.1 specifies optimal play after every observed share.
+For a forecast $n$, the expected advantage of the American service for type $x$ is $b_j-x-\ell_j q_j(n)$. The marginal type lies in $I_j\subset(0,1)$. By the assumed cross-sectional distribution, the mass of firms up to that type equals the cutoff itself. Thus $n=B_j(n)=b_j-\ell_j q_j(n)$ is necessary. It is sufficient because the buyers' threshold rule reproduces the forecast share and A.1 specifies optimal play after every observed share.
 
 Suppose $p$ is continuous on $I_j$. The inequality $|D(n)-D(n')|\le m|n-n'|$ follows pointwise from the minimum defining $D$. Where $p>0$, we have $a_j>0$ since $n>0$, and continuity of the electoral distribution gives continuity of $\pi_j$. At a zero of $p$, use $0\le q_j\le p$. Hence $B_j$ is continuous throughout $I_j$. Since $B_j(I_j)\subseteq I_j$, $n-B_j(n)$ is nonpositive at the left endpoint and nonnegative at the right. A zero exists.
 
@@ -466,13 +470,13 @@ As $a_F>0$, the sign changes at this threshold if it lies inside the region. Thi
 
 ### A.5. Table 1 and robustness
 
-For the parameters in Table 1 and $0<n<1$, put $u=1-n$ and $d=c/\ell_j$. Integrating the uniform tail gives $p=u$, $D=n-n^2/2$ and $a=nu/d$. Substituting yields
+For the parameters in Table 1 and $0<n<1$, put $u=1-n$ and $\kappa_j=c/\ell_j$. Integrating the uniform tail gives $p=u$, $D=n-n^2/2$ and $a=nu/\kappa_j$. Substituting yields
 $$
-T=\tfrac12(d/u+d-1+u^2),\quad
-Q=\ell_j u(1-u/d+u^2/d),\quad
--Q'=\ell_j(1-2u/d+3u^2/d).
+T=\tfrac12(\kappa_j/u+\kappa_j-1+u^2),\quad
+Q=\ell_j u(1-u/\kappa_j+u^2/\kappa_j),\quad
+-Q'=\ell_j(1-2u/\kappa_j+3u^2/\kappa_j).
 $$
-For $d=1,2$, the quadratic in the last expression has its minimum at $u=1/3$. Checking that minimum and both endpoints gives $0<-Q'<1$ for $0<u<1$. Also $T''=d/u^3+1>0$. The larger endpoint value of $T_F$ on $[0.128,0.628]$ is below $1.42$, and $T_F>0.50$. For $d=2$, $T'=1/u^2-u>0$ and $T_O\ge2$.
+For $\kappa_j=1,2$, the quadratic in the last expression has its minimum at $u=1/3$. Checking that minimum and both endpoints gives $0<-Q'<1$ for $0<u<1$. Also $T''=\kappa_j/u^3+1>0$. The larger endpoint value of $T_F$ on $[0.128,0.628]$ is below $1.42$, and $T_F>0.50$. For $\kappa_j=2$, $T'=1/u^2-u>0$ and $T_O\ge2$.
 
 At $\mu=0.35$, the highest electoral draw is $0.40$. Both regimes give ordinary service. Hence $\Delta_U=\Delta\Pi=-0.068$ and $\Delta_C=-0.12$. At $\mu=1.50$ and $1.80$ the support inequalities in the proposition hold. The identity $0.40+Q_F(0.40)=0.628$ gives $n_F=0.40$, $a_F=0.24$, $D_F=0.32$ and $q_F=0.456$. Substituting $n_O=0.56$ gives
 $$
@@ -480,6 +484,8 @@ $$
 \Delta_C=0.024,\quad \Delta_U=0.4032-0.24\mu .
 $$
 Thus Washington breaks even at $1.68$. The strict inequalities in the three rows persist locally. To see this, map each $I_j$ linearly to $[0,1]$. Continuity on this fixed compact interval preserves the strict bounds on thresholds and derivatives under small admissible perturbations. Any convergent subsequence of roots then solves the limiting equation, whose root is unique. Hence shares and payoffs vary continuously within this family.
+
+**Deterrence with fewer buyers.** At $\mu=1.50$, change only $b_O$ to $0.35$. On $[0.10,0.35]$, $T_O(n)\ge T_O(0.10)>2>1.55$. Hence $n_O=0.35$ and $A_O=0$. Beijing still gains $0.024$.
 
 **More customers with lower profit.** Set $\mu=3$ and $b_O=0.54$, keeping the other parameters. Both regimes always induce demands since $T_F<1.42$ on $I_F$ and $T_O(0.54)<2.80<2.95$. The closed share remains $0.40$. Evaluating $n+Q_O(n)$ at $0.410$ and $0.414$ puts its unique root for target $0.54$ between them. As $a_O\le1/8$, $\Pi_O<0.414[1-0.586(1-1/8)]<0.2176=\Pi_F$. This comparison is counterfactual since $a_O=n_O(1-n_O)/2>0.12$ implies $v(0.24-a_O)<0.12$.
 
@@ -504,29 +510,29 @@ n^C\le n_F\iff H(n_F)\ge0
 $$
 where the last step uses $n_F=b_F-Q_F(n_F)$. Under discretion $n_O=b_O$, so $n_F<n_O$ exactly when $b_F-b_O<Q_F(n_F)$. Equality on the left leaves the share unchanged under mandatory certification. Equality on the right would rule out strict expansion under discretion. If $n_F<b_O-\ell_O$, even the smallest feasible open share exceeds $n_F$. $\square$
 
-**Figure 2.** Use the middle row of Table 1 and vary $L=\ell_O\in[0.25,0.36]$. Thus $\mu=1.50$, $n_F=0.40$ and $b_O=0.56$. Write $u=1-n$ and
+**Figure 2.** Use the middle row of Table 1 and vary $\ell_O\in[0.25,0.36]$. Thus $\mu=1.50$, $n_F=0.40$ and $b_O=0.56$. Write $u=1-n$ and
 $$
-a=2Lnu,\qquad Q(n,L)=Lu(1-2Lnu),\qquad T(n,L)=(1-a)D(n)/a.
+a=2\ell_O nu,\qquad Q(n,\ell_O)=\ell_O u(1-2\ell_O nu),\qquad T(n,\ell_O)=(1-a)D(n)/a.
 $$
-On $I_O$, $Q_L=u(1-4Lnu)>0$ since $nu\le1/4$. By A.5, $0<-Q_n<L(1+2L)<1$ and $T_n>0$ since $d=0.50/L>2u^3$. Also $T$ decreases in $L$.
+On $I_O$, $\partial Q/\partial\ell_O=u(1-4\ell_O nu)>0$ since $nu\le1/4$. By A.5, $0<-Q_n<\ell_O(1+2\ell_O)<1$ and $T_n>0$ since $\kappa_O=0.50/\ell_O>2u^3$. Also $T$ decreases in $\ell_O$.
 
 **Mandatory certification.** The corollary's constrained equation has a unique root. Evaluating $H$ at 0.40 gives
 $$
-n^C\le0.40\quad\Longleftrightarrow\quad 0.60L(1-0.48L)\ge0.16.
+n^C\le0.40\quad\Longleftrightarrow\quad 0.60\ell_O(1-0.48\ell_O)\ge0.16.
 $$
-The left side of the scalar inequality increases in $L$ and crosses 0.16 at $L\simeq0.31399$. At $L=0.25$ the root lies between 0.43643 and 0.43644. At $L=0.36$ it lies between 0.37192 and 0.37193, giving $a^C\simeq0.16819$ and $q^C\simeq0.52244$. Beijing's gain if it funded release under that rule would be $0.60(0.24-a^C)-0.12\simeq-0.0769$.
+The left side of the scalar inequality increases in $\ell_O$ and crosses 0.16 at $\ell_O\simeq0.31399$. At $\ell_O=0.25$ the root lies between 0.43643 and 0.43644. At $\ell_O=0.36$ it lies between 0.37192 and 0.37193, giving $a^C\simeq0.16819$ and $q^C\simeq0.52244$. Beijing's gain if it funded release under that rule would be $0.60(0.24-a^C)-0.12\simeq-0.0769$.
 
-**Discretion.** Write $\pi=\Pr(\beta>T)$. At fixed $n$, $n+\pi Q$ weakly increases in $L$. The largest loss also gives the widest feasible interval. At $L=0.36$, $n\in[0.20,0.56]$ and $\pi,Q$ weakly decrease in $n$. Up to 0.35, $n+\pi Q\le0.35+Q(0.35,L)<0.546$. On $[r,s]$ use $s+\pi(r,L)Q(r,L)$, below 0.549 on $[0.35,0.40]$ and 0.463 on $[0.40,0.43]$. Finally $T(0.43,L)>1.575>1.55$, so $\pi=0$ from 0.43 on for all losses considered. Thus $n+\pi Q=0.56$ has only the root $n_O=0.56$. By A.4, Beijing gains $0.60(0.24)-0.12=0.024$ and Washington gains $0.16-0.1168=0.0432$.
+**Discretion.** Write $\pi=\Pr(\beta>T)$. At fixed $n$, $n+\pi Q$ weakly increases in $\ell_O$. The largest loss also gives the widest feasible interval. At $\ell_O=0.36$, $n\in[0.20,0.56]$ and $\pi,Q$ weakly decrease in $n$. Up to 0.35, $n+\pi Q\le0.35+Q(0.35,\ell_O)<0.546$. On $[n_1,n_2]$ use $n_2+\pi(n_1,\ell_O)Q(n_1,\ell_O)$, below 0.549 on $[0.35,0.40]$ and 0.463 on $[0.40,0.43]$. Finally $T(0.43,\ell_O)>1.575>1.55$, so $\pi=0$ from 0.43 on for all losses considered. Thus $n+\pi Q=0.56$ has only the root $n_O=0.56$. By A.4, Beijing gains $0.60(0.24)-0.12=0.024$ and Washington gains $0.16-0.1168=0.0432$.
 
-**Fixed risk.** The benchmark $0.56-0.456L$ crosses 0.40 at $L\simeq0.35088$. At 0.33 it gives 0.40952, while $0.39044<n^C<0.39045$ by substitution. At 0.36 the corollary compares $0.228-0.60(0.36)(1-0.48(0.36))=0.0493248$ with 0.068 and 0.228.
+**Fixed risk.** The benchmark $0.56-0.456\ell_O$ crosses 0.40 at $\ell_O\simeq0.35088$. At 0.33 it gives 0.40952, while $0.39044<n^C<0.39045$ by substitution. At 0.36 the corollary compares $0.228-0.60(0.36)(1-0.48(0.36))=0.0493248$ with 0.068 and 0.228.
 
-**Contracts signed and served.** At $L=0.30$ under mandatory certification, $0.40819<n^C<0.40820$ by substitution and $q^C=(0.56-n^C)/0.30$. Given release, the share signing American contracts rises from 40% to 40.82%, yet the expected share served falls from $0.40(1-0.456)=0.2176$ to $n^C(1-q^C)\simeq0.2016$. $\square$
+**Contracts signed and served.** At $\ell_O=0.30$ under mandatory certification, $0.40819<n^C<0.40820$ by substitution and $q^C=(0.56-n^C)/0.30$. Given release, the share signing American contracts rises from 40% to 40.82%, yet the expected share served falls from $0.40(1-0.456)=0.2176$ to $n^C(1-q^C)\simeq0.2016$. $\square$
 
 \clearpage
 
 ### A.8. Proof of Proposition 2
 
-Fix $\ell_O\in[0.25,0.36]$ and the other primitives of Figure 2 except $\mu$. The disturbance is uniform on $[-h,h]$, with $h=0.05$. Suppress the access index. By A.5 and A.7, $Q>0$, $-1<Q'<0$ on $I$, and $T''>0$. Thus $n+Q(n)=b$ has a unique root $r$ by the endpoint argument in A.7. No equilibrium can have $n<r$, as $n+\pi(n)Q(n)\le n+Q(n)<b$ there. At $r$ a demand must occur with probability one, and at $b$ with probability zero. The uniform distribution implies
+Fix $\ell_O\in[0.25,0.36]$ and the remaining primitives of Proposition 2 except $\mu$. Suppress the access index. By A.5 and A.7, $Q>0$, $-1<Q'<0$ on $I$, and $T''>0$. Thus $n+Q(n)=b$ has a unique root $r$ by the endpoint argument in A.7. No equilibrium can have $n<r$, as $n+\pi(n)Q(n)\le n+Q(n)<b$ there. At $r$ a demand must occur with probability one, and at $b$ with probability zero. The uniform distribution implies
 $$
 r\text{ is a root}\iff\mu\ge L=T(r)+h,\qquad
 b\text{ is a root}\iff\mu\le K=T(b)-h.
@@ -541,9 +547,9 @@ Since $w'=-1/Q-wQ'/Q\ge-1/Q$, convexity of $T$ and decreasing $Q$ yield
 $$
 M'(n)\ge T'(r)-2h/Q(b).
 $$
-For closed weights the bound exceeds $0.78-0.71>0$ by A.6. For open weights $r_O$ decreases with $\ell_O$ because $n+Q$ increases in both arguments. Thus $r_O>0.37192$ by A.7. With $u=1-r_O<0.629$ and $d=0.50/\ell_O\ge0.50/0.36$,
+For closed weights the bound exceeds $0.78-0.71>0$ by A.6. For open weights $r_O$ decreases with $\ell_O$ because $n+Q$ increases in both arguments. Thus $r_O>0.37192$ by A.7. With $u=1-r_O<0.629$ and $\kappa_O=0.50/\ell_O\ge0.50/0.36$,
 $$
-T'_O(r_O)=d/(2u^2)-u>1.12,\quad
+T'_O(r_O)=\kappa_O/(2u^2)-u>1.12,\quad
 \frac{2h}{Q_O(b_O)}\le\frac{0.10}{0.25(0.44)[1-0.50(0.56)(0.44)]}<1.04.
 $$
 Here the denominator is smallest at $\ell_O=0.25$. Hence $M$ increases strictly under either policy. This proves $L<K$. There is only $b$ below $L$, only $r$ above $K$, both endpoints at $L$ and $K$, and both endpoints plus exactly one interior share strictly between the thresholds.
