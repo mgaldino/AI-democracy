@@ -78,7 +78,7 @@ Successful pressure can produce a concession without a suspension.
 $$
 n_j=b_j-\ell_jq_j(n_j),\qquad n_j\in I_j=[b_j-\ell_j,b_j].
 $$
-If $p$ is continuous on $I_j$, the right side maps this interval continuously into itself and has a fixed point. At $p=0$, continuity follows from $q_j\leq p$. Comparing any two solutions, one per policy, gives
+If $p$ is continuous on $I_j$, the right side maps this interval continuously into itself and has a fixed point. At $p=0$, continuity follows from $q_j\leq p$. Subtracting the two fixed points gives
 $$
 n_O-n_F=\underbrace{\ell_F q_F-\ell_O q_O}_{\text{reduction in expected losses}}
             -\underbrace{(b_F-b_O)}_{\text{competitive loss}}.
@@ -96,7 +96,7 @@ $$
 $$
 Adoption is unique under both policies. Release eliminates additional alignment. It raises American market share if and only if $b_O\in I_F$ and $Q_F(b_O)>b_F-b_O$. In that case American firms also earn more.
 
-*Proof.* Every administration requires certification in $F$ and none does in $O$. Hence $A_F>0=A_O$ and $n_O=b_O$. In $F$, the function $n+Q_F(n)$ increases strictly and crosses $b_F$ once. If $b_O$ lies below $I_F$, it cannot exceed this root. Otherwise evaluating the function at $b_O$ gives the stated test. Expected profit is $\Pi_j=mn_j(1-q_j)$. More customers and zero suspensions raise profit together. Outside this region a larger share alone need not imply higher profit. $\square$
+The proof is in Appendix A.3. The key step is to evaluate closed-regime demand at the share buyers would choose with a fallback. If expected losses there exceed the competitive loss, fewer buyers choose the American service under closed weights. More customers and zero suspensions then raise profit together. Outside this region a larger share alone need not imply higher profit (Appendix A.5).
 
 Table 1 uses $m=\bar z=1$, $c=0.50$, $\varepsilon$ uniform on $[-0.05,0.05]$, and $(b_j,\ell_j)$ equal to $(0.628,0.50)$ and $(0.56,0.25)$ respectively. Writing $u=1-n$ and $d=c/\ell_j$ gives $T_j=(d/u+d-1+u^2)/2$. Thus $\max_{I_F}T_F<1.42$, $\min_{I_O}T_O\geq2$, and $T_F>0.50$. The first row has ordinary service throughout. In the other rows the proposition applies since $-Q_F'=(1-2u+3u^2)/2<1$ and $Q_F(0.56)=0.165792>0.068$. The strict inequalities persist under small admissible changes within the uniform family.
 
@@ -110,7 +110,11 @@ v(A_F-A_O)>(1+\phi)R.
 $$
 Otherwise it retains exclusivity. The transfer is domestic. China loses foreign income and incurs the fiscal cost. With $v=0.60$, $R=0.10$ and $\phi=0.20$, avoiding $0.24$ units of alignment is worth $0.144$, exceeding the cost of $0.12$.
 
-Before the election Washington values the option to impose conditions at $V_j=\mathbb E_\beta[\max\{0,\beta a_j-(1-a_j)D(n_j)\}]$. Ordinary service yields $mn_j$, so Washington favors release when $m(n_O-n_F)>V_F-V_O$. The option already accounts for lost sales. Holding adoption fixed, reducing $\ell_j$ can only lower or leave unchanged the value of that option. Washington gains because buyers respond.
+Before the election, the value to Washington of being able to impose conditions is
+$$
+V_j=\mathbb E_\beta[\max\{0,\beta a_j-(1-a_j)D(n_j)\}].
+$$
+Ordinary service yields $mn_j$. Washington therefore favors release if $m(n_O-n_F)>V_F-V_O$. The option already accounts for lost sales. Holding adoption fixed, reducing $\ell_j$ can only lower or leave unchanged the value of that option. Washington gains because buyers respond.
 
 In the proposition, $V_O=0$ and $V_F=a_F[\mu-T_F(n_F)]$. As long as both certification patterns persist, Washington favors release below
 $$
@@ -118,7 +122,7 @@ $$
 $$
 and opposes it above. The threshold is $1.68$ in the illustration. Only Beijing decides.
 
-**Multiple equilibria.** Confidence can sustain itself when a larger customer base makes suspension costly enough to deter a demand. At $\mu=1.20$, for example, both $0.40$ and $0.628$ solve the closed-weight equation. At the lower share every administration demands alignment. At the higher share none does. An intermediate solution near $0.5444$ yields expected alignment of $0.1211$. With open weights the unique share is $0.56$. Only the lowest of these three closed-weight forecasts induces Beijing to pay.^[For the intermediate solution, invert the uniform election probability to obtain $\mu=T_F(n)-0.05+0.10(0.628-n)/Q_F(n)$. On $[0.40,0.628]$, $T'_F$ exceeds $0.78$ and the derivative of the last term is bounded below by $-0.10/Q_F(0.628)>-0.71$. Thus there is at most one interior solution. The expression crosses 1.20 between 0.54437 and 0.54438. Below 0.40 even certain certification implies higher adoption.] The model assigns no probabilities to these equilibria and makes no selection by country.
+**Multiple equilibria.** Confidence can sustain itself when a larger customer base makes suspension costly enough to deter a demand. At $\mu=1.20$, for example, both $0.40$ and $0.628$ solve the closed-weight equation. At the lower share every administration demands alignment. At the higher share none does. An intermediate solution near $0.5444$ yields expected alignment of $0.1211$. With open weights the unique share is $0.56$. Only the lowest of these three closed-weight forecasts induces Beijing to pay. Appendix A.6 establishes that these are all the solutions. The model assigns no probabilities to these equilibria and makes no selection by country.
 
 ## What would distinguish insurance from substitution?
 
@@ -149,3 +153,109 @@ Gao, Zhenyu, Wenxi Jiang, Haohan Ren, Kemin Wang, and Yuezhi Wu. 2026. “[AI So
 Microsoft AI Economy Institute. 2026. [*Global AI Adoption in 2025: A Widening Digital Divide*](https://www.microsoft.com/en-us/research/wp-content/uploads/2026/01/Microsoft-AI-Diffusion-Report-2025-H2.pdf). Microsoft, January.
 
 Wang, Austin Horng-En, and Kyle Siler-Evans. 2026. [*U.S.-China Competition for Artificial Intelligence Markets: Analyzing Global Use Patterns of Large Language Models*](https://www.rand.org/pubs/research_reports/RRA4355-1.html). RAND, RR-A4355-1.
+
+\clearpage
+\normalsize
+\setlength{\parskip}{5pt}
+\appendix
+
+## Appendix. Proofs
+
+### A.1. Decisions after investment
+
+Fix an observed share $n$ and suppress the access subscript. After a failed certification the partner has already chosen $a$. Granting an exception preserves $mn$ at cost $Z$. Suspension sacrifices $mn$. Thus an exception is optimal for $Z\le mn$, using the stated tie rule. The expected cost conditional on failure is finite even when $Z$ has no finite mean, since
+$$
+D(n)=mn\,p(n)+\mathbb E[Z\mathbf 1_{\{Z\le mn\}}]\le mn.
+$$
+
+Ordinary service leaves the partner only the cost of alignment, minimized at zero. Under certification, put $s=n\ell p(n)$. The partner minimizes
+$$
+\frac{c}{2}a^2+(1-a)s
+=\frac{c}{2}\left(a-\frac{s}{c}\right)^2+s-\frac{s^2}{2c}.
+$$
+The unique minimizer $a=s/c$ is feasible because $0\le s\le\ell\le c$. The decision on an exception remains specified even if failure has probability zero.
+
+Washington receives $mn$ under ordinary service. Certification adds $\beta a-(1-a)D$. This increment is nonpositive at $a=0$ and otherwise positive exactly when $\beta>T=(1-a)D/a$. Ordinary service wins a tie. With $\pi=\Pr(\beta>T)$, independence of $Z$ and the electoral shock gives
+$$
+A=\pi a,\qquad q=\Pr(\text{demand, failure, suspension})=\pi(1-a)p.
+$$
+Here $A$ measures expected additional alignment. The cutoff probability $q$ also depends on whether Washington enforces the condition after failure.
+
+### A.2. Adoption and the general comparison
+
+For a forecast $n$, the expected advantage of the American service for type $x$ is $b_j-x-\ell_j q_j(n)$. The marginal type lies in $I_j\subset(0,1)$. Uniformity implies that its value equals the mass of buyers choosing the service. Thus $n=B_j(n)=b_j-\ell_j q_j(n)$ is necessary. It is sufficient because the cutoff implements the forecast and A.1 specifies optimal play after every observed share.
+
+Suppose $p$ is continuous on $I_j$. The inequality $|D(n)-D(n')|\le m|n-n'|$ follows pointwise from the minimum defining $D$. Where $p>0$, we have $a_j>0$ since $n>0$, and continuity of the electoral distribution gives continuity of $\pi_j$. At a zero of $p$, use $0\le q_j\le p$. Hence $B_j$ is continuous throughout $I_j$. Since $B_j(I_j)\subseteq I_j$, $n-B_j(n)$ is nonpositive at the left endpoint and nonnegative at the right. A zero exists.
+
+For any pair of roots, subtract the two equations and then the two expected profits. Writing $\Delta$ for open minus closed and evaluating each probability at its own root gives
+$$
+\Delta n=\ell_Fq_F-\ell_Oq_O-(b_F-b_O),\qquad
+\Delta\Pi=m\{\Delta n-(n_Oq_O-n_Fq_F)\}.
+$$
+The second identity shows exactly how additional lost sales can absorb a gain in customers.
+
+\clearpage
+
+### A.3. Proof of the proposition
+
+Under the uniform distribution of $Z$, $p(n)=1-mn/\bar z$ on both adoption intervals because $n\le b_F<\bar z/m$. Thus $p>0$ and $0<a_j<1$. The support restrictions imply $\pi_F=1$ and $\pi_O=0$ at every feasible forecast. Consequently $n_O=b_O$ is unique, $A_O=q_O=0$, and $A_F=a_F>0$ with $q_F>0$ at any closed equilibrium.
+
+In the closed regime define $H(n)=n+Q_F(n)-b_F$. At $b_F-\ell_F$ its value is at most zero since $Q_F\le\ell_F$. At $b_F$ it is positive. Continuity gives a root and $1+Q_F'>0$ makes it unique. If $b_O<b_F-\ell_F$, the open share lies below that root. Otherwise $b_O\in I_F$ and
+$$
+n_O>n_F\quad\Longleftrightarrow\quad H(b_O)>0
+\quad\Longleftrightarrow\quad Q_F(b_O)>b_F-b_O.
+$$
+When this holds, $\Delta\Pi=m(n_O-n_F+n_Fq_F)>0$. In contrast, when neither regime ever induces a demand, $q_F=q_O=0$ and $\Delta n=b_O-b_F\le0$. $\square$
+
+### A.4. The governments' preferences
+
+A transfer below $R$ is refused. Refusal and no offer induce the same continuation. All accepted offers secure the same access and adoption. The transfer cancels between the developer and the government in national income. The remaining costs are forgone foreign earnings $R$ and fiscal cost $\phi t$. Therefore $t=R$ minimizes the cost among accepted offers, with the smallest offer selected when $\phi=0$. Relative to retention, release changes Beijing's payoff by
+$$
+\Delta_C=v(A_F-A_O)-(1+\phi)R.
+$$
+A strictly positive difference induces release. At equality Beijing retains exclusivity. This comparison holds separately for every pair of continuations.
+
+By A.1 Washington can obtain $mn$ for sure or choose certification after observing $\beta$. Optimizing and taking expectations gives
+$$
+U_j=mn_j+V_j,\qquad
+V_j=\mathbb E_\beta\!\left[\max\{0,(\beta+D(n_j))a_j-D(n_j)\}\right].
+$$
+The term $D$ already includes the loss on suspended sales. At fixed $n$, reducing $\ell_j$ weakly reduces $a_j$ and leaves $D$ unchanged. Since $\beta+D\ge0$, the option cannot become more valuable. At equilibrium, however, the difference is $m\Delta n+V_O-V_F$.
+
+Under the conditions of the proposition, $V_O=0$ and $V_F=a_F(\mu-T_F(n_F))$. Neither adoption equation depends on $\mu$ while the two certification patterns persist. Hence
+$$
+\Delta_U=a_F(\mu^*-\mu),\qquad
+\mu^*=T_F(n_F)+\frac{m(b_O-n_F)}{a_F}.
+$$
+As $a_F>0$, the sign changes at this threshold if it lies inside the region. This comparison describes Washington's preference. Beijing alone chooses whether to finance release.
+
+\clearpage
+
+### A.5. Table 1 and robustness
+
+For the parameters in Table 1 and $0<n<1$, put $u=1-n$ and $d=c/\ell_j$. Integrating the uniform tail gives $p=u$, $D=n-n^2/2$ and $a=nu/d$. Substituting yields
+$$
+T=\tfrac12(d/u+d-1+u^2),\quad
+Q=\ell_j u(1-u/d+u^2/d),\quad
+-Q'=\ell_j(1-2u/d+3u^2/d).
+$$
+For $d=1,2$, the quadratic in the last expression has its minimum at $u=1/3$. Checking that minimum and both endpoints gives $0<-Q'<1$ for $0<u<1$. Also $T''=d/u^3+1>0$. The larger endpoint value of $T_F$ on $[0.128,0.628]$ is below $1.42$, and $T_F>0.50$. For $d=2$, $T'=1/u^2-u>0$ and $T_O\ge2$.
+
+At $\mu=0.35$, the highest electoral draw is $0.40$. Both regimes give ordinary service. Hence $\Delta_U=\Delta\Pi=-0.068$ and $\Delta_C=-0.12$. At $\mu=1.50$ and $1.80$ the support inequalities in the proposition hold. The identity $0.40+Q_F(0.40)=0.628$ gives $n_F=0.40$, $a_F=0.24$, $D_F=0.32$ and $q_F=0.456$. Substituting $n_O=0.56$ gives
+$$
+\Delta\Pi=0.56-0.40(1-0.456)=0.3424,\quad
+\Delta_C=0.024,\quad \Delta_U=0.4032-0.24\mu .
+$$
+Thus Washington breaks even at $1.68$. The strict inequalities in the three rows persist locally. To see this, map each $I_j$ linearly to $[0,1]$. Continuity on this fixed compact interval preserves the strict bounds on thresholds and derivatives under small admissible perturbations. Any convergent subsequence of roots then solves the limiting equation, whose root is unique. Hence shares and payoffs vary continuously within this family.
+
+**More customers with lower profit.** Set $\mu=3$ and $b_O=0.54$, keeping the other parameters. Both regimes always induce demands since $T_F<1.42$ on $I_F$ and $T_O(0.54)<2.80<2.95$. The closed share remains $0.40$. Evaluating $n+Q_O(n)$ at $0.410$ and $0.414$ puts its unique root for target $0.54$ between them. As $a_O\le1/8$, $\Pi_O<0.414[1-0.586(1-1/8)]<0.2176=\Pi_F$. This comparison is counterfactual since $a_O=n_O(1-n_O)/2>0.12$ implies $v(0.24-a_O)<0.12$.
+
+### A.6. All continuations at $\mu=1.20$
+
+Return to Table 1's parameters. Open access gives $n_O=0.56$ uniquely. In $F$, $n+Q_F(n)$ increases and equals $b_F$ at $0.40$. No lower share can solve $n+\pi_F Q_F=b_F$. At $0.40$ the threshold is below $1.15$, and at $0.628$ it exceeds $1.25$. Both endpoints are therefore roots.
+
+For $0.40<n<0.628$, the required demand probability $w=(0.628-n)/Q_F(n)$ lies strictly between zero and one. Inverting the uniform electoral probability gives
+$$
+\mu=M(n)=T_F(n)-0.05+0.10w(n).
+$$
+Here $w'=-1/Q_F-wQ_F'/Q_F\ge-1/Q_F$. Convexity of $T_F$ and decreasing $Q_F$ give $M'\ge T_F'(0.40)-0.10/Q_F(0.628)>0.78-0.71>0$. Substitution gives $M(0.54437)<1.20<M(0.54438)$. This proves there is exactly one interior root. Expected alignment $w a_F$ there is approximately $0.1211$. The two endpoints give $0.24$ and zero. Only $0.24$ exceeds $(1+\phi)R/v=0.20$, so only the lowest closed share induces release. This enumeration assigns no probability to any continuation.

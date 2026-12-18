@@ -104,7 +104,7 @@ ment at βa, and pays the political cost of any exception. It requires certifica
 βa j > (1 − a j ) D. Write Tj = (1 − a j ) D/a j , with Tj = ∞ at zero alignment. The probability of a
 demand is π j = Pr( β > Tj ). The expected concession A j and the probability of a cutoff q j are
 
-                                    Aj = πj aj,           q j = π j (1 − a j ) p.
+                                     Aj = πj aj,           q j = π j (1 − a j ) p.
 
 Successful pressure can produce a concession without a suspension.
 Investment. Buyers take aggregate adoption as given. In equilibrium, actions are sequentially
@@ -112,14 +112,14 @@ optimal after every public history and buyers correctly anticipate the share cho
 ican service. I hold forecasts constant across histories with identical access, including refusal
 and no offer. The buyers who invest have x ≤ b j − ℓ j q j (n). Hence
 
-                           n j = b j − ℓ j q j ( n j ),       n j ∈ I j = [ b j − ℓ j , b j ].
+                            n j = b j − ℓ j q j ( n j ),       n j ∈ I j = [ b j − ℓ j , b j ].
 
 If p is continuous on Ij , the right side maps this interval continuously into itself and has a fixed
-point. At p = 0, continuity follows from q j ≤ p. Comparing any two solutions, one per policy,
-gives
-                           nO − n F =      ℓ F q F − ℓO q O  − (bF − bO ) .
-                                           |       {z     }     | {z }
-                                         reduction in expected losses        competitive loss
+point. At p = 0, continuity follows from q j ≤ p. Subtracting the two fixed points gives
+
+                           nO − n F =            ℓ F q F − ℓO q O         − (bF − bO ) .
+                                                 |       {z     }           | {z }
+                                          reduction in expected losses        competitive loss
 
 
 When the rival expands the American market
@@ -130,16 +130,16 @@ cation.
 Proposition. Suppose Z is uniform on [0, z̄], mbF < z̄, and the bounds of the electoral support
 satisfy
            inf β > max TF ,    sup β < min TO ,       1 + Q′F (n) > 0 (n ∈ int IF ).
-                      IF                             IO
+                      IF                              IO
 
 Adoption is unique under both policies. Release eliminates additional alignment. It raises
 American market share if and only if bO ∈ IF and Q F (bO ) > bF − bO . In that case American
 firms also earn more.
-Proof. Every administration requires certification in F and none does in O. Hence A F > 0 = AO
-and nO = bO . In F, the function n + Q F (n) increases strictly and crosses bF once. If bO lies
-below IF , it cannot exceed this root. Otherwise evaluating the function at bO gives the stated
-test. Expected profit is Π j = mn j (1 − q j ). More customers and zero suspensions raise profit
-together. Outside this region a larger share alone need not imply higher profit. □
+The proof is in Appendix A.3. The key step is to evaluate closed-regime demand at the share
+buyers would choose with a fallback. If expected losses there exceed the competitive loss,
+fewer buyers choose the American service under closed weights. More customers and zero
+suspensions then raise profit together. Outside this region a larger share alone need not imply
+higher profit (Appendix A.5).
 Table 1 uses m = z̄ = 1, c = 0.50, ε uniform on [−0.05, 0.05], and (b j , ℓ j ) equal to (0.628, 0.50)
 and (0.56, 0.25) respectively. Writing u = 1 − n and d = c/ℓ j gives Tj = (d/u + d − 1 + u2 )/2.
 Thus max IF TF < 1.42, min IO TO ≥ 2, and TF > 0.50. The first row has ordinary service
@@ -153,7 +153,7 @@ forecast.
 
 
 
-                                                          3
+                                                           3
 Why both governments might favor release
 Each unit of alignment costs Beijing v ≥ 0. Beijing prefers the smallest transfer in a tie among
 offers that secure release. With fiscal cost ϕ ≥ 0 per unit transferred, Beijing offers the mini-
@@ -162,24 +162,27 @@ mum acceptable t = R if
 Otherwise it retains exclusivity. The transfer is domestic. China loses foreign income and
 incurs the fiscal cost. With v = 0.60, R = 0.10 and ϕ = 0.20, avoiding 0.24 units of alignment is
 worth 0.144, exceeding the cost of 0.12.
-Before the election Washington values the option to impose conditions at Vj = Eβ [max{0, βa j −
-(1 − a j ) D (n j )}]. Ordinary service yields mn j , so Washington favors release when m(nO −
-n F ) > VF − VO . The option already accounts for lost sales. Holding adoption fixed, reduc-
-ing ℓ j can only lower or leave unchanged the value of that option. Washington gains because
-buyers respond.
+Before the election, the value to Washington of being able to impose conditions is
+
+                                Vj = Eβ [max{0, βa j − (1 − a j ) D (n j )}].
+
+Ordinary service yields mn j . Washington therefore favors release if m(nO − n F ) > VF − VO .
+The option already accounts for lost sales. Holding adoption fixed, reducing ℓ j can only lower
+or leave unchanged the value of that option. Washington gains because buyers respond.
 In the proposition, VO = 0 and VF = a F [µ − TF (n F )]. As long as both certification patterns
 persist, Washington favors release below
 
                                      µ∗ = TF (n F ) + m(bO − n F )/a F
 
 and opposes it above. The threshold is 1.68 in the illustration. Only Beijing decides.
-Multiple equilibria. Confidence can sustain itself when a larger customer base makes suspen-
-sion costly enough to deter a demand. At µ = 1.20, for example, both 0.40 and 0.628 solve
-the closed-weight equation. At the lower share every administration demands alignment. At
-the higher share none does. An intermediate solution near 0.5444 yields expected alignment
-of 0.1211. With open weights the unique share is 0.56. Only the lowest of these three closed-
-weight forecasts induces Beijing to pay.1 The model assigns no probabilities to these equilibria
-and makes no selection by country.
+Multiple equilibria. Confidence can sustain itself when a larger customer base makes sus-
+pension costly enough to deter a demand. At µ = 1.20, for example, both 0.40 and 0.628
+solve the closed-weight equation. At the lower share every administration demands align-
+ment. At the higher share none does. An intermediate solution near 0.5444 yields expected
+alignment of 0.1211. With open weights the unique share is 0.56. Only the lowest of these
+three closed-weight forecasts induces Beijing to pay. Appendix A.6 establishes that these are
+all the solutions. The model assigns no probabilities to these equilibria and makes no selection
+by country.
 
 What would distinguish insurance from substitution?
 Wang and Siler-Evans (2026) track web traffic in 135 countries and report larger gains for Chi-
@@ -190,28 +193,21 @@ I digitized both maps and asked which countries fall above the lowest band. A on
 deviation increase in diplomatic distance from the United States is associated with a 23.1 per-
 centage point increase in the probability of a moderate or large gain in Chinese traffic share
 (95% interval 7.9 to 38.3, N = 109). For DeepSeek’s market share above 5%, the estimate is 8.2
-points (−5.6 to 21.9, N = 136).2 Removing Russia and Belarus from the first comparison re-
+points (−5.6 to 21.9, N = 136).1 Removing Russia and Belarus from the first comparison re-
 duces the estimate to 17.7 points (−0.4 to 35.8). Voting distance need not reflect buyers’ beliefs
 about future coercion.
-   1 For the intermediate solution, invert the uniform election probability to obtain µ = T ( n ) − 0.05 +
-                                                                                                    F
-0.10(0.628 − n)/Q F (n). On [0.40, 0.628], TF′ exceeds 0.78 and the derivative of the last term is bounded below
-by −0.10/Q F (0.628) > −0.71. Thus there is at most one interior solution. The expression crosses 1.20 between
-0.54437 and 0.54438. Below 0.40 even certain certification implies higher adoption.
-   2 Linear probability models control for log GDP per capita and continent. Distance is the absolute gap in UN
+A test of anticipation should begin where American services remain available. Compare firms
+facing similar prices and technical requirements but different perceived risks of a future polit-
+ical cutoff. Measure those beliefs before contracting. Distinguish the origin of the model from
+   1 Linear probability models control for log GDP per capita and continent. Distance is the absolute gap in UN
 
 General Assembly ideal points on final votes, scaled by its standard deviation across the 105 countries in both
 samples. Income and votes are from 2023. I exclude the United States and China. Intervals use HC3 standard
 errors and omit map-reading uncertainty.
 
 
-
-
-                                                       4
-A test of anticipation should begin where American services remain available. Compare firms
-facing similar prices and technical requirements but different perceived risks of a future polit-
-ical cutoff. Measure those beliefs before contracting. Distinguish the origin of the model from
-control of its infrastructure. Gao et al. (2026) find that Chinese firms more exposed to state pri-
+                                                      4
+control of its infrastructure. Gao et al. (2026) find that Chinese firms more exposed to state pri-
 orities also lagged in adopting Llama 2, an American model with accessible weights. Domestic
 incentives and data security can matter independently of service continuity.
 The decisive comparison follows the same buyer and task. A firm might use a cheap Chinese
@@ -240,4 +236,146 @@ Markets: Analyzing Global Use Patterns of Large Language Models. RAND, RR-A4355-
 
 
                                                   5
+Appendix. Proofs
+A.1. Decisions after investment
+Fix an observed share n and suppress the access subscript. After a failed certification the part-
+ner has already chosen a. Granting an exception preserves mn at cost Z. Suspension sacrifices
+mn. Thus an exception is optimal for Z ≤ mn, using the stated tie rule. The expected cost
+conditional on failure is finite even when Z has no finite mean, since
+
+                              D (n) = mn p(n) + E[ Z1{Z≤mn} ] ≤ mn.
+
+Ordinary service leaves the partner only the cost of alignment, minimized at zero. Under
+certification, put s = nℓ p(n). The partner minimizes
+
+                              c 2                c    s 2    s2
+                                a + (1 − a ) s =    a−      +s− .
+                              2                  2     c       2c
+The unique minimizer a = s/c is feasible because 0 ≤ s ≤ ℓ ≤ c. The decision on an exception
+remains specified even if failure has probability zero.
+Washington receives mn under ordinary service. Certification adds βa − (1 − a) D. This in-
+crement is nonpositive at a = 0 and otherwise positive exactly when β > T = (1 − a) D/a.
+Ordinary service wins a tie. With π = Pr( β > T ), independence of Z and the electoral shock
+gives
+              A = πa,        q = Pr(demand, failure, suspension) = π (1 − a) p.
+Here A measures expected additional alignment. The cutoff probability q also depends on
+whether Washington enforces the condition after failure.
+
+A.2. Adoption and the general comparison
+For a forecast n, the expected advantage of the American service for type x is b j − x − ℓ j q j (n).
+The marginal type lies in Ij ⊂ (0, 1). Uniformity implies that its value equals the mass of
+buyers choosing the service. Thus n = Bj (n) = b j − ℓ j q j (n) is necessary. It is sufficient because
+the cutoff implements the forecast and A.1 specifies optimal play after every observed share.
+Suppose p is continuous on Ij . The inequality | D (n) − D (n′ )| ≤ m|n − n′ | follows pointwise
+from the minimum defining D. Where p > 0, we have a j > 0 since n > 0, and continuity of
+the electoral distribution gives continuity of π j . At a zero of p, use 0 ≤ q j ≤ p. Hence Bj is
+continuous throughout Ij . Since Bj ( Ij ) ⊆ Ij , n − Bj (n) is nonpositive at the left endpoint and
+nonnegative at the right. A zero exists.
+For any pair of roots, subtract the two equations and then the two expected profits. Writing ∆
+for open minus closed and evaluating each probability at its own root gives
+
+              ∆n = ℓ F q F − ℓO qO − (bF − bO ),       ∆Π = m{∆n − (nO qO − n F q F )}.
+
+The second identity shows exactly how additional lost sales can absorb a gain in customers.
+
+
+
+
+                                                   6
+A.3. Proof of the proposition
+Under the uniform distribution of Z, p(n) = 1 − mn/z̄ on both adoption intervals because
+n ≤ bF < z̄/m. Thus p > 0 and 0 < a j < 1. The support restrictions imply π F = 1 and πO = 0
+at every feasible forecast. Consequently nO = bO is unique, AO = qO = 0, and A F = a F > 0
+with q F > 0 at any closed equilibrium.
+In the closed regime define H (n) = n + Q F (n) − bF . At bF − ℓ F its value is at most zero since
+Q F ≤ ℓ F . At bF it is positive. Continuity gives a root and 1 + Q′F > 0 makes it unique. If
+bO < bF − ℓ F , the open share lies below that root. Otherwise bO ∈ IF and
+
+                  nO > n F    ⇐⇒       H (bO ) > 0   ⇐⇒      Q F (bO ) > bF − bO .
+
+When this holds, ∆Π = m(nO − n F + n F q F ) > 0. In contrast, when neither regime ever induces
+a demand, q F = qO = 0 and ∆n = bO − bF ≤ 0. □
+
+A.4. The governments’ preferences
+A transfer below R is refused. Refusal and no offer induce the same continuation. All accepted
+offers secure the same access and adoption. The transfer cancels between the developer and
+the government in national income. The remaining costs are forgone foreign earnings R and
+fiscal cost ϕt. Therefore t = R minimizes the cost among accepted offers, with the smallest
+offer selected when ϕ = 0. Relative to retention, release changes Beijing’s payoff by
+
+                                 ∆C = v( A F − AO ) − (1 + ϕ) R.
+
+A strictly positive difference induces release. At equality Beijing retains exclusivity. This com-
+parison holds separately for every pair of continuations.
+By A.1 Washington can obtain mn for sure or choose certification after observing β. Optimizing
+and taking expectations gives
+
+                                  Vj = Eβ max{0, ( β + D (n j )) a j − D (n j )} .
+                                                                               
+               Uj = mn j + Vj ,
+
+The term D already includes the loss on suspended sales. At fixed n, reducing ℓ j weakly
+reduces a j and leaves D unchanged. Since β + D ≥ 0, the option cannot become more valuable.
+At equilibrium, however, the difference is m∆n + VO − VF .
+Under the conditions of the proposition, VO = 0 and VF = a F (µ − TF (n F )). Neither adoption
+equation depends on µ while the two certification patterns persist. Hence
+
+                                                                  m(bO − n F )
+                      ∆U = a F ( µ ∗ − µ ),    µ∗ = TF (n F ) +                .
+                                                                      aF
+As a F > 0, the sign changes at this threshold if it lies inside the region. This comparison
+describes Washington’s preference. Beijing alone chooses whether to finance release.
+
+
+
+
+                                                 7
+A.5. Table 1 and robustness
+For the parameters in Table 1 and 0 < n < 1, put u = 1 − n and d = c/ℓ j . Integrating the
+uniform tail gives p = u, D = n − n2 /2 and a = nu/d. Substituting yields
+
+    T = 21 (d/u + d − 1 + u2 ),   Q = ℓ j u(1 − u/d + u2 /d),   − Q′ = ℓ j (1 − 2u/d + 3u2 /d).
+
+For d = 1, 2, the quadratic in the last expression has its minimum at u = 1/3. Checking that
+minimum and both endpoints gives 0 < − Q′ < 1 for 0 < u < 1. Also T ′′ = d/u3 + 1 > 0.
+The larger endpoint value of TF on [0.128, 0.628] is below 1.42, and TF > 0.50. For d = 2,
+T ′ = 1/u2 − u > 0 and TO ≥ 2.
+At µ = 0.35, the highest electoral draw is 0.40. Both regimes give ordinary service. Hence
+∆U = ∆Π = −0.068 and ∆C = −0.12. At µ = 1.50 and 1.80 the support inequalities in the
+proposition hold. The identity 0.40 + Q F (0.40) = 0.628 gives n F = 0.40, a F = 0.24, DF = 0.32
+and q F = 0.456. Substituting nO = 0.56 gives
+
+         ∆Π = 0.56 − 0.40(1 − 0.456) = 0.3424,       ∆C = 0.024,   ∆U = 0.4032 − 0.24µ.
+
+Thus Washington breaks even at 1.68. The strict inequalities in the three rows persist locally. To
+see this, map each Ij linearly to [0, 1]. Continuity on this fixed compact interval preserves the
+strict bounds on thresholds and derivatives under small admissible perturbations. Any con-
+vergent subsequence of roots then solves the limiting equation, whose root is unique. Hence
+shares and payoffs vary continuously within this family.
+More customers with lower profit. Set µ = 3 and bO = 0.54, keeping the other parameters.
+Both regimes always induce demands since TF < 1.42 on IF and TO (0.54) < 2.80 < 2.95. The
+closed share remains 0.40. Evaluating n + QO (n) at 0.410 and 0.414 puts its unique root for
+target 0.54 between them. As aO ≤ 1/8, ΠO < 0.414[1 − 0.586(1 − 1/8)] < 0.2176 = Π F . This
+comparison is counterfactual since aO = nO (1 − nO )/2 > 0.12 implies v(0.24 − aO ) < 0.12.
+
+A.6. All continuations at µ = 1.20
+Return to Table 1’s parameters. Open access gives nO = 0.56 uniquely. In F, n + Q F (n) in-
+creases and equals bF at 0.40. No lower share can solve n + π F Q F = bF . At 0.40 the threshold
+is below 1.15, and at 0.628 it exceeds 1.25. Both endpoints are therefore roots.
+For 0.40 < n < 0.628, the required demand probability w = (0.628 − n)/Q F (n) lies strictly
+between zero and one. Inverting the uniform electoral probability gives
+
+                             µ = M (n) = TF (n) − 0.05 + 0.10w(n).
+
+Here w′ = −1/Q F − wQ′F /Q F ≥ −1/Q F . Convexity of TF and decreasing Q F give M′ ≥
+TF′ (0.40) − 0.10/Q F (0.628) > 0.78 − 0.71 > 0. Substitution gives M (0.54437) < 1.20 <
+M (0.54438). This proves there is exactly one interior root. Expected alignment wa F there is
+approximately 0.1211. The two endpoints give 0.24 and zero. Only 0.24 exceeds (1 + ϕ) R/v =
+0.20, so only the lowest closed share induces release. This enumeration assigns no probability
+to any continuation.
+
+
+
+
+                                                 8
 
