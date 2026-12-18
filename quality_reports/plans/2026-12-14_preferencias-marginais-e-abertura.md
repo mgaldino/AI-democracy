@@ -97,6 +97,8 @@ A figura 3 de [Ruan et al.](https://arxiv.org/html/2405.10938v1#S3) dá motivaç
 
 **Retomada do trabalho.** A nota atual já aplica a alternativa A. Ao retomar, distinguir resultados gerais, condições suficientes e ilustrações numéricas. A posição da prova de multiplicidade no artigo é uma questão de exposição. Levá-la ao apêndice foi sugestão do assistente. A integração ao `paper.Rmd` aguarda pedido do autor.
 
+**Próxima tarefa preparada em 18/12/2026.** O [prompt para o fechamento analítico](../2026-12-18_goal-fechamento-analitico-ia.md) reúne os quatro passos solicitados, a revisão matemática independente, o relatório didático e formal e a avaliação da dificuldade de formalização em Lean 4. A preparação do prompt não executou essas etapas.
+
 **Retomada.** Ler primeiro as páginas 4–6 da [nota atual](../../output/pdf/ia_modelo_minimo.pdf), o [fonte](../../model/ia_modelo_minimo.tex), as [contas](../2026-12-16_ia_minimo_contas.md) e a [reprodução](../2026-12-16_ia_minimo_reproducao.md). O [pacote de fontes](../../output/ia_modelo_minimo_fontes.zip) reúne os insumos da nota. As subseções de 16/12 e anteriores documentam derivações e parametrizações de origem. Suas extensões e pendências não alteram o escopo acima.
 
 ### Quando Washington prefere a publicação chinesa • 16/12/2026
