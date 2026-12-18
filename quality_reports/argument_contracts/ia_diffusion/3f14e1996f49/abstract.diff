@@ -1,0 +1,11 @@
+--- c002559a6de1/ia_diffusion.Rmd
++++ 3f14e1996f49/ia_diffusion.Rmd
+@@ -19,7 +19,7 @@
+   - \clubpenalty=10000
+   - \raggedbottom
+ abstract: |
+-  Is the global diffusion of artificial intelligence shaped by the expectation of future economic coercion? I study how firms committed to using AI for a task choose a supplier before Washington decides whether to condition continued access on diplomatic alignment. Beijing can pay a Chinese developer to release model weights that buyers can run locally. I derive conditions under which Beijing finances a release that expands the American market and reduces the concessions Washington obtains. In one example, the American share rises from 40% to 56% because Washington drops its demand. It would fall if Washington maintained the demand. The commercial gain is large enough for Washington itself to favor release. I use country data on web traffic and DeepSeek's market share to examine what would distinguish insurance from substitution.
++  Is the global diffusion of artificial intelligence shaped by the expectation of future economic coercion? I study how firms committed to using AI for a task choose a supplier before Washington decides whether to condition continued access on diplomatic alignment. Beijing can pay a Chinese developer to release model weights that buyers can run locally. I derive conditions under which Beijing finances a release that expands the American market and reduces the concessions Washington obtains. In one example, Washington drops its demand and the American share rises from 40% to 56%. Given release, mandatory certification would lower the share to 37.2%. Anticipating that rule, Beijing would withhold funding. With discretion, Washington itself prefers release. I use country data on web traffic and DeepSeek's market share to examine what would distinguish insurance from substitution.
+ ---
+ 
+ Suppose a Brazilian firm is choosing a model to process insurance claims. The American service performs best, but integrating it takes months. If Washington later suspends access during a diplomatic dispute, the firm may have to interrupt payments. Now suppose the firm can keep a Chinese model running on its own servers. It might use that model instead. It might also sign the American contract it had been unwilling to sign.

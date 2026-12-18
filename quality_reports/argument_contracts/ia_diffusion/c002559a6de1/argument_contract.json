@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "contract_id": "ia_diffusion:c002559a6de1:round1",
+  "profile": "formal",
+  "source": {
+    "reviewed_artifact": "ia_diffusion.Rmd",
+    "sha256": "c002559a6de1bc72180dfdad44c6b0829cf7ed2b0908b670ad1f972a562237ed",
+    "editable_sources": [
+      {"path":"ia_diffusion.Rmd","sha256":"c002559a6de1bc72180dfdad44c6b0829cf7ed2b0908b670ad1f972a562237ed"},
+      {"path":"model/render_ia_diffusion.R","sha256":"8364f545081736de76c1590ad6b45424fd2a3c05007b76fe9ec082ca0d750994"},
+      {"path":"model/figura_ia_reacao.R","sha256":"2720c019829df73a71f82d81c48b02e6104f646fa9a3967bd194bcd30c8f9876"},
+      {"path":"model/verificar_ia_reacao_indispensavel.R","sha256":"03676ffc8ad370f51508c89321dc29f91cad4f9550cabb1767dff03339a89cd7"},
+      {"path":"figures/ia_reacao.csv","sha256":"f75617a3bdfd155ce042910ec8f9ccd6589cae7e8eeffff6bed2b5c142c4bbdd"},
+      {"path":"data/difusao_ia/processed/modelos.csv","sha256":"7890d8b1be32e2545a13ec2887ad06c938313888e91744d916f3cf0883ff198c"}
+    ],
+    "manifest":"sha256.txt"
+  },
+  "document":{"title":"AI Diffusion under the Threat of Economic Coercion","language":"en","format":"Rmd","word_count":5291,"page_count":12,"substantive_sections":7},
+  "section_map":[
+    {"section_id":"S01","title":"Abstract, introduction and opening market","locator":"L1–69, pp. 1–2","reader_id":"frame","function":"Frame the question and examples","claims":["C01","C05","C06"],"evidence":["L22–37","Table 1","L66"],"non_claims":["No extensive margin of AI use."],"ambiguities":["Abstract example resolved in R1."]},
+    {"section_id":"S02","title":"The model","locator":"L70–106, p. 3","reader_id":"game","function":"Specify the game","claims":["C01","C02","C04"],"evidence":["Figure 1","L72–78,103–105"],"non_claims":["No separate setup action."],"ambiguities":["Setup costs resolved in R2."]},
+    {"section_id":"S03","title":"Suspension and market expansion","locator":"L107–148, p. 4","reader_id":"demand","function":"Solve investment and state the proposition","claims":["C02","C03","C05"],"evidence":["L109–145","A.1–A.3"],"non_claims":["No general uniqueness."],"ambiguities":[]},
+    {"section_id":"S04","title":"Washington's decision and government preferences","locator":"L149–192, pp. 5–6","reader_id":"politics","function":"Separate policies, payoffs and expectations","claims":["C04","C05","C06","C07"],"evidence":["Figure 2","L169–191","A.4–A.7"],"non_claims":["No US veto or country selection."],"ambiguities":[]},
+    {"section_id":"S05","title":"Country evidence and conclusion","locator":"L193–237, pp. 6–8","reader_id":"evidence","function":"Bound inference and propose a test","claims":["C01","C08","C09"],"evidence":["Table 2","L220–236"],"non_claims":["No estimated mechanism or executed experiment."],"ambiguities":[]},
+    {"section_id":"S06","title":"A.1–A.4","locator":"L271–342, pp. 9–10","reader_id":"proofs","function":"Derive general and conditional claims","claims":["C02","C03","C04"],"evidence":["L275–304,310–317,321–339"],"non_claims":["No unconditional profit gain."],"ambiguities":[]},
+    {"section_id":"S07","title":"A.5–A.7","locator":"L343–393, pp. 11–12","reader_id":"cases","function":"Establish signs, root counts and constrained comparisons","claims":["C05","C06","C07"],"evidence":["L345–360,364–370,376–393"],"non_claims":["No probabilities over roots."],"ambiguities":[]}
+  ],
+  "synthesis":{
+    "thesis":"By financing a usable fallback to reduce concessions to Washington, Beijing can increase US contracts for the same task, and Washington can welcome the release.",
+    "research_question":"Is the global diffusion of artificial intelligence shaped by the expectation of future economic coercion?",
+    "contribution":"A politically motivated rival supplies protection before procurement while the incumbent retains discretion. The possibility of exit can encourage entry into the bilateral relationship even for the very task a rival model could perform (L25–37,232–236).",
+    "claim_type":"Formal possibility, equilibrium identities and conditional results, illustrated numerically with separate descriptive evidence and a proposed design.",
+    "core_claims":[
+      {"claim_id":"C01","text":"A working local copy can encourage US purchases by weakening leverage.","strength":"Bilateral possibility"},
+      {"claim_id":"C02","text":"Expected loss savings net of competitive loss determine the change in US share. Lost sales also affect profit.","strength":"Identity for any pair of roots"},
+      {"claim_id":"C03","text":"Under the proposition, both shares are unique, open alignment vanishes and expansion implies higher US profit.","strength":"Sufficient region with an exact test inside it"},
+      {"claim_id":"C04","text":"Beijing funds sufficient alignment savings. Washington can favor the same release for commercial reasons.","strength":"Payoff comparisons for each pair of continuations"},
+      {"claim_id":"C05","text":"Similar commercial gains can coexist with opposite US preferences. Higher share can also accompany lower profit.","strength":"Numerical examples"},
+      {"claim_id":"C06","text":"Dropping a demand can determine expansion and funding.","strength":"One-parameter example"},
+      {"claim_id":"C07","text":"Expectations can alter funding when adoption has multiple roots.","strength":"Separate example"},
+      {"claim_id":"C08","text":"Diplomatic distance predicts Chinese traffic gains in the main sample. DeepSeek share estimates are imprecise.","strength":"Adjusted descriptive associations"},
+      {"claim_id":"C09","text":"Randomizing early assistance could identify an offer effect at existing coverage.","strength":"Proposed identification only"}
+    ],
+    "evidence_map":[
+      {"claim_id":"C01","source_locator":"L22–37,72–76,232–236","evidence":"Hypothetical Brazilian insurer can keep operating after suspension. At given n a lower loss weakens incentives to align.","scope":"Firms already using or committed to AI for one task, with surviving infrastructure."},
+      {"claim_id":"C02","source_locator":"L109–133, A.1–A.2 L275–304","evidence":"n=b−ℓq. Δn=ℓF qF−ℓO qO−(bF−bO), ΔΠ=m[Δn−(nO qO−nF qF)].","scope":"Open minus closed, probabilities at own roots. Continuous p on Ij=[bj−ℓj,bj] suffices for existence."},
+      {"claim_id":"C03","source_locator":"L135–143, A.3 L310–317","evidence":"All closed forecasts induce certification, all open forecasts ordinary service. Increasing closed residual gives expansion iff bO belongs to IF and QF(bO)>bF−bO.","scope":"Uniform Z on [0,z̄], mbF<z̄, inf β>max TF on IF, sup β<min TO on IO, 1+QF′>0 inside IF."},
+      {"claim_id":"C04","source_locator":"L169–189, A.4 L321–339","evidence":"Beijing offers R iff v(AF−AO)>(1+φ)R. Washington favors release iff mΔn>VF−VO. V=E[max(0,βa−(1−a)D)] includes lost sales.","scope":"Only Beijing funds. Under C03, ΔU=aF(μ*−μ), μ*=TF(nF)+m(bO−nF)/aF while certification patterns persist."},
+      {"claim_id":"C05","source_locator":"Table 1 L41–66,145,151, A.5 L345–360","evidence":"At μ=0.35, counterfactual release cuts share from 62.8% to 56%. At 1.50 and 1.80, funded release raises 40% to 56%, alignment falls from 0.24 to zero and ΔΠ=0.3424. Washington breaks even at 1.68.","scope":"ℓO=0.25, unique adoption, locally robust signs within uniform family. Separate counterfactual μ=3, bO=0.54 yields more customers and lower profit."},
+      {"claim_id":"C06","source_locator":"L66,151–165,189, Figure 2, A.7 L376–393","evidence":"At L=ℓO=0.36, fixed risk implies 39.584%, imposed certification 37.19%, discretion 56% against closed 40%. With discretion ΔC=0.024 and ΔU=0.0432. Imposition would give ΔC≈−0.0769.","scope":"Only L varies from 0.25 to 0.36 at μ=1.50. Comparisons condition on release. Beijing would withhold funding under imposition at 0.36."},
+      {"claim_id":"C07","source_locator":"L105,191, A.6 L364–370","evidence":"At μ=1.20, closed roots 0.40, ≈0.5444, 0.628 yield alignment 0.24, ≈0.1211, zero. Only 0.24 exceeds 0.20. Open share is uniquely 0.56.","scope":"Table 1 parameters otherwise. No selection or probabilities."},
+      {"claim_id":"C08","source_locator":"L195–222, Table 2","evidence":"Per standard deviation of 2023 UN distance, RAND moderate or large gain +23.1 points (109 countries), +17.7 excluding Russia and Belarus (107, interval includes zero). Microsoft 2025 share above 5% +8.2 (136, interval includes zero).","scope":"Linear probability models adjust for log GDP per capita and continent. Standardization across 105 common countries. HC3 intervals omit map uncertainty. Existing restrictions could explain patterns."},
+      {"claim_id":"C09","source_locator":"L224–228","evidence":"Elicit prior risk and loss. Compare immediate versus delayed setup and testing at equal prices for the same task.","scope":"Skills may transfer and deterrence is shared. Market effects can differ in sign. Deterrence needs coverage variation across distinct political decisions and evidence on demands and concessions."}
+    ],
+    "scope_conditions":["One bilateral market at a time, completed training and US leadership in one generation (L72).","Main comparisons require unique adoption in both regimes. Multiplicity is separate (L105,191)."],
+    "non_claims":["No extensive-margin AI adoption or observed Brazilian case (L25–27).","No binding US restraint, US release choice or separate backup investment decision (L35,72–76,153,185).","No further Chinese hosting margins or unconditional increase in US profits (L74,143,360).","No country selection or probabilities over equilibria (L191,370).","No identification of beliefs, μ, insurance or deterrence from voting and traffic. December 2026 listings cannot establish 2025 availability (L195–228)."],
+    "terminology":[
+      {"preferred":"US share n","avoid":["strategic exposure","profit"],"reason":"Exposure is nℓ. Profit is mn(1−q) (L76,299–304)."},
+      {"preferred":"A=πa","avoid":["observed alignment"],"reason":"Expected additional concession differs from alignment conditional on certification (L113–119)."},
+      {"preferred":"q=π(1−a)p","avoid":["conditional enforcement p","demand probability π"],"reason":"Cutoff requires demand, failure and enforcement. Q=ℓ(1−a)p conditions expected loss on certification (L109–133)."}
+    ],
+    "ambiguities":[],
+    "profile_fields":{
+      "players":"Beijing, Chinese developer, unit mass of firms, Washington, partner government (L72–78).",
+      "timing":"Offer and acceptance, procurement, election, terms, alignment and certification if required, exception decision only after failure (Figure 1 L89–103).",
+      "information":"Private x, observed access and public n. Election reveals β=μ+ε≥0 with common continuous mean-zero shock. Washington learns Z only after failure. Independent shocks and types (L76–103).",
+      "actions_strategies":"Developer accepts t≥R. F offers hosted alternatives. O adds local copy. Buyers choose US iff x≤b−ℓq. Ordinary service induces zero alignment. Certification induces a=nℓp/c. Exception iff Z≤mn (L72,109–121,169).",
+      "equilibrium_concept":"Sequential optimality after public histories, firms take aggregate adoption as given and correct forecasts identical for identical access. Ties favor acceptance, ordinary service, exception, retention and smallest successful offer as applicable (L105).",
+      "assumptions":"Expected payoffs, x uniform on [0,1], 0<ℓj<bj<1, bO≤bF, ℓO<ℓF, c≥ℓF, alignment cost ca²/2, m,R>0, v,φ≥0, fixed R, no renegotiation (L72–76,103).",
+      "propositions":"C03 states the single proposition. C04 gives funding and preference conditions. A.7 supplies a separate uniqueness argument for C06.",
+      "mechanisms":"p=Pr(Z>mn), D=E[min(Z,mn)]. Washington requires certification iff βa>(1−a)D. Buyers anticipate q. Competition reduces b while a fallback lowers ℓ (L109–133).",
+      "comparative_statics":"At fixed n, lower ℓ weakly lowers a and V but can raise failure risk. Equilibrium losses can move either way. Table 1 varies μ. Figure 2 varies ℓO (L60,133,151–165,179)."
+    },
+    "not_applicable":{"preferred_specification":"The central result is formal. Table 2 reports descriptive samples only, with no preferred causal estimator (L195–228)."}
+  },
+  "reconciliation":{
+    "questions":["R1 S01/S03/S04/S07. Which 40% to 56% requires dropping certification?","R2 S01/S02/S04. What changes under maintained certification and what is funded?","R3 S03/S06/S07. Does A.3 establish all Figure 2 results?","R4 S05. What identifies deterrence?"],
+    "responses":["R1 L22,43,66,151–165,391–393. The fall refers to 0.36. At 0.25 even fixed risk adds 4.6 points net and mandatory certification allows expansion. Accounting depends on ordering.","R2 L72–76,153,161,189,386–393. Setup is in net returns. Beijing pays for release. Imposition retains discretionary exceptions and adjusts behavior, crossing 40% near 0.31399. Fixed risk is bookkeeping, crossing near 0.35088. C06 separates funding.","R3 L135–141,165,382–384. No. Low forecasts can invite demands at 0.36. A.7 excludes lower roots there and extends the result by monotonicity to the entire interval.","R4 L224–228. C09 records the additional variation and evidence required beyond a firm-level offer."],
+    "unresolved":[]
+  },
+  "gate":{"status":"PASS","round":1,"checked_at":"2026-12-18T12:59:44-03:00","checks":{"coverage":true,"anchors":true,"scope":true,"nonclaims":true,"preferred_specification":true,"ambiguities":true,"source_hash":true},"reasons":["All seven readings reconciled against the complete manuscript. Eight preflight hashes match. Interpretive fidelity only."]}
+}

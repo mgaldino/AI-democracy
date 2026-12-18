@@ -1,0 +1,403 @@
+{
+  "schema_version": "1.0",
+  "adjudication_id": "ia_diffusion:3f14e1996f49:round1",
+  "source": {
+    "reviewed_artifact": "ia_diffusion.Rmd",
+    "sha256": "3f14e1996f499394596e478b79fbca31b738a8ffd49d08fcb1d0849fbb65ac03",
+    "artifact_intact": true
+  },
+  "contract": {
+    "required": true,
+    "path": "quality_reports/argument_contracts/ia_diffusion/3f14e1996f49/argument_contract.json",
+    "sha256": "8e3b0026d070bd7ac0731475810d5c265181dd587b7436c9aeb7853ef6b3af4a",
+    "contract_id": "ia_diffusion:3f14e1996f49:round2",
+    "artifact_sha256": "3f14e1996f499394596e478b79fbca31b738a8ffd49d08fcb1d0849fbb65ac03",
+    "status": "PASS",
+    "stale": false
+  },
+  "review_sources": [
+    {
+      "review_id": "D",
+      "path": "quality_reports/review-formal-model/3f14e1996f49/design.md",
+      "sha256": "7527275cf3c20f53dc7da0d2a76cfd42d728be9f76b6617c4881a1920a4b872e"
+    },
+    {
+      "review_id": "T",
+      "path": "quality_reports/review-formal-model/3f14e1996f49/technical.md",
+      "sha256": "daebe9f76efc4a21d7add2940033728193d0fbb7b4d635e71eba77ce4e816580"
+    },
+    {
+      "review_id": "X",
+      "path": "quality_reports/review-formal-model/3f14e1996f49/exposition.md",
+      "sha256": "19c471c7a473d0ca4a224570864ecd5ab1c4fe4776c5b58f2f5a8a7cfea36408"
+    }
+  ],
+  "findings": [
+    {
+      "finding_id": "DF1",
+      "source_review": "D",
+      "quoted_finding": "The application leaves unclear why buyers retain usable backup capacity when equilibrium cutoff risk is zero.",
+      "type": "exposition",
+      "severity": "high",
+      "scientific_dimension": "mechanism",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L25–31,72–78,90,105,153,163,393"
+      ],
+      "defect_evidence": [
+        "L153 includes preparation costs in net returns without specifying whether they are avoidable. L393 gives q_O=0 throughout Figure 2."
+      ],
+      "refuting_evidence": [
+        "L72–76 and Figure 1 give buyers an operational option under O and only a supplier choice. No separate preparation deviation exists in this game."
+      ],
+      "mechanical_checks": [
+        "SHA-256 verified for source, contract and review. The reproduction package matched 221 plot points, six data files and all rendered pages."
+      ],
+      "reasoning": "A negligible firm could save a positive avoidable cost if preparation paid only after a cutoff. This concerns the interpretation of readiness, with no effect on the proof under assumed capability.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Ask the author to specify what makes readiness available and known before the demand. Preserve the existing procurement choice."
+    },
+    {
+      "finding_id": "DF2",
+      "source_review": "D",
+      "quoted_finding": "The pivotality test appears only for the numerical family. A general residual test is proposed as an optional strengthening.",
+      "type": "exposition",
+      "severity": "medium",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "REFUTED",
+      "source_locations": [
+        "L135–143,161–165,189,312–317,386–393"
+      ],
+      "defect_evidence": [],
+      "refuting_evidence": [
+        "L165 limits the claim to Figure 2. A.7 proves the interval test and brackets the endpoint root. figures/ia_reacao.csv gives 0.371920244 at L=0.36, consistent with the saved one-parameter calculations."
+      ],
+      "mechanical_checks": [
+        "SHA-256 verified for source, contract and review. The reproduction package matched 221 plot points, six data files and all rendered pages."
+      ],
+      "reasoning": "No gap in the stated result. The optional equivalence follows from h(n_F)≥0 when n_F is feasible and the imposed open residual strictly increases through its root. A.3 assumes monotonicity for the closed residual only. At L=0.36 the A.7 test gives 0.1786752>0.16.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "No correction required. If included, condition the diagnostic on release and its own assumptions. Keep Beijing's financing comparison separate."
+    },
+    {
+      "finding_id": "DF3",
+      "source_review": "D",
+      "quoted_finding": "Clarify which foreign earnings R covers and how a single release cost relates to one partner's political gain.",
+      "type": "scope_or_consistency",
+      "severity": "medium",
+      "scientific_dimension": "scope",
+      "held_decision": true,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L47–60,72–74,169–173,321–325,353–357,236"
+      ],
+      "defect_evidence": [
+        "L74 leaves the territorial reach of forgone exclusivity income implicit if the copy can circulate beyond the partner."
+      ],
+      "refuting_evidence": [
+        "L72 and L236 specify one bilateral market. L74 fixes R independently of adoption and omits other hosting margins. Table 1 compares hypothetical markets."
+      ],
+      "mechanical_checks": [
+        "SHA-256 verified for source, contract and review. The reproduction package matched 221 plot points, six data files and all rendered pages."
+      ],
+      "reasoning": "The funding calculation is internally consistent. Each of the last two cases yields 0.60×0.24−1.20×0.10=0.024. A distinct additional net cost of 0.024 would induce retention at equality. The rows cannot be added to evaluate a global release.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Preserve separate bilateral comparisons. Reserve any geographic interpretation of R for the author and avoid counting lost income twice."
+    },
+    {
+      "finding_id": "DF4",
+      "source_review": "D",
+      "quoted_finding": "The proposed assistance contrast could be linked explicitly to private payoffs at a common political risk.",
+      "type": "exposition",
+      "severity": "low",
+      "scientific_dimension": "identification",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L76,121–128,224–228,295–302"
+      ],
+      "defect_evidence": [
+        "L226 juxtaposes an individual offer with a market comparison. The game has one access regime per market and gives no mapping from assistance to private payoffs."
+      ],
+      "refuting_evidence": [
+        "L228 already limits identification to an offer effect, explains shared deterrence and allows opposite signs for individual and market contrasts."
+      ],
+      "mechanical_checks": [
+        "SHA-256 verified for source, contract and review. The reproduction package matched 221 plot points, six data files and all rendered pages."
+      ],
+      "reasoning": "With comparable uniform types and a perfect change of private parameters only, the common-risk contrast is q(ℓ_F−ℓ_O)−(b_F−b_O). At q=0 it equals −0.068 for Table 1, while the middle market gains 0.16 across policies. This benchmark requires additional assumptions.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Optionally illustrate the missing risk change under explicit assumptions. Preserve the distinction between offering assistance, acquiring readiness and changing deterrence."
+    },
+    {
+      "finding_id": "TF1",
+      "source_review": "T",
+      "quoted_finding": "A continuation pair determines whether release occurs but need not pin down Beijing's action under retention.",
+      "type": "overclaim",
+      "severity": "minor",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L72–74,105,121,169–173,187,321–325"
+      ],
+      "defect_evidence": [
+        "L187 says it “determines Beijing's offer.” L105 ranks successful offers only. With ΔC<0, abstention and a refused t=R/2 both implement F with no payment under A.4."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "SHA-256 verified for source, contract and review. The reproduction package matched 221 plot points, six data files and all rendered pages."
+      ],
+      "reasoning": "The transfer is unique upon release. The remaining action equivalence leaves adoption and concessions unchanged. L121 specifies the purchase convention for a single type of zero mass.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Characterize the release decision and t=R upon success. Preserve the forecast and tie rules."
+    },
+    {
+      "finding_id": "TF2",
+      "source_review": "T",
+      "quoted_finding": "The proposition groups a slope restriction with two electoral support bounds.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L133–145,165,310–317,382–384"
+      ],
+      "defect_evidence": [
+        "L135 introduces all three inequalities as bounds on electoral support. Q_F=ℓ_F p(1−a_F) contains no electoral draw."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "SHA-256 verified for source, contract and review. The reproduction package matched 221 plot points, six data files and all rendered pages."
+      ],
+      "reasoning": "A.3 uses the first two bounds for the certification decisions and 1+Q_F′>0 for strict increase of the closed residual. A.7 instead excludes low open forecasts as roots. The proof separates these roles correctly.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "List the slope condition separately. Keep the hypotheses and the conditional equivalence unchanged."
+    },
+    {
+      "finding_id": "TF3",
+      "source_review": "T",
+      "quoted_finding": "The manuscript uses the profit difference before defining expected supplier profit in levels.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "mechanism",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L54,74,117,299–304,327–332,353–360. model/verificar_ia_reacao_indispensavel.R L35–38,66. quality_reports/2026-12-18_ia_reacao_contas.md L7,17–20"
+      ],
+      "defect_evidence": [
+        "L299 calls for subtracting expected profits. The first symbol is ΔΠ at L302. L360 uses separate levels without a general definition."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "SHA-256 verified for source, contract and review. The reproduction package matched 221 plot points, six data files and all rendered pages."
+      ],
+      "reasoning": "The served margin gives Π_j=mn_j(1−q_j). At μ=1.50 the gain is 0.56−0.40(1−0.456)=0.3424. Washington gains 0.56−(0.40+0.1168)=0.0432. Both agree with the saved calculations. Only the notation needs clarification.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Define Π_j at each regime's own root before A.2 differences. Retain U_j=mn_j+V_j because D includes lost sales."
+    },
+    {
+      "finding_id": "TF4",
+      "source_review": "T",
+      "quoted_finding": "The general fixed-share statement needs a qualification for strict reductions in conditional alignment.",
+      "type": "scope_or_consistency",
+      "severity": "minor",
+      "scientific_dimension": "mechanism",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L31,76,103,109–115,133,280–291,310,332"
+      ],
+      "defect_evidence": [
+        "At L133 a backup “reduces alignment under certification.” Yet a_F−a_O=np(n)(ℓ_F−ℓ_O)/c vanishes if Z=0 almost surely, even at positive n. A.4 uses the weak comparison."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "SHA-256 verified for source, contract and review. The reproduction package matched 221 plot points, six data files and all rendered pages."
+      ],
+      "reasoning": "Strictness requires np(n)>0. A voluntary demand already implies this by L115, and A.3 imposes it throughout the relevant intervals. The boundary concerns hypothetical certification in the general game.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "State weak monotonicity in general and strictness at positive shares when enforcement is possible. Preserve the proposition."
+    },
+    {
+      "finding_id": "TF5",
+      "source_review": "T",
+      "quoted_finding": "Table 2 interrupts the Microsoft measure's definition across pages.",
+      "type": "artifact",
+      "severity": "minor",
+      "scientific_dimension": "exposition",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L197–220. output/pdf/ia_diffusion.pdf pp. 6–7"
+      ],
+      "defect_evidence": [
+        "Page 6 ends with “Microsoft AI Economy Institute (2026, 10)” and page 7 places Table 2 before “reports the level of DeepSeek's share in 2025.”"
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "SHA-256 verified for source, contract and review. The reproduction package matched 221 plot points, six data files and all rendered pages."
+      ],
+      "reasoning": "The source sentence is complete. The float separates its subject and verb at the comparison of change versus level. This is a layout issue only.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Keep the definition together and check pagination after rendering. Leave measures and estimates unchanged."
+    },
+    {
+      "finding_id": "XF1",
+      "source_review": "X",
+      "quoted_finding": "The abstract lacks a verbal cue distinguishing two examples with the same 40% to 56% increase.",
+      "type": "exposition",
+      "severity": "high",
+      "scientific_dimension": "mechanism",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "Rmd L22,43,66,153–165,189,391–393. Figure 2 and Table 1"
+      ],
+      "defect_evidence": [
+        "L22 says “In one example.” L43 starts with a loss of 0.25 and L66 previews a weaker backup without linking it to the abstract. Only L153–161 match 37.2% to 0.36."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "SHA-256 verified for source, contract and review. The reproduction package matched 221 plot points, six data files and all rendered pages."
+      ],
+      "reasoning": "With release and certification, figures/ia_reacao.csv gives 43.64% at 0.25 and 37.19% at 0.36. In the latter case Beijing would withhold funding, preserving 40% (L189,391). The numbers agree. The issue is how readers identify the comparison.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Use a shared label for the costlier emergency switch in this example. Keep the distinction between hypothetical release and actual retention under the rule."
+    },
+    {
+      "finding_id": "XF2",
+      "source_review": "X",
+      "quoted_finding": "Cutoff changes meaning within adjacent passages.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "terminology",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "Rmd A.1–A.2 L289–295"
+      ],
+      "defect_evidence": [
+        "L291 uses cutoff for suspension. L295 says “the cutoff implements the forecast” for a threshold in buyer types."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "SHA-256 verified for source, contract and review. The reproduction package matched 221 plot points, six data files and all rendered pages."
+      ],
+      "reasoning": "By L121–123, uniform types make the threshold equal to the share. The local wording obscures that transition without affecting the proof.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Name the buyers’ threshold rule and the forecast share."
+    },
+    {
+      "finding_id": "XF3",
+      "source_review": "X",
+      "quoted_finding": "The float interrupts the definition of the Microsoft outcome.",
+      "type": "artifact",
+      "severity": "minor",
+      "scientific_dimension": "pagination",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "PDF pp. 6–7, Table 2. Rmd L197–220"
+      ],
+      "defect_evidence": [
+        "PDF text extraction in layout order ends p. 6 with “Microsoft AI Economy Institute (2026, 10)” and puts Table 2 before “reports the level” on p. 7."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "SHA-256 verified for source, contract and review. The reproduction package matched 221 plot points, six data files and all rendered pages."
+      ],
+      "reasoning": "The complete sentence and both counts precede the table in L197. Rendering alone changes reading order.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Keep the measure and counts together ahead of the float and inspect the new page break."
+    },
+    {
+      "finding_id": "XF4",
+      "source_review": "X",
+      "quoted_finding": "The abstract announces the measurement question without summarizing the answer.",
+      "type": "exposition",
+      "severity": "moderate",
+      "scientific_dimension": "measurement and identification",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "Rmd L22,195,222,224–228"
+      ],
+      "defect_evidence": [
+        "L22 ends with “to examine what would distinguish insurance from substitution.” L195 explains why unused copies escape observation. L228 explains how both arms could benefit from deterrence."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "SHA-256 verified for source, contract and review. The reproduction package matched 221 plot points, six data files and all rendered pages."
+      ],
+      "reasoning": "The omission is verifiable. Giving the proposed design space in the abstract is an editorial choice. The sign reversal is hypothetical and the experiment has yet to be conducted.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "If desired, state the measurement limit. Keep the individual offer comparison hypothetical and distinguish it from market-wide deterrence."
+    },
+    {
+      "finding_id": "XF5",
+      "source_review": "X",
+      "quoted_finding": "The proposition introduces a separate slope condition as if it too restricted electoral support.",
+      "type": "exposition",
+      "severity": "moderate",
+      "scientific_dimension": "mechanism and scope",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "Rmd L133–145,165. A.3 L310–317 and A.7 L382–384"
+      ],
+      "defect_evidence": [
+        "L135 introduces all three inequalities as restrictions on support. Q_F in L133 depends on loss, enforcement and alignment conditional on certification. It contains no electoral bounds."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "SHA-256 verified for source, contract and review. The reproduction package matched 221 plot points, six data files and all rendered pages."
+      ],
+      "reasoning": "The first two inequalities fix demand decisions at every feasible forecast. The third implies B_F′ = −Q_F′ < 1, so n − B_F(n) rises strictly. A.7 separately handles low open forecasts that can induce demands. The proof uses the restrictions correctly.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Separate the two political restrictions from the slope condition. Explain the latter by the increasing residual or a smaller increase in purchases, if any."
+    },
+    {
+      "finding_id": "XF6",
+      "source_review": "X",
+      "quoted_finding": "The main text skips the opposite signs between the two crossings.",
+      "type": "exposition",
+      "severity": "moderate",
+      "scientific_dimension": "mechanism",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "Rmd L151–165,386–393. Figure 2. model/figura_ia_reacao.R L5–21"
+      ],
+      "defect_evidence": [
+        "L158 identifies the dots and shading, but L151–165 discuss only the endpoints. A.7 gives the thresholds separately."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "SHA-256 verified for source, contract and review. The reproduction package matched 221 plot points, six data files and all rendered pages."
+      ],
+      "reasoning": "Certification gives a share below 40% when 0.60L(1−0.48L) exceeds 0.16. Fixed risk gives a share above 40% when 0.456L is below 0.16. The open interval is approximately (0.31399, 0.35088). At L = 0.33, figures/ia_reacao.csv gives 39.04% and 40.95%, respectively.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Describe the opposite signs strictly between the dots, conditional on release. Call fixed risk an accounting benchmark and keep funding separate."
+    }
+  ],
+  "summary": {
+    "total": 15,
+    "confirmed": 12,
+    "partial": 2,
+    "refuted": 1,
+    "unresolved": 0,
+    "held_decisions": 1
+  },
+  "adjudication": {
+    "verdict": "READY_FOR_IMPLEMENTATION",
+    "checked_at": "2026-12-18T16:10:07.283Z",
+    "reasons": [
+      "The contract and manuscript identifiers agree. Only the supported parts of criticisms enter the editorial recommendation. This review does not authorize further edits."
+    ]
+  }
+}
