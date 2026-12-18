@@ -66,6 +66,14 @@ Participação com risco fixo, piso de risco para expansão, variação em ponto
 - μ .68, πF, πO, redução de alinhamento e Δn | 1.00000000 | 0.00000000 | 0.24007665 | 0.00985699
 - μ .80, πF, πO, redução de alinhamento e Δn | 1.00000000 | 1.00000000 | 0.09875916 | -0.08885962
 
+## Efeitos possíveis em μ=0,70
+
+| nO | redução de alinhamento | Δn | ΔU | ΔC |
+|---|---|---|---|---|
+| 0.11128339 | 0.09875916 | -0.08885962 | -0.20021766 | -0.06074450 |
+| 0.14914268 | 0.10703180 | -0.05100033 | -0.12798747 | -0.05578092 |
+| 0.21000000 | 0.24007665 | 0.00985699 | -0.01146654 | 0.02404599 |
+
 ## B fechado 0.29, B aberto 0.25, h 0.24, c 0.28
 
 | B | h | c | r | L | K | mínimo M | máximo M | críticos (n, M) |
@@ -118,5 +126,19 @@ Fração limite de compradores no mercado de baixo valor
 T fechado na raiz r, T aberto na raiz r, T fechado em B, T aberto em B.
 
 0.55155093 | 0.51201297 | 0.70192297 | 0.64575105
+
+## Contraexemplo analítico da seção A.5
+
+Z uniforme unitário, margem final 1, B em F e O de 0,84 e 0,83, h=0,76, c=0,384, μ=0,56, e=0,05. Comparações com frações exatas, exibição arredondada. A segunda linha é previsão, não equilíbrio.
+
+| Regime e base | p | perda | a | D | T | π | q | resíduo |
+|---|---|---|---|---|---|---|---|---|
+| F 0,80 | 0.20000000 | 0.96000000 | 0.50000000 | 0.48000000 | 0.48000000 | 1.00000000 | 0.10000000 | 0.00000000 |
+| O 0,80 | 0.20000000 | 0.95200000 | 0.49583333 | 0.48000000 | 0.48806723 | 1.00000000 | 0.10083333 | -0.01035103 |
+| O 0,83 | 0.17000000 | 0.97525000 | 0.43175130 | 0.48555000 | 0.63905576 | 0.00000000 | 0.00000000 | 0.00000000 |
+
+Resíduo na borda inferior aberta e lados esquerdo e direito da desigualdade de densidade
+
+0.36425378 | 0.04800000 | 0.13775000
 
 Verificações das ilustrações e exportação para as figuras concluídas.

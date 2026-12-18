@@ -77,6 +77,8 @@ A figura 3 de [Ruan et al.](https://arxiv.org/html/2405.10938v1#S3) dá motivaç
 
 ### Decisão vigente de Manoel em 18/12/2026
 
+**Atualização expressa de apresentação.** O autor aprovou organizar o artigo por resultados válidos para todo par de continuações, garantias e possibilidades sob multiplicidade e simplificações de previsão sob unicidade, nessa ordem. Isto substitui a prioridade editorial anterior às regiões de adoção única. Mantém-se a decisão de não selecionar nem ponderar equilíbrios. A mesma continuação fechada ancora o contrafactual de regra anterior. Ver [estado da extensão](2026-12-18_ia_diffusion_conjuntos.md#estado).
+
 “Concordo. Vamos adotar a variante de duas datas com h comum.” [Decisão comunicada pela conversa lateral](codex://threads/01a28b77-10ef-7941-9cec-6f42c600d088). O modelo principal de ia_diffusion.Rmd passa a ter necessidades permanentes, troca livre e imediata, duas margens, só a segunda em risco e ganho h de repetir o fornecedor idêntico nas duas políticas. A abertura apenas reduz B. Mantidas a alternativa A, a motivação de Z e a decisão exclusiva de Pequim. A especificação de perda fixa por cliente, a margem única e os exemplos da versão anterior passam a ser históricos. A ordem de trabalho é fechar proposições, obter revisão independente sem ressalvas e então incorporar e conferir o artigo. Ver [estado da incorporação](2026-12-18_ia_diffusion_duas_datas.md#estado).
 
 ### Registro anterior do modelo de uma margem • 18/12/2026

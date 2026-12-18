@@ -46,6 +46,51 @@ def check_envelope(market):
         ip.emit(ip.fmt(n, num(n)/den(n)))
 
 
+def verify_counterexample():
+    """Exact witnesses for Appendix A.5, without isolating all roots."""
+    bf, bo, h, c = map(F, (".84", ".83", ".76", ".384"))
+    mu, e = F(".56"), F(".05")
+    rho = 1 / (2*e)
+    n0 = F(".80")
+
+    def point(B, n):
+        assert 0 < h < B < 1 and B-h <= n <= B
+        p = 1-n
+        loss = n*(B+h-n/2)
+        a = min(F(1), p*loss/c)
+        D = n-n*n/2
+        T = D*(1-a)/a
+        pi = min(F(1), max(F(0), (mu+e-T)/(2*e)))
+        q = pi*p*(1-a)
+        residual = B-h*q/(2-q)-n
+        return p, loss, a, D, T, pi, q, residual
+
+    closed = point(bf, n0)
+    same = point(bo, n0)
+    upper = point(bo, bo)
+    assert closed == tuple(map(F, (".20", ".96", ".50", ".48", ".48", "1", ".10", "0")))
+    assert same[1] == F(".952") and same[2] == F(".1904")/c
+    assert same[4] < mu-e and same[5] == 1 and same[-1] <= -(bf-bo)
+    assert point(bo, bo-h)[-1] > 0
+    assert upper[1] == F(".97525") and upper[3] == F(".48555")
+    assert upper[4] > mu+e and upper[5] == 0 and upper[-1] == 0
+    q = closed[6]
+    lhs = closed[3]*q
+    rhs = closed[5]*closed[2]*(2-q)*(3-q)/(2*rho)
+    assert lhs == F(".048") < rhs == F(".13775")
+    ip.emit("\n## Contraexemplo analítico da seção A.5\n")
+    ip.emit("Z uniforme unitário, margem final 1, B em F e O de 0,84 e 0,83, "
+            "h=0,76, c=0,384, μ=0,56, e=0,05. Comparações com frações exatas, "
+            "exibição arredondada. A segunda linha é previsão, não equilíbrio.\n")
+    ip.emit("| Regime e base | p | perda | a | D | T | π | q | resíduo |")
+    ip.emit("|"+"---|"*9)
+    for label, row in (("F 0,80",closed), ("O 0,80",same), ("O 0,83",upper)):
+        ip.emit("| "+label+" | "+ip.fmt(*row)+" |")
+    ip.emit("\nResíduo na borda inferior aberta e lados esquerdo e direito "
+            "da desigualdade de densidade\n")
+    ip.emit(ip.fmt(point(bo,bo-h)[-1], lhs, rhs))
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Run without -O")
@@ -100,6 +145,15 @@ def main():
     u, = f.eq(F(".70"))
     alternatives = o.eq(F(".70"))
     assert len(alternatives)==3 and [ip.changes(u,w)[2]>0 for w in alternatives]==[False,False,True]
+    ip.emit("\n## Efeitos possíveis em μ=0,70\n")
+    ip.emit("| nO | redução de alinhamento | Δn | ΔU | ΔC |")
+    ip.emit("|---|---|---|---|---|")
+    for w in alternatives:
+        ip.emit("| "+ip.fmt(w[0],u[4]-w[4],w[0]-u[0],*ip.changes(u,w)[1:])+" |")
+    assert alternatives[0][0] < alternatives[1][0] < u[0] < alternatives[2][0]
+    assert alternatives[1][4] < alternatives[0][4] and alternatives[2][4] == 0
+    assert all(w[8]<u[8] for w in alternatives)
+    assert o.L < F(".69") < F(".70") < o.K
 
     fw, ow = hc.check(".29", ".25", ".24", ".28", ".35 .61")
     hc.verify(fw, ow, F(".35"), [(F(".61"),1)], world=True)
@@ -122,6 +176,7 @@ def main():
     u, = fr.eq(F(".60"))
     w, = ore.eq(F(".60"))
     assert u[1]==0 and w[1]==1 and ip.changes(u,w)[2]<0
+    verify_counterexample()
     curves = [*curve("F",f), *curve("O",o)]
     REPORT.parent.mkdir(exist_ok=True)
     FIG.mkdir(exist_ok=True)
