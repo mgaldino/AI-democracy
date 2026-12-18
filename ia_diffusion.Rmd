@@ -18,14 +18,22 @@ header-includes:
   - \clubpenalty=10000
   - \raggedbottom
 abstract: |
-  Is the global diffusion of artificial intelligence shaped by the expectation of future economic coercion? I model how firms choose a supplier before learning whether Washington will condition continued access on diplomatic alignment. A Chinese model that buyers can run locally competes with the American service and insures buyers against its suspension. When insurance dominates, China can gain by financing a release that increases American market share. Washington obtains fewer concessions but may welcome the release. Country data suggest a link between diplomatic distance from the United States and gains in Chinese web traffic share. Testing the mechanism requires observing whether the same buyer becomes more willing to contract with the supplier it feared losing.
+  Is the global diffusion of artificial intelligence shaped by the expectation of future economic coercion? I model how firms choose an AI supplier for a given task before Washington decides whether to condition continued access on diplomatic alignment. Beijing can pay a Chinese developer to release model weights that buyers can run locally. A working alternative can reduce what their government will concede to preserve access to American services while making firms more willing to buy them. I derive conditions under which Beijing finances a release that expands the American market and reduces the concessions Washington obtains. The commercial gain can be large enough for Washington itself to favor release. I use country data on Chinese AI use to show what evidence would be needed to distinguish insurance from substitution.
 ---
 
 Suppose a Brazilian firm is choosing a model to process insurance claims. The American service performs best, but integrating it takes months. If Washington later suspends access during a diplomatic dispute, the firm may have to interrupt payments. Now suppose the firm can keep a Chinese model running on its own servers. It might use that model instead. It might also sign the American contract it had been unwilling to sign.
 
-The distinction matters for the politics of AI diffusion. A country can buy more American technology while becoming less vulnerable to Washington. Beijing may pay to make this possible because it values the concessions Washington can no longer extract. I study which supplier firms choose for a given task. The number of firms using AI can remain constant throughout.
+Is the global diffusion of artificial intelligence shaped by the expectation of future economic coercion? I study which supplier firms choose for a given task. The same firms can use AI throughout. What changes is their willingness to entrust claims processing, for instance, to a supplier whose government may later threaten to cut off access.
 
-Anticipated sanctions can already depress demand for dollar assets (Bianchi and Sosa-Padilla 2025). Why might the rival’s response restore demand for the exposed supplier? The argument connects two accounts of commitment. A monopolist can attract buyers by ensuring they will have a second supplier after they invest (Farrell and Gallini 1988). A hegemon can attract economic partners by limiting its own ability to coerce them (Clayton, Maggiori, and Schreger 2026). Here a rival supplies the protection for its own political purposes. Washington retains full discretion over American contracts.
+The competition to supply AI and the competition for influence over its users can pull governments in different directions. Beijing may pay a Chinese developer to release its model weights, the numerical parameters that allow buyers with the requisite software and hardware to run the model themselves. A second subscription would still depend on another supplier's cooperation. A working local copy can remain available even if both suppliers stop serving Brazil.
+
+For a given number of American contracts, the less Brazilian firms stand to lose from a cutoff, the less Brazil's government will concede to avert it. Washington may decide that the concession is too small to justify making a demand. Anticipating this, firms may sign more American contracts. The Chinese model can win business for its American competitor even if those firms never have to use their backup.
+
+Why would Beijing pay for this outcome? It values the reduction in Brazilian alignment with Washington. And why might Washington welcome it? The new business can be worth more than the opportunity to extract concessions. The two governments can thus favor the same release for different reasons.
+
+An outside patron can strengthen a weaker state's bargaining position in an existing relationship (Cooley and Nexon 2020, Lyra and Galdino 2026). How does the prospect of that support affect the decision to enter the relationship? A dominant power can attract partners by limiting its own discretion (Ikenberry 1998, Clayton, Maggiori, and Schreger 2026), much as a supplier can reassure buyers by inviting competition (Shepard 1987, Farrell and Gallini 1988). Here a rival pays for the protection precisely because it wants to weaken the dominant power's bargaining position. Washington remains free to suspend service.
+
+Open models may already limit American leverage by taking over routine tasks while firms reserve more demanding work for American models (Bessler 2026). My argument concerns the same task. The ability to do it locally can tip the initial purchase in favor of the American service.
 
 ## A market in which both governments favor release
 
@@ -124,15 +132,50 @@ and opposes it above. The threshold is $1.68$ in the illustration. Only Beijing 
 
 **Multiple equilibria.** Confidence can sustain itself when a larger customer base makes suspension costly enough to deter a demand. At $\mu=1.20$, for example, both $0.40$ and $0.628$ solve the closed-weight equation. At the lower share every administration demands alignment. At the higher share none does. An intermediate solution near $0.5444$ yields expected alignment of $0.1211$. With open weights the unique share is $0.56$. Only the lowest of these three closed-weight forecasts induces Beijing to pay. Appendix A.6 establishes that these are all the solutions. The model assigns no probabilities to these equilibria and makes no selection by country.
 
-## What would distinguish insurance from substitution?
+## What can country data tell us about AI diffusion?
 
-Wang and Siler-Evans (2026) track web traffic in 135 countries and report larger gains for Chinese models in several countries close to Beijing. Microsoft AI Economy Institute (2026) reports high DeepSeek penetration in Russia and Iran. Both current restrictions and the price of access can explain these patterns. Neither measure records local downloads of weights.
+Suppose the Brazilian insurer signs the American contract and never uses its backup. Visits to Chinese websites would reveal neither the insurer's fallback nor any concession Brazil avoided.
 
-I digitized both maps and asked which countries fall above the lowest band. A one-standard-deviation increase in diplomatic distance from the United States is associated with a 23.1 percentage point increase in the probability of a moderate or large gain in Chinese traffic share (95% interval 7.9 to 38.3, $N=109$). For DeepSeek's market share above 5%, the estimate is 8.2 points ($-5.6$ to 21.9, $N=136$).^[Linear probability models control for log [GDP per capita](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD) and continent. Distance is the absolute gap in [UN General Assembly ideal points](https://doi.org/10.7910/DVN/LEJUQZ) on final votes, scaled by its standard deviation across the 105 countries in both samples. Income and votes are from 2023. I exclude the United States and China. Intervals use HC3 standard errors and omit map-reading uncertainty.] Removing Russia and Belarus from the first comparison reduces the estimate to 17.7 points ($-0.4$ to 35.8). Voting distance need not reflect buyers' beliefs about future coercion.
+Do Chinese models gain more ground in countries diplomatically distant from the United States? RAND maps the change in Chinese providers' share of each country's traffic to the language model websites it tracks around the release of DeepSeek R1 (Wang and Siler-Evans 2026, Figure 2). Microsoft AI Economy Institute (2026, 10) reports the level of DeepSeek's share in 2025. I recovered 114 and 145 country classifications, respectively.
 
-A test of anticipation should begin where American services remain available. Compare firms facing similar prices and technical requirements but different perceived risks of a future political cutoff. Measure those beliefs before contracting. Distinguish the origin of the model from control of its infrastructure. Gao et al. (2026) find that Chinese firms more exposed to state priorities also lagged in adopting Llama 2, an American model with accessible weights. Domestic incentives and data security can matter independently of service continuity.
+\begin{table}[!ht]
+\centering
+\caption{Diplomatic distance from the United States and Chinese AI use by country}
+\small
+\begin{tabular}{@{}lrr rr@{}}
+\toprule
+& \multicolumn{2}{c}{RAND: Chinese traffic gains} & \multicolumn{2}{c}{Microsoft: DeepSeek share} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Sample & Estimate [95\% CI] & $N$ & Estimate [95\% CI] & $N$ \\
+\midrule
+All eligible countries & 23.1 [7.9, 38.3] & 109 & 8.2 [$-5.6$, 21.9] & 136 \\
+Both maps & 23.2 [7.1, 39.4] & 105 & 6.0 [$-14.3$, 26.3] & 105 \\
+Listed by OpenAI & 17.7 [$-0.4$, 35.8] & 107 & 4.4 [$-12.8$, 21.7] & 133 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}\footnotesize
+Entries are percentage points per standard deviation of diplomatic distance. The outcomes are a moderate or large gain in Chinese traffic share (RAND) and a DeepSeek share above 5\% (Microsoft). Each linear probability model controls for log GDP per capita and continent. I exclude the United States and China. The 95\% confidence intervals use HC3 standard errors and omit uncertainty in reading the maps.
+\end{minipage}
+\end{table}
 
-The decisive comparison follows the same buyer and task. A firm might use a cheap Chinese model for routine work and an American model for difficult cases (Bessler 2026). Insurance predicts something more specific. A firm that gains a tested local fallback may become willing to buy the American service for the very task the fallback can perform. Identifying the political return to Beijing would then require separate evidence on Washington's demands and the concessions it obtains.
+In the RAND sample, a country one standard deviation farther from the United States is 23.1 percentage points more likely to record a moderate or large gain, conditional on income and continent (Table 2).^[Distance is the absolute gap in [UN General Assembly ideal points](https://doi.org/10.7910/DVN/LEJUQZ) on final votes, scaled by its standard deviation across the 105 countries in both samples. Votes and [GDP per capita](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD) are from 2023.] The estimate changes little on the common sample. Excluding Russia and Belarus brings it down to 17.7 points and the interval includes zero. Those countries and, in the Microsoft sample, Iran are absent from [OpenAI's list of supported countries](https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories) in December 2026. The list cannot establish which services were available in 2025. All three estimates for DeepSeek's share are imprecise.
+
+Anticipated sanctions can depress demand for assets such as dollar securities (Bianchi and Sosa-Padilla 2025). Here, restrictions already in force could explain the pattern even if firms never anticipated a cutoff. Voting distance measures neither buyers' beliefs nor the value Washington places on a country's alignment. Domestic policy also matters. Gao et al. (2026) find that Chinese firms more exposed to state priorities were slower to adopt Llama 2, an American model with accessible weights.
+
+**Testing the insurance mechanism.** Start with firms that can still buy the American service. Before they contract, elicit both the probability they assign to a political cutoff and the loss they expect if it occurs. A download alone says little about that loss. Could the insurer process the same claims on infrastructure it would retain after a suspension?
+
+One could randomly assign firms to receive help setting up and testing a local copy either immediately or after their procurement decision. Compare the two groups' purchases of the American service for the same task at the same prices. In the model, a working copy can increase American sales where insurance outweighs competition. Where buyers expect uninterrupted access under either policy, only competition remains.
+
+Randomization identifies the effect of early assistance. Attributing it to insurance requires ruling out other benefits, such as skills that also ease integration of the American service. To study deterrence, we would need evidence on the prevalence of working alternatives, the demands Washington considered and the concessions it obtained. Beijing's net gain also depends on how it values the alignment avoided relative to the cost of release.
+
+## Conclusion
+
+China can gain politically from releasing an AI model even when American firms win more contracts as a result. By making it easier for buyers to keep operating after a cutoff, Beijing can reduce the concessions Washington obtains. Washington may welcome the intervention if the new business is worth more than the lost opportunity to exert pressure.
+
+American market share can therefore grow precisely because buyers depend less on continued American permission. The critical feature of open weights is what buyers can do with them after a suspension. If the same restriction cuts off the computing infrastructure they need, the weights offer little protection.
+
+Great-power competition can thus facilitate economic integration with the dominant power by reducing the risks associated with dependence on it. In the bilateral AI market studied here, the option to leave can make firms more willing to enter.
 
 ## References
 
@@ -146,11 +189,19 @@ Bianchi, Javier, and César Sosa-Padilla. 2025. “[International Sanctions and 
 
 Clayton, Christopher, Matteo Maggiori, and Jesse Schreger. 2026. “[A Theory of Economic Coercion and Fragmentation](https://doi.org/10.1086/744505).” *Journal of Political Economy*, forthcoming.
 
+Cooley, Alexander, and Daniel Nexon. 2020. [*Exit from Hegemony: The Unraveling of the American Global Order*](https://academic.oup.com/book/33586). Oxford University Press.
+
 Farrell, Joseph, and Nancy T. Gallini. 1988. “[Second-Sourcing as a Commitment: Monopoly Incentives to Attract Competition](https://doi.org/10.2307/1886069).” *Quarterly Journal of Economics* 103 (4), 673–694.
 
 Gao, Zhenyu, Wenxi Jiang, Haohan Ren, Kemin Wang, and Yuezhi Wu. 2026. “[AI Sovereignty](https://www.voxchina.org/show-3-493.html).” *VoxChina*, December 16. [Working paper](https://www.aof.org.hk/docs/default-source/hkimr/conference-workshop/the-16th-annual-international-conference-on-the-chinese-economy/37-yuezhi-wu_zhenyu-gao_wenxi-jiang_haohan-ren_kemin-wang.pdf), November 2025.
 
+Ikenberry, G. John. 1998. “[Institutions, Strategic Restraint, and the Persistence of American Postwar Order](https://doi.org/10.2307/2539338).” *International Security* 23 (3), 43–78.
+
+Lyra, Rodrigo, and Manoel Galdino. 2026. “[When Weak States Win: A Supermodular Game-Theoretic Account of the 2006 Bolivia–Brazil Gas Crisis](https://doi.org/10.1590/0034-7329202600103).” *Revista Brasileira de Política Internacional* 69 (1).
+
 Microsoft AI Economy Institute. 2026. [*Global AI Adoption in 2025: A Widening Digital Divide*](https://www.microsoft.com/en-us/research/wp-content/uploads/2026/01/Microsoft-AI-Diffusion-Report-2025-H2.pdf). Microsoft, January.
+
+Shepard, Andrea. 1987. “[Licensing to Enhance Demand for New Technologies](https://doi.org/10.2307/2555601).” *RAND Journal of Economics* 18 (3), 360–368.
 
 Wang, Austin Horng-En, and Kyle Siler-Evans. 2026. [*U.S.-China Competition for Artificial Intelligence Markets: Analyzing Global Use Patterns of Large Language Models*](https://www.rand.org/pubs/research_reports/RRA4355-1.html). RAND, RR-A4355-1.
 
