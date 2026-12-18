@@ -1,0 +1,221 @@
+% A partir da raiz: sh model/compilar_ia_fronteira.sh
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=0.93]{helvet}
+\usepackage[a4paper,left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt,headsep=9mm]{geometry}
+\usepackage{booktabs,tabularx,graphicx,xcolor,colortbl,fancyhdr}
+\usepackage[unicode,hidelinks,pdftitle={Limites da expansão americana}]{hyperref}
+\definecolor{navy}{HTML}{183452}
+\definecolor{sea}{HTML}{00695E}
+\definecolor{fog}{HTML}{EBF4F2}
+\definecolor{ink}{HTML}{1F2934}
+\definecolor{muted}{HTML}{485D70}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{sea}\sffamily\footnotesize\bfseries ECONOMIA POLÍTICA DA IA}
+\fancyhead[R]{\color{muted}\sffamily\footnotesize Mercado, risco e estática comparativa}
+\fancyfoot[L]{\sffamily\color{muted}\footnotesize Relatório analítico \enspace / \enspace 18 de dezembro de 2026}
+\fancyfoot[R]{\sffamily\color{sea}\bfseries\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\setlength\parindent{0pt}
+\setlength\parskip{4pt}
+\setlength\emergencystretch{2em}
+\renewcommand{\arraystretch}{1.18}
+\raggedbottom
+\newcommand{\titlepagex}[2]{\phantomsection\pdfbookmark[1]{#2}{p#1}{\sffamily\bfseries\Large\color{navy}\textcolor{sea}{#1}\enspace #2\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\smallskip{\sffamily\color{sea}\bfseries #1\par}\nopagebreak}
+\newcommand{\capx}[1]{\par{\sffamily\small\color{muted}#1\par}\nopagebreak}
+\newcommand{\boxx}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\colorbox{fog}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{navy}#1}}\par\endgroup\smallskip}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\pr}{\Pr}
+\begin{document}
+\color{ink}
+\titlepagex{1}{Quão restritiva é a expansão americana?}
+\boxx{A abertura chinesa pode aumentar as compras americanas com 43,25\% de adoção inicial e 17,97\% de risco de corte. Os dois governos ganham nesse exemplo. No modelo bilateral atual, a expansão financiada exige menos de 60\% de adoção inicial e mais de 12,80\% de risco. Esses limites são necessários, sem garantia de que sejam os melhores possíveis.}
+
+\sub{Compare duas seguradoras na mesma economia}
+Antes da publicação, 47\% das firmas prefeririam o serviço americano se o acesso fosse seguro. O risco de corte afasta as firmas que menos precisam da tecnologia superior. Uma seguradora que precisa de muitas tarefas permanece com os EUA. Outra, com menor necessidade, escolhe a China para acumular experiência com um serviço que poderá usar amanhã. A participação americana fica em 43,25\%.
+
+A abertura reduz para 44\% a parcela que preferiria os EUA com acesso seguro. Mas a perda brasileira em caso de corte cai para uma dada clientela. Washington desiste de exigir alinhamento e o acesso fica seguro. Firmas entre os percentis 43,25 e 44 da distribuição de tipos passam a contratar nos EUA. A vantagem de 0,75 ponto percentual vem de recuperar 3,75 pontos de adoção e perder três na concorrência.
+\begin{center}\small
+\begin{tabular}{lrrrrr}
+\toprule
+Caso & $n_F$ & $q_F$ & $n_O$ & $\Delta U$ & $\Delta_C$\\
+\midrule
+Anterior & 20,01\% & 60,78\% & 21,00\% & $+0{,}00534$ & $+0{,}02405$\\
+\rowcolor{fog}Menos risco & 43,25\% & 17,97\% & 44,00\% & $+0{,}00981$ & $+0{,}00090$\\
+Quase metade & 49,22\% & 37,62\% & 50,00\% & $+0{,}00179$ & $+0{,}03545$\\
+Maioria & 50,86\% & 38,45\% & 51,00\% & $-0{,}00903$ & $+0{,}01057$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\capx{Tabela 1. Exemplos com equilíbrio único nas duas políticas. Adoção entre todas as firmas antes da eleição. Risco incondicional de suspensão de um contrato americano. Ganhos de Washington e Pequim com publicação. Em todos, $q_O=0$ e Pequim publica. Entre linhas mudam os parâmetros da Tabela 3. Dentro de cada linha a abertura só reduz $B$.}
+
+\sub{O que restringe o resultado}
+\textbf{Mercado.} A participação de 20\% do exemplo anterior não era necessária. O exemplo de maioria mostra que os EUA podem começar acima de 50\%. A prova da p.~4 exclui 60\% ou mais. A condição se aplica à participação efetiva fechada, não à fatia potencial se o acesso fosse seguro.
+
+\textbf{Risco.} Se todos os governos exigem alinhamento antes da abertura, o risco precisa superar 23,67\%. Se a eleição decide se haverá exigência, o piso pode ser menor. Se o custo de publicação for coberto por outros mercados, o ganho local de adoção pode existir com risco arbitrariamente pequeno. Nesse limite o ganho também desaparece.
+
+\textbf{Escopo.} Os exemplos demonstram possibilidade. O tamanho das faixas políticas e a sustentabilidade financeira da publicação importam tanto quanto o sinal.
+\newpage
+
+\titlepagex{2}{A conta da firma e a restrição comercial}
+\sub{Ambiente e notação}
+As duas datas têm o mesmo peso. A firma precisa das mesmas $9-x$ unidades de tarefas em ambas, com $x$ uniforme em $[0,1]$. Os serviços americano e chinês cobrem nove e oito unidades. Cada tarefa poupa um. A assinatura americana custa $1-B_j$ a mais. O ganho corrente relativo é $B_j-x$. Com pesos fechados ($F$) ou abertos ($O$), repetir o fornecedor rende o mesmo ganho de experiência $h$. A troca é livre. A abertura só melhora o preço líquido chinês, com $0<h<B_O<B_F<1$.
+
+Se $g=B_j-x$, a diferença de começar nos EUA é $g+(1-q)[\max(g+h,0)-\max(g,h)]-qh$. Para $|g|\le h$ ela é $(2-q)g-qh$. Fora dessa região tem o sinal de $g$. A firma marginal tem $g=hq/(2-q)$. Com acesso, os clientes de cada fornecedor permanecem. Cada cliente americano perde $g+h$ no corte. Portanto
+\[
+n_j=B_j-h f(q_j),\qquad f(q)=\frac{q}{2-q},\qquad
+\mathcal L_j(n)=n(B_j+h)-n^2/2.
+\]
+$\mathcal L$ integra os clientes $x\le n$. Denote por $d=B_F-B_O$ a perda comercial com acesso seguro e por $\Delta n=n_O-n_F$ a expansão líquida. Por subtração,
+\[
+\boxed{\ \Delta n=h[f(q_F)-f(q_O)]-d.\ }
+\]
+\sub{Proposição 1. O risco necessário depende do ganho desejado}
+Para ganhar pelo menos $z\ge0$ de participação é necessário
+\[
+ q_F\ge\frac{2(d+z)}{h+d+z}.
+\]
+A desigualdade é estrita para um ganho estritamente maior que $z$. Se $q_O=0$, o teste é também suficiente para as probabilidades de equilíbrio dadas. Basta inverter $f$ e usar $f(q_O)\ge0$. Enquanto houver risco residual, some $hf(q_O)$ a $d+z$ no numerador e no denominador antes de aplicar a inversão.
+
+\begin{center}\small
+\begin{tabular}{lrrrrr}
+\toprule
+Caso & $d$ & $h$ & Empate & Ganho de 1 pp & Ganho de 5 pp\\
+\midrule
+Anterior & 0,06 & 0,16 & 54,55\% & 60,87\% & 81,48\%\\
+Menos risco & 0,03 & 0,38 & 14,63\% & 19,05\% & 34,78\%\\
+Maioria & 0,02 & 0,09 & 36,36\% & 50,00\% & 87,50\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+\capx{Tabela 2. Risco inicial mínimo pela demanda se a abertura eliminar todo o risco. Pontos percentuais (pp) de todas as firmas. Os incentivos dos governos impõem outras restrições.}
+
+A relação decisiva para uma expansão é $d/h$. Quanto maior o desconto chinês em relação ao valor da experiência específica, mais compradores precisam ter sido afastados pelo risco. Esta é uma condição sobre os equilíbrios. Ao variar $h$ ou $d$, as probabilidades também podem mudar.
+\newpage
+
+\titlepagex{3}{O limite imposto pelos governos}
+\sub{Sequência e hipóteses da prova}
+A eleição revela $\beta=\mu+\varepsilon$, com $\varepsilon$ uniforme em $[-e,e]$, $e=0{,}05$, $\mu\ge e$. Cada margem por cliente servido é um. Após uma exigência, o parceiro escolhe alinhamento $a$ a custo $ca^2/2$, $c>0$. A certificação falha com probabilidade $1-a$. Na falha, Washington prefere pagar o custo político $Z$ de uma exceção se $Z\le n$. A margem da primeira data já foi recebida. Com $Z$ independente e uniforme em $[0,1]$, defina
+\[
+p=1-n,\quad D=n-n^2/2,\quad a=\min\{1,p\mathcal L/c\},\quad T=D(1-a)/a .
+\]
+$p$ é a probabilidade de corte após falha, $D$ o custo esperado após falha. Sob exigência, o parceiro minimiza $ca^2/2+(1-a)p\mathcal L$. Sem ela escolhe zero. Washington exige quando $\beta>T$. Assim
+\[
+\pi=[(\mu+e-T)/(2e)]_0^1,\quad Q=p(1-a),\quad q=\pi Q,\quad A=\pi a .
+\]
+A notação indica truncamento em $[0,1]$. Adote $T=\infty$ se $a=0$. Usamos unicidade nas duas políticas. O resíduo $G_j(s)-s=B_j-hf(q_j(s))-s$ é contínuo, não negativo em $B_j-h$ e não positivo em $B_j$. Logo é positivo abaixo da raiz e negativo acima.
+
+\sub{Proposição 2. Quanta reação política é necessária?}
+Suponha expansão. Escreva $n=n_F$, $q=q_F$, $t=B_F-n=hq/(2-q)>d$, $K=h+t+n/2$. Na mesma participação $n$, a queda da frequência de exigência não pode exceder $(T_O-T_F)/(2e)$ quando essa diferença é positiva. Como $Q_O\ge Q_F$ e $n<n_O$, o teste de resíduo dá
+\[
+\frac{2hd}{(h+t)(h+t-d)}
+=q-\frac{2(t-d)}{h+t-d}
+<q-q_O(n)\le p(1-a_F)\frac{T_O(n)-T_F(n)}{2e}.
+\]
+Aqui $q>0$ exclui saturação de $a_F$. Como $a_O(n)=a_F(n)(K-d)/K$, o aumento de $T$ é $Dd/[a_F(K-d)]$. Cancelar $d$ dá
+\[
+p T_F>\frac{4eh(K-d)}{(h+t)(h+t-d)}
+\ge 2e(2-q)\left(1+\frac{n(2-q)}{4h}\right)>e(2-q)(3-q).
+\]
+A última passagem usa $n/h>2(1-q)/(2-q)$, pois $B_F>h$. Esse limite decorre da resposta finita da probabilidade eleitoral à melhora da alternativa chinesa. Como $q=A_F pT_F/D$,
+\[
+\boxed{Dq> e A_F(2-q)(3-q).}
+\]
+O teste é individual por parceiro, mesmo que a decisão de financiar a publicação seja mundial. A transferência para a desenvolvedora e o custo fiscal entram na página 5.
+\newpage
+\titlepagex{4}{Por que uma participação muito alta impede a expansão}
+\boxx{Proposição 3. Sob as hipóteses das pp.~2--3, se a publicação aumenta a adoção americana entre dois equilíbrios únicos, então $n_F<0{,}60$. A prova independe de quem paga pela publicação.}
+
+\sub{A ideia da prova}
+Compare mercados mantendo constante a distância entre a participação potencial e a efetiva. Essa distância fixa o risco que tornaria o comprador marginal indiferente. Se a base já é muito grande, deslocar as duas participações para cima protege tantas vendas que Washington não consegue produzir o aumento do risco que a expansão paradoxal exigiria.
+
+\sub{1. Uma limitação sobre a resposta do parceiro}
+Suponha $n=n_F\ge0{,}60$. Então $q\le p\le0{,}40$ e $pD=(p-p^3)/2\le0{,}168$. Pela p.~3, $pT_F>0{,}208$ e $pT_F>0{,}16+0{,}0384/h$. Logo
+\[
+ a_F=\frac{pD}{pD+pT_F}
+ <\min\left\{\frac{0{,}168}{0{,}376},\ \frac{0{,}168h}{0{,}328h+0{,}0384}\right\}.
+\]
+\sub{2. Uma comparação mantendo a distância fixa}
+Ponha $\delta=B_O-n_O\in[0,t)$. Percorra $s$ de $n_O$ a $n_O+d$, com $B=s+\delta$. Na ponta esquerda o risco é $q_O$. À direita, a previsão $s=n_O+d$ está acima de $n_F$ e até $B_F$. O resíduo fechado é negativo. Como a distância é a mesma, o risco teria de ser estritamente maior que $q_O$.
+
+Na trajetória, escreva $p_s=1-s$, $D_s=s-s^2/2$ e $z=h+\delta$. A resposta antes do truncamento é $a(s)=s(1-s)(s/2+z)/c$. Ela é menor que ou igual a $(10/9)a_F$. De fato, em $s=n$ substituir $t$ por $\delta$ reduz a resposta. De $n$ até $2/3$, quando esse trecho existe, $s(1-s)$ cai e $(s/2+z)$ cresce por um fator no máximo $(2/3)/0{,}60$. A partir de $2/3$, $a$ decresce. Logo $a(s)<1/2$. Assim $Q'=-(1-a)-p_s a'<-1+2a<0$, pois $a'/a>-1/p_s$.
+
+\sub{3. A frequência de exigência também não cresce}
+Temos $T'>0$ se $J=(D_s/p_s)a'/a<1-a$. Por derivação,
+\[
+J=\frac{2-s}{2p_s}W,\qquad W=1-\frac{s}{p_s}+\frac{s}{s+2z}.
+\]
+Como $W\le1/2$ e $W'\le -1/p_s^2+1/(4s)$, vale $2p_s^2J'=W+(2-s)p_s W'<0$. Substituir $s=0{,}60$ e $z=h$ fornece
+\[
+J\le\frac{0{,}875(0{,}60-2h)}{0{,}60+2h}
+<1-\frac{10}{9}\frac{0{,}168h}{0{,}328h+0{,}0384}\le1-a(s).
+\]
+A desigualdade estrita resulta de multiplicar pelos denominadores positivos e obter $0{,}00288+0{,}0566h+(257/300)h^2>0$. Assim $\pi$ não cresce e $Q$ cai. O risco $\pi Q$ não pode subir, contradizendo o passo 2. \hfill$\square$
+\newpage
+
+\titlepagex{5}{Quem paga e quão estreita é a região}
+\sub{Publicação financiada por um único parceiro}
+Pequim paga $C=0{,}12$ se o valor do alinhamento evitado, $v(A_F-A_O)$ com $v=0{,}60$, exceder esse custo. Assim $A_F>0{,}20$. Pela p.~4, $D<0{,}42$ e $p>0{,}40$. A p.~3 implica
+\[
+0{,}42q>0{,}01(2-q)(3-q)\quad\Longrightarrow\quad
+q>\frac{47-\sqrt{2185}}2\simeq0{,}128008 .
+\]
+Esse piso não se aplica a cada país quando a China paga uma só vez e soma os benefícios mundiais. Se o mesmo custo fosse coberto por outros países, o parceiro local poderia ter risco inicial muito menor.
+
+\sub{Exigência certa antes da publicação}
+Mesmo sem financiamento bilateral, se $\pi_F=1$, então $A_F=1-q/p\ge1-q/0{,}40$. Para $q<0{,}40$ o teste passa a
+\[
+0{,}42q>0{,}05(1-q/0{,}40)(2-q)(3-q).
+\]
+O lado direito é decrescente no intervalo. O cruzamento é $0{,}236741$. Para $q\ge0{,}40$ esse piso já é satisfeito. A distinção entre exigência certa e risco de interrupção é substantiva. No segundo exemplo da Tabela 1, $\pi_F=51{,}82\%$, o parceiro concederia 0,389 aproximadamente se houvesse exigência, e o risco incondicional é 17,97\%.
+
+\sub{Os dois governos preferem a abertura?}
+Washington recebe $U=2n+V$ com $V=a\pi(\mu+e-e\pi-T)$. A abertura beneficia Washington quando $2\Delta n>V_F-V_O$. Sob exigência certa em F e nenhuma em O, $V_F=a_F(\mu-T_F)\ge a_F e$. Se também há financiamento bilateral, $\Delta n>0{,}005$ é necessário para ganho americano. No exemplo de maioria, a expansão de 0,14 ponto não basta.
+\begin{center}\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Caso & $B_F$ & $B_O$ & $h$ & $c$ & $\mu$ & $\pi_F$\\
+\midrule
+Anterior & 0,27 & 0,21 & 0,16 & 0,22 & 0,6300 & 100\%\\
+Menos risco & 0,47 & 0,44 & 0,38 & 0,40 & 0,5345 & 51,82\%\\
+Quase metade & 0,52 & 0,50 & 0,12 & 0,38 & 1,1145 & 100\%\\
+Maioria & 0,53 & 0,51 & 0,09 & 0,42 & 1,4180 & 100\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+\capx{Tabela 3. Parâmetros da Tabela 1. Apenas $B$ muda com a política. O custo de alinhamento é $ca^2/2$.}
+
+Nos dois últimos exemplos, as faixas de exigência certa em F e nenhuma em O, com unicidade, são estreitas. Com limites arredondados, são $(1{,}113678,1{,}115541]$ e $(1{,}416923,1{,}419796)$. No caso de menor risco, reduzir $\mu$ de 0,5345 para 0,5340 torna o financiamento deficitário. Aumentar para 0,5352 produz três raízes em F. Nenhuma probabilidade foi atribuída a elas.
+\newpage
+
+\titlepagex{6}{Estática comparativa e riscos pequenos}
+\sub{No manuscrito e na variante}
+O manuscrito compara as políticas de acesso e varia o valor estratégico $\mu$ e a perda aberta por suspensão. A Proposição 2 distingue mudanças de regime de trechos constantes. O Corolário 2 examina os pesos dos países. Na variante, a perda por suspensão é endógena. O parâmetro $h$ desta nota é o ganho de experiência, e $e$ é a meia largura eleitoral.
+
+Mantendo a tecnologia, $c$ e a distribuição dos choques fixos, elevar $\mu$ aumenta fracamente a probabilidade de exigência a cada previsão. A demanda prevista cai fracamente. Pela regra do sinal do resíduo (p.~3), a adoção de equilíbrio cai fracamente entre quaisquer dois valores com adoção única no regime considerado. No interior regular com exigência parcial, escreva $n=G(n,\mu)$. Então
+\[
+\frac{dn}{d\mu}=-\frac{hQ}{e(2-q)^2(1-G_n)}<0 .
+\]
+A unicidade e o cruzamento regular implicam $1-G_n>0$. Nos trechos com exigência certa ou ausente, $n$ é constante. Não se segue monotonicidade da diferença $n_O-n_F$. Quando todos exigem em F e ninguém em O, $\partial\Delta U/\partial\mu=-a_F$ e $\partial\Delta_C/\partial\mu=0$ enquanto as decisões persistem.
+
+\sub{Sem custo bilateral a cobrir, não há piso universal positivo}
+Inverta a probabilidade de exigência na região parcial. Para $r<n<B$, sendo $r$ a raiz com exigência certa, escreva
+\[
+M(n,B)=T(n,B)-e+2e\,\frac{2(B-n)}{(h+B-n)Q(n,B)},\qquad
+\mu=M(n,B).
+\]
+Ponha $B_O=0{,}44$, $h=0{,}38$, $c=0{,}40$ e $\mu=M(B_O,B_O)\simeq0{,}53537143$. A raiz aberta é $B_O$. A curva tem um só ponto crítico interior, um máximo, e o outro extremo está estritamente acima de $\mu$. No ponto seguro,
+\[
+M_n=-0{,}214144,\quad M_B=-0{,}056741,\quad
+dn/dB=-M_B/M_n\simeq-0{,}265 .
+\]
+A derivada é do lado de exigência parcial. Ao tomar $B_F=B_O+d$ com $d>0$ pequeno, o limiar de acesso seguro cai, pois $M_n+M_B<0$. Pelo teorema da função implícita há solução parcial local. Não surge outra raiz para $d$ pequeno, pois qualquer sequência de raízes adicionais teria de convergir à única raiz aberta por continuidade e compacidade, e a curva local é estritamente decrescente. Logo $\Delta n\simeq0{,}265d>0$ e $q_F\to0$. O ganho político de Pequim também tende a zero. Para $d=0{,}001$, o risco é 0,667\%, o ganho comercial é 0,027 ponto percentual e o saldo chinês é $-0{,}1158$.
+
+\sub{Verificação e reprodução}
+{\small A busca exploratória não estima prevalência nem certifica ótimos. O cálculo final isola raízes por Descartes e bisseção racional até $10^{-16}$, contando extremos e raízes interiores de $M$, com resíduos de adoção até $10^{-12}$. Limites arredondados. Da raiz execute \textsf{python3 -B model/ia\_fronteira.py} e \textsf{sh model/compilar\_ia\_fronteira.sh}. A busca opcional usa \textsf{model/ia\_fronteira\_busca.py}. Tabelas transcritas das contas. Nenhuma calibração empírica.\par}
+\end{document}

@@ -1,0 +1,303 @@
+ECONOMIA POLÍTICA DA IA                                                       Mercado, risco e estática comparativa
+
+
+
+1 Quão restritiva é a expansão americana?
+
+  A abertura chinesa pode aumentar as compras americanas com 43,25% de adoção inicial e
+  17,97% de risco de corte. Os dois governos ganham nesse exemplo. No modelo bilateral
+  atual, a expansão financiada exige menos de 60% de adoção inicial e mais de 12,80% de risco.
+  Esses limites são necessários, sem garantia de que sejam os melhores possíveis.
+
+Compare duas seguradoras na mesma economia
+Antes da publicação, 47% das firmas prefeririam o serviço americano se o acesso fosse seguro.
+O risco de corte afasta as firmas que menos precisam da tecnologia superior. Uma seguradora
+que precisa de muitas tarefas permanece com os EUA. Outra, com menor necessidade, escolhe
+a China para acumular experiência com um serviço que poderá usar amanhã. A participação
+americana fica em 43,25%.
+A abertura reduz para 44% a parcela que preferiria os EUA com acesso seguro. Mas a perda
+brasileira em caso de corte cai para uma dada clientela. Washington desiste de exigir alinhamento
+e o acesso fica seguro. Firmas entre os percentis 43,25 e 44 da distribuição de tipos passam a
+contratar nos EUA. A vantagem de 0,75 ponto percentual vem de recuperar 3,75 pontos de adoção
+e perder três na concorrência.
+
+                     Caso                      nF       qF      nO         ∆U            ∆C
+                     Anterior           20,01%      60,78%   21,00%   +0,00534    +0,02405
+                     Menos risco        43,25%      17,97%   44,00%   +0,00981    +0,00090
+                     Quase metade       49,22%      37,62%   50,00%   +0,00179    +0,03545
+                     Maioria            50,86%      38,45%   51,00%   −0,00903    +0,01057
+
+Tabela 1. Exemplos com equilíbrio único nas duas políticas. Adoção entre todas as firmas antes da eleição. Risco
+incondicional de suspensão de um contrato americano. Ganhos de Washington e Pequim com publicação. Em
+todos, qO = 0 e Pequim publica. Entre linhas mudam os parâmetros da Tabela 3. Dentro de cada linha a abertura
+só reduz B.
+
+O que restringe o resultado
+Mercado. A participação de 20% do exemplo anterior não era necessária. O exemplo de maioria
+mostra que os EUA podem começar acima de 50%. A prova da p. 4 exclui 60% ou mais. A
+condição se aplica à participação efetiva fechada, não à fatia potencial se o acesso fosse seguro.
+Risco. Se todos os governos exigem alinhamento antes da abertura, o risco precisa superar
+23,67%. Se a eleição decide se haverá exigência, o piso pode ser menor. Se o custo de publicação
+for coberto por outros mercados, o ganho local de adoção pode existir com risco arbitrariamente
+pequeno. Nesse limite o ganho também desaparece.
+Escopo. Os exemplos demonstram possibilidade. O tamanho das faixas políticas e a sustentabili-
+dade financeira da publicação importam tanto quanto o sinal.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                     1
+ECONOMIA POLÍTICA DA IA                                                                Mercado, risco e estática comparativa
+
+
+
+2 A conta da firma e a restrição comercial
+Ambiente e notação
+As duas datas têm o mesmo peso. A firma precisa das mesmas 9 − x unidades de tarefas em
+ambas, com x uniforme em [0, 1]. Os serviços americano e chinês cobrem nove e oito unidades.
+Cada tarefa poupa um. A assinatura americana custa 1 − Bj a mais. O ganho corrente relativo
+é Bj − x. Com pesos fechados (F) ou abertos (O), repetir o fornecedor rende o mesmo ganho de
+experiência h. A troca é livre. A abertura só melhora o preço líquido chinês, com 0 < h < BO <
+BF < 1.
+Se g = Bj − x, a diferença de começar nos EUA é g + (1 − q)[max( g + h, 0) − max( g, h)] − qh.
+Para | g| ≤ h ela é (2 − q) g − qh. Fora dessa região tem o sinal de g. A firma marginal tem
+g = hq/(2 − q). Com acesso, os clientes de cada fornecedor permanecem. Cada cliente americano
+perde g + h no corte. Portanto
+                                                              q
+                  n j = B j − h f ( q j ),         f (q) =       ,        L j (n) = n( Bj + h) − n2 /2.
+                                                             2−q
+
+L integra os clientes x ≤ n. Denote por d = BF − BO a perda comercial com acesso seguro e por
+∆n = nO − n F a expansão líquida. Por subtração,
+
+                                                 ∆n = h[ f (q F ) − f (qO )] − d.
+
+
+Proposição 1. O risco necessário depende do ganho desejado
+Para ganhar pelo menos z ≥ 0 de participação é necessário
+
+                                                               2( d + z )
+                                                        qF ≥              .
+                                                               h+d+z
+A desigualdade é estrita para um ganho estritamente maior que z. Se qO = 0, o teste é também
+suficiente para as probabilidades de equilíbrio dadas. Basta inverter f e usar f (qO ) ≥ 0. Enquanto
+houver risco residual, some h f (qO ) a d + z no numerador e no denominador antes de aplicar a
+inversão.
+
+                   Caso                      d      h    Empate      Ganho de 1 pp     Ganho de 5 pp
+                   Anterior           0,06       0,16    54,55%               60,87%           81,48%
+                   Menos risco        0,03       0,38    14,63%               19,05%           34,78%
+                   Maioria            0,02       0,09    36,36%               50,00%           87,50%
+
+
+Tabela 2. Risco inicial mínimo pela demanda se a abertura eliminar todo o risco. Pontos percentuais (pp) de todas
+as firmas. Os incentivos dos governos impõem outras restrições.
+A relação decisiva para uma expansão é d/h. Quanto maior o desconto chinês em relação ao valor
+da experiência específica, mais compradores precisam ter sido afastados pelo risco. Esta é uma
+condição sobre os equilíbrios. Ao variar h ou d, as probabilidades também podem mudar.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                              2
+ECONOMIA POLÍTICA DA IA                                                   Mercado, risco e estática comparativa
+
+
+
+3 O limite imposto pelos governos
+Sequência e hipóteses da prova
+A eleição revela β = µ + ε, com ε uniforme em [−e, e], e = 0,05, µ ≥ e. Cada margem por cliente
+servido é um. Após uma exigência, o parceiro escolhe alinhamento a a custo ca2 /2, c > 0. A
+certificação falha com probabilidade 1 − a. Na falha, Washington prefere pagar o custo político
+Z de uma exceção se Z ≤ n. A margem da primeira data já foi recebida. Com Z independente e
+uniforme em [0, 1], defina
+
+                 p = 1 − n,      D = n − n2 /2,    a = min{1, pL/c},     T = D (1 − a)/a.
+
+p é a probabilidade de corte após falha, D o custo esperado após falha. Sob exigência, o parceiro
+minimiza ca2 /2 + (1 − a) pL. Sem ela escolhe zero. Washington exige quando β > T. Assim
+
+                    π = [(µ + e − T )/(2e)]10 ,    Q = p (1 − a ),   q = πQ,   A = πa.
+
+A notação indica truncamento em [0, 1]. Adote T = ∞ se a = 0. Usamos unicidade nas duas
+políticas. O resíduo Gj (s) − s = Bj − h f (q j (s)) − s é contínuo, não negativo em Bj − h e não
+positivo em Bj . Logo é positivo abaixo da raiz e negativo acima.
+Proposição 2. Quanta reação política é necessária?
+Suponha expansão. Escreva n = n F , q = q F , t = BF − n = hq/(2 − q) > d, K = h + t + n/2.
+Na mesma participação n, a queda da frequência de exigência não pode exceder ( TO − TF )/(2e)
+quando essa diferença é positiva. Como QO ≥ Q F e n < nO , o teste de resíduo dá
+
+                    2hd              2( t − d )                               T (n) − TF (n)
+                                = q−            < q − qO ( n ) ≤ p ( 1 − a F ) O             .
+             (h + t)(h + t − d)      h+t−d                                         2e
+
+Aqui q > 0 exclui saturação de a F . Como aO (n) = a F (n)(K − d)/K, o aumento de T é Dd/[ a F (K −
+d)]. Cancelar d dá
+
+                       4eh(K − d)                         n (2 − q )
+                                                                    
+            pTF >                      ≥ 2e(2 − q) 1 +                 > e(2 − q)(3 − q).
+                    (h + t)(h + t − d)                        4h
+
+A última passagem usa n/h > 2(1 − q)/(2 − q), pois BF > h. Esse limite decorre da resposta
+finita da probabilidade eleitoral à melhora da alternativa chinesa. Como q = A F pTF /D,
+
+                                           Dq > eA F (2 − q)(3 − q).
+
+O teste é individual por parceiro, mesmo que a decisão de financiar a publicação seja mundial. A
+transferência para a desenvolvedora e o custo fiscal entram na página 5.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                 3
+ECONOMIA POLÍTICA DA IA                                                Mercado, risco e estática comparativa
+
+
+
+4 Por que uma participação muito alta impede a expansão
+
+  Proposição 3. Sob as hipóteses das pp. 2–3, se a publicação aumenta a adoção americana entre
+  dois equilíbrios únicos, então n F < 0,60. A prova independe de quem paga pela publicação.
+
+A ideia da prova
+Compare mercados mantendo constante a distância entre a participação potencial e a efetiva. Essa
+distância fixa o risco que tornaria o comprador marginal indiferente. Se a base já é muito grande,
+deslocar as duas participações para cima protege tantas vendas que Washington não consegue
+produzir o aumento do risco que a expansão paradoxal exigiria.
+1. Uma limitação sobre a resposta do parceiro
+Suponha n = n F ≥ 0,60. Então q ≤ p ≤ 0,40 e pD = ( p − p3 )/2 ≤ 0,168. Pela p. 3, pTF > 0,208 e
+pTF > 0,16 + 0,0384/h. Logo
+                                                                    
+                               pD              0,168      0,168h
+                      aF =           < min           ,                  .
+                           pD + pTF            0,376 0,328h + 0,0384
+
+2. Uma comparação mantendo a distância fixa
+Ponha δ = BO − nO ∈ [0, t). Percorra s de nO a nO + d, com B = s + δ. Na ponta esquerda o risco
+é qO . À direita, a previsão s = nO + d está acima de n F e até BF . O resíduo fechado é negativo.
+Como a distância é a mesma, o risco teria de ser estritamente maior que qO .
+Na trajetória, escreva ps = 1 − s, Ds = s − s2 /2 e z = h + δ. A resposta antes do truncamento é
+a(s) = s(1 − s)(s/2 + z)/c. Ela é menor que ou igual a (10/9) a F . De fato, em s = n substituir
+t por δ reduz a resposta. De n até 2/3, quando esse trecho existe, s(1 − s) cai e (s/2 + z) cresce
+por um fator no máximo (2/3)/0,60. A partir de 2/3, a decresce. Logo a(s) < 1/2. Assim
+Q′ = −(1 − a) − ps a′ < −1 + 2a < 0, pois a′ /a > −1/ps .
+3. A frequência de exigência também não cresce
+Temos T ′ > 0 se J = ( Ds /ps ) a′ /a < 1 − a. Por derivação,
+
+                                        2−s                s       s
+                                   J=        W,   W = 1−      +        .
+                                         2ps               ps   s + 2z
+
+Como W ≤ 1/2 e W ′ ≤ −1/p2s + 1/(4s), vale 2p2s J ′ = W + (2 − s) ps W ′ < 0. Substituir s = 0,60 e
+z = h fornece
+                     0,875(0,60 − 2h)       10        0,168h
+                J≤                    < 1−                        ≤ 1 − a ( s ).
+                         0,60 + 2h           9 0,328h + 0,0384
+A desigualdade estrita resulta de multiplicar pelos denominadores positivos e obter 0,00288 +
+0,0566h + (257/300)h2 > 0. Assim π não cresce e Q cai. O risco πQ não pode subir, contradizendo
+o passo 2.                                                                                    □
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                              4
+ECONOMIA POLÍTICA DA IA                                                             Mercado, risco e estática comparativa
+
+
+
+5 Quem paga e quão estreita é a região
+Publicação financiada por um único parceiro
+Pequim paga C = 0,12 se o valor do alinhamento evitado, v( A F − AO ) com v = 0,60, exceder esse
+custo. Assim A F > 0,20. Pela p. 4, D < 0,42 e p > 0,40. A p. 3 implica
+                                                               √
+                                                          47 − 2185
+                0,42q > 0,01(2 − q)(3 − q) =⇒ q >                      ≃ 0,128008.
+                                                                2
+Esse piso não se aplica a cada país quando a China paga uma só vez e soma os benefícios mun-
+diais. Se o mesmo custo fosse coberto por outros países, o parceiro local poderia ter risco inicial
+muito menor.
+Exigência certa antes da publicação
+Mesmo sem financiamento bilateral, se π F = 1, então A F = 1 − q/p ≥ 1 − q/0,40. Para q < 0,40
+o teste passa a
+                         0,42q > 0,05(1 − q/0,40)(2 − q)(3 − q).
+O lado direito é decrescente no intervalo. O cruzamento é 0,236741. Para q ≥ 0,40 esse piso já
+é satisfeito. A distinção entre exigência certa e risco de interrupção é substantiva. No segundo
+exemplo da Tabela 1, π F = 51,82%, o parceiro concederia 0,389 aproximadamente se houvesse
+exigência, e o risco incondicional é 17,97%.
+Os dois governos preferem a abertura?
+Washington recebe U = 2n + V com V = aπ (µ + e − eπ − T ). A abertura beneficia Washington
+quando 2∆n > VF − VO . Sob exigência certa em F e nenhuma em O, VF = a F (µ − TF ) ≥ a F e. Se
+também há financiamento bilateral, ∆n > 0,005 é necessário para ganho americano. No exemplo
+de maioria, a expansão de 0,14 ponto não basta.
+
+                         Caso                   BF     BO      h       c       µ           πF
+                         Anterior              0,27   0,21   0,16   0,22   0,6300      100%
+                         Menos risco           0,47   0,44   0,38   0,40   0,5345     51,82%
+                         Quase metade          0,52   0,50   0,12   0,38   1,1145      100%
+                         Maioria               0,53   0,51   0,09   0,42   1,4180       100%
+
+Tabela 3. Parâmetros da Tabela 1. Apenas B muda com a política. O custo de alinhamento é ca2 /2.
+Nos dois últimos exemplos, as faixas de exigência certa em F e nenhuma em O, com unicidade,
+são estreitas. Com limites arredondados, são (1,113678, 1,115541] e (1,416923, 1,419796). No caso
+de menor risco, reduzir µ de 0,5345 para 0,5340 torna o financiamento deficitário. Aumentar para
+0,5352 produz três raízes em F. Nenhuma probabilidade foi atribuída a elas.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                           5
+ECONOMIA POLÍTICA DA IA                                                     Mercado, risco e estática comparativa
+
+
+
+6 Estática comparativa e riscos pequenos
+No manuscrito e na variante
+O manuscrito compara as políticas de acesso e varia o valor estratégico µ e a perda aberta por
+suspensão. A Proposição 2 distingue mudanças de regime de trechos constantes. O Corolário 2
+examina os pesos dos países. Na variante, a perda por suspensão é endógena. O parâmetro h
+desta nota é o ganho de experiência, e e é a meia largura eleitoral.
+Mantendo a tecnologia, c e a distribuição dos choques fixos, elevar µ aumenta fracamente a pro-
+babilidade de exigência a cada previsão. A demanda prevista cai fracamente. Pela regra do sinal
+do resíduo (p. 3), a adoção de equilíbrio cai fracamente entre quaisquer dois valores com adoção
+única no regime considerado. No interior regular com exigência parcial, escreva n = G (n, µ).
+Então
+                                 dn                hQ
+                                      =−                       < 0.
+                                 dµ        e(2 − q)2 (1 − Gn )
+A unicidade e o cruzamento regular implicam 1 − Gn > 0. Nos trechos com exigência certa ou
+ausente, n é constante. Não se segue monotonicidade da diferença nO − n F . Quando todos exigem
+em F e ninguém em O, ∂∆U/∂µ = − a F e ∂∆C /∂µ = 0 enquanto as decisões persistem.
+Sem custo bilateral a cobrir, não há piso universal positivo
+Inverta a probabilidade de exigência na região parcial. Para r < n < B, sendo r a raiz com
+exigência certa, escreva
+
+                                                       2( B − n )
+                   M (n, B) = T (n, B) − e + 2e                       ,      µ = M (n, B).
+                                                  (h + B − n) Q(n, B)
+
+Ponha BO = 0,44, h = 0,38, c = 0,40 e µ = M ( BO , BO ) ≃ 0,53537143. A raiz aberta é BO . A curva
+tem um só ponto crítico interior, um máximo, e o outro extremo está estritamente acima de µ. No
+ponto seguro,
+
+               Mn = −0,214144,          MB = −0,056741,     dn/dB = − MB /Mn ≃ −0,265.
+
+A derivada é do lado de exigência parcial. Ao tomar BF = BO + d com d > 0 pequeno, o limiar
+de acesso seguro cai, pois Mn + MB < 0. Pelo teorema da função implícita há solução parcial
+local. Não surge outra raiz para d pequeno, pois qualquer sequência de raízes adicionais teria
+de convergir à única raiz aberta por continuidade e compacidade, e a curva local é estritamente
+decrescente. Logo ∆n ≃ 0,265d > 0 e q F → 0. O ganho político de Pequim também tende a zero.
+Para d = 0,001, o risco é 0,667%, o ganho comercial é 0,027 ponto percentual e o saldo chinês é
+−0,1158.
+Verificação e reprodução
+A busca exploratória não estima prevalência nem certifica ótimos. O cálculo final isola raízes por Descartes
+e bisseção racional até 10−16 , contando extremos e raízes interiores de M, com resíduos de adoção até 10−12 .
+Limites arredondados. Da raiz execute python3 -B model/ia_fronteira.py e sh model/compilar_ia_fronteira.sh.
+A busca opcional usa model/ia_fronteira_busca.py. Tabelas transcritas das contas. Nenhuma calibração em-
+pírica.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                   6
+
