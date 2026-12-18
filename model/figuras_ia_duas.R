@@ -81,8 +81,8 @@ roots_figure <- function(dat) {
     hits <- c(X[1][ref>=Y[1]],cross,tail(X,1)[ref<=tail(Y,1)])
     stopifnot(length(hits)==if(left) 1L else 3L)
     points(hits,rep(ref,length(hits)),pch=21,bg=rust,col="white",lwd=1.2,cex=1.2)
-    title <- if(left) "One equilibrium" else "Three equilibria"
-    text(xr[2]-.22, yr[1]+.23*diff(yr), title, col=rust, adj=1, cex=.85, font=2)
+    label <- if(left) "One equilibrium" else "Three equilibria"
+    text(if(left) 20 else 14, yr[1]+.15*diff(yr), label, col=rust, adj=0, cex=.85, font=2)
   }
 }
 reaction_figure(cases)
