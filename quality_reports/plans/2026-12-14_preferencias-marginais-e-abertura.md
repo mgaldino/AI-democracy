@@ -1,5 +1,7 @@
 # IA e preferência das elites pelo regime
 
+Para a frente de coerção tecnológica e abertura dos pesos chineses, começar pelo [estado atual](#estado). As seções iniciais registram a origem das diferentes frentes.
+
 ## Decisão do autor em 14/12/2026
 
 Iniciar em paralelo e separadamente os modelos de mobilidade e de abertura. O autor acrescentou uma condição substantiva ao [esboço inicial](2026-12-14_mobilidade-e-pesos-abertos.md).
@@ -87,7 +89,13 @@ A figura 3 de [Ruan et al.](https://arxiv.org/html/2405.10938v1#S3) dá motivaç
 
 **Resultados conferidos.** A tabela 3 tem adoção única em cada cenário. Com $\mu=0{,}35$ os dois governos preferem retenção. Com $1{,}50$ ambos preferem abertura. Com $1{,}80$ Pequim publica, Washington preferiria retenção e as empresas americanas ganham. Na tabela 4, com $\mu=1{,}20$, a escolha de Pequim depende das expectativas sob retenção. A publicação é ótima apenas na raiz de 40%. A raiz de 54,44% leva Pequim a reter embora Washington prefira a abertura. Na de 62,8% ambos preferem retenção. Ilustrações sintéticas, sem calibração.
 
-**Próxima decisão, em discussão.** Como tratar a seleção quando a adoção admite mais de um equilíbrio? A nota compara todas as continuações com uma mesma raiz para histórias que geram o mesmo acesso, inclusive retenção e recusa. Não escolhe uma delas nem lhes atribui probabilidades. Proposta para o artigo: fundamentar a comparação entre países nos casos de adoção única e mostrar separadamente como a confiança pode mudar a escolha chinesa, sem selecionar uma raiz por conveniência. Depois decidir a posição da prova da multiplicidade. Sem autorização para integrar ao paper.Rmd.
+**Decisão anterior de Manoel, reafirmada em 18/12/2026. Alternativa A.** Caracterizar a multiplicidade sem selecionar um equilíbrio. O autor esclareceu que a escolha já havia sido feita em conversas anteriores. A data é a da confirmação no registro.
+
+- **Resultados principais.** Comparar os parceiros nas regiões de adoção única tanto com pesos fechados quanto com pesos abertos. A heterogeneidade vem do valor estratégico bilateral $\mu$. A tabela 3 aplica esse critério.
+- **Multiplicidade.** Quando houver várias raízes, apresentar as continuações possíveis e indicar os resultados que dependem das expectativas. Na tabela 4, a própria escolha de Pequim pode mudar. A mesma previsão de adoção vale em histórias com o mesmo acesso, inclusive retenção e recusa.
+- **Alternativa B descartada.** Não introduzir uma teoria de seleção, atribuir probabilidades às raízes ou escolher uma raiz por país. Isso exigiria hipóteses adicionais para resultados principais que já se sustentam sob unicidade.
+
+**Retomada do trabalho.** A nota atual já aplica a alternativa A. Ao retomar, distinguir resultados gerais, condições suficientes e ilustrações numéricas. A posição da prova de multiplicidade no artigo é uma questão de exposição. Levá-la ao apêndice foi sugestão do assistente. A integração ao `paper.Rmd` aguarda pedido do autor.
 
 **Retomada.** Ler primeiro as páginas 4–6 da [nota atual](../../output/pdf/ia_modelo_minimo.pdf), o [fonte](../../model/ia_modelo_minimo.tex), as [contas](../2026-12-16_ia_minimo_contas.md) e a [reprodução](../2026-12-16_ia_minimo_reproducao.md). O [pacote de fontes](../../output/ia_modelo_minimo_fontes.zip) reúne os insumos da nota. As subseções de 16/12 e anteriores documentam derivações e parametrizações de origem. Suas extensões e pendências não alteram o escopo acima.
 
@@ -139,9 +147,11 @@ A figura 3 de [Ruan et al.](https://arxiv.org/html/2405.10938v1#S3) dá motivaç
 
 **Checagem manual da alternativa.** Com os parâmetros comerciais abaixo, $T^I_F(n_F^C)=0{,}20$, $T^I_F(b_F)=0{,}10$, $T^I_O(b_O)=10/9-0{,}85\simeq0{,}2611$. Para choque contínuo comum em $[-0{,}01,0{,}01]$, média bilateral 0,05 gera 90% para 85% e média 0,23 gera 80% para 85%. No segundo caso todos os tipos preferem a licença condicional em F e a ordinária em O, mesmo se a adoção chegar a 85%. Exemplos sintéticos, sem simulação. A decisão pendente é se vale introduzir essa instituição ou manter a disciplina reputacional explicitamente condicional. Não combinar os dois limiares.
 
-### Seleção bilateral e heterogeneidade entre países • 16/12/2026
+### Histórico de 16/12/2026 • Seleção bilateral e heterogeneidade entre países
 
-**Direção autorizada.** Preservar a distinção entre participação no mercado e dependência estratégica. Aplicar a mesma regra de seleção a todos os países e variar apenas $\beta_i$, valor do alinhamento do país $i$ para Washington. A abertura chinesa é comum. A base instalada é $n$, a perda do parceiro é $n\ell_j$ e o custo líquido americano da suspensão é $nm$. Portabilidade, no sentido de PowerOutside, é a parcela da contribuição americana que os próprios EUA preservam fora da relação. O custo $m$ já é líquido de eventual recuperação e a migração brasileira para a alternativa chinesa afeta $\ell_j$. Conferido em ../PowerOutside/produtividade/paper_produtividade/paper_produtividade.Rmd, linhas 40, 100, 126, 404 e 449.
+**Escopo histórico.** A alternativa A registrada no [Estado](#estado) substitui a proposta de escolher uma continuação por regra comum. Preservar a heterogeneidade bilateral e a distinção entre participação de mercado e dependência estratégica.
+
+**Formulação da época.** Preservar a distinção entre participação no mercado e dependência estratégica. Aplicar a mesma regra de seleção a todos os países e variar apenas $\beta_i$, valor do alinhamento do país $i$ para Washington. A abertura chinesa é comum. A base instalada é $n$, a perda do parceiro é $n\ell_j$ e o custo líquido americano da suspensão é $nm$. Portabilidade, no sentido de PowerOutside, é a parcela da contribuição americana que os próprios EUA preservam fora da relação. O custo $m$ já é líquido de eventual recuperação e a migração brasileira para a alternativa chinesa afeta $\ell_j$. Conferido em ../PowerOutside/produtividade/paper_produtividade/paper_produtividade.Rmd, linhas 40, 100, 126, 404 e 449.
 
 **Proposta de seleção, não decisão autoral.** Duas relações públicas, a coercitiva C e a comercial N da subseção seguinte. Antes da adoção, selecionar a de maior retorno americano entre as duas que se sustentam sem compromisso com o corte. Em empate selecionar N. Interpretação possível: Washington anuncia a orientação inicial e as estratégias de continuação se coordenam no respectivo equilíbrio se viável. A fala não obriga o governo a executar a ameaça. A coordenação na orientação inicial é uma hipótese adicional. Inclusive após adoção fora do caminho, recorrer a N se C não for sustentável. Não reiniciar a seleção depois de cada sinal. Em particular, o perdão unilateral leva à continuação N, que é sequencialmente racional nos seus próprios termos.
 

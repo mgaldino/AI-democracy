@@ -1,5 +1,9 @@
 # IA-dem — AI Automation, Regime Type, and Crossed Fragility
 
+## Coerção tecnológica e abertura dos pesos chineses
+
+Ao retomar esta frente, ler primeiro a seção [Estado do modelo de coerção e abertura](quality_reports/plans/2026-12-14_preferencias-marginais-e-abertura.md#estado). Ela reúne as decisões de Manoel e distingue as propostas anteriores. A alternativa A está decidida. Os resultados principais usam adoção única e a multiplicidade é caracterizada separadamente, sem mecanismo de seleção. Consultar o registro antes de apresentar uma questão como pendente.
+
 ## Linha atual (desde 11/12/2026)
 
 As seções "Modelo (reformulado — v2)", "Resultados", "Review status" e "Plano de trabalho" abaixo descrevem versões abandonadas (selectorate, fragilidade cruzada) e ficam como histórico. A linha em vigor:
