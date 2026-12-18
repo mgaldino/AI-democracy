@@ -1,0 +1,303 @@
+ECONOMIA POLÍTICA DA IA                                                        Competências de igual especificidade
+
+
+
+1 Quando a concorrência protege o líder
+
+  A abertura pode ampliar o mercado americano mesmo que nenhuma competência se torne
+  mais transferível. Isso exige uma resposta política. Mantida a regra de exigência de Washing-
+  ton, a concorrência chinesa reduz a adoção americana sob unicidade.
+
+Uma seguradora e dois fornecedores
+A seguradora automatiza as mesmas tarefas nas duas datas. A experiência com o fornecedor
+escolhido hoje gera um ganho produtivo de h = 0,16 amanhã ao repetir a escolha, tanto com
+pesos chineses fechados (F) quanto abertos (O). A firma pode trocar de serviço imediatamente,
+sem custo. A publicação reduz apenas o preço relativo do serviço chinês. Com acesso seguro, a
+parcela das firmas que preferem os EUA cai de BF = 27% para BO = 21%.
+Considere um parceiro cujo alinhamento adicional vale, em média, µ = 0,63 para Washington.
+Antes da publicação, todos os governos americanos exigem alinhamento. O parceiro concede
+0,2401 e o risco de suspensão atinge 60,78%. A fatia americana cai de 27% potenciais para 20,01%.
+Com a abertura, o parceiro teria menos a perder se o serviço parasse. A concessão que se po-
+deria obter já não compensa o custo de exigir. Washington oferece acesso ordinário. A parcela
+americana chega a 21%.
+
+
+                                               Fechado     Aberto, regra mantida   Aberto, decisão livre
+        Adoção americana                        20,01%                   11,13%                   21,00%
+        Risco de suspensão                      60,78%                   76,31%                         0
+        Alinhamento esperado                     0,2401                   0,1413                        0
+        Perda nacional se houver corte           0,0660                   0,0350                   0,0557
+
+
+Tabela 1. Adoção como proporção de todas as firmas na primeira data. A coluna central obriga a exigir alinha-
+mento, com a publicação dada e respostas posteriores recalculadas. Pequim não financiaria a publicação sob
+essa regra.
+
+A mesma tecnologia, incentivos internacionais diferentes
+
+
+                     µ            nF           nO         ∆Π       ∆U         ∆C    Pequim
+                     0,35    27,00%    21,00%       −0,1200    −0,1200   −0,1200     Retém
+                     0,62    22,01%    21,00%       +0,0843    −0,0285   +0,0016    Publica
+                     0,63    20,01%    21,00%       +0,1414    +0,0053   +0,0240    Publica
+                     0,68    20,01%    21,00%       +0,1414    −0,0067   +0,0240    Publica
+                     0,80    20,01%    11,13%       −0,1410    −0,2101   −0,0607     Retém
+
+
+Tabela 2. Cada linha é uma relação bilateral diferente. Todos os pares têm adoção única. Ganhos de abrir
+em vez de reter para fornecedores americanos, Washington e Pequim. Quando há retenção, a coluna aberta é
+contrafactual.
+A especificação usa c = 0,22 e margens unitárias nas duas datas. É um exemplo sintético esco-
+lhido após explorar parâmetros. As bases anteriores, mantidas as demais hipóteses e igualando
+h, não reproduzem essa expansão (p. 4).
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                     1
+ECONOMIA POLÍTICA DA IA                                                             Competências de igual especificidade
+
+
+
+2 Do aprendizado à escolha dos governos
+Produção e adoção
+O serviço americano automatiza nove unidades aninhadas de tarefas e o chinês oito. Uma massa
+unitária de firmas precisa de 9 − x nas duas datas, com x uniforme em [0, 1]. Cada unidade poupa
+um. O preço adicional americano é Pj = 1 − Bj . A vantagem americana corrente é g = Bj − x. A
+cópia local só altera o custo líquido da opção chinesa, de modo que 0 < h < BO < BF < 1. Repetir
+o fornecedor acrescenta h. A firma tem acesso imediato às duas tecnologias salvo suspensão
+americana na segunda data.
+Subtraia a produtividade líquida chinesa sem experiência. A vantagem de começar com o serviço
+americano, dado o risco q de corte, é
+
+                               g + (1 − q){max( g + h, 0) − max( g, h)} − qh.
+
+Para | g| ≤ h a expressão é (2 − q) g − qh. Para g > h é positiva e para g < −h negativa. O tipo
+marginal satisfaz g = hq/(2 − q). Sem corte, cada firma prefere repetir o fornecedor inicial, salvo
+empates de massa zero. A perda por suspensão para um cliente americano é Bj − x + h. Logo
+                                                         Z n
+                               hq j
+                n j = Bj −          ,        L j (n) =         ( Bj − x + h) dx = n( Bj + h) − n2 /2.
+                             2 − qj                       0
+
+A composição é conhecida no equilíbrio por limiar. Após uma massa inesperada, atribua aos
+compradores os tipos x ≤ n e use os máximos acima para obter os clientes e a perda efetivos na
+segunda data. Um desvio individual não altera a massa.
+Coerção após a eleição
+Uma eleição revela β = µ + ε, com ε uniforme em [−e, e], e = 0,05 e µ ≥ e. Se Washington exige
+alinhamento, o parceiro escolhe a ∈ [0, 1] a custo ca2 /2 e a certificação falha com probabilidade
+1 − a. Após falha, o custo de uma exceção é Z uniforme em [0, 1], independente da eleição. Só
+está em risco a margem da segunda data, m2 = 1. Washington abre exceção se Z ≤ n. O risco de
+execução condicional à falha é p = 1 − n e o custo esperado é D = n − n2 /2.
+O parceiro minimiza ca2 /2 + (1 − a) pL j . Sem exigência escolhe zero. Com exigência escolhe
+a j = min{1, pL j /c}. Washington exige se βa j > (1 − a j ) D. Para cada previsão n, omitindo j,
+
+                                             µ+e−T 1
+                                                 
+            T = D (1 − a)/a,       π=                 ,           Q = (1 − a) p,    q = πQ,      A = πa.
+                                               2e   0
+
+Aqui T = ∞ se a = 0. A probabilidade de exigência π é truncada em [0, 1], e A é o alinhamento
+esperado. As firmas antecipam q e a adoção deve reproduzir a previsão.
+Preferências antes da eleição
+Com m1 = m2 = 1, o lucro é Π = n(2 − q) e a renda americana é U = 2n + V, onde V =
+E[( βa − (1 − a) D )+ ] = aπ (µ + e − eπ − T ) para a > 0. Pequim compensa a desenvolvedora
+em R = 0,10 e publica se ∆C = 0,60( A F − AO ) − 0,12 > 0. O custo inclui 20% de custo fiscal.
+Washington não tem veto.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                          2
+ECONOMIA POLÍTICA DA IA                                                Competências de igual especificidade
+
+
+
+3 Por que a reação política é necessária
+Proposição 1. Manter a exigência reduz a adoção
+Fixe a probabilidade de exigir alinhamento nos dois regimes, inclusive nos casos em que ela vale
+zero ou um. O parceiro e Washington continuam livres para escolher o alinhamento e a exceção
+após falha. Se a adoção é única nos dois regimes sob a regra fixada, então nO < n F .
+Prova. Escreva d = BF − BO > 0. Para uma parcela n na faixa comum de escolhas por limiar,
+
+                                          L F (n) − LO (n) = nd > 0.
+
+O parceiro concede fracamente menos em O. Como a execução após falha depende apenas de n,
+segue que QO (n) ≥ Q F (n). Para π fixa, a demanda prevista Gj (n) = Bj − hπQ j (n)/(2 − πQ j (n))
+satisfaz
+                                       GO (n) ≤ GF (n) − d.
+Se n F > BO , a conclusão é imediata. Caso contrário, n F está em [ BO − h, BO ]. Em n F , GO (n F ) −
+n F < 0, e em BO − h o resíduo é não negativo. Continuidade e unicidade dão o resultado. A
+prova vale também para uma regra comum contínua π (n).                                               □
+Proposição 2. O teste exato sob discrição
+Suponha adoção única em F e O. Com a regra de Washington endógena, nO > n F se, e somente
+se, n F < BO e
+                                                     2( BO − n F )
+                             πO ( n F ) QO ( n F ) <               .
+                                                     h + BO − n F
+Prova. No intervalo de O, o resíduo contínuo é não negativo à esquerda e não positivo à direita.
+Sob unicidade a raiz está acima de n F exatamente quando GO (n F ) > n F . Inverter a demanda dá a
+desigualdade. O limite é estritamente menor que o risco fechado requerido em n F , pois BO < BF .
+Como QO (n F ) ≥ Q F (n F ), a frequência da exigência precisa cair nessa previsão.             □
+Intuição e alcance
+A opção chinesa melhora tanto para quem compra hoje quanto para quem sofre um corte ama-
+nhã. Se a exigência continua, o parceiro pode conceder menos e a certificação falha mais. A
+proteção capaz de elevar as compras vem de Washington decidir exigir menos frequentemente.
+A proposição compara a decisão na mesma base inicial. O risco de equilíbrio também deve cair
+quando a adoção cresce, pela inversão da demanda.
+Se r j é a raiz única com exigência certa, a Proposição 1 implica rO < r F . Assim, na região em que
+todos exigem em F e ninguém em O, a expansão requer apenas BO > r F . Com a exigência certa
+nos dois regimes e unicidade das raízes forçadas, a abertura necessariamente reduz a parcela
+americana.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                             3
+ECONOMIA POLÍTICA DA IA                                                       Competências de igual especificidade
+
+
+
+4 Por que os exemplos anteriores mudam de sinal
+A comparação mantendo os parâmetros anteriores
+Fixamos BF = 0,628. Em cada exemplo anterior, igualamos h primeiro ao valor fechado de 0,50
+e depois ao aberto de 0,25. Mantemos os demais parâmetros de cada exemplo. A Tabela 3 usa
+µ = 1,50. As mesmas participações e escolhas valem em µ = 1,38 e 1,80.
+
+
+                       BO       c     h comum        nF       nO         ∆U            ∆C
+                       0,56   0,50      0,50       55,38%   46,70%   −0,1660     −0,1145
+                       0,56   0,50      0,25       58,43%   50,58%   −0,1430     −0,1164
+                       0,60   0,80      0,50       52,25%   48,34%   −0,0685     −0,1186
+                       0,60   0,80      0,25       62,80%   60,00%   −0,0560     −0,1200
+
+Tabela 3. Teste direto das duas especificações do estudo anterior. Em todas as linhas Pequim retém. A adoção
+em O é a continuação se os pesos forem publicados.
+
+Duas forças atuam sobre a decisão americana
+A uma participação fixa, a concorrência reduz a vulnerabilidade do parceiro. Mas se há menos
+clientes a proteger, fica mais barato executar a ameaça. No candidato sem exigência, n = B. Se
+a < 1, a fronteira para que Washington exija é
+
+                                                      c(1 − B/2)
+                              T̄ ( B) = T ( B) =                    − B + B2 /2.
+                                                   (1 − B)(h + B/2)
+
+A condição para que B seja equilíbrio é µ ≤ T̄ ( B) − e. Para passar de exigência certa em F a
+nenhuma em O sob unicidade, é necessário T̄ ( BO ) > T̄ ( BF ). Do contrário, sempre que o acesso
+seguro for equilíbrio em O também será em F. A condição sozinha não exclui outras raízes.
+Na primeira linha da tabela, a fronteira cai de 0,70192 para 0,64575. Em µ = 0,60, a publicação até
+induziria Washington a passar de nenhuma exigência a exigência certa. Pequim não a financia.
+Nas quatro linhas a fronteira de acesso seguro é menor em O e não existe faixa de expansão com
+adoção única em ambos os regimes. Para esses quatro pares, as curvas M da p. 6 são estritamente
+crescentes. Sob unicidade, cada regime tem apenas o extremo com acesso seguro ou o de exigência
+certa.
+Quando o mecanismo funciona
+Na Tabela 2, a mesma fronteira sobe de 0,65013 para 0,75258. No equilíbrio de exigência certa em
+F, TF (r F ) = 0,57012. Em µ = 0,63, até o governo menos disposto a exigir tem β = 0,58. Em O,
+com participação de 21%, até o mais disposto tem apenas 0,68. A verificação de todas as raízes
+confirma que essas duas continuações são únicas.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                    4
+ECONOMIA POLÍTICA DA IA                                                          Competências de igual especificidade
+
+
+
+5 A margem inicial e a publicação mundial
+O que separa os interesses dos dois governos
+Quando a abertura elimina uma exigência certa, VF = a F (r F )[µ − TF (r F )] e VO = 0. Com m2 = 1,
+Washington prefere a abertura abaixo de
+
+                                                        (m1 + 1)( BO − r F )
+                                     µ∗ = TF (r F ) +                        .
+                                                             a F (r F )
+
+No exemplo da p. 1, o intervalo de dissuasão completa com adoção única é aproximadamente
+(0,620404, 0,688563). A margem unitária recebida antes da eleição eleva µ∗ de 0,61118 para
+0,65224. A µ = 0,63, o ganho de Washington passa de −0,00452 para +0,00534. A µ = 0,68,
+a mesma expansão é insuficiente para compensar a concessão perdida. Pequim publica em am-
+bos os casos. A margem anterior afeta a renda ex ante, mas já foi recebida quando se decide
+cortar.
+Dois parceiros e uma publicação
+Para testar a reversão mundial, usamos um segundo exemplo. Os parceiros são idênticos salvo
+pelo valor estratégico. Agora BF = 0,29, BO = 0,25, h = 0,24 e c = 0,28. Os demais parâmetros
+permanecem iguais. Para cada parceiro, a abertura altera apenas B. Há uma única adoção em
+cada política e mercado.
+
+                     Mercado         Fechado   Aberto, regra anterior      Aberto, discrição
+                     A, µ = 0,35      29,00%                     25,00%                25,00%
+                     B, µ = 0,61      17,95%                      9,73%                25,00%
+                     Mundo            23,48%                     17,36%                25,00%
+
+Tabela 4. Participação entre todas as firmas do respectivo mercado. A linha mundial usa dois mercados de massa
+um. A regra anterior preserva serviço ordinário em A e exigência em B. As duas colunas abertas condicionam à
+publicação.
+Com custo de publicação pago uma única vez, Pequim retém se antecipar a regra anterior (∆C =
+−0,0641) e publica sob discrição (+0,01895). Washington ganha 0,04527 e os fornecedores ameri-
+canos ganham 0,17415 na soma dos mercados sob discrição. A coluna central é um contrafactual.
+A previsão com a regra anterior seria 23,48%.
+O limite que muda o argumento
+Na versão anterior, a reação política podia transformar uma queda mundial em aumento sem
+mudar o sinal em país algum. Pela Proposição 1, com h comum, regra anterior fixa e adoção
+única, todos os países perdem participação americana na comparação condicional. Logo uma
+expansão mundial requer que pelo menos um sinal nacional mude. Na tabela, é o de B.
+Em B a perda nacional se houver corte até sobe de 0,07903 para 0,09125. Há mais compradores
+americanos a proteger. A redução da perda a uma participação fixa convive com aumento da
+exposição total no equilíbrio e alinhamento menor.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                       5
+ECONOMIA POLÍTICA DA IA                                                          Competências de igual especificidade
+
+
+
+6 Verificação das regiões de equilíbrio
+Extremos e raízes interiores
+Para cada j, procure no intervalo [ B − h, B] a raiz r de exigência certa. Nos exemplos, 0 < a < 1 e
+há uma única raiz de
+                             H (n) = ( B − n)(2 − Q(n)) − hQ(n) = 0.
+O sinal passa de positivo para negativo. Abaixo de r o risco necessário é maior que Q, o que
+exclui equilíbrio. Os extremos r e B são soluções, respectivamente, se µ ≥ L = T (r ) + e e se
+µ ≤ K = T ( B) − e. Entre eles, a probabilidade requerida de exigência está entre zero e um.
+Inverter a distribuição eleitoral dá
+
+                                                                       2( B − n )
+                               µ = M (n) = T (n) − e + 2e                           .
+                                                                   (h + B − n) Q(n)
+Se µ > max MF e µ < min MO , os únicos resultados são r F e BO . Nesse intervalo, com BO > r F e
+0,60a F (r F ) > 0,12, a abertura ocorre e aumenta as compras americanas. Se ainda max MF < µ∗ <
+min MO , há parceiros dos dois lados do limiar americano.
+
+                 Exemplo ( BF , BO , h, c)          rF       rO      max MF    min MO           µ∗
+                 (0,27, 0,21, 0,16, 0,22)      0,20014   0,11128    0,620404   0,688563    0,65224
+                 (0,38, 0,30, 0,26, 0,38)      0,28840   0,16140    0,745441   0,770742    0,76160
+                 (0,29, 0,25, 0,24, 0,28)      0,17951   0,09727    0,593034   0,626036    1,15094
+
+Tabela 5. Exemplos sintéticos selecionados em busca exploratória. Limites arredondados. O valor de µ∗ só
+classifica preferências dentro da faixa de dissuasão.
+
+Multiplicidade sem seleção
+Na primeira linha, MF começa em 0,620123, atinge 0,620404 e termina em 0,600128. No trecho
+entre 0,600128 e 0,620123 há uma raiz interior única, como em 0,62. Em µ = 0,70, a multiplicidade
+está em O. As três parcelas abertas são 11,13%, 14,91% e 21%. Só a última induz publicação. Não
+se escolhe uma raiz nem se atribuem probabilidades a elas.
+Reprodução
+A triagem em grade apenas sugere candidatos. O cálculo final isola raízes dos polinômios de H,
+do numerador de M′ e das equações interiores com coeficientes racionais, regra de Descartes e
+bisseção até largura 10−16 . Compara extremos e pontos críticos de M, sem presumir monotoni-
+cidade. Testa resíduos inferiores a 10−12 . Resultados de existência, sem estimar frequência ou
+validade empírica.
+Da raiz, execute python3 -B model/ia_h_comum.py e depois sh model/compilar_ia_h_comum.sh. O cálculo
+importa ia_permanente.py. As tabelas transcrevem valores arredondados de
+quality_reports/2026-12-18_ia_h_comum_contas.md. O manuscrito permanece inalterado.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                       6
+

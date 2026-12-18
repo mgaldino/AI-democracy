@@ -1,0 +1,16 @@
+# Abertura chinesa apenas pela concorrência
+
+## Estado
+
+Manoel pediu resolver a variante com h_F = h_O. A [nota de seis páginas](../../output/pdf/ia_h_comum.pdf) é uma avaliação teórica. O [artigo](../../ia_diffusion.Rmd) permanece intacto. Mantêm-se as [decisões sobre multiplicidade, Z e publicação](2026-12-14_preferencias-marginais-e-abertura.md#estado) e os [dois períodos com necessidades permanentes](2026-12-18_equilibrio_permanente.md#estado). Não se decidiu integrar a variante nem substituir o exemplo do manuscrito.
+
+**Especificação.** Sem custo de troca, acesso instantâneo. Ganho de repetir a tecnologia h idêntico nos dois regimes, pois a publicação não implica que os ativos da firma usuária dos EUA se tornem mais transferíveis. A única mudança com a abertura é B_O < B_F, por queda no preço líquido relativo da alternativa chinesa. A compensação mundial devida à desenvolvedora permanece. Margens de um em ambas as datas, só a segunda em risco. Custo de alinhamento ca²/2. Publicação se 0,6 vezes o alinhamento total evitado supera 0,12.
+
+**Resultados.** A uma participação n, a perda do parceiro diminui em n(B_F−B_O). Com a regra de exigência fixa e adoção única, a participação americana necessariamente cai. Com discrição pode subir. A p. 3 dá o teste necessário e suficiente. Abandonar a exigência pode ser ótimo, mas a direção da reação depende da participação que fica em risco. Nas duas bases anteriores com h fixado alternativamente em 0,50 ou 0,25, não há expansão nas faixas de adoção única. A p. 4 mostra um caso em que a publicação até induziria uma exigência antes ausente. Pequim o evita.
+
+Os parâmetros abaixo foram selecionados após triagem exploratória. Todos os sinais principais foram checados pelo solucionador de raízes sem escolher equilíbrios múltiplos. A grade não autoriza inferência sobre prevalência.
+
+1. B_F = 0,27, B_O = 0,21, h = 0,16 e c = 0,22. A publicação aumenta as compras em μ = 0,63 e 0,68. Só no primeiro mercado Washington prefere abrir. Em 0,62 Pequim publica mesmo com queda de adoção. Há exigência parcial em F e nenhuma em O. Preservar a análise de raízes interiores, pois M pode ter extremo interior. Usar máximo e mínimo da imagem para testar a faixa de dissuasão completa.
+2. B_F = 0,29, B_O = 0,25, h = 0,24 e c = 0,28. Para μ de 0,35 e 0,61 a participação mundial sobe de 23,48% para 25%. Com publicação e regra anterior ficaria em 17,36%, mas Pequim não financiaria. A reversão mundial sem inverter sinal algum por país foi descartada neste modelo com regra anterior e adoção única, porque sob essa regra a participação cai em todos. Distinguir esse resultado do possível aumento de lucro ou de compras sob discrição.
+
+**Retomada.** Ler pp. 1, 3 e 5 da nota, depois o [fonte](../../model/ia_h_comum.tex) e as [contas](../2026-12-18_ia_h_comum_contas.md). Para reprodução usar o [pacote](../../output/ia_h_comum_fontes.zip) com Python 3.10 ou superior, pdfLaTeX e Poppler. Executar da raiz `python3 -B model/ia_h_comum.py` e `sh model/compilar_ia_h_comum.sh`. O script importa ia_permanente.py. Próximos passos se o autor avançar, em ordem, decidir se prevalece esta hipótese mais restrita, avaliar o argumento econômico para a diferença de preço líquido e só então, se pedido, atualizar o manuscrito. Nenhuma validação empírica, publicação ou escolha de raiz.
