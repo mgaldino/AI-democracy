@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Legenda,Arial,56,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,30,30,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.48,0:00:03.60,Legenda,,0,0,0,,{\pos(960,1008)}Por que a China pagaria\Npara que mais empresas
+Dialogue: 0,0:00:03.60,0:00:07.33,Legenda,,0,0,0,,{\pos(960,1008)}comprassem inteligência\Nartificial dos Estados Unidos?
+Dialogue: 0,0:00:07.50,0:00:12.60,Legenda,,0,0,0,,{\pos(960,1008)}A resposta tem a ver com o poder\Nde conseguir concessões de outros países.
+Dialogue: 0,0:00:13.63,0:00:18.46,Legenda,,0,0,0,,{\pos(960,1008)}Imagine uma fábrica no Brasil.\NEla prefere a tecnologia americana.
+Dialogue: 0,0:00:18.63,0:00:22.16,Legenda,,0,0,0,,{\pos(960,1008)}Mas adaptar a produção\Ne treinar a equipe custa caro.
+Dialogue: 0,0:00:22.33,0:00:25.08,Legenda,,0,0,0,,{\pos(960,1008)}E se, depois de todo esse investimento,
+Dialogue: 0,0:00:25.08,0:00:28.53,Legenda,,0,0,0,,{\pos(960,1008)}o próximo governo americano\Nfizer uma exigência?
+Dialogue: 0,0:00:28.70,0:00:32.08,Legenda,,0,0,0,,{\pos(960,1008)}Para manter o serviço,\No Brasil teria que apoiar
+Dialogue: 0,0:00:32.08,0:00:35.32,Legenda,,0,0,0,,{\pos(960,1008)}a posição americana numa\Ndisputa com a China.
+Dialogue: 0,0:00:36.35,0:00:40.00,Legenda,,0,0,0,,{\pos(960,1008)}A ameaça só funciona se\No Brasil tiver algo a perder.
+Dialogue: 0,0:00:40.17,0:00:44.13,Legenda,,0,0,0,,{\pos(960,1008)}E há um problema para Washington.\NSe cortar o serviço,
+Dialogue: 0,0:00:44.13,0:00:46.99,Legenda,,0,0,0,,{\pos(960,1008)}as empresas americanas perdem receita.
+Dialogue: 0,0:00:47.16,0:00:50.90,Legenda,,0,0,0,,{\pos(960,1008)}Quanto maior a clientela,\Nmais caro cumprir a ameaça.
+Dialogue: 0,0:00:51.07,0:00:53.97,Legenda,,0,0,0,,{\pos(960,1008)}Só que, depois de anunciar a exigência,
+Dialogue: 0,0:00:53.97,0:00:57.76,Legenda,,0,0,0,,{\pos(960,1008)}voltar atrás também tem\Num custo político em casa.
+Dialogue: 0,0:00:58.79,0:01:04.06,Legenda,,0,0,0,,{\pos(960,1008)}As empresas brasileiras antecipam esse\Ndilema antes de escolher a tecnologia.
+Dialogue: 0,0:01:04.23,0:01:08.78,Legenda,,0,0,0,,{\pos(960,1008)}Vamos colocar números nessa história.\NÉ um exemplo hipotético.
+Dialogue: 0,0:01:08.95,0:01:13.13,Legenda,,0,0,0,,{\pos(960,1008)}Cada ponto representa um comprador.\NCom o serviço garantido,
+Dialogue: 0,0:01:13.13,0:01:17.87,Legenda,,0,0,0,,{\pos(960,1008)}quase sessenta e três por cento\Nescolheriam a tecnologia americana.
+Dialogue: 0,0:01:18.04,0:01:21.65,Legenda,,0,0,0,,{\pos(960,1008)}Mas existe o risco de um\Ncorte. E, com esse risco,
+Dialogue: 0,0:01:21.65,0:01:25.26,Legenda,,0,0,0,,{\pos(960,1008)}só quarenta por cento\Ncompram dos Estados Unidos.
+Dialogue: 0,0:01:26.29,0:01:29.42,Legenda,,0,0,0,,{\pos(960,1008)}Agora a China publica\Nos pesos do seu modelo.
+Dialogue: 0,0:01:29.59,0:01:32.65,Legenda,,0,0,0,,{\pos(960,1008)}Com esses arquivos,\Na fábrica pode rodar uma
+Dialogue: 0,0:01:32.65,0:01:36.19,Legenda,,0,0,0,,{\pos(960,1008)}cópia da tecnologia chinesa\Nnas próprias máquinas.
+Dialogue: 0,0:01:36.36,0:01:41.77,Legenda,,0,0,0,,{\pos(960,1008)}Mesmo que o serviço americano seja\Ninterrompido, a produção pode continuar.
+Dialogue: 0,0:01:41.94,0:01:45.34,Legenda,,0,0,0,,{\pos(960,1008)}A fábrica ganhou uma alternativa.\NPara o Brasil,
+Dialogue: 0,0:01:45.34,0:01:48.39,Legenda,,0,0,0,,{\pos(960,1008)}ficou menos custoso contrariar Washington.
+Dialogue: 0,0:01:49.42,0:01:54.60,Legenda,,0,0,0,,{\pos(960,1008)}Nesse exemplo, já não compensa\Npara Washington exigir o apoio brasileiro.
+Dialogue: 0,0:01:54.77,0:01:58.74,Legenda,,0,0,0,,{\pos(960,1008)}A cópia chinesa atrai alguns\Ncompradores que prefeririam a
+Dialogue: 0,0:01:58.74,0:02:03.25,Legenda,,0,0,0,,{\pos(960,1008)}tecnologia americana se o serviço\Nfosse garantido nos dois casos.
+Dialogue: 0,0:02:03.42,0:02:09.04,Legenda,,0,0,0,,{\pos(960,1008)}Mas também elimina, aqui, o risco de corte.\NE esse segundo efeito é maior.
+Dialogue: 0,0:02:09.21,0:02:13.92,Legenda,,0,0,0,,{\pos(960,1008)}A fatia americana sobe de quarenta\Npara cinquenta e seis por cento.
+Dialogue: 0,0:02:14.09,0:02:20.24,Legenda,,0,0,0,,{\pos(960,1008)}Os Estados Unidos conquistam mais clientes.\NE a ameaça deixa de render concessões.
+Dialogue: 0,0:02:21.27,0:02:24.37,Legenda,,0,0,0,,{\pos(960,1008)}Pequim paga pela abertura\Nporque, nesse caso,
+Dialogue: 0,0:02:24.37,0:02:29.12,Legenda,,0,0,0,,{\pos(960,1008)}reduzir a influência americana vale\Nmais do que o custo de publicar.
+Dialogue: 0,0:02:29.29,0:02:32.22,Legenda,,0,0,0,,{\pos(960,1008)}E Washington também pode querer a abertura.
+Dialogue: 0,0:02:32.22,0:02:35.63,Legenda,,0,0,0,,{\pos(960,1008)}O ganho comercial compensa\Na perda de influência.
+Dialogue: 0,0:02:35.80,0:02:38.95,Legenda,,0,0,0,,{\pos(960,1008)}Agora mude uma coisa só.\NImagine que o apoio
+Dialogue: 0,0:02:38.95,0:02:42.02,Legenda,,0,0,0,,{\pos(960,1008)}desse parceiro valha mais para Washington.
+Dialogue: 0,0:02:42.19,0:02:46.73,Legenda,,0,0,0,,{\pos(960,1008)}As empresas americanas ganham\Nexatamente o mesmo. Mas o governo
+Dialogue: 0,0:02:46.73,0:02:51.27,Legenda,,0,0,0,,{\pos(960,1008)}americano agora preferiria\Nque os pesos continuassem fechados.
+Dialogue: 0,0:02:52.30,0:02:57.34,Legenda,,0,0,0,,{\pos(960,1008)}Nada disso exige que a China ultrapasse\Nos Estados Unidos em tecnologia.
+Dialogue: 0,0:02:57.51,0:03:03.15,Legenda,,0,0,0,,{\pos(960,1008)}Para saber quanto poder a liderança dá\Na um país, contar clientes é só o começo.
+Dialogue: 0,0:03:03.32,0:03:07.27,Legenda,,0,0,0,,{\pos(960,1008)}Quanto esses clientes perderiam\Nse o serviço fosse cortado?
+Dialogue: 0,0:03:07.27,0:03:09.94,Legenda,,0,0,0,,{\pos(960,1008)}E quanto o próprio fornecedor perderia?
