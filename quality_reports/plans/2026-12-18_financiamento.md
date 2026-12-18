@@ -1,0 +1,17 @@
+# O que é raro na decisão de publicar os pesos?
+
+## Estado
+
+A pergunta é se faz sentido substantivo encontrar tão poucos casos de financiamento. A [decomposição](../2026-12-18_ia_financiamento.md) e a [figura](../../output/pdf/ia_financiamento.pdf) usam a [grade anterior](2026-12-18_efeitos.md). O texto do artigo segue intacto. Sem alteração de escolhas de modelagem. Na versão atual do manuscrito ia_diffusion.Rmd, ver linhas 82, 184–191 e 246–253 para custo, transferência e agregação mundial. As firmas e a demanda na grade são as da variante de h comum, não as da Tabela 1 do manuscrito.
+
+**Resultado.** A grade de referência varia B e μ, tem d=0,03, h=0,38, c=0,40, e=0,05 e Z uniforme unitário. Dos 76.653 pontos, 73.000 têm adoção única nos dois regimes. Não confundir sua composição com probabilidades empíricas. A China tem algum ganho bruto em 26.807 (36,72%), mas um único parceiro cobre o custo em 237 (0,325%). Washington exige menos em apenas 462 (0,633%), e desses 237 (51,3%) passam o limiar. Nos demais, ou não exige em nenhum regime, ou sempre exige, ou passa a exigir mais. Quando sempre exige o maior recuo do alinhamento é 3,916 pp. Mantida a clientela n, a redução direta da concessão condicional é no máximo n(1−n)d/c ≤ d/(4c)=1,875 pp. O limite de 3,916 é observado na grade e inclui a reação da adoção. A diferença esperada pode ser escrita como a_F(π_F−π_O)+π_O(a_F−a_O). Só uma queda grande de frequência de exigência paga o custo bilateral nessa grade. A raridade depende também da faixa explorada e do tamanho do choque. Reduzir o custo relativo C/v de 20 para 5 pontos resulta em 0,527%, para 2 em 13,86% e para 1 em 25,10%.
+
+**Escala.** A decisão mundial já escrita no paper compara v Σ(A_Fi−A_Oi) com C pago uma vez. Na ilustração, cada país de μ=0,55 a 0,63 com B=0,47 evita 2,449 pp mesmo sem mudança na frequência de exigência. Oito países somam 19,592 e nove 22,041. O nono muda a decisão com C=0,12 e v=0,60 por país. É um teste do custo mundial fixo, não uma estimativa de quantos países financiam. Se o valor de exclusividade perdido crescer proporcionalmente ao número de países, ou v for um orçamento político total repartido, não há multiplicação automática. Países com ganho negativo devem ser descontados. A decisão mundial não se estima somando as células da grade.
+
+**Interpretação e fontes.** O retorno privado de distribuir um modelo não é identificado. A [Alibaba](https://www.alibabagroup.com/en-US/document-1956438710056648704) afirma monetizar Qwen via infraestrutura de nuvem. O [regulamento municipal de Shenzhen, 2026](https://www.sz.gov.cn/zfgb/2026/gb1412/content/post_12778790.html) prevê incentivos para projetos abertos, inclusive modelos pré-treinados. Consulta em 18/12/2026. Nenhuma fonte identifica o motivo geopolítico, uma compensação central ou sua magnitude. Incentivo comercial pode reduzir o custo de induzir a publicação e pode até torná-la privada. Não atribuir empiricamente o valor de 20 pp às fontes. Separar a pergunta sobre financiamento adicional devido à geopolítica da pergunta sobre qualquer abertura chinesa.
+
+**Retomada.** Se o autor quiser prosseguir, priorizar uma comparação de composição de países, com custo agregado e valor político por parceiro explícitos. Não inferir que o autor decidiu redefinir R. Para reproduzir o gráfico e as contas com os CSVs do [pacote](../../output/ia_financiamento_fontes.zip), executar da raiz em ambiente UTF-8, com R, data.table, R.utils, ggplot2 e patchwork.
+
+```sh
+LC_ALL=en_US.UTF-8 Rscript --vanilla model/ia_financiamento.R
+```
