@@ -13,4 +13,5 @@ cd ../..
 mkdir -p quality_reports
 Rscript --vanilla model/figura_ia_reacao.R
 Rscript --vanilla model/figura_ia_mu.R
+Rscript --vanilla model/verificar_ia_df3.R
 Rscript --vanilla model/render_ia_diffusion.R
