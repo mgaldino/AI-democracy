@@ -1,0 +1,724 @@
+ECONOMIA POLÍTICA DA IA                                                            Abertura, confiança e coerção
+
+
+
+PARTE I    /   A POLÍTICA DA DEPENDÊNCIA TECNOLÓGICA
+
+
+
+Mais mercado, menos poder?
+A China pode ajudar a líder tecnológica a vender mais e, ao mesmo tempo, tornar mais difícil para
+Washington obter concessões. Para uma empresa brasileira, uma IA chinesa que possa continuar
+funcionando no país durante uma suspensão americana serve de seguro. Justamente por contar
+com esse recurso, a empresa pode se dispor a investir na tecnologia americana.
+Para Washington, a mesma garantia tem um custo. Se um corte causar pouco dano, o Brasil
+terá menos motivo para mudar sua política externa. E, quanto maior a clientela americana, mais
+receita Washington arriscará ao executar a ameaça. O governo pode até preferir não fazer a exi-
+gência. A decisão depende de quanto vale conseguir o alinhamento brasileiro.
+Um mercado em que os dois governos querem a abertura
+Considere um mercado bilateral. Antes de investir, os compradores sabem que a eleição ame-
+ricana pode mudar o valor atribuído ao alinhamento do parceiro. Comecemos pelo segundo
+mercado da tabela 1. A média desse valor é µ = 1,50. O resultado é sintético. As empresas repre-
+sentam uma massa contínua e as porcentagens se referem a todos os compradores do mercado.
+Tabela 1. Participação americana antes e depois da publicação hipotética dos pesos chineses. A única diferença
+entre mercados é a média bilateral.
+
+Valor médio                                                   Fechado (F)    Cópia disponível (O)     Variação
+
+0,35                                                               62,8%                  56,0%      −6,8 p.p.
+1,50                                                               40,0%                  56,0%     +16,0 p.p.
+Com os pesos fechados, uma firma pode recorrer ao serviço chinês, mas uma suspensão ainda
+destruiria parte do valor dos investimentos feitos para usar a IA americana. Atraídos pela van-
+tagem comercial, 62,8% escolheriam os EUA se a continuidade fosse certa. A possibilidade de
+coerção afasta 22,8 pontos percentuais. Restam 40%.
+Com a cópia local, a alternativa chinesa ganha atratividade. Sem risco, a fatia americana seria
+agora de 56%. Mas desta vez Washington desiste de condicionar o serviço. Os 56% se realizam.
+A segurança recuperada supera a perda comercial.
+
+  O que importa para o parceiro é quanto perderia se o serviço fosse interrompido. No exemplo,
+  a exposição total cai de 0,20 para 0,14 enquanto a participação americana sobe. A influência
+  esperada, medida pelo alinhamento adicional obtido, cai de 0,24 para zero. A proposição 3
+  separa essas três grandezas.
+
+Leitura. As duas próximas páginas refazem as contas e comparam os interesses. A parte II demonstra os resul-
+tados e localiza os intervalos em que a previsão é única.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                  1
+ECONOMIA POLÍTICA DA IA                                                        Abertura, confiança e coerção
+
+
+
+1 Como a ameaça entra no contrato
+O que as empresas sabem antes da eleição
+Pequim pode compensar a firma chinesa pela perda da exclusividade. Vamos comparar as duas
+políticas para descobrir se vale a pena pagar. Cada comprador tem uma desvantagem particular
+x, uniforme entre zero e um. Com serviço, a vantagem líquida americana é b j − x. Um corte
+reduz essa vantagem em ℓ j . Em F, (bF , ℓ F ) = (0,628, 0,50). Em O, (bO , ℓO ) = (0,56, 0,25). O índice
+j indica o acesso.
+A margem por cliente servido é m = 1. O valor do alinhamento para Washington é β = µ + ε,
+com choque eleitoral ε uniforme entre −0,05 e 0,05. Depois da eleição, Washington pode exigir
+certificação. O parceiro escolhe quanto se alinhar, a, ao custo ca2 /2, com c = 0,50. Quanto maior
+o alinhamento, menor a chance 1 − a de um sinal público ruim.
+O cálculo de trás para a frente em F
+Executar. Suponha uma participação n = 0,40. Depois de uma reprovação, voltar atrás expõe
+o governo às críticas dos defensores da contenção da China. Esse desgaste Z é uniforme entre
+zero e um. Washington concede a exceção se o desgaste não supera os 0,40 de margem em risco.
+Corta com probabilidade p = 0,60 após a reprovação. O custo médio nesse nó é D = 0,60(0,40) +
+0,40(0,20) = 0,32. O último termo usa o desgaste médio quando há exceção (lema 1).
+Ceder. Sob certificação, o parceiro arrisca nℓ F = 0,20. Uma unidade a mais de alinhamento reduz
+a perda esperada à taxa de 0,20(0,60) = 0,12. Igualar esse ganho ao custo marginal 0,50a dá
+a F = 0,24. Sem exigência, não há alinhamento adicional.
+Exigir. Washington compara 0,24β ao custo esperado 0,76(0,32). Só compensa exigir acima de
+TF ≃ 1,0133. Como até o menor valor eleitoral é 1,45, a probabilidade de condicionar é π F = 1. O
+risco efetivo de corte é q F = 1(0,76)(0,60) = 0,456 (lema 2).
+Investir. A firma aceita o risco se x ≤ 0,628 − 0,50(0,456) = 0,40. A fração que investe confirma
+a previsão (proposição 2).
+Por que a ameaça desaparece em O
+Em n = 0,56, temos p = 0,44, D = 0,4032 e aO = 0,1232 se houver exigência. O limiar sobe para
+2,8695, acima de 1,55. Logo πO = qO = 0 e investem os tipos até 0,56. A cópia já desestimula a
+exigência mesmo se a base continuar em 40%. A mudança da base reforça esse efeito. A prova 13
+exclui outras previsões nesse mercado.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                              2
+ECONOMIA POLÍTICA DA IA                                                            Abertura, confiança e coerção
+
+
+
+2 Quando Washington também ganha
+A China perde R = 0,10 de renda externa de exclusividade e arca com custo fiscal de ϕ = 0,20
+por unidade transferida. A firma aceita t = R. O país gasta, em termos líquidos, C = 0,12. Cada
+unidade de alinhamento evitada vale v = 0,60. Evitar 0,24 vale 0,144. Sobra 0,024 para Pequim,
+que financia a publicação (proposição 4).
+Em F, as firmas americanas esperam ganhar Π F = 0,40(1 − 0,456) = 0,2176. Washington compara
+o serviço ordinário à possibilidade de impor condições. O ganho líquido dessa opção é VF =
+1,50(0,24) − 0,76(0,32) = 0,1168, já descontados os cortes. Somado à margem ordinária de 0,40,
+dá UF = 0,5168. Em O, VO = 0 e UO = ΠO = 0,56. Washington prefere a abertura, mas só Pequim
+decide.
+Tabela 2. Níveis esperados por mercado. A seta liga F a O. A mede o alinhamento adicional esperado antes da
+eleição. Π e U estão em unidades do modelo.
+
+µ       Adoção n                   Influência A            Lucro Π                    Valor U
+
+0,35    0,628 → 0,56               0→0                     0,628 → 0,56               0,628 → 0,56
+1,50    0,40 → 0,56                0,24 → 0                0,2176 → 0,56              0,5168 → 0,56
+1,80    0,40 → 0,56                0,24 → 0                0,2176 → 0,56              0,5888 → 0,56
+Tabela 3. Ganhos líquidos de abrir (O menos F). Cada linha tem adoção única. Mercados bilaterais alternativos,
+sem somar os efeitos de uma publicação global.
+
+µ            ∆C          ∆U         ∆Π     Pequim                                                  Washington
+
+0,35    −0,1200    −0,0680     −0,0680     Retém                                                   Retenção
+1,50    +0,0240    +0,0432     +0,3424     Publica                                                 Abertura
+1,80    +0,0240    −0,0288     +0,3424     Publica                                                 Retenção
+
+Com µ = 0,35, os contratos já eram seguros e prevalece a concorrência. Com 1,80, o ganho das
+firmas é o mesmo de 1,50. Para Washington, porém, perder o alinhamento custa mais. O governo
+preferiria a retenção. O empate ocorre em 1,68 (proposição 6).
+Tabela 4. Se µ = 1,20, a política depende da adoção prevista em F. Em O, nO = 56% e AO = 0. Cada linha é
+uma continuação possível (proposição 7).
+
+nF            AF              ∆C         ∆U    Pequim                                              Washington
+
+40,00%    0,2400    +0,024000      +0,1152     Publica                                             Abertura
+54,44%    0,1211    −0,047350      +0,0127     Retém                                               Abertura
+62,80%    0,0000    −0,120000      −0,0680     Retém                                               Retenção
+
+
+    Quando mais firmas acreditam na continuidade do serviço, Washington arrisca mais contra-
+    tos. A previsão pode se confirmar. O jogo não diz como as firmas chegam a uma dessas
+    expectativas.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                  3
+ECONOMIA POLÍTICA DA IA                                                      Abertura, confiança e coerção
+
+
+
+3 Parte II. O jogo e o equilíbrio
+Uma geração, um mercado
+Todos maximizam pagamentos esperados. A tecnologia americana lidera e o treino está dado. A
+China dispõe de um serviço fechado (F). A publicação (O) acrescenta uma cópia local operacional
+que sobrevive à suspensão americana. As diferenças de qualidade, aquisição, verificação e risco
+de uso entram nas vantagens e perdas líquidas. Não há escolha de preços ou de difusão por
+Washington.
+1. Oferta e acesso. Pequim retém ou oferece t ≥ 0 por publicação verificável. A firma chinesa
+observa a oferta, recebe t se aceitar e a renda externa de exclusividade R > 0 se recusar ou se não
+houver contrato. Aceita no empate. Sem nova oferta, o acesso é O se publicar e F nos demais
+casos. Com o indicador de publicação, o pagamento chinês é −va − ( R + ϕt)o, onde v ≥ 0 é o
+dano unitário do alinhamento e ϕ ≥ 0 o custo fiscal marginal. Pequim retém no empate entre
+políticas e prefere a menor oferta entre as igualmente boas que publicam.
+2. Investimento. Uma massa unitária de compradores atomísticos observa o acesso j e cada
+um conhece seu tipo privado x, distribuído uniformemente em [0, 1] na população. Investem
+simultaneamente. A alternativa chinesa vale zero na comparação. A americana rende b j − x − ℓ j y,
+com y indicador de corte. Assumimos
+
+                         0 < ℓ j < b j < 1,    bO ≤ bF ,   ℓO < ℓ F ,   c ≥ ℓF .
+
+A fração americana n torna-se pública e fixa. Cada cliente servido rende margem m > 0 às
+empresas americanas.
+3. Eleição e licença. A eleição revela β = µ + ε ≥ 0, valor unitário do alinhamento para Washing-
+ton. Todos conhecem µ. Ninguém observa ε antes da eleição. O tipo x não informa os choques
+políticos. O choque tem média zero e função de distribuição contínua G comum aos parceiros.
+Washington escolhe autorização ordinária (preferida no empate) ou certificação pública.
+4. Alinhamento e execução. Observada a regra, o parceiro escolhe alinhamento adicional a ∈
+[0, 1] e recebe −ca2 /2 − nℓ j y. O sinal público é ruim com probabilidade 1 − a. Só sob certificação
+e sinal ruim a licença expira, salvo exceção. Nesse nó Washington observa o desgaste doméstico
+Z ≥ 0 da exceção e decide, concedendo-a no empate. Recebe mn(1 − y) + βa − Ze, com e indica-
+dor de exceção. Os choques são independentes, com lei conhecida, e o sorteio do sinal depende
+apenas de a. Não há manipulação do sinal ou renegociação a tempo. Z é o menor desgaste entre
+preservar os contratos por dispensa ou revogação. Instituir a condição tem custo direto zero.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                            4
+ECONOMIA POLÍTICA DA IA                                                               Abertura, confiança e coerção
+
+
+
+4 Da exceção à influência
+Estratégias e previsões
+Usamos equilíbrio bayesiano com racionalidade sequencial em toda história pública e expecta-
+tivas corretas da massa adotante. Uma estratégia especifica a ação em cada nó da cronologia,
+inclusive para cada oferta, tipo, base, realização eleitoral e custo observado por quem decide. As
+leis dos choques ainda desconhecidos continuam as primitivas por independência. Nenhuma
+decisão posterior depende das identidades privadas dado n. Um comprador desviante toma n
+como fixo. Governos e firma antecipam a continuação após cada desvio.
+Restringimos as previsões a uma mesma continuação por acesso, inclusive após retenção e recusa.
+Cada par admissível de raízes será examinado, sem sorteio entre elas. Unicidade abaixo designa
+a massa agregada, abstraindo do tipo indiferente de medida zero. Os lemas 1 e 2, as proposições
+2 e 4 e a regra de aceitação constroem as estratégias também fora do caminho.
+Lema 1. Execução e resposta do parceiro
+Para todo j ∈ { F, O} e n ∈ [0, 1], a probabilidade de corte e o custo médio para Washington,
+ambos condicionais ao sinal ruim sob certificação, e a resposta do parceiro sob essa regra são
+
+                                                                                          nℓ j
+                p(n) = Pr( Z > mn),            D (n) = E min{ Z, mn},         a j (n) =        p ( n ).
+                                                                                           c
+Prova 1. O alinhamento já ocorreu. Preservar custa Z, cortar custa mn. A exceção vence se
+Z ≤ mn, inclusive em um átomo. Por isso D é finito mesmo sem média finita de Z. Com licença
+ordinária o parceiro minimiza ca2 /2 e escolhe zero. Com certificação minimiza ca2 /2 + (1 −
+a)nℓ j p. Completar o quadrado dá o mínimo único indicado, factível pois ℓ j ≤ c. O limite superior
+só é atingido se n = p = 1 e ℓ j = c. Nesse caso o sinal ruim tem probabilidade zero e a regra de
+exceção ainda especifica a reação.                                                               □
+Lema 2. Quando Washington condiciona
+Para cada acesso e base, abrevie a = a j (n), D = D (n) e p = p(n). Se a > 0, defina Tj = (1 − a) D/a
+e π j = 1 − G ( Tj − µ). Se a = 0, tome Tj = +∞ e π j = 0. Então
+
+                                        A j = π j a,   q j = π j (1 − a) p.
+
+Prova 2. Contra mn, certificar acrescenta βa − (1 − a) D. Só o ganho estrito leva à certificação,
+isto é, β > Tj . Se a = 0, o ganho é − D ≤ 0, mesmo com n = 0. Se a = 1, Tj = 0 e o corte
+efetivo é impossível. Integrar a escolha e multiplicar as probabilidades condicionais dá as duas
+expressões. No extremo superior do suporte igual a Tj ninguém condiciona. No inferior igual a
+Tj a probabilidade é um por continuidade, embora o tipo exato escolha a licença ordinária.     □
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                     5
+ECONOMIA POLÍTICA DA IA                                                                    Abertura, confiança e coerção
+
+
+
+5 Quando mais mercado reduz o poder
+Proposição 1. Base dada, para cada acesso
+Para 0 < n1 < n2 com influência positiva em ambos, A j (n2 ) < A j (n1 ) se e somente se
+
+                                               n2 p ( n2 ) π j ( n2 )
+                                                                      < 1.
+                                               n1 p ( n1 ) π j ( n1 )
+
+Em qualquer intervalo onde a não cresce, A não cresce. Se a cresce e T não cresce, A não decresce.
+Com densidades contínuas f Z de Z e g de ε localmente nos pontos relevantes e A > 0,
+
+                     A′  1 m f Z (mn) g( T − µ) ′                                  1 − a Da′
+                        = −          −         T,                       T ′ = mp        − 2 .
+                     A   n       p        π                                          a    a
+
+Prova 3. Divida os produtos do lema 2. D não decresce e é contínuo, pois o mínimo varia no
+máximo m|∆n|. Se a cai, (1 − a)/a sobe e T não diminui. Se a zera, use a convenção
+                                                                                R mn do lema 2. A
+outra direção segue pela monotonicidade da cauda. Para derivar, escreva D = 0 Pr( Z > z) dz
+integrando o indicador de z < min( Z, mn). Assim D ′ = mp nos pontos de continuidade da
+cauda. Diferenciar T e o logaritmo do produto fornece a expressão. O sinal decide crescimento ou
+queda local quando estrito. Em quinas, lacunas do suporte ou saltos use os produtos diretamente,
+atribuindo zero se algum fator zera.                                                            □
+Corolário 1. Um máximo que pode vir antes do pico de alinhamento
+Se Z ∼ U [0, z̄], z̄ > 0, τ = m/z̄, ε ∼ U [−h, h], 0 < h ≤ µ, há no máximo um máximo global
+positivo em [0, 1]. Ele é interior se τ ≥ 1 e A for positivo em algum ponto. Para u = 1 − τn > 0 e
+n > 0,
+
+       p = u,     D = mn(1 + u)/2,         T = m2 (1 + u)(c/(ℓ j u) − n),          T ′ = m2 (τc/(ℓ j u2 ) − 2u).
+
+Prova 4. Integração e substituição dão as fórmulas. Para u ≤ 0, p = 0 e D = z̄/2. A influência
+é contínua inclusive nas pontas onde a zera, por 0 ≤ A ≤ a. Como T ′′ > 0, o conjunto positivo
+é um intervalo, onde π = min{1, (µ + h − T )/(2h)} é côncava. Seu logaritmo é côncavo. O de
+a = ℓ j nu/c é estritamente côncavo. A soma garante unicidade e os zeros nas pontas garantem
+interioridade quando τ ≥ 1. Se o pico de a é interior, T ′ > 0 ali. Com 0 < π < 1 nesse ponto,
+A′ < 0 e o máximo ocorre antes. Na tabela 3 em F com µ = 1,50, π = 1 no pico n = 1/2, que
+portanto maximiza A.                                                                         □
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                          6
+ECONOMIA POLÍTICA DA IA                                                            Abertura, confiança e coerção
+
+
+
+6 Adoção com expectativas corretas
+Proposição 2. Existência e testes de unicidade
+Para cada j, escreva Ij = [b j − ℓ j , b j ], Q j = ℓ j p(1 − a j ) e Hj (n) = n + π j Q j − b j . As bases de
+equilíbrio são exatamente os zeros de Hj em Ij . Se p é contínua em Ij , há pelo menos um. Para
+haver no máximo um, basta que para quaisquer s < t nesse intervalo
+
+                                        (π j Q j )(s) − (π j Q j )(t) < t − s.
+
+Com existência, isso dá exatamente uma raiz. Em particular, bastam continuidade e derivada do
+produto maior que −1 no interior de cada peça de uma partição finita. Aplique separadamente
+nos dois acessos.
+Prova 5. Investir rende em expectativa b j − x − ℓ j q j (n). Adotar no empate dá o corte x ≤ b j −
+ℓ j q j (n), sempre interior. A massa é o próprio corte por uniformidade. Logo n = Bj (n) = b j −
+ℓ j q j (n) é necessário e suficiente, dadas as estratégias posteriores. Bj leva [0, 1] a Ij . Onde p > 0
+nesse intervalo, a > 0 e o lema 2 dá continuidade se p é contínua. Onde p = 0, q j ≤ p basta. Os
+sinais de Hj nas pontas são, em ordem, não positivo e não negativo. Aplique o teorema do valor
+intermediário. O teste por diferenças equivale ao crescimento estrito de Hj e a versão por peças
+segue do valor médio e soma de incrementos.                                                            □
+Corolário 2. Testes antes de procurar a raiz
+Para Z uniforme como no corolário 1 e qualquer G contínua, as três condições do plano bastam
+para cada j:
+                    τb j < 1,    τc ≤ 2ℓ j (1 − τb j )3 , τ ℓ j + ℓ2j /c < 1.
+Outra via, quando τb j < 1, é comparar o suporte eleitoral com os extremos de T em Ij . Se
+sup β ≤ min T, a única raiz é b j . Se inf β ≥ max T, basta 1 + Q′ > 0 no interior. Aqui extremos de
+variáveis aleatórias são essenciais.
+Prova 6. A segunda desigualdade torna T ′ ≤ 0. Logo π não decresce. Como
+
+                          Q′ = −τ ℓ j (1 − a) − (ℓ2j /c)u(1 − 2τn) ≥ −τ ℓ j − ℓ2j /c,
+
+a queda do produto é no máximo a queda positiva de Q, menor que o comprimento do intervalo
+pela terceira condição. Na outra via, π é constante zero ou um. Calcule os extremos de T nas
+pontas e no ponto u3 = τc/(2ℓ j ) se interno. O teste de Q′ envolve apenas uma quadrática. Na
+tabela 3 a segunda condição falha em ambos e a terceira é igualdade em F. A proposição 5 resolve
+esse caso.                                                                                    □
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                  7
+ECONOMIA POLÍTICA DA IA                                                           Abertura, confiança e coerção
+
+
+
+7 O seguro e a concorrência
+Por que a hipótese de continuidade importa
+Exemplo 1 e prova 7. Sem essa hipótese a existência pode falhar. Use m = 1, c = ℓ F = 0,5, bF =
+0,86, (bO , ℓO ) = (0,56, 0,25) e β ∼ U [9, 11]. Dê a Z massa 0,3 em 0,7 e o resto em 2. Em IF temos
+p ≥ 0,7, a = np, D ≤ n e T ≤ 1/0,7 < 9. Logo π = 1. Para n < 0,7, n + Q = 0,5 + 0,5n < 0,85. A
+partir de 0,7, inclusive pelo desempate, n + Q = 0,35 + 0,755n ≥ 0,8785. Nenhuma base satisfaz
+a igualdade. O salto na frequência de sinais ruins domina a queda de p nesse ponto.               □
+Proposição 3. Uma região em primitivas
+Para quaisquer continuações, avaliando cada variável em sua própria raiz,
+
+                                                 ∆Π = m (nO − n F ) − (nO qO − n F q F ) .
+                                                                                       
+        nO − n F = ℓ F q F − ℓO qO − (bF − bO ),
+
+Suponha Z uniforme, τbF < 1, e as seguintes condições verificáveis nos intervalos conhecidos:
+
+                inf β ≥ max TF ,        sup β ≤ min TO ,      1 + Q′F > 0 no interior de IF .
+                           IF                     IO
+
+Então a adoção é única nos dois acessos, AO = 0 < A F , e
+
+                          nO > n F     ⇐⇒      bO ≥ bF − ℓ F e Q F (bO ) > bF − bO .
+
+Nesse caso também ∆Π > 0. Se ambos os acessos têm sup β ≤ min Ij Tj , a mudança em participa-
+ção é bO − bF ≤ 0 e a de lucro é m(bO − bF ).
+Prova 8. Subtraia os pontos fixos e os lucros Π j = mn j (1 − q j ). Pelo corolário 2, nO = bO e n F é
+o único zero de n + Q F − bF , crescente. Abaixo do intervalo não há como superar a raiz. Dentro
+dele basta testar o sinal em bO . Em F há alinhamento positivo e corte com probabilidade positiva
+pois 0 < n F < 1 e p > 0. Em O ambos são nulos, donde o lucro cresce mesmo no empate de
+participações. Se ninguém condiciona, substitua q F = qO = 0.                                       □
+
+  A margem em risco é mn, a exposição do parceiro é nℓ j e a perda comercial média é mnq j . O
+  ganho de clientes eleva a primeira. A exposição cai exatamente se nO /n F < ℓ F /ℓO . O lucro
+  depende também dos cortes, como mostra o exemplo 2.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                 8
+ECONOMIA POLÍTICA DA IA                                                                     Abertura, confiança e coerção
+
+
+
+8 Quem ganha com a publicação
+Proposição 4. Oferta, opção diplomática e conflitos
+Para cada par de continuações, defina [ x ]+ = max{ x, 0} e
+
+                     Vj = Eβ βa j − (1 − a j ) D (n j ) + ,
+                                                       
+                                                                          Uj = mn j + Vj .
+
+Com a parte positiva tomada antes da esperança, Uj é o valor de Washington. As diferenças
+esperadas no sentido O menos F são
+
+                   ∆C = v( A F − AO ) − (1 + ϕ) R,             ∆U = m(nO − n F ) + VO − VF .
+
+Pequim publica se e somente se ∆C > 0. Nesse caso oferece t = R. A preferência estrita comum
+por abrir exige e basta que as duas diferenças sejam positivas. Ambas negativas dão preferência
+estrita comum pela retenção. Governo e firmas americanos divergem estritamente se ∆U ∆Π < 0.
+Zero em qualquer comparação significa indiferença desse ator, com retenção se o empate for
+chinês.
+Prova 9. Pelo lema 2, Washington pode sempre obter mn e exerce a opção apenas se o incremento
+é positivo. Decomponha D = mnp + E[ Z1 Z≤mn ]. A mesma esperança torna-se
+
+                              Uj = Π j + a j E[ β1 β>Tj ] − π j (1 − a j )E[ Z1 Z≤mn j ].
+
+Substituir mn por Π na primeira fórmula descontaria os cortes duas vezes. Com n fixo, ( β +
+D ) a − D cresce fracamente em a, portanto reduzir ℓ não melhora U. Essa conclusão não ordena
+os valores em bases diferentes.
+A firma aceita exatamente quando t ≥ R. Ofertas menores reproduzem a retenção inclusive
+na adoção. Entre as aceitas, a menor minimiza o custo fiscal, com desempate pela menor se
+ϕ = 0. O pagamento é interno. O país perde a renda externa R e paga o custo fiscal ϕR. Subtrair
+os pagamentos gera as diferenças acima, completando a verificação dos desvios. Se v = 0 ou
+AO ≥ A F , o custo positivo impede abrir.                                                    □
+Corolário 3. A fronteira dentro da região da proposição 3
+Na região da proposição 3 com π F = 1 e πO = 0, escreva r = n F e a = a F (r ). Então
+
+         ∆C = va − C,       ∆U = a ( µ ∗ − µ ),        µ∗ = TF (r ) + m(bO − r )/a,          C = (1 + ϕ) R.
+
+Prova 10. As bases não variam com µ enquanto esses padrões se mantêm. VF = a(µ − TF (r ))
+e VO = 0. Logo, se va > C e bO > r, abaixo do limiar ambos querem abrir e acima dele só
+Pequim entre os governos, com lucro americano maior em ambos os casos. Cada afirmação vale
+na interseção com a região indicada.                                                    □
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                           9
+ECONOMIA POLÍTICA DA IA                                                              Abertura, confiança e coerção
+
+
+
+9 Contagem exata para todas as médias
+Proposição 5. As duas faixas de multiplicidade
+Fixe m = 1, c = 1/2, Z ∼ U [0, 1], ε ∼ U [−h, h], h = 0,05, (bF , ℓ F ) = (0,628, 0,5) e (bO , ℓO ) =
+(0,56, 0,25). Para cada j, seja r j a solução de r + Q j (r ) = b j em Ij . Defina
+
+                                     L j = Tj (r j ) + h,   K j = Tj (b j ) − h.
+
+Para todo µ ≥ h, a raiz única é b j abaixo de L j e r j acima de K j . Há duas raízes nos extremos e três
+no interior de [ L j , K j ].
+Tabela 5. Participação se todos condicionam e limites da multiplicidade, em unidades de µ. Os cortes exatos são
+as expressões acima.
+
+Acesso                                                                               rj          Lj            Kj
+Fechado                                                                        0,400000   1,063333     1,363278
+Cópia disponível                                                               0,436436   2,483223     2,819527
+
+Prova 11. Inverter o problema dos compradores
+Com u = 1 − n e d = c/ℓ j valendo 1 ou 2, obtemos
+
+                        T = 12 (d/u + d − 1 + u2 ),         Q = ℓ j u(1 − u/d + u2 /d).
+
+Logo − Q′ = ℓ j (1 − 2u/d + 3u2 /d) ∈ (0, 1) para 0 < u < 1 pelas extremidades e o mínimo
+em 1/3. Assim n + Q cresce, com sinais relativos a b j opostos nas pontas de Ij . Substituição dá
+r F = 0,4 e testar 0,436 e 0,437 isola rO . Nenhuma raiz pode ficar abaixo de r j , pois π ≤ 1.
+Em [r j , b j ], a probabilidade necessária é w = (b j − n)/Q, de 1 a 0. No interior 0 < w < 1 pela
+desigualdade n + Q > b j . A uniformidade eleitoral dá π = min{1, max{0, (µ + h − T )/(2h)}}.
+Logo para a raiz interior precisamos exatamente de
+
+                                      µ = M j (n) = Tj (n) − h + 2hw(n).
+
+Como Q′ < 0, w′ = −1/Q − wQ′ /Q ≥ −1/Q. Portanto M′ ≥ T ′ (r j ) − 2h/Q(b j ) > 0, por
+convexidade de T e queda de Q. Em F o primeiro termo supera 0,78 e o subtraído é menor que
+0,71. Em O, usando rO > 0,41, os limites são 2,28 e 1,05. Assim M vai estritamente de L j a K j .
+A raiz r j exige µ ≥ L j , a raiz b j exige µ ≤ K j . Somar os casos sem duplicar as pontas prova a
+contagem.                                                                                        □
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                   10
+ECONOMIA POLÍTICA DA IA                                                              Abertura, confiança e coerção
+
+
+
+10 A ordem dos interesses bilaterais
+Proposição 6. Todas as regiões de adoção única
+Nas primitivas da proposição 5, com v = 0,60, R = 0,10 e ϕ = 0,20, a tabela 6 esgota as médias
+com unicidade em ambos os acessos. Os sinais comparam publicação a retenção antes da eleição.
+Tabela 6. Sinais de O menos F, política escolhida e preferência americana. Os intervalos fechados de multiplici-
+dade da tabela 5 ficam de fora.
+
+Média bilateral                                                        ∆C    ∆U    ∆Π     Pequim     Washington
+
+[h, L F )                                                              −     −      −     Retém      Retenção
+(K F , 1,68)                                                           +     +      +     Publica    Abertura
+{1,68}                                                                 +     0      +     Publica    Indiferente
+(1,68, LO )                                                            +     −      +     Publica    Retenção
+(KO , ∞)                                                               −     −      +     Retém      Retenção
+
+Prova 12. Três comparações
+Baixa. Pela proposição 5, abaixo de L F ninguém condiciona em equilíbrio. A vantagem comercial
+cai 0,068, sem compensação por seguro ou ganho diplomático. ∆C = −0,12.
+Intermediária. Entre K F e LO , temos n F = 0,4 e nO = 0,56, com π F = 1 e πO = 0 nas respectivas
+raízes. Assim A F = 0,24, AO = 0, DF = 0,32 e q F = 0,456. Substituir nas proposições 3 e 4 dá
+
+                           ∆C = 0,024,         ∆U = 0,4032 − 0,24µ,   ∆Π = 0,3424.
+
+O único zero é o americano, em 1,68. A fórmula usa apenas as decisões nas raízes, mesmo quando
+há bases fora do caminho com outro padrão.
+Alta. Acima de KO , Washington condiciona nos dois acessos com probabilidade um nas raízes.
+Como 0,436 < rO < 0,437, temos 0,122 < aO < 0,124, DO > 0,34 e qO < 0,496. Logo ΠO >
+0,436(1 − 0,496) > 0,2176 e v(0,24 − aO ) < C. Além disso,
+
+                     ∆U < 0,037 + 0,76(0,32) − 0,876(0,34) − (0,24 − 0,124)µ < 0.
+
+Não há outros intervalos pela contagem anterior. Portanto a ordem das três linhas originais é local
+a esta parametrização. Mesmo nela volta a convergência pela retenção. Se v = 0, por exemplo,
+desaparecem todos os intervalos de publicação.                                                   □
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                    11
+ECONOMIA POLÍTICA DA IA                                                   Abertura, confiança e coerção
+
+
+
+11 Robustez e expectativas
+Compatibilidade das condições em primitivas
+Corolário 4 e prova 13. Há uma região não vazia, com folga, na família uniforme da proposição
+3. Tome as primitivas da proposição 6 e µ = 1,50. Por convexidade, max IF TF está numa ponta
+e é menor que 1,42 < 1,45. Em O, TO ≥ 2 > 1,55 pois é crescente para 0 < n < 1 e tende a 2
+na origem. Temos Q F (0,56) = 0,165792 > 0,068 e 1 + Q′F positivo em todo o intervalo compacto
+pela prova 11. Logo as comparações estritas persistem em uma vizinhança nos parâmetros das
+duas uniformes e nos demais escalares, relativa às restrições do modelo. De fato, reparametrize os
+intervalos linearmente por [0, 1] para preservar uniformemente as folgas por continuidade. A raiz
+única varia continuamente, pois toda subsequência convergente de raízes quando os parâmetros
+convergem resolve a equação limite, e as bases estão em [0, 1]. Pode-se inclusive aumentar um
+pouco c para tornar estrita a restrição c ≥ ℓ F .                                               □
+Exemplo 2 e prova 14. Crescer e lucrar menos
+Na proposição 6 tome µ = 3 e altere somente bO para 0,54. Em F a raiz permanece 0,4. Em
+O todos condicionam, pois TO (0,54) < 2,80 < 2,95 e TO cresce. Como n + QO cresce, testar as
+pontas dá 0,41 < nO < 0,414. Assim aO ≤ 1/8 < 0,24 e qO > 0,586(1 − 1/8). Logo ΠO <
+0,414[1 − 0,586(1 − 1/8)] < 0,2176. Há mais clientes e menos influência, mas também menos
+lucro. Essa abertura é contrafactual, pois aO > 0,12 e o benefício chinês fica aquém do custo. □
+Proposição 7. Quando as expectativas mudam a política
+Com as primitivas da proposição 6 e µ = 1,20, há exatamente três pares de continuações. Apenas
+um leva à publicação.
+Prova 15. Temos L F < 1,20 < K F < LO . Pela prova 11 há em F as duas pontas e uma raiz interior,
+em O somente 0,56. Para a interior, substituir 0,54437 e 0,54438 em MF dá valores respectivamente
+menor e maior que 1,20. Nesse intervalo 0,48 < w < 0,50, portanto A F < 0,125. Na faixa
+mista VF = a F hw2 pela área triangular do ganho positivo sob a uniforme, logo UF < 0,54438 +
+0,25(0,05)(0,50)2 < 0,56. Nas pontas A F vale 0,24 e zero, UF vale 0,4448 e 0,628. Só a primeira
+supera C/v = 0,20 em influência. A tabela 4 segue desses cálculos. O mesmo acesso mantém
+a mesma previsão após qualquer oferta. Nenhum argumento impõe estabilidade dinâmica ou
+seleção.                                                                                       □
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                        12
+ECONOMIA POLÍTICA DA IA                                                              Abertura, confiança e coerção
+
+
+
+12 Interesses sob multiplicidade
+Proposição 8. As duas lacunas da tabela 6
+Nas primitivas da proposição 6, em cada faixa fechada coexistem publicação e retenção como
+resultados possíveis. No ramo interior de F, à medida que µ aumenta, deixam de ganhar com a
+abertura, nesta ordem, Pequim, Washington e as firmas americanas. No ramo interior de O, só
+Pequim muda de preferência e passa a ganhar com a abertura.
+Prova 16. No acesso com várias raízes, escreva n para a base, b para a vantagem e ℓ para a perda.
+Para qualquer raiz, inclusive as duas extremas, a equação de adoção e o lema 2 dão
+
+                                                                 2n(b − n)
+                             Π = n[1 − (b − n)/ℓ],        A=                     .
+                                                               1 − 2ℓ n (1 − n )
+
+O lucro cresce pois 2n > b nos dois intervalos. O sinal de A′ é o de b − 2n + 2ℓ(1 − b)n2 , decres-
+cente nesses intervalos e negativo já em 0,4 para F e 0,436 para O. Aqui variamos a média que
+sustenta a raiz interior, não a base isoladamente. Pela prova 11 a ordem das bases nessa curva é a
+das médias M j (n).
+Primeira faixa. Várias previsões em F
+Em O, nO = 0,56 sem condicionalidade. Na ponta r F , A F = 0,24, Π F = 0,2176 e UF = 0,1568 +
+0,24µ < 0,56 em toda a faixa. Todos ganham com a publicação. Na ponta bF todos perdem, pois
+A F = 0 e UF = Π F = 0,628.
+Para a raiz mista UF = n + a F hw2 pela prova 15. Cresce ao longo da curva, pois | a′F | ≤ 1, a F ≤ 1/4,
+0 < w < 1 e w′ ≥ −1/Q F (bF ) dão
+
+                                     dUF
+                                         ≥ 1 − h[1 + 1/(2Q F (bF ))] > 0.
+                                      dn
+Por substituição nas fórmulas contínuas do ramo misto, A F cruza 0,20 entre 0,45 e 0,47, UF cruza
+0,56 entre 0,54 e 0,56, e Π F cruza 0,56 entre 0,56 e 0,628. Cada igualdade determina um único
+empate. No primeiro, Pequim retém.
+Segunda faixa. Várias previsões em O
+Agora n F = 0,4. Para qualquer raiz em O, ΠO > 0,2176 pela monotonicidade e pela cota na prova
+12. Como TO ≥ 2 e β ≤ KO + h < 2,87, temos UO ≤ 0,56 + (2,87 − 2)/8 < UF = 0,1568 + 0,24µ.
+Logo as firmas ganham e Washington perde. Pequim publica se AO < 0,04. Retém em rO , publica
+em bO e empata uma única vez na curva mista, entre 0,52 e 0,53 por substituição. Nos extremos
+das faixas só valem as duas raízes distintas.                                               □
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                   13
+ECONOMIA POLÍTICA DA IA                                                               Abertura, confiança e coerção
+
+
+
+13 O que seria preciso provar em Lean 4
+Primeiro piloto recomendado
+Começar pelas proposições 2 e 3. Definir o intervalo, a resposta agregada B e o resíduo H. Provar
+separadamente existência por continuidade e no máximo uma raiz por crescimento de H. Em se-
+guida, sob os padrões de certificação indicados, deduzir o sinal de nO − n F testando HF (bO ), bem
+como os sinais de influência e lucro. O exemplo 1 deve impedir que se omita a existência. Esse
+piloto testa a conclusão econômica com maior retorno imediato. Se receber B, q e os incentivos já
+reduzidos, certificará apenas a implicação condicionada a essas fórmulas.
+Dependências disponíveis e limites da inspeção
+O projeto formal_proofs declara Lean e Mathlib 4.29.0. O manifesto fixa a revisão da Mathlib
+iniciada em 8a178386. A dependência local SupermodularGames existe e indica a mesma versão
+de Lean. No módulo Uniqueness.SingleCrossing, inspecionei duas assinaturas.
+exists_fp_of_continuous_self_map e at_most_one_fp_of_strict_anti_gap.
+O primeiro usa continuidade e imagem no intervalo fechado. O segundo pede que B(n) − n =
+− H (n) decresça estritamente. Combiná-los evita a premissa adicional de monotonicidade de B
+da rotina conjunta.
+Os módulos MeanField e SShape oferecem referências para agregação e multiplicidade. Um re-
+sultado que garanta três pontos não exclui uma quarta raiz. A prova 11 usa inversão e precisa
+contar também as fronteiras. Os módulos antigos de coordenação, as proposições 1 a 8 locais e
+o índice de provas tratam de fragilidade de regimes. A numeração coincidente não estabelece
+correspondência.
+Tabela 7. Dificuldade estimada a partir de fórmulas reduzidas. A coluna final indica o obstáculo principal e a
+dependência matemática.
+
+Resultado                Nível                 O que precisa ser demonstrado
+Lemas 1 e 2              Baixa a média         Completar o quadrado, separar a = 0 antes de dividir e represen-
+                                               tar a condição estrita sem infinito real.
+Proposição 1             Média a alta          Do lema 2 à derivada do produto. A integral de cauda e a derivada
+                                               de D requerem análise real.
+Corolário 1              Alta                  Da proposição 1 à concavidade do log no domínio positivo, trun-
+                                               camento e máximo no compacto.
+Proposição 2             Média                 Continuidade em p = 0 por comparação, imagem e duas assina-
+                                               turas acima.
+Corolário 2              Média                 Da proposição 2 ao valor médio por trechos e às desigualdades de
+                                               derivadas sem derivar G.
+Exemplo 1                Baixa                 Separar os dois trechos afins e conservar a ponta inclusiva no
+                                               átomo.
+Estimativa por inspeção de arquivos. A pasta local .lake/packages estava ausente. Nenhuma instalação, compila-
+ção, modificação ou verificação Lean foi feita.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                    14
+ECONOMIA POLÍTICA DA IA                                                                  Abertura, confiança e coerção
+
+
+
+14 Da álgebra ao jogo completo
+Tabela 8. Continuação da avaliação. As dificuldades supõem que os resultados anteriores necessários já estejam
+formalizados.
+
+Resultado                Nível                 Dependência e obstáculo principal
+Proposição 3             Média                 Proposição 2, corolário 2 e lema 2. Comparar o zero com um ponto
+                                               de teste, inclusive se ficar fora do intervalo.
+Proposição 4             Média a alta          Lemas 1 e 2. Desvios na oferta, recusa, empates e reagrupamento
+                                               de esperanças com indicadores.
+Corolário 3              Baixa                 Proposições 3 e 4. Simplificar o valor afim e provar a positividade
+                                               do divisor.
+Proposição 5             Alta                  Proposição 2. Intervalos racionais, denominadores positivos, de-
+                                               rivadas e bijeção no trecho misto, sem duplicar pontas.
+Proposição 6             Média                 Proposições 4 e 5. Usar intervalos exatos para a raiz de O, nunca
+                                               valores decimais arredondados como hipóteses.
+Corolário 4              Alta                  Proposição 3. Continuidade uniforme em compactos com parâ-
+                                               metros variáveis e persistência do zero único.
+Exemplo 2                Média                 Provas 8 e 11. Repetir a localização racional com a nova vantagem
+                                               e limitar o lucro.
+Proposição 7             Média                 Proposições 4 e 5. Isolar a raiz, integrar o ganho triangular e veri-
+                                               ficar cada desvio inicial.
+Proposição 8             Alta                  Provas 11, 12 e 15. Distinguir as pontas da curva mista, controlar
+                                               derivadas e ordenar quatro empates.
+
+Ordem de trabalho depois do piloto
+1. Incentivos. Derivar os lemas 1 e 2 e a decisão da proposição 4 por maximização ponto a ponto.
+Usar a álgebra ordenada da Mathlib, com ring, field_simp e nlinarith depois de provar os sinais.
+Fechar o corolário 3 e o exemplo 1.
+2. Distribuições uniformes. Derivar os polinômios, as cotas de derivadas e o corolário 2. Tratar
+as provas 11 a 16 com o teorema do valor intermediário e aritmética racional. Deixar a vizinhança
+paramétrica da prova 13 para depois do caso pontual. Em paralelo lógico, resolver a análise de
+influência da proposição 1 e do corolário 1.
+3. Jogo desde as primitivas. Dificuldade muito alta. Seria preciso definir histórias, informação
+e desvios, formalizar a medida dos compradores e a irrelevância de um desvio individual, inte-
+grar os choques independentes e a lei do sinal dado a, provar mensurabilidade, integrabilidade
+e consistência das continuações. Os candidatos são teoria da medida, integrais de Lebesgue e
+probabilidade da Mathlib. Só essa ligação permitiria dizer que se verificou o equilíbrio desde as
+primitivas. As estimativas não validam a correspondência de nenhum enunciado futuro.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                       15
+ECONOMIA POLÍTICA DA IA                                                            Abertura, confiança e coerção
+
+
+
+15 Alcance dos resultados
+O que a liderança tecnológica permite fazer
+A líder pode oferecer uma tecnologia que muitos compradores preferem. A possibilidade de
+condicionar o acesso cria um motivo para eles procurarem alternativas antes de investir. Já o ta-
+manho da clientela dá ao governo um motivo para preservar os contratos depois da divergência.
+Mesmo sem mudança na hierarquia tecnológica, esses dois incentivos podem separar a partici-
+pação comercial da capacidade de induzir alinhamento.
+Na comparação entre parceiros, a mudança relevante é o valor que Washington dá à concessão.
+Quando esse valor é muito alto, até a existência de uma cópia local pode ser insuficiente para
+dissuadir a exigência. Nessas circunstâncias, a redução do alinhamento pode ser pequena demais
+para pagar a abertura. Essa é a razão política da última linha da tabela 6.
+O que fica fora da conclusão
+A vantagem tecnológica e o treino estão dados. A margem corrente em risco informa a decisão
+de executar a ameaça. O jogo não determina o efeito da propriedade estatal, da receita ou da
+publicação sobre o investimento futuro e a próxima liderança. Uma decisão única de publicar
+para vários parceiros exigiria especificar como agregar efeitos e custos. Os números são sintéticos.
+Nada aqui identifica o tamanho desses efeitos em um país real.
+Tabela 9. Balanço das demonstrações. A revisão é matemática, com os limites de cada enunciado. Nenhum
+resultado deste relatório foi formalizado em Lean.
+
+Provas                Alcance                                                          Revisão independente
+1a4                   Execução e influência gerais. No máximo um pico positivo         Conferidas
+                      nas uniformes.
+5a7                   Existência com continuidade, testes suficientes e falha possí-   Escopo da prova 5 cor-
+                      vel com átomo.                                                   rigido e revisto
+8 a 10                Região em primitivas, lucro, publicação e ganhos dos gover-      Conferidas
+                      nos.
+11 e 12               Contagem e ordem completa das regiões únicas no exemplo.         Conferidas
+13 a 15               Vizinhança uniforme, contraexemplo de lucro e três continu-      Conferidas
+                      ações em F.
+16                    Empates e escolhas nas duas faixas de multiplicidade do          Conferida
+                      exemplo.
+
+
+  A alternativa A preserva todas as continuações. A previsão única em uma faixa de multipli-
+  cidade exigiria uma hipótese de seleção que o autor descartou. Não resta decisão de seleção
+  para os resultados principais. A escolha de quais provas integrar ao artigo é editorial.
+
+Base documental. Modelo mínimo e justificativa de Z de 18 de dezembro de 2026. O pacote de reprodução inclui
+os parâmetros, as contas, os pareceres e as instruções. O manuscrito e a nota original permanecem separados
+deste relatório.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                 16
+

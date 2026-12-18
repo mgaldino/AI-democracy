@@ -1,0 +1,188 @@
+% A partir da raiz: sh model/compilar_ia_minimo.sh
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=0.93]{helvet}
+\usepackage[a4paper,left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt,headsep=9mm]{geometry}
+\usepackage{booktabs,tabularx,graphicx,xcolor,fancyhdr}
+\usepackage[unicode,hidelinks,pdftitle={Quando a abertura chinesa fortalece as empresas americanas?}]{hyperref}
+\definecolor{navy}{HTML}{183452}
+\definecolor{sea}{HTML}{00695E}
+\definecolor{fog}{HTML}{EBF4F2}
+\definecolor{ink}{HTML}{1F2934}
+\definecolor{muted}{HTML}{485D70}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{sea}\sffamily\footnotesize\bfseries ECONOMIA POLÍTICA DA IA}
+\fancyhead[R]{\color{muted}\sffamily\footnotesize Abertura, confiança e coerção}
+\fancyfoot[L]{\sffamily\color{muted}\footnotesize Nota para discussão \enspace / \enspace 18 de dezembro de 2026}
+\fancyfoot[R]{\sffamily\color{sea}\bfseries\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\setlength\parindent{0pt}
+\setlength\parskip{5pt}
+\setlength\emergencystretch{2em}
+\renewcommand{\arraystretch}{1.18}
+\raggedbottom
+\newcommand{\titlepagex}[2]{\phantomsection\pdfbookmark[1]{#2}{p#1}{\sffamily\bfseries\Large\color{navy}\textcolor{sea}{#1}\enspace #2\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\smallskip{\sffamily\color{sea}\bfseries #1\par}\nopagebreak}
+\newcommand{\capx}[1]{\par{\sffamily\small\color{muted}#1\par}\nopagebreak}
+\newcommand{\boxx}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\colorbox{fog}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{navy}#1}}\par\endgroup\smallskip}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\pr}{\Pr}
+\begin{document}
+\color{ink}
+\pdfbookmark[1]{O argumento}{inicio}
+{\sffamily\color{sea}\bfseries\small MODELO MÍNIMO \quad / \quad PROPOSTA DE CONSOLIDAÇÃO\par}
+\vspace{5pt}
+{\sffamily\bfseries\color{navy}\fontsize{24}{28}\selectfont Quando a abertura chinesa fortalece\\ as empresas americanas?\par}
+\vspace{4pt}
+Uma empresa brasileira hesita em reorganizar sua produção em torno de uma IA americana. Ela sabe que Washington poderá interromper o serviço se o Brasil contrariar os interesses dos EUA. Ao publicar os pesos de um modelo inferior, a China oferece à empresa uma alternativa que ela pode instalar e manter localmente. Com essa garantia, a empresa pode decidir contratar a IA americana.
+
+O efeito vai além do seguro individual. Quando muitos clientes fazem essa escolha, Washington tem mais receita a perder com uma suspensão. O próprio governo americano pode desistir de condicionar o serviço ao alinhamento brasileiro. É assim que uma potência desafiante pode ampliar o mercado da líder e reduzir sua influência política.
+
+\sub{Um exemplo antes do jogo}
+Cada linha compara pesos fechados e abertos no mesmo mercado, antes de os clientes investirem. Os mercados têm o mesmo tamanho. Para Washington, o alinhamento do segundo parceiro vale mais. As empresas desconhecem a orientação do futuro governo americano.
+
+\capx{\textbf{Tabela 1.} Participação da IA americana entre os compradores de cada mercado. Os dois mercados têm adoção única em cada cenário. Exemplo sintético.}
+{\small\sffamily
+\begin{tabularx}{\linewidth}{@{}Xrrr@{}}\toprule
+Valor estratégico médio & Pesos fechados & Cópia disponível & Mudança\\\midrule
+Baixo ($0{,}35$) & 62,8\% & 56,0\% & $-6{,}8$ p.p.\\
+Maior ($1{,}50$) & 40,0\% & 56,0\% & $+16{,}0$ p.p.\\\bottomrule
+\end{tabularx}}
+
+No primeiro mercado, os contratos já eram seguros. Prevalece a concorrência chinesa. No segundo, desaparece um risco de suspensão de 45,6\%. O alinhamento adicional induzido por Washington cai de $0{,}24$ a zero. Com os custos da página 6, ambos os governos preferem a abertura nesse segundo mercado, por motivos distintos.
+
+\boxx{\textbf{O que o modelo precisa explicar.} A adoção gera vulnerabilidade para o comprador e renda em risco para o fornecedor. O governo da potência líder decide se vale a pena explorar a primeira diante da segunda. As empresas antecipam essa decisão.}
+
+\capx{A página 2 define o jogo. As páginas 3 e 4 explicam a coerção e a adoção. As páginas 5 e 6 comparam as preferências dos governos e resolvem a escolha chinesa. Os números são ilustrativos.}
+
+\newpage
+\titlepagex{1}{O jogo e as primitivas}
+Há uma geração de modelos, uma líder americana, uma seguidora chinesa e um parceiro importador. As firmas americanas recebem margem fixa $m>0$ por cliente servido. A firma chinesa pode aceitar um contrato público. Os três governos e uma massa unitária de compradores atomísticos maximizam benefícios líquidos esperados.
+
+\sub{Primeiro período \enspace / \enspace publicação dos pesos e adoção}
+\textbf{1. Pequim} pode manter os pesos fechados ou oferecer $t\ge0$ pela publicação verificável. A firma recebe renda externa de exclusividade $R>0$ se recusar e $t$ se publicar. Aceita no empate. Não há segunda oferta. Publicar custa ao país $R+\phi t$, pois o pagamento é interno e só o custo fiscal $\phi t$ é adicional, com $\phi\ge0$. Preferindo a menor oferta no empate, Pequim paga $t=R$ se decidir abrir. Logo $C=(1+\phi)R$. O treino é o mesmo nas duas políticas.
+
+Com pesos fechados ($F$), o parceiro pode contratar o serviço chinês. A publicação ($O$) acrescenta uma cópia que pode operar localmente mesmo durante uma suspensão americana. As vantagens líquidas abaixo incorporam os custos de adquirir e verificar a cópia e os riscos de usá-la.
+
+\textbf{2. Os compradores} observam $j\in\{F,O\}$ e escolhem uma tecnologia. Para o tipo privado $x\sim U[0,1]$, a vantagem americana líquida é $b_j-x$ com serviço e $b_j-x-\ell_j$ sob suspensão. A alternativa chinesa vale zero em termos relativos. Supomos $0<\ell_j<b_j<1$, $b_O\le b_F$ e $\ell_O<\ell_F$. A participação $n$ torna-se pública e fica fixa. A perda $\ell_j$ inclui a dificuldade de substituir ativos específicos.
+
+\sub{Segundo período \enspace / \enspace política externa}
+\textbf{3. A eleição} revela $\beta=\mu+\varepsilon\ge0$, o valor do alinhamento para Washington. A média bilateral $\mu$ é conhecida. Ninguém conhece antes o choque eleitoral contínuo $\varepsilon$, de distribuição $G$ e média zero.
+
+\textbf{4. Washington} autoriza o serviço de forma ordinária ou exige certificação.
+
+\textbf{5. O parceiro} escolhe alinhamento adicional $a\in[0,1]$. Seu payoff é $-ca^2/2-n\ell_j y$, com $c\ge\ell_j$ e $y=1$ em caso de corte. Um sinal público ruim ocorre com probabilidade $1-a$. A autorização ordinária continua sempre. Sob certificação, um sinal ruim faz expirar a autorização, salvo exceção.
+
+\textbf{6. Washington} observa o custo político doméstico $Z\ge0$ de manter o serviço apesar da reprovação pública na certificação. Pode conceder a exceção ou deixar a licença expirar. Os choques são independentes.
+
+\textbf{Objetivos.} Washington recebe $mn(1-y)+\beta a-Ze$, com $e$ indicador de exceção. Pequim recebe $-va-(R+\phi t)o$, com $o$ indicador de publicação e $v\ge0$ o dano por unidade de alinhamento. No empate, Pequim retém os pesos. Washington prefere a autorização ordinária e, no último nó, a exceção.
+
+\newpage
+\titlepagex{2}{O que torna a ameaça crível?}
+Resolvemos por indução retroativa, com escolhas ótimas em cada história, inclusive para cada tipo de comprador, e previsões corretas da adoção. Se houver várias raízes, fixamos uma por acesso $j$ e comparamos as possibilidades. Uma mesma raiz de F vale sob retenção e recusa. O anúncio e o valor da oferta não coordenam as firmas em outra raiz.
+
+\sub{Depois de uma divergência}
+Os defensores da contenção da China apoiam a exigência de certificação. Uma condição pública e um sinal que Washington não pode manipular facilitam a mobilização desses grupos contra um recuo. O desgaste político $Z$ varia com a conjuntura. Washington concede a exceção se $Z\le mn$. A probabilidade de corte e o custo esperado após o sinal ruim são
+\[
+ p(n)=\pr(Z>mn),\qquad D(n)=\E[\min\{Z,mn\}].
+\]
+Normalizamos em zero o custo direto de instituir a regra. Depois da divergência, $Z$ é o menor custo político de preservar os contratos, seja por dispensa ou revogação. Não há tempo para renegociar.
+
+\sub{Antes da divergência}
+Sob certificação, o parceiro minimiza $ca^2/2+(1-a)n\ell_jp(n)$. A resposta é $a_j(n)=n\ell_j p(n)/c$. Sem certificação, escolhe zero. Zero mede a ausência de alinhamento adicional induzido pela ameaça, não a ausência de interesses comuns.
+
+Ao exigir certificação, Washington obtém $\beta a_j$ e incorre em custo esperado $(1-a_j)D$. Define-se $T_j(n)=(1-a_j)D/a_j$ quando $a_j>0$ e $T_j=+\infty$ quando $a_j=0$.
+
+\boxx{\textbf{Proposição 1.} Washington condiciona se $\beta>T_j(n)$. A probabilidade de condicionar antes da eleição é $\pi_j(n)=1-G(T_j(n)-\mu)$. A influência esperada é $A_j=\pi_j a_j$. A probabilidade efetiva de corte é $q_j=\pi_j(1-a_j)p(n)$.}
+
+O parceiro pode perder $n\ell_j$ e os EUA, $nm$. O primeiro termo mede a vulnerabilidade do comprador. O segundo mede o custo líquido da retirada para o fornecedor. Na ilustração, $m=1$, $c=1/2$ e $Z\sim U[0,1]$. Logo $p=1-n$, $D=n-n^2/2$ e $a_j=2\ell_j n(1-n)$. Sob certificação, o alinhamento cresce até metade do mercado e depois cai.
+
+\sub{Antes da eleição}
+Uma firma adota a IA americana se $x\le b_j-\ell_j q_j(n)$. A uniformidade dos tipos dá a melhor resposta agregada $B_j$. Um equilíbrio de adoção satisfaz
+\[
+ \boxed{\quad n_j=B_j(n_j),\qquad B_j(n)=b_j-\ell_j q_j(n).\quad}
+\]
+Com as distribuições do exemplo, $B_j$ é contínua no intervalo invariante $[b_j-\ell_j,b_j]\subset(0,1)$. Há pelo menos uma raiz por continuidade. A decisão diplomática é determinada para cada base, mas as empresas podem coordenar expectativas em bases diferentes.
+
+\newpage
+\titlepagex{3}{Quando a desconfiança se confirma}
+\boxx{\textbf{Proposição 2.} O acesso à cópia aumenta a participação americana se e somente se a queda na perda esperada $\ell_F q_F-\ell_O q_O$ supera a perda de vantagem comercial $b_F-b_O$. O mesmo jogo pode ter três níveis de adoção sob retenção e apenas um com cópia local.}
+O primeiro resultado segue subtraindo as duas equações de adoção. Para demonstrar o segundo, use $(b_F,\ell_F)=(0{,}628,0{,}50)$, $(b_O,\ell_O)=(0{,}56,0{,}25)$ e $\varepsilon\sim U[-0{,}05,0{,}05]$. Fixe $\mu=1{,}20$. As demais primitivas numéricas são as da página 3.
+
+\begin{center}
+\includegraphics[width=.92\linewidth]{output/pdf/ia_minimo_confianca.pdf}
+\end{center}
+\capx{\textbf{Figura 1.} Cada interseção com a linha zero é uma previsão correta. Com pesos fechados, a adoção é 40\%, cerca de 54,44\% ou 62,8\%. Com a cópia, resta 56\%. A figura compara expectativas, sem impor uma dinâmica de transição.}
+
+\sub{Por que são exatamente três?}
+Escreva $u=1-n$. Sob retenção, $T_F=(1/u+u^2)/2$. Quando todos condicionam, $n+\ell_F q_F=n+Q(n)$, com $Q=u(1-u+u^2)/2$. A soma cresce estritamente no interior, pois $-1<Q'<0$, e iguala $0{,}628$ em $n=0{,}40$. Quando ninguém condiciona, a raiz é $0{,}628$. Os limiares nesses dois pontos são $1{,}0133$ e $1{,}4133$, fora do suporte eleitoral.
+
+No único trecho misto, $1{,}15<T_F<1{,}25$, temos $0{,}50<n<0{,}58$, $T_F'>1{,}5$, $Q>0{,}15$ e $\pi_F'=-10T_F'$. Logo $n+\pi_F Q$ decresce estritamente e cruza $b_F$ uma única vez. Com cópia, $T_O=(2/u+1+u^2)/2\ge2$. Nenhum tipo condiciona.
+
+No equilíbrio alto o parceiro perderia $0{,}314$ sob suspensão, contra $0{,}20$ no baixo, mas seu risco efetivo cai de 45,6\% a zero. O modelo não escolhe a crença inicial nem implica transição automática de uma base já instalada.
+
+\newpage
+\titlepagex{4}{Quando Washington prefere a abertura chinesa?}
+Para cada equilíbrio de adoção, o lucro americano esperado é $\Pi_j=mn_j(1-q_j)$. Washington também valoriza o alinhamento e arca com o custo das exceções. Escrevendo $[x]_+=\max\{x,0\}$, o valor esperado antes da eleição é
+\[
+ U_j=mn_j+V_j,\qquad V_j=\E_\beta[\,(\beta a_j-(1-a_j)D(n_j))_+\,].
+\]
+O termo $V_j$ mede o ganho líquido de poder condicionar o serviço relativamente à autorização ordinária. Como $D$ já inclui suspensões, usar $\Pi_j$ em lugar de $mn_j$ descontaria a mesma perda duas vezes.
+
+\boxx{\textbf{Proposição 3.} Washington prefere a cópia quando $m(n_O-n_F)>V_F-V_O$. Com a base fixa, reduzir $\ell$ nunca melhora o valor americano. A possibilidade de atrair novos usuários antes que invistam permite inverter essa preferência.}
+
+A desigualdade segue por diferença. Com $n$ fixo, o ganho de condicionar é $(\beta+D)a-D$, crescente em $a$. Uma queda de $\ell$ reduz $a$ e não aumenta a parte positiva. Um compromisso americano gratuito com a autorização ordinária antes da adoção garantiria $mb_F$, superior a $mb_O$ se $b_F>b_O$ e $V_O=0$. É uma alternativa que o governo atual não controla no jogo.
+
+\capx{\textbf{Tabela 2.} Mesma abertura em três relações bilaterais. Cada linha é um mercado isolado, com equilíbrio único. Valores esperados por mercado. A seta liga F a O.}
+{\small\sffamily
+\begin{tabularx}{\linewidth}{@{}lXXXX@{}}\toprule
+$\mu$ & Adoção $n$ & Alinhamento $A$ & Lucro $\Pi$ & Valor $U$\\\midrule
+0,35 & $0{,}628\to0{,}56$ & $0\to0$ & $0{,}628\to0{,}56$ & $0{,}628\to0{,}56$\\
+1,50 & $0{,}40\to0{,}56$ & $0{,}24\to0$ & $0{,}2176\to0{,}56$ & $0{,}5168\to0{,}56$\\
+1,80 & $0{,}40\to0{,}56$ & $0{,}24\to0$ & $0{,}2176\to0{,}56$ & $0{,}5888\to0{,}56$\\\bottomrule
+\end{tabularx}}
+
+Em F, sobre $0<n\le0{,}628$, o limiar está acima de 0,50 e abaixo de 1,45. Na primeira linha ninguém condiciona. Nas demais todos condicionam e a equação crescente da página 4 dá 40\%. Na última linha, a empresa e o governo americano discordam.
+
+\sub{A escolha de Pequim}
+O ganho diplomático de Pequim com a abertura é $v(A_F-A_O)$. Se o alinhamento esperado for igual nos dois cenários, esse ganho é zero. A menor oferta aceita recompõe a renda de exclusividade da firma e implica o custo nacional $C=(1+\phi)R$.
+
+\boxx{\textbf{Regra de publicação.} Pequim financia a abertura se e somente se $v(A_F-A_O)>C$. Só a China decide publicar. A preferência americana compara os dois resultados antes da eleição.}
+
+\newpage
+\titlepagex{5}{Quando os dois governos concordam?}
+Tome $v=0{,}60$, $R=0{,}10$ e $\phi=0{,}20$. A publicação custa $C=0{,}12$. Para cada mercado da tabela 2, compare o ganho líquido chinês $\Delta_C=v(A_F-A_O)-C$, o ganho de Washington $\Delta_U=U_O-U_F$ e a variação do lucro americano $\Delta\Pi=\Pi_O-\Pi_F$.
+
+\capx{\textbf{Tabela 3.} Efeito de abrir os pesos em três mercados com adoção única. Cada diferença mede o valor esperado com pesos abertos menos o valor com pesos fechados, em unidades do modelo.}
+{\small\sffamily
+\begin{tabularx}{\linewidth}{@{}lrrrXl@{}}\toprule
+$\mu$ & $\Delta_C$ & $\Delta_U$ & $\Delta\Pi$ & Pequim decide & EUA preferem\\\midrule
+0,35 & $-0{,}1200$ & $-0{,}0680$ & $-0{,}0680$ & Reter & Retenção\\
+1,50 & $+0{,}0240$ & $+0{,}0432$ & $+0{,}3424$ & Publicar & Abertura\\
+1,80 & $+0{,}0240$ & $-0{,}0288$ & $+0{,}3424$ & Publicar & Retenção\\\bottomrule
+\end{tabularx}}
+
+Na primeira linha, o alinhamento adicional já é zero. Pequim não tem motivo para pagar pela abertura. Washington também prefere a retenção porque a concorrência reduziria a participação americana.
+
+Nas duas últimas linhas, a abertura reduz o alinhamento de $0{,}24$ a zero. Pequim ganha $0{,}144$ antes de pagar pela publicação e fica com $0{,}024$. A firma americana ganha o mesmo nos dois mercados. Para Washington, porém, o valor do alinhamento perdido é maior no terceiro. O ganho comercial só compensa a perda de influência no segundo.
+
+\boxx{\textbf{O que muda entre as duas últimas linhas?} Apenas o valor médio que Washington atribui ao alinhamento do parceiro. A China publica em ambas. A mesma expansão comercial americana pode acompanhar tanto a convergência quanto o conflito entre os governos.}
+
+\sub{Quando a escolha depende das expectativas}
+Com $\mu=1{,}20$, a página 4 mostra três níveis de adoção em F. Em O a adoção é sempre 56\% e o alinhamento adicional é zero. Para que publicar seja estritamente vantajoso, a redução do alinhamento precisa superar $C/v=0{,}20$.
+
+\capx{\textbf{Tabela 4.} Mesmas primitivas, variando apenas a adoção prevista sob retenção. Cada linha é uma continuação possível do jogo. Os valores são arredondados.}
+{\small\sffamily
+\begin{tabularx}{\linewidth}{@{}lrrrXl@{}}\toprule
+$n_F$ & $A_F$ & $\Delta_C$ & $\Delta_U$ & Pequim decide & EUA preferem\\\midrule
+40,00\% & $0{,}2400$ & $+0{,}024000$ & $+0{,}1152$ & Publicar & Abertura\\
+54,44\% & $0{,}1211$ & $-0{,}047350$ & $+0{,}0127$ & Reter & Abertura\\
+62,80\% & $0{,}0000$ & $-0{,}120000$ & $-0{,}0680$ & Reter & Retenção\\\bottomrule
+\end{tabularx}}
+
+Pequim só financia a abertura se antecipar a menor adoção sob retenção. O jogo admite as três previsões e não atribui probabilidades a elas. As comparações da tabela 3 independem dessa seleção.
+\end{document}

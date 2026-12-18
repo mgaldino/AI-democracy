@@ -1,0 +1,119 @@
+% A partir da raiz: sh model/compilar_ia_fechamento.sh
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=0.93]{helvet}
+\usepackage[a4paper,left=23mm,right=23mm,top=24mm,bottom=23mm,headheight=15pt,headsep=9mm]{geometry}
+\usepackage{booktabs,tabularx,graphicx,xcolor,fancyhdr}
+\usepackage[unicode,hidelinks,pdftitle={Mercado e poder internacional}]{hyperref}
+\definecolor{navy}{HTML}{183452}
+\definecolor{sea}{HTML}{00695E}
+\definecolor{fog}{HTML}{EBF4F2}
+\definecolor{ink}{HTML}{1F2934}
+\definecolor{muted}{HTML}{485D70}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{sea}\sffamily\footnotesize\bfseries ECONOMIA POLÍTICA DA IA}
+\fancyhead[R]{\color{muted}\sffamily\footnotesize Abertura, confiança e coerção}
+\fancyfoot[L]{\sffamily\color{muted}\footnotesize Relatório analítico \enspace / \enspace 18 de dezembro de 2026}
+\fancyfoot[R]{\sffamily\color{sea}\bfseries\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\setlength\parindent{0pt}
+\setlength\parskip{4pt}
+\setlength\emergencystretch{2em}
+\renewcommand{\arraystretch}{1.18}
+\raggedbottom
+\newcommand{\titlepagex}[2]{\phantomsection\pdfbookmark[1]{#2}{p#1}{\sffamily\bfseries\Large\color{navy}\textcolor{sea}{#1}\enspace #2\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\smallskip{\sffamily\color{sea}\bfseries #1\par}\nopagebreak}
+\newcommand{\capx}[1]{\par{\sffamily\small\color{muted}#1\par}\nopagebreak}
+\newcommand{\boxx}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\colorbox{fog}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{navy}#1}}\par\endgroup\smallskip}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\pr}{\Pr}
+\begin{document}
+\color{ink}
+\pdfbookmark[1]{Parte I. O argumento}{inicio}
+{\sffamily\color{sea}\bfseries\small PARTE I \quad / \quad A POLÍTICA DA DEPENDÊNCIA TECNOLÓGICA\par}
+\vspace{6pt}
+{\sffamily\bfseries\color{navy}\fontsize{24}{28}\selectfont Mais mercado, menos poder?\par}
+\vspace{4pt}
+A China pode ajudar a líder tecnológica a vender mais e, ao mesmo tempo, tornar mais difícil para Washington obter concessões. Para uma empresa brasileira, uma IA chinesa que possa continuar funcionando no país durante uma suspensão americana serve de seguro. Justamente por contar com esse recurso, a empresa pode se dispor a investir na tecnologia americana.
+
+Para Washington, a mesma garantia tem um custo. Se um corte causar pouco dano, o Brasil terá menos motivo para mudar sua política externa. E, quanto maior a clientela americana, mais receita Washington arriscará ao executar a ameaça. O governo pode até preferir não fazer a exigência. A decisão depende de quanto vale conseguir o alinhamento brasileiro.
+
+\sub{Um mercado em que os dois governos querem a abertura}
+Considere um mercado bilateral. Antes de investir, os compradores sabem que a eleição americana pode mudar o valor atribuído ao alinhamento do parceiro. Comecemos pelo segundo mercado da tabela 1. A média desse valor é $\mu=1{,}50$. O resultado é sintético. As empresas representam uma massa contínua e as porcentagens se referem a todos os compradores do mercado.
+
+\capx{\textbf{Tabela 1.} Participação americana antes e depois da publicação hipotética dos pesos chineses. A única diferença entre mercados é a média bilateral.}
+{\small\sffamily
+\begin{tabularx}{\linewidth}{@{}Xrrr@{}}\toprule
+Valor médio & Fechado (F) & Cópia disponível (O) & Variação\\\midrule
+$0{,}35$ & 62,8\% & 56,0\% & $-6{,}8$ p.p.\\
+$1{,}50$ & 40,0\% & 56,0\% & $+16{,}0$ p.p.\\\bottomrule
+\end{tabularx}}
+
+\textbf{Com os pesos fechados}, uma firma pode recorrer ao serviço chinês, mas uma suspensão ainda destruiria parte do valor dos investimentos feitos para usar a IA americana. Atraídos pela vantagem comercial, 62,8\% escolheriam os EUA se a continuidade fosse certa. A possibilidade de coerção afasta 22,8 pontos percentuais. Restam 40\%.
+
+\textbf{Com a cópia local}, a alternativa chinesa ganha atratividade. Sem risco, a fatia americana seria agora de 56\%. Mas desta vez Washington desiste de condicionar o serviço. Os 56\% se realizam. A segurança recuperada supera a perda comercial.
+
+\boxx{O que importa para o parceiro é quanto perderia se o serviço fosse interrompido. No exemplo, a exposição total cai de $0{,}20$ para $0{,}14$ enquanto a participação americana sobe. A influência esperada, medida pelo alinhamento adicional obtido, cai de $0{,}24$ para zero. A proposição 3 separa essas três grandezas.}
+\capx{Leitura. As duas próximas páginas refazem as contas e comparam os interesses. A parte II demonstra os resultados e localiza os intervalos em que a previsão é única.}
+
+\newpage
+\titlepagex{1}{Como a ameaça entra no contrato}
+\sub{O que as empresas sabem antes da eleição}
+Pequim pode compensar a firma chinesa pela perda da exclusividade. Vamos comparar as duas políticas para descobrir se vale a pena pagar. Cada comprador tem uma desvantagem particular $x$, uniforme entre zero e um. Com serviço, a vantagem líquida americana é $b_j-x$. Um corte reduz essa vantagem em $\ell_j$. Em F, $(b_F,\ell_F)=(0{,}628,0{,}50)$. Em O, $(b_O,\ell_O)=(0{,}56,0{,}25)$. O índice $j$ indica o acesso.
+
+A margem por cliente servido é $m=1$. O valor do alinhamento para Washington é $\beta=\mu+\varepsilon$, com choque eleitoral $\varepsilon$ uniforme entre $-0{,}05$ e $0{,}05$. Depois da eleição, Washington pode exigir certificação. O parceiro escolhe quanto se alinhar, $a$, ao custo $ca^2/2$, com $c=0{,}50$. Quanto maior o alinhamento, menor a chance $1-a$ de um sinal público ruim.
+
+\sub{O cálculo de trás para a frente em F}
+\textbf{Executar.} Suponha uma participação $n=0{,}40$. Depois de uma reprovação, voltar atrás expõe o governo às críticas dos defensores da contenção da China. Esse desgaste $Z$ é uniforme entre zero e um. Washington concede a exceção se o desgaste não supera os $0{,}40$ de margem em risco. Corta com probabilidade $p=0{,}60$ após a reprovação. O custo médio nesse nó é $D=0{,}60(0{,}40)+0{,}40(0{,}20)=0{,}32$. O último termo usa o desgaste médio quando há exceção (lema 1).
+
+\textbf{Ceder.} Sob certificação, o parceiro arrisca $n\ell_F=0{,}20$. Uma unidade a mais de alinhamento reduz a perda esperada à taxa de $0{,}20(0{,}60)=0{,}12$. Igualar esse ganho ao custo marginal $0{,}50a$ dá $a_F=0{,}24$. Sem exigência, não há alinhamento adicional.
+
+\textbf{Exigir.} Washington compara $0{,}24\beta$ ao custo esperado $0{,}76(0{,}32)$. Só compensa exigir acima de $T_F\simeq1{,}0133$. Como até o menor valor eleitoral é $1{,}45$, a probabilidade de condicionar é $\pi_F=1$. O risco efetivo de corte é $q_F=1(0{,}76)(0{,}60)=0{,}456$ (lema 2).
+
+\textbf{Investir.} A firma aceita o risco se $x\le0{,}628-0{,}50(0{,}456)=0{,}40$. A fração que investe confirma a previsão (proposição 2).
+
+\sub{Por que a ameaça desaparece em O}
+Em $n=0{,}56$, temos $p=0{,}44$, $D=0{,}4032$ e $a_O=0{,}1232$ se houver exigência. O limiar sobe para $2{,}8695$, acima de $1{,}55$. Logo $\pi_O=q_O=0$ e investem os tipos até $0{,}56$. A cópia já desestimula a exigência mesmo se a base continuar em 40\%. A mudança da base reforça esse efeito. A prova 13 exclui outras previsões nesse mercado.
+
+\newpage
+\titlepagex{2}{Quando Washington também ganha}
+A China perde $R=0{,}10$ de renda externa de exclusividade e arca com custo fiscal de $\phi=0{,}20$ por unidade transferida. A firma aceita $t=R$. O país gasta, em termos líquidos, $C=0{,}12$. Cada unidade de alinhamento evitada vale $v=0{,}60$. Evitar $0{,}24$ vale $0{,}144$. Sobra $0{,}024$ para Pequim, que financia a publicação (proposição 4).
+
+Em F, as firmas americanas esperam ganhar $\Pi_F=0{,}40(1-0{,}456)=0{,}2176$. Washington compara o serviço ordinário à possibilidade de impor condições. O ganho líquido dessa opção é $V_F=1{,}50(0{,}24)-0{,}76(0{,}32)=0{,}1168$, já descontados os cortes. Somado à margem ordinária de $0{,}40$, dá $U_F=0{,}5168$. Em O, $V_O=0$ e $U_O=\Pi_O=0{,}56$. Washington prefere a abertura, mas só Pequim decide.
+
+\capx{\textbf{Tabela 2.} Níveis esperados por mercado. A seta liga F a O. $A$ mede o alinhamento adicional esperado antes da eleição. $\Pi$ e $U$ estão em unidades do modelo.}
+{\small\sffamily
+\begin{tabularx}{\linewidth}{@{}lXXXX@{}}\toprule
+$\mu$ & Adoção $n$ & Influência $A$ & Lucro $\Pi$ & Valor $U$\\\midrule
+0,35 & $0{,}628\to0{,}56$ & $0\to0$ & $0{,}628\to0{,}56$ & $0{,}628\to0{,}56$\\
+1,50 & $0{,}40\to0{,}56$ & $0{,}24\to0$ & $0{,}2176\to0{,}56$ & $0{,}5168\to0{,}56$\\
+1,80 & $0{,}40\to0{,}56$ & $0{,}24\to0$ & $0{,}2176\to0{,}56$ & $0{,}5888\to0{,}56$\\\bottomrule
+\end{tabularx}}
+
+\capx{\textbf{Tabela 3.} Ganhos líquidos de abrir (O menos F). Cada linha tem adoção única. Mercados bilaterais alternativos, sem somar os efeitos de uma publicação global.}
+{\small\sffamily
+\begin{tabularx}{\linewidth}{@{}lrrrXl@{}}\toprule
+$\mu$ & $\Delta_C$ & $\Delta_U$ & $\Delta\Pi$ & Pequim & Washington\\\midrule
+0,35 & $-0{,}1200$ & $-0{,}0680$ & $-0{,}0680$ & Retém & Retenção\\
+1,50 & $+0{,}0240$ & $+0{,}0432$ & $+0{,}3424$ & Publica & Abertura\\
+1,80 & $+0{,}0240$ & $-0{,}0288$ & $+0{,}3424$ & Publica & Retenção\\\bottomrule
+\end{tabularx}}
+
+Com $\mu=0{,}35$, os contratos já eram seguros e prevalece a concorrência. Com $1{,}80$, o ganho das firmas é o mesmo de $1{,}50$. Para Washington, porém, perder o alinhamento custa mais. O governo preferiria a retenção. O empate ocorre em $1{,}68$ (proposição 6).
+
+\capx{\textbf{Tabela 4.} Se $\mu=1{,}20$, a política depende da adoção prevista em F. Em O, $n_O=56\%$ e $A_O=0$. Cada linha é uma continuação possível (proposição 7).}
+{\small\sffamily
+\begin{tabularx}{\linewidth}{@{}lrrrXl@{}}\toprule
+$n_F$ & $A_F$ & $\Delta_C$ & $\Delta_U$ & Pequim & Washington\\\midrule
+40,00\% & $0{,}2400$ & $+0{,}024000$ & $+0{,}1152$ & Publica & Abertura\\
+54,44\% & $0{,}1211$ & $-0{,}047350$ & $+0{,}0127$ & Retém & Abertura\\
+62,80\% & $0{,}0000$ & $-0{,}120000$ & $-0{,}0680$ & Retém & Retenção\\\bottomrule
+\end{tabularx}}
+\boxx{Quando mais firmas acreditam na continuidade do serviço, Washington arrisca mais contratos. A previsão pode se confirmar. O jogo não diz como as firmas chegam a uma dessas expectativas.}
+\input{model/ia_fechamento_provas.tex}
+\input{model/ia_fechamento_balanco.tex}
+\end{document}

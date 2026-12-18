@@ -1,0 +1,69 @@
+\newpage
+\titlepagex{13}{O que seria preciso provar em Lean 4}
+\sub{Primeiro piloto recomendado}
+Começar pelas proposições 2 e 3. Definir o intervalo, a resposta agregada $B$ e o resíduo $H$. Provar separadamente existência por continuidade e no máximo uma raiz por crescimento de $H$. Em seguida, sob os padrões de certificação indicados, deduzir o sinal de $n_O-n_F$ testando $H_F(b_O)$, bem como os sinais de influência e lucro. O exemplo 1 deve impedir que se omita a existência. Esse piloto testa a conclusão econômica com maior retorno imediato. Se receber $B$, $q$ e os incentivos já reduzidos, certificará apenas a implicação condicionada a essas fórmulas.
+
+\sub{Dependências disponíveis e limites da inspeção}
+O projeto \textsf{formal\_proofs} declara Lean e Mathlib 4.29.0. O manifesto fixa a revisão da Mathlib iniciada em \textsf{8a178386}. A dependência local \textsf{SupermodularGames} existe e indica a mesma versão de Lean. No módulo \textsf{Uniqueness.SingleCrossing}, inspecionei duas assinaturas.\par\noindent {\small\textsf{exists\_fp\_of\_continuous\_self\_map} e \textsf{at\_most\_one\_fp\_of\_strict\_anti\_gap}.}\par O primeiro usa continuidade e imagem no intervalo fechado. O segundo pede que $B(n)-n=-H(n)$ decresça estritamente. Combiná-los evita a premissa adicional de monotonicidade de $B$ da rotina conjunta.
+
+Os módulos \textsf{MeanField} e \textsf{SShape} oferecem referências para agregação e multiplicidade. Um resultado que garanta três pontos não exclui uma quarta raiz. A prova 11 usa inversão e precisa contar também as fronteiras. Os módulos antigos de coordenação, as proposições 1 a 8 locais e o índice de provas tratam de fragilidade de regimes. A numeração coincidente não estabelece correspondência.
+
+\capx{\textbf{Tabela 7.} Dificuldade estimada a partir de fórmulas reduzidas. A coluna final indica o obstáculo principal e a dependência matemática.}
+{\small
+\begin{tabularx}{\linewidth}{@{}p{32mm}p{22mm}X@{}}\toprule
+Resultado & Nível & O que precisa ser demonstrado\\\midrule
+Lemas 1 e 2 & Baixa a média & Completar o quadrado, separar $a=0$ antes de dividir e representar a condição estrita sem infinito real.\\
+Proposição 1 & Média a alta & Do lema 2 à derivada do produto. A integral de cauda e a derivada de $D$ requerem análise real.\\
+Corolário 1 & Alta & Da proposição 1 à concavidade do log no domínio positivo, truncamento e máximo no compacto.\\
+Proposição 2 & Média & Continuidade em $p=0$ por comparação, imagem e duas assinaturas acima.\\
+Corolário 2 & Média & Da proposição 2 ao valor médio por trechos e às desigualdades de derivadas sem derivar $G$.\\
+Exemplo 1 & Baixa & Separar os dois trechos afins e conservar a ponta inclusiva no átomo.\\\bottomrule
+\end{tabularx}}
+\capx{Estimativa por inspeção de arquivos. A pasta local \textsf{.lake/packages} estava ausente. Nenhuma instalação, compilação, modificação ou verificação Lean foi feita.}
+
+\newpage
+\titlepagex{14}{Da álgebra ao jogo completo}
+\capx{\textbf{Tabela 8.} Continuação da avaliação. As dificuldades supõem que os resultados anteriores necessários já estejam formalizados.}
+{\small
+\begin{tabularx}{\linewidth}{@{}p{32mm}p{22mm}X@{}}\toprule
+Resultado & Nível & Dependência e obstáculo principal\\\midrule
+Proposição 3 & Média & Proposição 2, corolário 2 e lema 2. Comparar o zero com um ponto de teste, inclusive se ficar fora do intervalo.\\
+Proposição 4 & Média a alta & Lemas 1 e 2. Desvios na oferta, recusa, empates e reagrupamento de esperanças com indicadores.\\
+Corolário 3 & Baixa & Proposições 3 e 4. Simplificar o valor afim e provar a positividade do divisor.\\
+Proposição 5 & Alta & Proposição 2. Intervalos racionais, denominadores positivos, derivadas e bijeção no trecho misto, sem duplicar pontas.\\
+Proposição 6 & Média & Proposições 4 e 5. Usar intervalos exatos para a raiz de O, nunca valores decimais arredondados como hipóteses.\\
+Corolário 4 & Alta & Proposição 3. Continuidade uniforme em compactos com parâmetros variáveis e persistência do zero único.\\
+Exemplo 2 & Média & Provas 8 e 11. Repetir a localização racional com a nova vantagem e limitar o lucro.\\
+Proposição 7 & Média & Proposições 4 e 5. Isolar a raiz, integrar o ganho triangular e verificar cada desvio inicial.\\
+Proposição 8 & Alta & Provas 11, 12 e 15. Distinguir as pontas da curva mista, controlar derivadas e ordenar quatro empates.\\\bottomrule
+\end{tabularx}}
+\sub{Ordem de trabalho depois do piloto}
+\textbf{1. Incentivos.} Derivar os lemas 1 e 2 e a decisão da proposição 4 por maximização ponto a ponto. Usar a álgebra ordenada da Mathlib, com \textsf{ring}, \textsf{field\_simp} e \textsf{nlinarith} depois de provar os sinais. Fechar o corolário 3 e o exemplo 1.
+
+\textbf{2. Distribuições uniformes.} Derivar os polinômios, as cotas de derivadas e o corolário 2. Tratar as provas 11 a 16 com o teorema do valor intermediário e aritmética racional. Deixar a vizinhança paramétrica da prova 13 para depois do caso pontual. Em paralelo lógico, resolver a análise de influência da proposição 1 e do corolário 1.
+
+\textbf{3. Jogo desde as primitivas.} Dificuldade muito alta. Seria preciso definir histórias, informação e desvios, formalizar a medida dos compradores e a irrelevância de um desvio individual, integrar os choques independentes e a lei do sinal dado $a$, provar mensurabilidade, integrabilidade e consistência das continuações. Os candidatos são teoria da medida, integrais de Lebesgue e probabilidade da Mathlib. Só essa ligação permitiria dizer que se verificou o equilíbrio desde as primitivas. As estimativas não validam a correspondência de nenhum enunciado futuro.
+
+\newpage
+\titlepagex{15}{Alcance dos resultados}
+\sub{O que a liderança tecnológica permite fazer}
+A líder pode oferecer uma tecnologia que muitos compradores preferem. A possibilidade de condicionar o acesso cria um motivo para eles procurarem alternativas antes de investir. Já o tamanho da clientela dá ao governo um motivo para preservar os contratos depois da divergência. Mesmo sem mudança na hierarquia tecnológica, esses dois incentivos podem separar a participação comercial da capacidade de induzir alinhamento.
+
+Na comparação entre parceiros, a mudança relevante é o valor que Washington dá à concessão. Quando esse valor é muito alto, até a existência de uma cópia local pode ser insuficiente para dissuadir a exigência. Nessas circunstâncias, a redução do alinhamento pode ser pequena demais para pagar a abertura. Essa é a razão política da última linha da tabela 6.
+
+\sub{O que fica fora da conclusão}
+A vantagem tecnológica e o treino estão dados. A margem corrente em risco informa a decisão de executar a ameaça. O jogo não determina o efeito da propriedade estatal, da receita ou da publicação sobre o investimento futuro e a próxima liderança. Uma decisão única de publicar para vários parceiros exigiria especificar como agregar efeitos e custos. Os números são sintéticos. Nada aqui identifica o tamanho desses efeitos em um país real.
+
+\capx{\textbf{Tabela 9.} Balanço das demonstrações. A revisão é matemática, com os limites de cada enunciado. Nenhum resultado deste relatório foi formalizado em Lean.}
+{\small
+\begin{tabularx}{\linewidth}{@{}p{27mm}Xp{35mm}@{}}\toprule
+Provas & Alcance & Revisão independente\\\midrule
+1 a 4 & Execução e influência gerais. No máximo um pico positivo nas uniformes. & Conferidas\\
+5 a 7 & Existência com continuidade, testes suficientes e falha possível com átomo. & Escopo da prova 5 corrigido e revisto\\
+8 a 10 & Região em primitivas, lucro, publicação e ganhos dos governos. & Conferidas\\
+11 e 12 & Contagem e ordem completa das regiões únicas no exemplo. & Conferidas\\
+13 a 15 & Vizinhança uniforme, contraexemplo de lucro e três continuações em F. & Conferidas\\
+16 & Empates e escolhas nas duas faixas de multiplicidade do exemplo. & Conferida\\\bottomrule
+\end{tabularx}}
+\boxx{A alternativa A preserva todas as continuações. A previsão única em uma faixa de multiplicidade exigiria uma hipótese de seleção que o autor descartou. Não resta decisão de seleção para os resultados principais. A escolha de quais provas integrar ao artigo é editorial.}
+\capx{Base documental. Modelo mínimo e justificativa de $Z$ de 18 de dezembro de 2026. O pacote de reprodução inclui os parâmetros, as contas, os pareceres e as instruções. O manuscrito e a nota original permanecem separados deste relatório.}
