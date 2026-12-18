@@ -75,7 +75,11 @@ A figura 3 de [Ruan et al.](https://arxiv.org/html/2405.10938v1#S3) dá motivaç
 
 ## Estado
 
-### Fechamento do modelo • 18/12/2026
+### Decisão vigente de Manoel em 18/12/2026
+
+“Concordo. Vamos adotar a variante de duas datas com h comum.” [Decisão comunicada pela conversa lateral](codex://threads/01a28b77-10ef-7941-9cec-6f42c600d088). O modelo principal de ia_diffusion.Rmd passa a ter necessidades permanentes, troca livre e imediata, duas margens, só a segunda em risco e ganho h de repetir o fornecedor idêntico nas duas políticas. A abertura apenas reduz B. Mantidas a alternativa A, a motivação de Z e a decisão exclusiva de Pequim. A especificação de perda fixa por cliente, a margem única e os exemplos da versão anterior passam a ser históricos. A ordem de trabalho é fechar proposições, obter revisão independente sem ressalvas e então incorporar e conferir o artigo. Ver [estado da incorporação](2026-12-18_ia_diffusion_duas_datas.md#estado).
+
+### Registro anterior do modelo de uma margem • 18/12/2026
 
 **Recorte escolhido por Manoel.** Como a possibilidade de coerção transforma a relação entre liderança tecnológica, participação de mercado e poder internacional? A abertura de pesos pela China é a aplicação que muda a alternativa disponível ao parceiro. Centrar o artigo apenas em por que a China financia a abertura deixaria em segundo plano o mecanismo geral de confiança no fornecedor e a distinção entre participação de mercado e dependência estratégica.
 
