@@ -4,3 +4,4 @@ set -eu
 cd "$(dirname "$0")"
 node animar.cjs
 node verificar.cjs
+sh legendar.sh

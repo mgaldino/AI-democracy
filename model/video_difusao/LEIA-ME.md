@@ -4,6 +4,8 @@ Animação explicativa em português brasileiro do artigo *AI Diffusion under th
 
 ## Como reproduzir
 
+Para assistir, use [a versão com legendas permanentes](../../output/video/ia_difusao_legendado.mp4). A preferência é sempre entregar o vídeo com as legendas gravadas na imagem. O original com faixa selecionável fica disponível para edição. Para refazer apenas a versão legendada, execute `sh model/video_difusao/legendar.sh` na raiz do projeto, com FFmpeg e suporte a libass.
+
 Na raiz da cópia extraída do ZIP, com Node.js, @napi-rs/canvas, FFmpeg e FFprobe instalados, execute
 
 ```sh
