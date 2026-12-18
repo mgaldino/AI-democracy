@@ -1,0 +1,13 @@
+id,label,B,h,c,b,e,dmax
+1,Referência,0.47,0.38,0.4,1,0.05,0.085
+2,Eleição mais concentrada,0.47,0.38,0.4,1,0.025,0.085
+3,Eleição mais dispersa,0.47,0.38,0.4,1,0.1,0.085
+4,"Z até 0,8",0.47,0.38,0.4,0.8,0.05,0.085
+5,"Z até 1,25",0.47,0.38,0.4,1.25,0.05,0.085
+6,Experiência menor,0.47,0.16,0.4,1,0.05,0.085
+7,Experiência intermediária,0.47,0.27,0.4,1,0.05,0.085
+8,Alinhamento menos custoso,0.47,0.38,0.3,1,0.05,0.085
+9,Alinhamento mais custoso,0.47,0.38,0.5,1,0.05,0.085
+10,Vantagem inicial maior,0.65,0.38,0.4,1,0.05,0.085
+11,Primeiro exemplo,0.27,0.16,0.22,1,0.05,0.085
+12,Desconto amplo,0.47,0.16,0.4,1,0.05,0.3
