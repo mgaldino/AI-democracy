@@ -1,0 +1,326 @@
+ECONOMIA POLÍTICA DA IA                                                      Expansão comercial e risco de corte
+
+
+
+1 Quanto os EUA podem ganhar com a abertura chinesa?
+
+  Com risco de corte de até 20%, encontramos uma expansão de 2,80 pontos percentuais nas
+  uniformes originais. Provamos que uma expansão de 5 pontos é impossível nessas condições.
+  Se a China precisa pagar a abertura com o benefício desse mercado, já se pode excluir 4,20
+  pontos. Em outras escalas, encontramos ganhos superiores a 5 pontos.
+
+Uma seguradora e outras 999 firmas
+Imagine um mercado com mil firmas representando a distribuição contínua de tarefas. Com os
+pesos fechados, cerca de 398 escolhem o serviço americano. Se tivessem certeza de acesso, cerca
+de 445 o escolheriam. A ameaça americana afasta cerca de 47 clientes.
+A China publica os pesos. Pela melhora de sua oferta, o número de clientes que escolheriam os
+EUA com acesso garantido cai de 445 para 426. Ao mesmo tempo, os EUA desistem de exigir
+alinhamento e o risco de interrupção desaparece. Recuperam-se os 47 clientes afastados pelo
+risco, descontando os 19 perdidos para a concorrência. O saldo é de 28 clientes a mais por mil
+firmas, cerca de 7% sobre a base inicial.
+Tabela 1. Equilíbrio do exemplo com as distribuições originais. As probabilidades são anteriores à eleição. A
+participação usa todas as firmas como denominador.
+
+
+Resultado                                                          Pesos fechados               Pesos abertos
+Participação com acesso garantido                                           44,52%                      42,60%
+Participação efetiva                                                        39,80%                      42,60%
+Probabilidade de exigência americana                                        53,72%                       0,00%
+Probabilidade de alinhamento do parceiro                                    20,50%                       0,00%
+Risco de corte para quem contrata o serviço americano                      19,998%                       0,00%
+
+
+O governo americano ganha 0,05049. Pequim ganha apenas 0,003 após o custo de publicar. O
+resultado está perto do limite de risco e do ponto em que a China seria indiferente. Os parâmetros
+são BF ≃ 0,445217, BO = 0,426, h = 0,425, c ≃ 0,421423 e µ ≃ 0,520316. O arquivo de exemplos
+traz a precisão usada nas contas.
+Como interpretar a magnitude
+Adotamos 10%, 20% e 30% como referências para o risco e 1, 3 e 5 pontos como metas ilustrativas.
+Os exemplos estabelecem possibilidade no modelo. A avaliação econômica de cada magnitude
+exige uma referência empírica. O máximo exato sob risco de 20% permanece em aberto.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                  1
+ECONOMIA POLÍTICA DA IA                                                            Expansão comercial e risco de corte
+
+
+
+2 A restrição que vem das firmas
+Duas datas e substituição imediata
+Com pesos fechados (F) ou abertos (O), a vantagem líquida americana por data é Bj − x, com x
+permanente e uniforme em [0, 1]. Repetir o fornecedor rende h em qualquer regime. A firma troca
+livremente. A abertura só melhora a opção chinesa, d = BF − BO > 0, com 0 < h < BO < BF < 1.
+O risco de perder o serviço na segunda data é q j .
+Para a firma marginal, começar nos EUA em vez de começar na China rende (2 − q j )( Bj − x ) − q j h.
+Da indiferença vem a participação n j = Bj − h f (q j ), com f (q) = q/(2 − q). Logo
+
+                                   ∆n = nO − n F = h f (q F ) − d − h f (qO ).
+
+O primeiro termo mede clientes afastados pelo risco inicial. Subtraem-se os clientes perdidos para
+a concorrência e os que ainda evitam os EUA por receio de corte.
+Meta de expansão e teto de risco
+Para ganhar ao menos z > 0 com q F ≤ q̄, defina k = (2 − q̄)/q̄. Mesmo se o risco cair a zero, são
+necessárias três condições
+
+                         h ≥ k ( z + d ),      n F > (k − 1)z + kd,       z + d < 1/k.
+
+Com efeito, t = BF − n F = h f (q F ) ≥ z + d e h ≥ kt. Como h < BO = n F + t − d, temos
+n F > h − t + d ≥ (k − 1)t + d. Por fim h < 1. Se sobrar risco, o teste exato exige f (qO ) ≤
+f (q F ) − (z + d)/h.
+Tabela 2. Participação inicial americana que deve ser ultrapassada se a melhora chinesa tirar 3 pontos do mercado
+americano com acesso garantido (d = 0,03).
+
+
+Risco máximo                   Ganhar 1 ponto                 Ganhar 3 pontos                      Ganhar 5 pontos
+10%                                     75,00%                        Impossível                         Impossível
+20%                                     35,00%                           51,00%                             67,00%
+30%                                     21,67%                           31,00%                             40,33%
+
+
+Para q̄ = 20%, a segunda condição se torna n F > 8z + 9d. Portanto o crescimento sobre a base
+inicial é sempre inferior a 1/8 = 12,5%. Com uma base de 43%, ganhar 5 pontos exige d <
+0,03/9. Uma abertura tão pequena precisa, ainda assim, convencer Washington a recuar. Essa é a
+dificuldade política.
+No exemplo anterior com h = 0,38 e d = 0,03, o teto comercial é 0,38/9 − 0,03, ou 1,22 ponto.
+Com µ = 0,5348, o ganho de 1,20 ponto já consome quase todo esse espaço.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                        2
+ECONOMIA POLÍTICA DA IA                                                         Expansão comercial e risco de corte
+
+
+
+3 A restrição que vem dos governos
+Quando a ameaça desaparece?
+Se a base americana prevista é s, a perda do parceiro no corte é L = s( B + h − s/2). Depois da
+eleição, Washington observa o valor β do alinhamento e decide se o exige. Se exigir, o parceiro
+escolhe a probabilidade a de se alinhar a custo ca2 /2. Se falhar, os EUA cortam quando o custo
+doméstico Z de recuar excede a margem futura s. A primeira margem já foi recebida. Para Z
+contínuo, não negativo e independente de β,
+
+        p(s) = Pr( Z > s),       D (s) = E[min{ Z, s}],   a = min{1, pL/c},          T = D (1 − a)/a.
+
+Washington exige se β > T. Tome T = ∞ quando a = 0. A probabilidade de exigir é π, o
+alinhamento esperado é A = πa e o risco é q = πQ, com Q = p(1 − a). Para β uniforme em
+[µ − e, µ + e], π é (µ + e − T )/(2e) limitado a [0, 1].
+
+  Na base inicial com risco positivo, a abertura reduz a perda do parceiro. Ele cede menos. Se
+  Washington continuasse exigindo com a mesma frequência, o risco de corte aumentaria. Na
+  mesma base, a queda na frequência das exigências precisa mais que compensar esse efeito
+  para que os EUA recuperem clientes.
+
+Um teste exato para qualquer meta
+Defina R j (s) = Bj − s − h f (q j (s)). A adoção resolve R j (n j ) = 0. Com adoção única, o resíduo é
+positivo abaixo da raiz e negativo acima dela no intervalo [ Bj − h, Bj ], pelos sinais nos extremos e
+continuidade. Resolva F e ponha y = n F + z. Se y > BO , a meta é impossível. Caso contrário,
+
+                                                                 2( BO − y)
+                                   ∆n ≥ z      ⇐⇒   qO ( y ) ≤              .
+                                                                 h + BO − y
+
+Basta avaliar a política aberta na base desejada, pois y > BO − h. Se o lado direito for menor que
+QO (y), para a eleição uniforme isso equivale a exigir µ + e ≤ TO (y) + 4e( BO − y)/[(h + BO −
+y) QO (y)].
+Dois critérios adicionais
+A China publica se ∆C = 0,60( A F − AO ) − 0,12 > 0. O valor americano é U = 2n + aE[( β − T )+ ],
+com margens unitárias nas duas datas. Para Washington ganhar, 2∆n deve superar a perda do
+valor político da exigência. Na Tabela 1, o ganho comercial de 0,056 supera a perda política de
+cerca de 0,00551.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                     3
+ECONOMIA POLÍTICA DA IA                                                    Expansão comercial e risco de corte
+
+
+
+4 Onde se consegue ultrapassar cinco pontos
+Tabela 3. Exemplos com adoção única e ganho dos dois governos. Z é uniforme em [0, b]. A coluna e mostra a
+meia largura eleitoral. Em todos os casos qO = 0.
+
+
+   b             e        q F (%)        n F (%)   nO (%)        Ganho (p.p.)             ∆U              ∆C
+   1        0,050          19,90           41,00     43,20                2,20         0,0383         0,0060
+   1        0,050         19,998           39,80     42,60                2,80         0,0505         0,0030
+   1        0,050          29,90           35,00     39,70                4,70         0,0846         0,0360
+   1        0,025           9,90           46,00     48,30                2,30         0,0439         0,0060
+   1        0,025          19,90           41,00     45,60                4,60         0,0860         0,0900
+   1        0,020          19,90           44,00     48,80                4,80         0,0880         0,1680
+1,25        0,050          19,90           47,00     51,50                4,50         0,0844         0,0060
+1,50        0,050          19,90           63,00     69,30                6,30         0,1164         0,0600
+   2        0,050          19,90           86,00     95,60                9,60         0,1770         0,1200
+
+
+A tabela compara possibilidades. Entre linhas variam também as primitivas econômicas e a mé-
+dia eleitoral. A busca privilegiou exemplos em que todo o risco desaparece. Os limites provados
+nas pp. 5–7 admitem risco residual.
+Com b = 1 e e = 0,05, risco de até 10% impede qualquer expansão financiada pelo mercado. A
+desigualdade da p. 5 em s = n exige D (n)q > 0,05A F (2 − q)(3 − q). Se q ≤ 0,10 e A F > 0,20, o
+lado esquerdo é no máximo 0,05 e o direito supera 0,0551.
+Por que o caso de 6,30 pontos funciona?
+Com h = 0,67, d ≃ 0,01103 e risco inicial de 19,90%, a insegurança afasta 7,40 pontos de partici-
+pação. O ganho competitivo chinês custa 1,10 ponto. A frequência de exigência cai de 64,31% a
+zero e a abertura recupera os 6,30 pontos líquidos. Com h = 0,38, o mesmo risco inicial afastaria
+apenas cerca de 4,20 pontos antes de descontar d.
+Uma comparação analítica de escala
+Multiplique BF , BO , h, b, µ, e por ρ > 0 e c por ρ2 , preservando BF < 1 após a mudança. Substitua
+s por ρs. Então p é idêntico, D e T multiplicam-se por ρ, L por ρ2 . Logo a, π, q, A permanecem
+iguais e cada raiz se multiplica por ρ. A unicidade é preservada. O ganho de participação e o
+saldo americano também se multiplicam por ρ. O saldo chinês permanece igual.
+Por exemplo, dobrar as escalas na linha Escala 1/2 das contas leva de 2,75 a 5,50 pontos com
+o mesmo risco de 19,90%. Isso mostra por que a magnitude absoluta depende das escalas em
+relação à distribuição das tarefas. O crescimento proporcional à clientela inicial é idêntico.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                4
+ECONOMIA POLÍTICA DA IA                                                        Expansão comercial e risco de corte
+
+
+
+5 Prova do limite nas distribuições originais
+
+  Proposição. Suponha Z uniforme unitário, β uniforme com e = 0,05, as hipóteses das pp. 2–3
+  e adoção única nos dois regimes. Se q F ≤ 0,20, então ∆n < 0,05. Se ainda A F > 0,20, então
+  ∆n < 0,042. A prova combina desigualdades analíticas e exclusão de intervalos por aritmética
+  racional.
+
+1. Delimitar a região a excluir
+Suponha ∆n ≥ z e escreva n = n F , q = q F , t = BF − n, p = 1 − n, D (s) = s − s2 /2, a = a F (n),
+H = h + t, K = H + n/2. Usamos o resultado anterior n < 0,60 para expansão nas uniformes
+originais (nota ia_fronteira, p. 4, incluída nas fontes). A p. 2 dá
+
+                  8z < n < 0,60,         9z < h < 9n/8,        z < t ≤ h/9,        h < n + t.
+
+O risco exigido pela indiferença de uma firma em uma base s é r j (s) = 2( Bj − s)/(h + Bj − s).
+Ponha y = n + z, u = 1 − y e Ky = K − z/2. Pelos sinais dos resíduos, tanto em s = n quanto
+em s = y vale q F (s) ≥ r F (s) e qO (s) ≤ rO (s), com pelo menos uma desigualdade estrita em cada
+base.
+2. Limitar a concessão do parceiro
+Nas duas bases, q F (s) > 0 e 0 < a F (s) < 1. Escreva Hs = h + BF − s, Ks = Hs + s/2. Como
+QO (s) ≥ Q F (s) e a densidade eleitoral é 10,
+
+                               2hd                                          D (s)d
+                                       < q F (s) − qO (s) ≤ 10Q F (s)                 .
+                          Hs ( Hs − d)                                a F (s)(Ks − d)
+
+O último fator usa aO (s)/a F (s) = (Ks − d)/Ks . Como (Ks − d)/( Hs − d) ≥ Ks /Hs , segue
+p(s) TF (s) > 0,2hKs /Hs2 . Em s = y obtemos
+
+                                                    yuKy       1           0,2hKy
+                    ay = a F (y) = λa,         λ=        ,        > 1+                 .                      (1)
+                                                    npK        ay      uD (y)( H − z)2
+
+Em s = n, usando√ n > h − t e q = 2t/H, segue pTF (n) > 0,05(2 − q)(3 − q) ≥ 0,252. Como
+pD (n) ≤ 1/(3 3), temos a < 0,435, logo p(1 − a) > 0,226 > q. A exigência em F é interior. Se
+A F > 0,20, A F = qa/[ p(1 − a)] implica também a > p/( p + 5q).
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                    5
+ECONOMIA POLÍTICA DA IA                                               Expansão comercial e risco de corte
+
+
+
+6 A mesma eleição precisa sustentar as duas bases
+3. Duas consequências da unicidade em pesos fechados
+Defina W = µ + 0,05 e M (s) = TF (s) + 0,1r F (s)/Q F (s) onde Q F (s) > 0. Pela interioridade,
+W = M (n) = D (n)(1 − a)/a + 0,1q/[ p(1 − a)]. Próximo de n, M(s) − W tem o sinal do resíduo
+fechado. Assim M′ (n) ≤ 0. Com J = 1/n − 1/p − 1/(2K ) = a′F (n)/a, a derivada dá
+                                                                    
+                      n    D (n)          0,1        2h    q   qaJ
+                        +        −p+                − 2+ +             ≤ 0.                 (2)
+                    2pa     2aK        p (1 − a )    H     p 1−a
+
+Também R F ( BF ) < 0, ou haveria outra raiz. Portanto W > TF ( BF ). Substituindo BF = n + t e
+multiplicando a diferença por a/t, obtemos
+
+                           (1 − (n + t)/2)(1 + t/( p − t))
+                                                                                   
+                  1                                                           0,2
+          n              +                                   < a p − t/2 +              .   (3)
+              2( p − t )             2h + n + t                            pH (1 − a)
+
+4. A base aberta precisa chegar pelo menos até a meta
+Escreva v = t − z, δ = BO − y ∈ [0, v]. Quando 2v/h < u(1 − ay ), temos rO (y) < QO (y) e
+podemos aplicar a p. 3. O verificador testa essa condição antes de usar o passo a seguir. Se a caixa
+não a garante, subdivide a caixa.
+Denote por T0 (y) = D (y)[Ky /( ay (h + y/2)) − 1] o limiar em B = y. Como TO (y) − T0 (y) =
+− D (y)Ky δ/[ ay (h + y/2)(h + y/2 + δ)] e h + y/2 + δ ≤ Ky ,
+                                                                      
+                                                       0,2       D (y)
+                           W ≤ T0 (y) + v max 0,               −         .
+                                                   hu(1 − ay )   ay Ky
+
+Multiplique por a e use a expressão de W. Obtemos o teste de nível
+
+                                                     (1 − y/2) p(t − z/2)
+                                                                         
+                                  0,1qa          z
+                 az( p − z/2) +            ≤n      +                        + V,                     (4)
+                                p (1 − a )      2u       u(h + y/2)
+
+com V = v max{0, 0,2a/[hu(1 − ay )] − D (y)/(λKy )}. Por (1), a razão do termo subtraído pelo
+primeiro supera (h/(h + v))2 . Logo também
+                                                "         2 #
+                                       0,2av            h
+                                V≤                1−            .
+                                    hu(1 − ay )        h+v
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                           6
+ECONOMIA POLÍTICA DA IA                                                         Expansão comercial e risco de corte
+
+
+
+7 Como se verifica a impossibilidade
+5. Cobrir o domínio inteiro
+Para cada meta z, o programa ia_magnitude_prova.py parte do produto de intervalos fechados
+
+                                (n, h, t) ∈ [8z, 0,60] × [9z, 0,675] × [z, 0,075].
+
+A inclusão das bordas amplia o conjunto a descartar. O programa contrai cada intervalo usando
+9t ≤ h ≤ n + t. Em cada caixa, (1) fornece um teto para a. Quando aplicável, o financiamento
+fornece um piso. A desigualdade (2) exige que uma expressão da forma C/a − R seja não positiva,
+com C > 0 e R > 0 escolhidos para dar um limite inferior na caixa. Portanto a ≥ C/R. A condição
+(3) permite elevar o piso outra vez.
+A condição (4) fornece outro teto, pois seu lado esquerdo cresce em a e o programa usa um limite
+superior para o lado direito. Os limites são cruzados até seis vezes, arredondando para fora com
+denominador 1010 . As operações usam frações racionais. Quando o intervalo admissível fica
+vazio, descarta-se toda a caixa. Se ainda restar dúvida, o algoritmo divide uma coordenada ao
+meio e testa as duas metades.
+Tabela 4. Certificados completos sob q F ≤ 20%. Caixas visitadas incluem as subdivididas. A última coluna conta
+as folhas descartadas da árvore binária.
+
+
+Meta                   Exige A F > 0,20             Visitadas            Profundidade                Descartadas
+5,0 pontos                    Não                         839                        16                       420
+4,5 pontos                    Sim                      15.163                        21                     7.582
+4,2 pontos                    Sim                      76.565                        28                    38.283
+
+
+Cada árvore terminou sem caixas pendentes. Portanto as metas da tabela são impossíveis sob as
+respectivas hipóteses. Para 4, 3,5 e 3 pontos a rotina encontrou caixas que não conseguiu excluir
+até a profundidade 60. Essas caixas podem conter parâmetros que violem outras condições de
+equilíbrio.
+Como se verificam os exemplos
+O programa ia_magnitude_exemplos.py escolhe candidatos em grades finitas, com qO = 0 como
+alvo. Para cada caso reportado, o algoritmo de ia_distribuicoes.py isola raízes dos polinômios
+por trechos com coeficientes racionais, confere os extremos e testa o resíduo na equação original
+abaixo de 10−12 . A tabela de exemplos exige uma raiz por regime. A prova de impossibilidade
+independe da busca de exemplos e da precisão de suas raízes.
+
+
+
+
+Relatório analítico / 18 de dezembro de 2026                                                                     7
+
