@@ -1,0 +1,52 @@
+iso,mapa,classe,motivo
+EST,ms,,hachurado
+LVA,ms,,hachurado
+YEM,ms,,hachurado
+MKD,ms,,hachurado
+ISL,ms,,hachurado
+GTM,ms,1,verde na ampliação entre México e Honduras
+NIC,ms,1,verde na ampliação entre Honduras e Costa Rica
+CRI,ms,1,verde na ampliação ao sul da Nicarágua
+PAN,ms,1,verde na ampliação no istmo até a Colômbia
+GUY,ms,1,ponto na Venezuela amarelada; faixa da Guiana a leste verde na ampliação
+ECU,ms,1,verde na ampliação da costa ao sul da Colômbia
+RUS,ms,6,rótulo explícito de 43% e área vermelha; ponto sobreposto ao rótulo de Belarus
+MDA,ms,2,verde amarelado ao longo da fronteira com a Romênia; ponto atinge a Ucrânia em amarelo
+MNE,ms,,hachura em ms_euro ao sul da Bósnia
+NPL,ms,2,arco verde amarelado entre a China e a Índia em ms_zoom
+BGD,ms,2,delta verde amarelado em ms_zoom; contraste com Índia verde
+TWN,ms,2,ilha verde amarelada em ms_zoom
+JPN,ms,1,arquipélago verde em ms_zoom
+VNM,ms,1,faixa verde na costa em ms_zoom; ponto na área do Camboja
+PHL,ms,1,arquipélago verde em ms_zoom
+NZL,ms,2,duas ilhas verde amarelado em ms_zoom
+DJI,ms,,hachurado a leste da Etiópia em ms_euro
+ERI,ms,4,laranja confirmado no litoral do Mar Vermelho acima da Etiópia em ms_euro
+SLV,rand,2,pequena mancha laranja na costa do Pacífico abaixo de Honduras
+CRI,rand,1,amarelo claro entre Nicarágua e Panamá
+CUB,rand,,ilha cinza
+DOM,rand,,cinza na porção leste de Hispaniola
+NLD,rand,1,amarelo claro entre Bélgica e Alemanha
+LVA,rand,1,amarelo claro entre Estônia e Lituânia
+LBN,rand,,mancha costeira cinza pequena de leitura incerta
+ISR,rand,,mancha estreita entre Jordânia e Egito de leitura incerta
+ERI,rand,,litoral cinza entre Sudão e Etiópia; ponto marrom abaixo da fronteira na Etiópia
+DJI,rand,,cinza de leitura incerta junto ao estreito
+GMB,rand,,mancha muito estreita no interior do Senegal
+GNB,rand,,cinza ao sul do Senegal
+GIN,rand,,cinza a oeste da Costa do Marfim
+TGO,rand,1,após cotejo confirma-se faixa amarelo claro entre Gana laranja e Benin cinza
+GRL,ms,,hachurado
+GRL,rand,,cinza
+BLZ,ms,,hachurado
+BLZ,rand,,cinza
+BTN,ms,,hachurado
+BTN,rand,,cinza
+PRK,ms,,hachurado
+PRK,rand,,cinza
+SWZ,ms,,hachurado
+SWZ,rand,,cinza
+GNQ,ms,,hachurado
+GNQ,rand,,cinza
+CYP,ms,,hachurado
+CYP,rand,1,ilha ao sul da Turquia em amarelo claro
