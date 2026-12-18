@@ -9,6 +9,9 @@ FIG = ROOT / "output/pdf/ia_minimo_confianca.pdf"
 CHECK = ROOT / "quality_reports/2026-12-16_ia_minimo_contas.md"
 REGIMES = {"F": (.628, .50), "O": (.56, .25)}
 HALF = .05
+ALIGNMENT_VALUE = .60
+EXCLUSIVITY = .10
+FISCAL_RATE = .20
 
 
 def values(j, mu, n):
@@ -49,6 +52,10 @@ def roots(j, mu):
 
 
 def check():
+    """Conferir simultaneamente adoção e escolhas para cada continuação."""
+    if not __debug__:
+        raise RuntimeError("Execute sem -O para manter as verificações ativas.")
+    equilibria = {}
     lines = ["# Conferência do modelo mínimo", "",
              "Valores sintéticos em frações por mercado. A prova de contagem está na nota.",
              "Raízes numéricas por mudança de sinal e bisseção. A varredura isolada pode perder tangências.", "",
@@ -62,6 +69,7 @@ def check():
                 assert len(ns) == 3 and .50 < ns[1] < .58
                 target = [.4, ns[1], .628]
             assert len(ns) == len(target)
+            equilibria[mu, j] = []
             for n, goal in zip(ns, target):
                 residual, t, pi, align, risk, profit, us = values(j, mu, n)
                 assert abs(residual) < 1e-10 and isclose(n, goal, abs_tol=1e-10)
@@ -70,21 +78,35 @@ def check():
                 alt = profit + align*conditional_mean - (pi-align)*n*n/2
                 assert isclose(us, alt, abs_tol=1e-10)
                 nums = [n, t, pi, align, risk, profit, us]
+                equilibria[mu, j].append((n, align, profit, us))
                 lines.append(f"| {mu:.2f} | {j} | " + " | ".join(f"{z:.6f}" for z in nums) + " |")
-    f = values("F", 1.8, .4)
-    o = values("O", 1.8, .56)
-    B, C, D, k = .6*(f[3]-o[3]), .1*1.2, f[-1]-o[-1], .003
-    assert isclose(B, .144) and isclose(D, .0288)
-    assert isclose(values("F", 1.5, .4)[-1], .5168)
-    lines.extend(["", f"Com média 1,80, B={B:.5f}, C={C:.5f}, D={D:.5f}, k={k:.5f}.",
-                  f"Limiares de alcance de Pequim e Washington: {C/B:.6f} e {1-k/D:.6f}.", "",
-                  "| Alcance | Restringiria | Publica | Ganho chinês se publicar |",
-                  "|---:|---|---|---:|"])
-    for s, expected in [(.5, (True, False)), (.85, (True, True)), (.95, (False, True))]:
-        restrict = (1-s)*D > k
-        gain = (s if restrict else 1)*B-C
-        assert (restrict, gain>0) == expected
-        lines.append(f"| {s:.2f} | {'sim' if restrict else 'não'} | {'sim' if gain>0 else 'não'} | {gain:.6f} |")
+    cost = (1 + FISCAL_RATE) * EXCLUSIVITY
+    lines.extend(["", "## Preferências e escolha inicial", "",
+                  f"v = {ALIGNMENT_VALUE}, R = {EXCLUSIVITY}, φ = {FISCAL_RATE}, C = {cost:.4f}.",
+                  "Diferenças O menos F, por mercado. Só Pequim escolhe a publicação.",
+                  "Para média 1,20, as linhas comparam continuações distintas, sem lhes atribuir probabilidades.", "",
+                  "| Média | n em F | n em O | Δ China | Δ EUA | Δ lucro EUA | Escolha chinesa | Preferência americana |",
+                  "|---:|---:|---:|---:|---:|---:|---|---|"])
+    # Ganhos da abertura para Pequim, Washington e o fornecedor americano.
+    targets = {
+        .35: [(-.120, -.0680, -.0680)],
+        1.50: [(.024, .0432, .3424)],
+        1.80: [(.024, -.0288, .3424)],
+        1.20: [(.024, .1152, .3424), (-.04735, .012674, .10668), (-.120, -.068, -.068)],
+    }
+    for mu, expected in targets.items():
+        (open_market,) = equilibria[mu, "O"]
+        no, ao, profit_o, us_o = open_market
+        for closed, goal in zip(equilibria[mu, "F"], expected, strict=True):
+            nf, af, profit_f, us_f = closed
+            china = ALIGNMENT_VALUE * (af - ao) - cost
+            usa = us_o - us_f
+            gains = (china, usa, profit_o - profit_f)
+            assert all(isclose(x, y, abs_tol=1e-6) for x, y in zip(gains, goal, strict=True))
+            choice = "publicar" if china > 0 else "reter"
+            preference = "abertura" if usa > 0 else ("retenção" if usa < 0 else "indiferença")
+            cells = " | ".join(f"{x:+.6f}" for x in gains)
+            lines.append(f"| {mu:.2f} | {nf:.6f} | {no:.6f} | {cells} | {choice} | {preference} |")
     CHECK.write_text("\n".join(lines)+"\n", encoding="utf-8")
 
 

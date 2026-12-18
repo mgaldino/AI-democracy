@@ -1,24 +1,28 @@
 # Modelo mínimo de abertura, confiança e coerção
 
-Nota de discussão de 16/12/2026. Documento principal em `output/pdf/ia_modelo_minimo.pdf`. Os dados são sintéticos. O exemplo é novo e unifica os casos anteriores, sem alterar seus arquivos.
+Nota de 16/12/2026, atualizada em 18/12/2026. O [PDF](../output/pdf/ia_modelo_minimo.pdf) apresenta seis páginas de resultados teóricos e exemplos sintéticos. O pacote de fontes reproduz a nota a partir da raiz do diretório extraído.
 
-Em 18/12/2026, a [justificativa política de $Z$](../notes/ia_custo_politico_excecao.md) substituiu a explicação por disputa de agenda. O PDF foi recompilado e as seis páginas foram conferidas. As equações e os valores foram preservados, sem nova execução do Python.
+## Especificação
+
+Pequim decide se financia a publicação. Com pesos abertos, o parceiro dispõe de uma alternativa local. Washington só decide sobre o fornecimento americano. As preferências são comparadas antes da eleição, por diferenças entre pesos abertos e fechados. O custo de uma exceção é o desgaste político doméstico de recuar após uma divergência observável.
+
+A margem americana é 1 e o coeficiente de custo do alinhamento é 0,50. O desgaste político é uniforme entre zero e um. O choque eleitoral é uniforme entre −0,05 e 0,05. A vantagem comercial e a perda em crise são 0,628 e 0,50 em F, 0,56 e 0,25 em O. As médias bilaterais são 0,35, 1,20, 1,50 e 1,80. A China atribui valor 0,60 à redução unitária do alinhamento. Renda de exclusividade de 0,10 e custo fiscal marginal de 0,20 implicam custo de publicação de 0,12.
 
 ## Reprodução
 
-Na raiz do repositório ou do pacote extraído, use Python 3.10 ou superior com ReportLab 4, pdfLaTeX com português brasileiro, Palatino e Helvetica, e Poppler. A versão usada tem Python 3.12, ReportLab 4.4.9 e pdfTeX 1.40.28.
+Use Python 3.10 ou superior com ReportLab 4, pdfLaTeX com português brasileiro, Palatino e Helvetica, e Poppler. Ambiente verificado com Python 3.12.14, ReportLab 4.4.9 e pdfTeX 1.40.28. Se houver vários interpretadores, selecione o que contém ReportLab.
 
 ```sh
 python3 model/verificar_ia_minimo.py
 sh model/compilar_ia_minimo.sh
 ```
 
-O primeiro comando recria a figura vetorial e a tabela das contas com as asserções ativas. Não usar a opção de otimização do Python. O segundo recompila a nota em duas passagens e rasteriza as páginas em `tmp/pdfs/ia_minimo/`. É possível recompilar só o documento com a figura incluída. O carimbo de criação do PDF varia.
+O primeiro comando gera a [tabela de conferência](2026-12-16_ia_minimo_contas.md) e a [figura vetorial](../output/pdf/ia_minimo_confianca.pdf). As asserções devem estar ativas. O segundo recompila a nota em duas passagens e rasteriza as seis páginas em `tmp/pdfs/ia_minimo/`. É possível recompilar só o documento com a figura incluída. O carimbo de criação do PDF varia.
 
-## Escopo das verificações
+## Conferência
 
-O exemplo usa margem americana 1, coeficiente de custo do alinhamento 0,50, custo político de exceção uniforme entre zero e um e choque eleitoral uniforme entre −0,05 e 0,05. A vantagem comercial e a perda em crise valem 0,628 e 0,50 em F, 0,56 e 0,25 em O. Os valores das médias bilaterais são 0,35, 1,20, 1,50 e 1,80. O exercício de restrição usa benefício unitário chinês 0,60, renda sacrificada 0,10, custo fiscal marginal 0,20 e custo da restrição 0,003.
+A revisão independente com a skill `review-python` aprovou o script antes da execução. SHA-256 revisado e executado `193e78ac46673e1539aa32ea8d4dc863450b6d9e062ca9b5111ad6057687183d`.
 
-O revisor de Python aprovou o código antes da execução. O script compara o payoff americano calculado pelo valor da opção com a soma de lucro efetivo e ganho diplomático menos o custo político esperado das exceções. A busca por mudança de sinal e bisseção serve de conferência. O argumento de monotonicidade por trechos da nota estabelece a contagem das raízes do exemplo. As três decisões da tabela 3 têm testes separados.
+O script confere os resíduos de adoção e compara o valor americano da opção de condicionar com a soma do lucro esperado e do ganho diplomático menos o custo político esperado das exceções. A busca por mudança de sinal e bisseção pode perder tangências. A prova por trechos da página 4 estabelece a contagem das raízes do exemplo.
 
-Revisão analítica independente das quatro proposições e inspeção visual das seis páginas concluídas. A solução fixa uma continuação por estado de acesso em todas as histórias, inclusive na recusa da firma e no bloqueio. Os casos principais de sinais opostos entre países não exigem essa seleção. Não há calibração empírica, prova no Lean ou demonstração de que as instituições descritas operam assim nos EUA.
+As seis comparações das tabelas 3 e 4 passaram nas verificações de ganho chinês, ganho americano e lucro das empresas americanas. As raízes e a figura da versão anterior foram preservadas. Houve revisão analítica independente e inspeção visual das seis páginas. Cada par de equilíbrios de adoção fixa uma continuação por estado de acesso, inclusive a mesma para retenção e recusa. A tabela 4 mostra as alternativas sem selecionar uma delas. O exercício não constitui calibração empírica nem verificação em Lean.

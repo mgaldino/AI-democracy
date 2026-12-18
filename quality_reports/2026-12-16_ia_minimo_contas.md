@@ -16,11 +16,17 @@ Raízes numéricas por mudança de sinal e bisseção. A varredura isolada pode 
 | 1.80 | F | 0.400000 | 1.013333 | 1.000000 | 0.240000 | 0.456000 | 0.217600 | 0.588800 |
 | 1.80 | O | 0.560000 | 2.869527 | 0.000000 | 0.000000 | 0.000000 | 0.560000 | 0.560000 |
 
-Com média 1,80, B=0.14400, C=0.12000, D=0.02880, k=0.00300.
-Limiares de alcance de Pequim e Washington: 0.833333 e 0.895833.
+## Preferências e escolha inicial
 
-| Alcance | Restringiria | Publica | Ganho chinês se publicar |
-|---:|---|---|---:|
-| 0.50 | sim | não | -0.048000 |
-| 0.85 | sim | sim | 0.002400 |
-| 0.95 | não | sim | 0.024000 |
+v = 0.6, R = 0.1, φ = 0.2, C = 0.1200.
+Diferenças O menos F, por mercado. Só Pequim escolhe a publicação.
+Para média 1,20, as linhas comparam continuações distintas, sem lhes atribuir probabilidades.
+
+| Média | n em F | n em O | Δ China | Δ EUA | Δ lucro EUA | Escolha chinesa | Preferência americana |
+|---:|---:|---:|---:|---:|---:|---|---|
+| 0.35 | 0.628000 | 0.560000 | -0.120000 | -0.068000 | -0.068000 | reter | retenção |
+| 1.50 | 0.400000 | 0.560000 | +0.024000 | +0.043200 | +0.342400 | publicar | abertura |
+| 1.80 | 0.400000 | 0.560000 | +0.024000 | -0.028800 | +0.342400 | publicar | retenção |
+| 1.20 | 0.400000 | 0.560000 | +0.024000 | +0.115200 | +0.342400 | publicar | abertura |
+| 1.20 | 0.544371 | 0.560000 | -0.047350 | +0.012674 | +0.106680 | reter | abertura |
+| 1.20 | 0.628000 | 0.560000 | -0.120000 | -0.068000 | -0.068000 | reter | retenção |
