@@ -1,0 +1,13 @@
+"source","spec","grupo","n","acima","pct"
+"rand","simples","OECD",34,5,14.7058823529412
+"rand","simples","BRICS",9,7,77.7777777777778
+"rand","simples","outros",66,41,62.1212121212121
+"rand","acesso","OECD",34,5,14.7058823529412
+"rand","acesso","BRICS",8,6,75
+"rand","acesso","outros",65,40,61.5384615384615
+"ms","simples","OECD",33,10,30.3030303030303
+"ms","simples","BRICS",10,6,60
+"ms","simples","outros",93,68,73.1182795698925
+"ms","acesso","OECD",33,10,30.3030303030303
+"ms","acesso","BRICS",8,4,50
+"ms","acesso","outros",92,67,72.8260869565217
