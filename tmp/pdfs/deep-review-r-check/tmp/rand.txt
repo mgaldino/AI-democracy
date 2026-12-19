@@ -1,0 +1,112 @@
+percent in August of 2025 as use of China-based models declined while use of U.S.-based models
+continued to increase.
+    This 6 percent figure roughly aligns with estimates from other data sources. According to Sensor
+Tower, which tracks mobile app downloads, the number of times people have downloaded and
+installed DeepSeek on their mobile phones is roughly one-tenth of the downloads for ChatGPT and
+Gemini combined as of June 2025.17 OpenRouter, which aggregates token use for open-source models
+(excluding newer ChatGPT models), reported that China-based models represented roughly 16
+percent of all tokens processed through its service by August 2025.18 In addition, researchers at
+Tsinghua University estimated Chinese model market share at less than 10 percent in mid-July
+2025.19
+    Finally, it is worth noting that ChatGPT’s discontinuation of service in China in July 2024 had a
+negligible impact on ChatGPT’s growth in global use, and the launch of ChatGPT-4o’s image-
+generating feature in March 2025 brought a significant increase in traffic to ChatGPT.
+
+
+Regional Variations
+    Chinese LLM adoption patterns vary greatly by region. Figure 2 maps the market share gains
+achieved by China-based models—primarily DeepSeek—across all 135 countries in our dataset. The
+map compares the market share of China-based LLMs before and after the launch of DeepSeek (April
+to December 2024 versus January to May 2025). Countries are categorized by magnitude of Chinese
+LLM market share increases—minimal gains of 5 percent or less (yellow), moderate gains of 5 to 10
+percent (orange), and substantial gains exceeding 10 percent (red).20
+    The traffic data show that the share of China-based LLMs in total global use increased in all
+countries in 2025. As shown in Figure 2, the countries with the highest increases (red) include Russia
+and countries in the Middle East, Africa, and South America. These countries all either are
+developing countries or have close political and economic ties to China. In contrast, countries that
+report smaller increases are mainly located in Europe, Australia, East Asia, and South Asia (light
+yellow). Most of these countries are members of the North Atlantic Treaty Organization, are allies of
+the United States, or collaborate with the United States on its Indo-Pacific strategy.
+
+
+
+
+17
+     Jonathan Briskman, “Tech Giants Drive Rapid Growth for Generative AI Apps in 2025,” Sensor Tower blog, August 2025.
+18
+     OpenRouter, “Model Rankings,” webpage, undated.
+19
+ “Zhang Yaqin: The Biggest Obstacle to Unmanned Driving Is People! Unmanned Driving Will Usher in the ‘Deepseek Era’ in
+2030” [“无人驾驶最大的障碍是人! 2030年无人驾驶将迎来’DeepSeek时代’”], Q&A Shenzhou [问答神州], July 26,
+2025.
+20
+   For example, China-based LLMs increased market share in Yemen by 30.2 percent between 2024 and 2025 (from 5.1 percent
+in 2024 to 35.3 percent in 2025), which puts Yemen in the substantial (red) category; China-based LLMs increased market share
+in the United States by 4 percent between 2024 and 2025 (from 0.4 percent in 2024 to 4.4 percent in 2025), which puts the
+United States in the minimal (yellow) category.
+
+
+                                                              7
+              Figure 2. Changes in Global Use of China-Based LLMs After DeepSeek R1
+
+
+
+
+SOURCE: Features data from Similarweb, undated.
+NOTE: CN = China-based. The number is calculated by the China-based LLM share by a country’s total LLM traffic after
+DeepSeek R1 (January 2025 to August 2025) minus the share before DeepSeek R1 (March 2024 to December 2024).
+
+    A correlation analysis indicates that, after DeepSeek R1’s release, countries’ market share of
+Chinese LLMs showed a significant negative correlation with gross domestic product (GDP) per
+capita (r = −0.25; p = 0.007), which indicates disproportionately higher adoption in developing
+countries.21 This relationship remained statistically significant even after controlling for the previous
+year’s LLM market share and political regime type, suggesting that economic factors—rather than
+simply political alignment or prior use patterns—played an important role in driving the adoption of
+Chinese models.
+    Figure 3 highlights the dramatic expansion of Chinese LLM adoption; it compares market
+penetration across 30 countries before and after the launch of DeepSeek. Countries are ranked by the
+share of China-based LLM use in that country in 2025 (right panel).
+
+
+
+21
+   The Pearson’s correlation between the proportion of Chinese LLM use across countries and the 2023 GDP per capita of those
+countries was indistinguishable from zero (r = −0.04, p = 0.66) in 2024, before the release of DeepSeek R1. However, after the
+release of DeepSeek R1, a significant negative correlation emerged between the proportion of Chinese LLM use and countries’
+2023 GDP per capita (r = −0.25, p = 0.007). This negative correlation remained significant even after controlling in an ordinary
+least squares regression model for the Chinese LLM use proportion in 2024 and for political regime types (“Free,” “Partly Free,”
+and “Not Free,” as measured by the 2024 Freedom House Index. See Freedom House, Freedom in the World 2024, February
+2024). This suggests that, after the launch of DeepSeek R1, users in developing countries adopted Chinese LLM models at
+higher proportion than did users in developed countries.
+
+
+                                                               8
+    Prior to DeepSeek R1’s release (left panel), China-based LLMs had meaningful market
+penetration only within China’s domestic market and Hong Kong; the use of these models elsewhere
+in the world was negligible. In 2025, following the release of DeepSeek, Chinese models had captured
+more than 20 percent of market share in 11 countries and exceeded 10 percent penetration in 30
+countries (right panel). Notably, every country in our 135-nation dataset experienced an increase in
+market share for China-based models from 2024 to 2025.
+    The comparison between the left and right bar charts in Figure 3 shows the significant gains made
+by Chinese LLMs: Once a competitive alternative was offered, China-based LLMs quickly gained a
+meaningful foothold in a wide range of countries.
+
+     Figure 3. 30 Countries with the Highest Shares of China-Based LLM Use from March to
+                   December 2024 (Left) and January to August 2025 (Right)
+
+
+
+
+SOURCE: Features data from Similarweb, undated.
+NOTE: CN = China-based; DS = DeepSeek.
+
+
+
+Exploring Drivers of LLM Use
+    In this section, we assess three factors that may influence global users’ choices between LLM
+offerings: model pricing, support for foreign languages, and diplomatic initiatives to encourage use of
+
+
+
+                                                   9
+

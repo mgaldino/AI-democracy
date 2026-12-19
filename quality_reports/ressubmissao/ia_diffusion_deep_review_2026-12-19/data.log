@@ -1,0 +1,15 @@
+raw/api.html: OK
+raw/ideal.dta: OK
+raw/microsoft.pdf: OK
+raw/microsoft_2026q2.csv: OK
+raw/microsoft_data.json: OK
+raw/pib_pc.json: OK
+raw/rand.pdf: OK
+pontos.csv: OK
+ajustes.csv: OK
+processed/grupos.csv: OK
+processed/modelos.csv: OK
+processed/ms_difusao.csv: OK
+processed/paises.csv: OK
+processed/pixels.csv: OK
+processed/rand_fig3_aprox.csv: OK

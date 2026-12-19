@@ -8,6 +8,21 @@ From the extracted root run `sh model/reproduzir_ia_duas.sh`. The PDF goes to ou
 2. Appendix A.4 proves all six comparisons in Proposition 3 analytically. It also shows how a lower publication cost can separate the prior rule from the closed schedule. The separate application in Appendix A.7 compares the prior rule with discretion only. For that application model/ia_reversao_certificado.py verifies five comparisons around Figure 1 by exact rational arithmetic. The two coefficient lists and bounds appear in quality_reports/2026-12-18_ia_reversao_certificado.md. The certificate makes no claim about the closed schedule in Figure 1.
 3. model/figuras_ia_duas.R uses two generated CSVs to reproduce Figures 1 and 3. The inset in Figure 3 enlarges the left end of the same closed-policy curve. The dashed lines use different mean valuations. Interpolation locates markers for plotting only. The equilibrium counts and reported shares come from the root isolation in step 1. Figure 2 is the timeline drawn directly in the source. Numerical entries in the prose and tables are transcribed from the results at the displayed precision.
 4. model/render_ia_diffusion.R renders ia_diffusion.Rmd. The proof extract in model/ia_conjuntos_provas.md corresponds to Appendix A.1 through A.6. Appendix A.7 documents how the numerical examples were checked.
-5. Table 4 is a separate descriptive exercise. Inputs, coding, outputs and instructions are in data/difusao_ia/README.md. The default build preserves that report and does not collect data or reestimate the regressions.
+5. Table 4 is a separate descriptive exercise. The default build uses the reported results. To reproduce the country counts and estimates from the archived maps, follow the steps below.
 
 To check the files as distributed before rebuilding, run `shasum -a 256 -c MANIFEST.sha256`. PDF metadata can differ after regeneration.
+
+## Reproduce Table 4 offline
+
+From the extracted root, use a fresh copy with Poppler, xmllint and the R packages countrycode, haven, png, jsonlite and sandwich. The historical script in the data directory also calls figures from an earlier paper. Only the following steps apply to Table 4.
+
+```sh
+cd data/difusao_ia
+export LC_ALL=en_US.UTF-8
+shasum -a 256 -c checksums.sha256
+sh extrair.sh
+Rscript --vanilla analise.R
+shasum -a 256 -c derivados.sha256
+```
+
+Read `processed/modelos.csv` in the order `continente`, `comum`, `acesso` for each source. Use `positivos` over `n` for observed frequencies and `beta`, `li`, `ls` for the slope and 95% interval. The RAND checks use `alto` (top band only) and `sem_ajustes` (exclude every country listed in `ajustes.csv` for either map). See `docs/DATA_DICTIONARY.md` for definitions, `docs/COLLECTION_LOG.md` for the map protocol and `processed/resultados.md` for software versions. The paper reports rounded values.

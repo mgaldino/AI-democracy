@@ -75,7 +75,7 @@ A figura 3 de [Ruan et al.](https://arxiv.org/html/2405.10938v1#S3) dá motivaç
 
 ## Estado
 
-A versão vigente tem 29 páginas. Ler os [ajustes posteriores ao parecer e a revisão independente](2026-12-19_ia_diffusion_pos_parecer.md#estado). A [ressubmissão formal de 19/12](2026-12-19_ia_diffusion_ressubmissao_formal.md#estado) avaliou a versão anterior. A [Proposição 3 ampliada](2026-12-19_ia_diffusion_p3_regra_fechada.md#estado) incorpora retenção sob toda a função fechada de decisões, com prova em A.4.
+A versão vigente tem 29 páginas. Ler a [revisão do Deep Review de 19/12](2026-12-19_ia_diffusion_deep_review.md#estado). Os [ajustes posteriores ao parecer formal](2026-12-19_ia_diffusion_pos_parecer.md#estado) e a [ressubmissão formal de 19/12](2026-12-19_ia_diffusion_ressubmissao_formal.md#estado) documentam versões anteriores. A [Proposição 3 ampliada](2026-12-19_ia_diffusion_p3_regra_fechada.md#estado) incorpora retenção sob toda a função fechada de decisões, com prova em A.4.
 
 ### Decisão vigente de Manoel em 18/12/2026
 

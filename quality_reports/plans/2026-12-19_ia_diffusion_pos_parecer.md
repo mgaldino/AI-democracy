@@ -2,7 +2,7 @@
 
 ## Estado
 
-A versão de 19/12/2026 após os ajustes tem 29 páginas. [Artigo](../../output/pdf/ia_diffusion.pdf) · [Fonte](../../ia_diffusion.Rmd) · [Pacote reproduzível](../../output/ia_diffusion_fontes.zip) · [Diff](../ressubmissao/ia_diffusion_pos_parecer_2026-12-19/alteracoes_finais.diff) · [Revisão independente](../ressubmissao/ia_diffusion_pos_parecer_2026-12-19/revisao_independente.md).
+Esta versão de 29 páginas foi arquivada antes dos [ajustes do Deep Review](2026-12-19_ia_diffusion_deep_review.md#estado). [Artigo](../../output/ia_diffusion_98e9edd967b4/ia_diffusion.pdf) · [Fonte](../../output/ia_diffusion_98e9edd967b4/ia_diffusion.Rmd) · [Pacote reproduzível](../../output/ia_diffusion_98e9edd967b4/ia_diffusion_fontes.zip) · [Diff](../ressubmissao/ia_diffusion_pos_parecer_2026-12-19/alteracoes_finais.diff) · [Revisão independente](../ressubmissao/ia_diffusion_pos_parecer_2026-12-19/revisao_independente.md).
 
 O [parecer formal completo](../2026-12-19_review-formal-model.md) e o [contrato](../argument_contracts/ia_diffusion/bea28718a2bd/argument_contract.md) documentam a [versão anterior arquivada](../../output/ia_diffusion_bea28718a2bd/ia_diffusion.Rmd). A nota 8,6 refere-se àquela versão. O pedido atual é uma revisão independente das mudanças. Não houve novo painel editorial, coleta, alteração de scripts, envio externo ou commit.
 

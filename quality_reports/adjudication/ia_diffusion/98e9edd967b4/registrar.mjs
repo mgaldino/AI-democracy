@@ -1,0 +1,41 @@
+// Executar na raiz após a validação do contrato do original arquivado.
+import {readFileSync as read,writeFileSync as write} from 'node:fs'
+import {createHash} from 'node:crypto'
+import assert from 'node:assert/strict'
+const hash=file=>createHash('sha256').update(read(file)).digest('hex')
+const dir='quality_reports/adjudication/ia_diffusion/98e9edd967b4/'
+const file='output/ia_diffusion_98e9edd967b4/ia_diffusion.Rmd'
+const pdf=file.replace('.Rmd','.pdf')
+const path='quality_reports/argument_contracts/ia_diffusion/98e9edd967b4/argument_contract.json'
+const c=JSON.parse(read(path))
+const report='quality_reports/ia_diffusion - Deep Review Report.pdf'
+assert.equal(hash(file),c.source.sha256)
+assert.equal(hash(pdf),'d9ed92deb7d247564efc646e503d052c71936a7ff2bce8e91664c5e655093996')
+assert.equal(hash(report),'13e73a52f9149eba464acc2d97bf511031bd3e839fd27d719c8a490efd982815')
+assert.equal(c.gate.status,'PASS')
+const findings=[]
+const C='CONFIRMED',P='PARTIAL',R='REFUTED'
+function register(status,dim,loc,claim,def,ref,why,action,fix='safe'){
+const id='DR'+String(findings.length+1).padStart(2,'0')
+findings.push({finding_id:id,source_review:'DR',quoted_finding:claim,type:dim,severity:['DR07','DR08'].includes(id)?'major':'minor',scientific_dimension:dim,held_decision:false,status,source_locations:[loc],defect_evidence:def?[def]:[],refuting_evidence:ref?[ref]:[],mechanical_checks:dim==='method'?['Conferência de data/difusao_ia/processed/modelos.csv, docs/DATA_DICTIONARY.md e analise.R.']:[],reasoning:why,proposed_fix_assessment:fix,disposition:action})
+}
+register(C,'exposition','Parecer 3–4 · L41, 58–63, 298, 890','A figura pode ser confundida com a regra que responde a vendas.','A legenda define a regra anterior, mas a distinção só volta mais tarde.','','A.7 cobre apenas a decisão na participação fechada.','Sinalizar P3 junto da Figura 1 sem atribuir seu resultado a esse mercado.')
+register(P,'scope_or_consistency','Parecer 2 · L176–189, 237, 331–335, 615–619','A condição de P1 falha sempre que a densidade de Z cresce.','Falta indicar como ler a condição em distribuições unimodais.','A derivada de F(z)/z tem sinal de z f(z) − F(z), não da inclinação local da densidade.','O crescimento estrito desde zero é suficiente para violar a condição num limiar positivo alcançado. A garantia de P2 independe dela.','Explicar a comparação com a densidade média e o alcance para um par e para a garantia.')
+register(P,'scope_or_consistency','Parecer 4–5 · L129, 147–161, 195–201, 222','Preços fixos limitam os resultados sobre dissuasão e lucros.','O texto fixa margens sem motivar o horizonte da aplicação.','Um corte de margem não muda estritamente as decisões em todos os casos. A base também pode mudar.','Mantidos n e B, reduzir m₂ eleva p e reduz D em sentido fraco. Isso pode baixar T. A margem total ponderada pelas vendas pode cair.','Motivar preços predefinidos e qualificar a conclusão sobre lucros. Não resolver um jogo novo de preços.')
+register(P,'scope_or_consistency','Parecer 5 · L129, 216, 290, 323–339','Lucro de hospedagem e renda de exclusividade podem mudar o pagamento.','Falta o teste ajustado.','Auto-hospedagem não é necessariamente receita comercial. R já entra no custo.','Se o ganho de outros provedores for H, mantendo a reserva do desenvolvedor, some H a vR_A. Contar cada lucro uma vez.','Mostrar o teste por par e por regra, somando ganhos mundiais antes do custo único. Distinguir R dependente da base fechada.')
+register(R,'overclaim','Parecer 2, 5 · L282–290, 661','Tabela 2 implicaria que pagamento revela expansão em geral.','','A nota exige expansão em todos os pares pagantes e pelo menos um par pagante. O exemplo usa μ de 0,70.','O filtro pode mudar, a lógica condicional permanece.','Preservar a distinção entre inferência condicionada e garantia.','not_provided')
+register(C,'scope_or_consistency','Parecer 8 · L489–497','Faltam as duas qualificações comerciais na conclusão.','A síntese não lembra preços e lucros omitidos.','','Uma oração basta para delimitar a aplicação.','Condensar a conclusão e qualificar o exemplo de financiamento.')
+register(C,'scope_or_consistency','Parecer 6–7 · L474–485, 839–841','Cobertura parcial de assistência não reproduz a publicação universal.','O desenho de duas etapas aparece junto da comparação entre os dois extremos.','','A designação individual requer cobertura interior e a alternativa pública não é excludente.','Manter o experimento de oferta. Apresentar cobertura como exercício conceitual sem extrapolar para publicação mundial.')
+register(C,'scope_or_consistency','Parecer 7 · L323, 331, 483–485','Uma eleição comum impede recuperar frequências ex ante de um só corte transversal.','A redação sugere decisões independentes apesar do choque comum.','','Variação entre mercados condiciona no choque realizado.','Separar decisão observada e frequência sobre G, preservar o teste em base fixa.')
+register(C,'method','Parecer 7 · L451–466','Faltam frequências dos desfechos e definição de continente na tabela.','Só há N e menção a continente.','','Existem seis pares de contagens, com Américas reunidas.','Substituir N por casos sobre N e indicar a classificação.')
+register(P,'method','Parecer 3, 7 · L462–468','Faltam protocolo de leitura, sensibilidade e tratamento da imprecisão.','O texto omite o corte superior e a sensibilidade à leitura.','O pacote já documenta a codificação e calcula ambos. O artigo já descreve a perda de precisão e os intervalos da Microsoft.','As linhas alto e sem_ajustes distinguem a definição do desfecho e a seleção de países.','Incluir resultados RAND concisos, mantendo a ressalva sobre a incerteza.')
+register(C,'method','Parecer 7 · L449–462','A tabela omite R².','A estatística não consta.','','R² não testa limites das probabilidades nem separa seguro e substituição. As taxas de base têm prioridade para interpretar os pontos percentuais.','Manter R² fora da tabela.','not_provided')
+register(P,'method','Parecer 7–8 · L66–88, 325, 443–468','Uma reta ignora a não monotonicidade prevista.','Uma inclinação pode esconder efeitos opostos.','A inversão de sinal é possível, sem formato universal. A distância não mensura μ.','A regressão é descritiva. Adicionar um polinômio não identifica a previsão.','Explicitar a limitação sem ajustar outra curva.')
+const count=x=>findings.filter(f=>f.status===x).length
+const summary={total:findings.length,confirmed:count(C),partial:count(P),refuted:count(R),unresolved:0,held_decisions:0}
+const record={schema_version:'1.0',adjudication_id:'ia_diffusion:98e9edd967b4:deep-review:round1',source:{reviewed_artifact:file,sha256:hash(file),artifact_intact:true},contract:{required:true,path,sha256:hash(path),contract_id:c.contract_id,artifact_sha256:hash(file),status:c.gate.status,stale:false},review_sources:[{review_id:'DR',path:report,sha256:hash(report)}],findings,summary,adjudication:{verdict:'READY_FOR_IMPLEMENTATION',checked_at:new Date().toISOString(),reasons:['A versão de 29 páginas coincide nas citações, tabelas, apêndices e locais relevantes. O parecer não fornece hash do arquivo carregado. Cada item foi reconferido no original arquivado.']}}
+write(dir+'adjudication_round1.json',JSON.stringify(record,null,2)+'\n')
+const lines=['# Decisões sobre o Deep Review','',record.adjudication.reasons[0],'','Fonte '+file+' · '+hash(file),'','PDF '+hash(pdf),'','Parecer '+hash(report),'','Contrato '+c.contract_id+' · '+hash(path),'','Preservar o modelo e suas provas. Corrigir escopo e interpretação, com as contagens que já constam do pacote.','','| Item | Avaliação | Encaminhamento |','|---|---|---|',...findings.map(f=>'| '+f.finding_id+' | '+f.status+' | '+f.disposition+' |'),'']
+for(const f of findings)lines.push('## '+f.finding_id+' · '+f.quoted_finding,'',f.source_locations[0],'',[...f.defect_evidence,...f.refuting_evidence,f.reasoning,...f.mechanical_checks].join(' '),'',f.disposition,'')
+lines.push('## Resultado','',count(C)+' confirmados, '+count(P)+' parciais, '+count(R)+' refutado. Nenhum item sem resolução ou reservado ao autor. Novos jogos de preço e extrapolação de coberturas intermediárias não se justificam nesta revisão.','',record.adjudication.verdict,'')
+write(dir+'adjudication_round1.md',lines.join('\n'))
