@@ -1,0 +1,34 @@
+[
+  {
+    "name": "AI_Diffusion_Q22026_Update.csv",
+    "path": "data/AI_Diffusion_Q22026_Update.csv",
+    "sha": "0433a2dc13ce7454c761bd0816c76345e36aeee3",
+    "size": 5346,
+    "url": "https://api.github.com/repos/microsoft/ai-diffusion-report/contents/data/AI_Diffusion_Q22026_Update.csv?ref=main",
+    "html_url": "https://github.com/microsoft/ai-diffusion-report/blob/main/data/AI_Diffusion_Q22026_Update.csv",
+    "git_url": "https://api.github.com/repos/microsoft/ai-diffusion-report/git/blobs/0433a2dc13ce7454c761bd0816c76345e36aeee3",
+    "download_url": "https://raw.githubusercontent.com/microsoft/ai-diffusion-report/main/data/AI_Diffusion_Q22026_Update.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/microsoft/ai-diffusion-report/contents/data/AI_Diffusion_Q22026_Update.csv?ref=main",
+      "git": "https://api.github.com/repos/microsoft/ai-diffusion-report/git/blobs/0433a2dc13ce7454c761bd0816c76345e36aeee3",
+      "html": "https://github.com/microsoft/ai-diffusion-report/blob/main/data/AI_Diffusion_Q22026_Update.csv"
+    }
+  },
+  {
+    "name": "US",
+    "path": "data/US",
+    "sha": "be652bc7b1bf7180ce6804245e7d149ed38b6dc9",
+    "size": 0,
+    "url": "https://api.github.com/repos/microsoft/ai-diffusion-report/contents/data/US?ref=main",
+    "html_url": "https://github.com/microsoft/ai-diffusion-report/tree/main/data/US",
+    "git_url": "https://api.github.com/repos/microsoft/ai-diffusion-report/git/trees/be652bc7b1bf7180ce6804245e7d149ed38b6dc9",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/microsoft/ai-diffusion-report/contents/data/US?ref=main",
+      "git": "https://api.github.com/repos/microsoft/ai-diffusion-report/git/trees/be652bc7b1bf7180ce6804245e7d149ed38b6dc9",
+      "html": "https://github.com/microsoft/ai-diffusion-report/tree/main/data/US"
+    }
+  }
+]

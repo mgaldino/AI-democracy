@@ -1,0 +1,69 @@
+--- output/ia_diffusion_bea28718a2bd/ia_diffusion.Rmd	2026-12-19 07:36:58
++++ ia_diffusion.Rmd	2026-12-19 07:54:14
+@@ -19,7 +19,7 @@
+   - \clubpenalty=10000
+   - \raggedbottom
+ abstract: |
+-  Why would a rival pay to make a leading power's exports more reliable? Releasing Chinese model weights makes switching away from American AI cheaper. It can also make American service safer by reducing what a partner would concede to avert a cutoff. American suppliers can gain customers under an unchanged policy rule. With more sales to protect, Washington may demand alignment less often. But if suppliers gain under every equilibrium comparison, then at each original customer base some administrations must abandon their demands. This distinction can determine whether Beijing pays for release. I identify conditions under which Beijing declines to pay if Washington responds to sales as before, yet pays if Washington reconsiders whether to demand alignment at a given level of sales. American suppliers gain customers and both governments prefer release. A single release can have opposite commercial effects across countries.
++  Why would a rival pay to make a leading power's exports more reliable? Firms can switch suppliers freely, but only repeat customers benefit from experience. Releasing Chinese model weights makes the fallback cheaper. It can make American service safer by reducing what a partner would concede to avert a cutoff. American suppliers can gain customers under an unchanged policy rule if higher sales discourage demands for alignment. But if suppliers gain under every equilibrium comparison, some administrations must abandon their demands at each original equilibrium share. This distinction can determine whether Beijing pays for release. I identify conditions under which Beijing declines to pay if Washington responds to sales as before, yet pays if Washington reconsiders its demand at a given level of sales. American suppliers gain customers and both governments prefer release. One release can have opposite commercial effects across countries.
+ ---
+ 
+ Suppose a Brazilian insurer must choose an AI model to process claims before and after a US election. It could use the American service now and switch immediately to a Chinese model if Washington later cuts access. Why sign the American contract if the insurer were certain that Washington would do so?
+@@ -91,7 +91,7 @@
+ 
+ **Players and technology.** Training is complete. Beijing can offer a Chinese developer $\tau$ for verifiable release of its weights. With closed weights ($F$), Chinese hosted service already gives buyers a fallback after a US suspension. Release ($O$) adds a cheaper local copy that runs independently of American infrastructure. The Chinese option is available on both dates. American technology is unchanged. An equally cheap, independent hosted offer would have the same effect.
+ 
+-A unit mass of firms needs the same work done twice. American AI covers nine units of work and Chinese AI covers eight of those nine. Firm $x$ needs $9-x$ units each time, with $x$ privately known and uniform on $[0,1]$. Each unit covered saves one. The American price premium over the best Chinese option, net of operating costs, is $1-B_j$ under policy $j$. Thus the current American advantage is $g=B_j-x$. With secure service, firms with $g>0$ start with American AI. They account for a share $B_j$ of buyers.
++A unit mass of firms needs the same work done twice. Both suppliers cover eight units of work. Only American AI covers a ninth. Firm $x$ needs all eight common units and a fraction $1-x$ of the ninth each time. Its type $x$ is private and uniform on $[0,1]$. Each unit covered saves one. The American price premium over the best Chinese option, net of operating costs, is $1-B_j$ under policy $j$. Thus the current American advantage is $g=(1-x)-(1-B_j)=B_j-x$. With secure service, firms with $g>0$ start with American AI. They account for a share $B_j$ of buyers.
+ 
+ Firms test available models before procurement. Evaluation costs are sunk. Running a model in production teaches a firm how to use that supplier on its own recurring task. Staying with either supplier in the second period earns an additional $h$. A firm can switch immediately at no charge. Release lowers the net price of the Chinese alternative. It does not make experience with an American supplier transferable. Assume
+ $$
+@@ -213,7 +213,7 @@
+ $$
+ When $a_O=0$ only the first inequality matters. The comparison also allows a change in the opposite direction. With fewer customers at risk an exception may become so unattractive that release induces a new demand (Appendix A.7).
+ 
+-**Who wants release?** The developer accepts $\tau\ge R$. Beijing pays $\tau=R$ exactly when $vR_A>C=(1+\phi)R$. It retains exclusivity in a tie. Payment therefore implies $v>0$ and $R_A>C/v$. This follows from Beijing's objective. Apart from cost, only alignment enters its comparison. Payment alone says nothing about the direction of the change in American sales.
++**Who wants release?** The developer accepts $\tau\ge R$. Beijing pays $\tau=R$ exactly when $vR_A>C=(1+\phi)R$. It retains exclusivity in a tie. Payment therefore implies $v>0$ and $R_A>C/v$. Apart from cost, only alignment enters Beijing's comparison. American sales can rise or fall when Beijing pays. In a given market, however, observing payment can rule out some forecasts and reveal which way sales move.
+ 
+ Washington has no veto. Its payoff before the election is
+ $$
+@@ -239,7 +239,7 @@
+ 
+ If every open share is higher, each closed share lies in $I_O$ and the open residual must be positive there. Otherwise it would have a zero at or below that share. To attract more customers despite the cheaper Chinese offer, American service must be safer at the original share. Yet the partner has less to lose and would concede weakly less if pressed. A demand is therefore at least as likely to end in suspension. Risk can fall only if some administrations abandon their demands. Too few may do so to offset the competitive loss (Appendix A.3).
+ 
+-**A gain under the same rule.** Suppose 80% of firms start with American AI under closed weights. At 80% every administration demands alignment under either policy. With open weights fewer than 80% would buy, so by continuity a lower open equilibrium exists. Yet at a forecast of 83% no administration would make a demand and exactly 83% would buy. Washington would also forgo every demand at 83% with closed weights.
++**A gain under the same rule.** Suppose 80% of firms start with American AI under closed weights. At 80% every administration demands alignment under either policy. If firms forecast an 80% American share after release, fewer than 80% choose the American service. By continuity a lower open equilibrium exists. Yet at a forecast of 83% no administration would make a demand and exactly 83% would buy. Washington would also forgo every demand at 83% with closed weights.
+ 
+ The entire fall in frequency survives imposing the closed rule under both policies. Its decisions coincide with discretionary choices at these two shares even though the thresholds differ. The rule need not be optimal elsewhere after release (Appendix A.5). Under closed weights, 84% is also an equilibrium. Comparing the largest shares gives a loss of one percentage point instead of a gain of three.
+ 
+@@ -297,16 +297,18 @@
+ 
+ The prior rule fixes each administration's decision at the closed equilibrium share $n_F$. What if Washington can still respond to changes in sales? Consider a common rule that preserves the entire *closed schedule*. At each share, each administration makes the decision it would make there with closed weights. Below the lowest feasible closed share, use the decision at that lower bound. Discretion lets Washington reconsider at a given share as well.
+ 
+-Specify the rule before Beijing moves. Under either imposed rule the demand need not be optimal after release. Use the same closed equilibrium throughout. Let $A^P$, $A^S$ and $A^D$ denote expected alignment upon release under the prior rule, the closed schedule and discretion. Beijing declines to pay under both imposed rules and pays under discretion exactly when
++Specify the rule before Beijing moves. Neither imposed rule need be optimal after release. Fix one closed equilibrium and choose an admissible open forecast for each rule. Let $A^P$, $A^S$ and $A^D$ denote expected alignment at the respective forecasts under the prior rule, the closed schedule and discretion. Beijing declines to pay under both imposed rules and pays under discretion exactly when
+ $$
+ v\max\{A_F-A^P,A_F-A^S\}\le C<v(A_F-A^D).
+ $$
+ 
+ **Proposition 3 (American discretion and Chinese financing).** On a nonempty relatively open set of admissible primitives, Beijing strictly prefers retention under both the prior rule and the closed schedule. Under discretion Beijing strictly prefers release. Release then raises the initial American share, reduces expected additional alignment and leaves Washington strictly better off before the election. All six comparisons hold for every admissible combination of continuations with the same closed equilibrium across rules.
+ 
+-In the market constructed in Appendix A.4, the partner concedes $2/3$ with closed weights. Beijing needs a reduction greater than $0.40$ to pay. Even after allowing Washington to respond to sales along the closed schedule, expected alignment exceeds $0.48$ at every open equilibrium. The reduction falls short of Beijing's threshold. Under discretion all administrations forgo the demand. Beijing pays to prevent the entire concession.
++In the earlier example, demands disappeared as the American share rose from 80% to 83% under the closed schedule. The incentive runs the other way in the market constructed in Appendix A.4. Every failed certification leads to suspension. With more customers at risk, the partner concedes more if pressed. As sales rise, the frequency of demands under the closed schedule can rise but never falls.
+ 
+-Why does Washington welcome release? Under *complete deterrence*, every administration demands alignment with closed weights and none does after release. Let $r_F$ be the closed share in such a pair and $\alpha_F=a_F(r_F)$. Washington prefers release exactly when
++Could a fall in sales then discourage enough demands to make Beijing pay? The partner concedes $2/3$ with closed weights. Under the closed schedule expected alignment exceeds $0.48$ at every open equilibrium. The reduction falls short of the $0.40$ Beijing needs. With discretion, Washington drops the demand even at the original 50% share. Beijing pays, alignment falls to zero and the American share rises to 52%.
++
++Why does Washington welcome release? Under *complete deterrence*, Washington demands alignment with probability one under closed weights and zero after release. Let $r_F$ be the closed share in such a pair and $\alpha_F=a_F(r_F)$. Washington prefers release exactly when
+ $$
+ (m_1+m_2)(B_O-r_F)>\alpha_F[\mu-T_F(r_F)] .
+ $$
+@@ -543,7 +545,7 @@
+ 
+ ### A.1. Buyer choice, continuation and equilibrium
+ 
+-A unit mass of firms has permanent types $x$ uniform on $[0,1]$. The US and Chinese technologies cover nested sets of nine and eight units of work. A firm needs $9-x$ in each period and saves one per unit covered. The US price premium net of all costs is $1-B_j$ for access regime $j=F,O$. Thus the current advantage is $g=B_j-x$. Release only improves the Chinese offer, with $0<h<B_O<B_F<1$, $d=B_F-B_O$. In either regime repeating either supplier adds $h$ in period two. Switching is free and immediate. Evaluate both dates with equal weight. US margins per customer are $m_1,m_2>0$ independent of policy. The first service is delivered before any cutoff. Chinese service remains available.
++A unit mass of firms has permanent types $x$ uniform on $[0,1]$. Each period firm $x$ needs all eight units of work that both technologies cover and a fraction $1-x$ of a ninth that only US technology covers. Each unit covered saves one. The US price premium net of all costs is $1-B_j$ for access regime $j=F,O$. Thus the current advantage is $g=B_j-x$. Release only improves the Chinese offer, with $0<h<B_O<B_F<1$, $d=B_F-B_O$. In either regime repeating either supplier adds $h$ in period two. Switching is free and immediate. Evaluate both dates with equal weight. US margins per customer are $m_1,m_2>0$ independent of policy. The first service is delivered before any cutoff. Chinese service remains available.
+ 
+ Beijing first decides whether to offer payment for release and the developer accepts or refuses. Firms observe the access regime and simultaneously choose their first supplier before the election. Service is delivered and the first margins earned. The election publicly reveals $\beta$. Washington chooses whether to demand alignment, the partner responds and certification, if required, follows. Only failure brings the exception decision. Firms observe access before freely choosing their second supplier.
+ 

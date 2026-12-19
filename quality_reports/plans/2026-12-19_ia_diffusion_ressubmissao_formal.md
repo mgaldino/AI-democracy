@@ -2,7 +2,7 @@
 
 ## Estado
 
-A versão vigente de 19/12/2026 tem 29 páginas e 13.541 palavras no arquivo fonte por wc -w. [Artigo](../../output/pdf/ia_diffusion.pdf) · [Rmd](../../ia_diffusion.Rmd) · [Fontes](../../output/ia_diffusion_fontes.zip) · [Carta aos leitores](../ressubmissao/ia_diffusion_formal_2026-12-19/resposta.pdf) · [Verificação e hashes](../ressubmissao/ia_diffusion_formal_2026-12-19/verificacao.md). Identificador do fonte bea28718a2bd. Esta rodada é exclusivamente de modelo formal. Sem compromisso de envio externo ou commit.
+Esta etapa está arquivada. A versão avaliada em 19/12/2026 tem 29 páginas e 13.541 palavras no arquivo fonte por wc -w. [Artigo avaliado](../../output/ia_diffusion_bea28718a2bd/ia_diffusion.pdf) · [Rmd avaliado](../../output/ia_diffusion_bea28718a2bd/ia_diffusion.Rmd) · [Fontes avaliados](../../output/ia_diffusion_bea28718a2bd/ia_diffusion_fontes.zip) · [Carta aos leitores](../ressubmissao/ia_diffusion_formal_2026-12-19/resposta.pdf) · [Verificação e hashes](../ressubmissao/ia_diffusion_formal_2026-12-19/verificacao.md). Identificador do fonte bea28718a2bd. Para a versão vigente consultar os [ajustes após o parecer](2026-12-19_ia_diffusion_pos_parecer.md#estado).
 
 ### Decisões
 
@@ -18,7 +18,7 @@ O [contrato](../argument_contracts/ia_diffusion/bea28718a2bd/argument_contract.m
 
 A [adjudicação](../review-formal-model/bea28718a2bd/adjudication.md) examinou 11 observações, com sobreposições. Foram quatro confirmadas e cinco parciais. Duas sugestões facultativas não configuram falhas. Um desenho com intervenção após a compra estudaria outra etapa e A.5 já tem um subtítulo próprio. Nenhum ponto ficou sem avaliação. A carta incorpora integralmente os três pareceres. A simulação interna terminou sem Edmans, envio externo, commit ou emenda posterior ao texto avaliado.
 
-### Próximos passos e retomada
+### Recomendações à data do parecer
 
 1. A entrega solicitada está concluída. Se Manoel pedir nova edição, ler primeiro a carta consolidada e a adjudicação acima, depois o Rmd, linhas 22, 35, 94, 216, 242, 298–315, 388–395, 546, 689–723 e 815–827. Os pontos seguintes pertencem ao novo parecer e permanecem fora da versão ressubmetida.
 2. Explicar que na construção de A.4 a frequência de exigências sob a regra fechada é não decrescente nas vendas. Em A.5 ela cai de um a zero entre 80% e 83%. Não impor sinal a toda a vizinhança de P3. Definir dissuasão completa com probabilidades um e zero, mantendo empates no extremo. Explicitar as oito tarefas comuns e a fração da nona.
