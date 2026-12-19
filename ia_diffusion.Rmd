@@ -19,7 +19,7 @@ header-includes:
   - \clubpenalty=10000
   - \raggedbottom
 abstract: |
-  Can a rival's technological advance expand a leading power's market while reducing its political influence? A Chinese model release makes switching away from American AI cheaper. It can also make access to American AI safer by reducing what a partner would concede to avert a cutoff. I derive conditions under which American suppliers cannot even maintain their market share unless Washington demands alignment less often. This holds across every pair of equilibria, even when buyers' expectations sustain several market shares. I then distinguish gains that are possible from those that are guaranteed, both given release and when Beijing must pay for it. In one market expectations can determine whether Beijing releases the weights even though Washington opposes release in every equilibrium. Across countries the same release can expand American market share in one and reduce it in another.
+  Can a rival's technological advance expand a leading power's market while reducing its political influence? Releasing Chinese model weights makes switching away from American AI cheaper. It can also make American service safer by reducing what a partner would concede to avert a cutoff. I show that for American suppliers to gain customers under every equilibrium comparison, some administrations must abandon demands for alignment even at the original customer base. A gain in one comparison can survive even if we hold Washington's decision rule fixed. When buyers expect more firms to choose American AI, Washington has more sales to protect and may demand less often under the same rule. I derive conditions for each outcome and for Beijing to finance release. A single release can expand American market share in one country and reduce it in another.
 ---
 
 Suppose a Brazilian insurer must choose an AI model to process claims before and after a US election. It could use the American service now and switch immediately to a Chinese model if Washington later cuts access. Why sign the American contract if the insurer were certain that Washington would do so?
@@ -32,7 +32,9 @@ The answer depends on Washington's willingness to demand alignment. The cheaper 
 
 This is also why Washington may abandon the demand. The smaller concession may no longer justify putting American sales at risk. If enough administrations reconsider, firms that would have started with China choose the American service instead. A technological leader can gain customers precisely because it has lost the ability to extract a concession from their government.
 
-Could optimistic buyers alone account for the gain? Suppose many firms expect to sign with American suppliers. Washington then has more business to protect, which can make their confidence self-fulfilling. Even if one compares the highest American share under open weights with the lowest under closed weights, I give conditions under which any gain requires Washington to demand alignment less often. The test compares the decisions firms actually anticipate under each policy. It can fail if one instead asks what Washington would do under both policies at the original customer base.
+Does a rise in American sales mean the cheaper Chinese alternative changed Washington's incentives enough to alter its decision at the original share? Suppose firms expect many other buyers to sign American contracts. With more sales at stake, Washington may refrain from making a demand. The forecast can fulfill itself. Even if Washington followed the same rule for every possible customer base before and after release, a change of equilibrium could generate a gain.
+
+A guaranteed expansion makes a stronger prediction. If American suppliers gain under every combination of equilibrium forecasts, some administrations must abandon their demands even when we hold the customer base at its original size. This has to happen at every share that firms could sustain with closed weights. A smaller concession alone need not change a single decision.
 
 Is the global diffusion of artificial intelligence shaped by the expectation of future economic coercion? I study the choice of supplier for a task firms already perform with AI. One Chinese release can expand the American market in one country and shrink it in another with the same prices, technology and distribution of buyer needs. Only the value Washington places on a further concession differs.
 
@@ -153,11 +155,11 @@ S_j(n)=B_j-h f(q_j(n))-n=0,\qquad n\in I_j=[B_j-h,B_j].
 $$
 The residual is continuous and goes from weakly positive to weakly negative across the interval. At least one solution exists. Write $E_j(\mu)$ for the set of all solutions in $I_j$. It is compact. Each pair $(n_F,n_O)\in E_F\times E_O$ specifies what buyers would do if Beijing retained the weights and if it released them. Beijing can then choose its best response to that pair (Appendix A.1). Unless I show an argument, quantities refer to each policy's own share in the pair.
 
-## Why must Washington change its behavior?
+## When must Washington demand alignment less often?
 
 Suppose Washington had to preserve the certification decision it would have made with closed weights for each electoral outcome. Start from any specified closed equilibrium. The prior rule holds the probability of a demand fixed at that equilibrium's frequency, whatever share firms choose after release. The partner can still change its concession and Washington still decides on an exception after failure.
 
-**Proposition 1 (The need for a political response).** Suppose the probability of an exception after failure, divided by the American share, $(1-p(n))/n$, is nonincreasing on each feasible interval. For example, if $Z$ is uniform on $[0,1]$ and $m_2=1$, then $1-p(n)=n$. No uniformity assumption on the election is needed.
+**Proposition 1 (Demand frequency at equilibrium shares).** Suppose the probability of an exception after failure, divided by the American share, $(1-p(n))/n$, is nonincreasing on each feasible interval. For example, if $Z$ is uniform on $[0,1]$ and $m_2=1$, then $1-p(n)=n$. No uniformity assumption on the election is needed.
 
 1. For every exogenous constant probability $\lambda\in[0,1]$ of requiring certification, there is a unique initial share $N(B,\lambda)$. It increases strictly from $B_O$ to $B_F$ at fixed $\lambda$ and decreases weakly with $\lambda$ at fixed $B$. Under the prior rule, release strictly reduces the American share.
 2. Under discretion, take **any** equilibrium with closed weights and **any** equilibrium with open weights. Then
@@ -168,11 +170,11 @@ $$
 
 Even preserving the American share requires Washington to demand alignment less often. The probabilities here are evaluated at the two equilibrium shares. The result holds even if the firms' expectations can sustain several shares under each policy.
 
-**Why expectations alone cannot do it.** A bigger American customer base makes suspension more expensive for Washington. But customers farther down the list gain less from the American service. To attract them, access must become more reliable. Appendix A.2 divides the probability of continued service by the customer share and compares what buyers require with what governments deliver. As the share rises, the required ratio rises strictly. With a fixed frequency of demands, the actual ratio can only fall or stay constant. The two paths cross just once.
+**Why a fixed frequency rules out expansion.** A bigger American customer base makes suspension more expensive for Washington. But customers farther down the list gain less from the American service. To attract them, access must become more reliable. Appendix A.2 divides the probability of continued service by the customer share and compares what buyers require with what governments deliver. As the share rises, the required ratio rises strictly. With a fixed frequency of demands, the actual ratio can only fall or stay constant. The two paths cross just once.
 
 Every discretionary equilibrium reproduces this unique share at its own frequency of demands. With open weights the Chinese offer improves. At the old frequency that improvement costs American firms customers. Demanding alignment at least as often cannot restore the lost share. Discretion may generate many outcomes, but none can overturn this comparison.
 
-A common rule that conditions demands on the observed share can generate different frequencies at different shares. Proposition 1 establishes uniqueness for a constant frequency. It does not assume that an endogenous rule has a unique equilibrium. For any continuous $p$ in the model, holding a common continuous demand rule fixed still moves the smallest and largest shares strictly down. It need not order all combinations of shares (Appendix A.2).
+**What can change with expectations alone?** Suppose instead that Washington follows the same rule $\pi(n)$ under both policies. A change of equilibrium can move buyers along this rule to a larger share at which Washington demands less often. For any continuous $p$ in the model and any common continuous rule, release strictly lowers both the smallest and the largest shares (Appendix A.2). A common rule can thus permit a gain for some pair of forecasts, as in Appendix A.5, but can never guarantee it.
 
 ## What follows for any two continuations?
 
@@ -237,6 +239,13 @@ $$
 x<B_O,\qquad S_O(n)>0\quad\text{for every }n\in[B_O-h,x].
 $$
 A single zero, even one at which the residual just touches zero, would sustain a share no larger than $x$. For a guaranteed gain of at least $z>0$, require $x+z\le B_O$ and positivity throughout $[B_O-h,x+z)$. A root at the target now counts as success.
+
+**Guaranteed expansion requires a change in Washington's incentives.** At every closed equilibrium share $n_F$, the test implies
+$$
+S_O(n_F)>0 \quad\Longrightarrow\quad q_O(n_F)<q_F(n_F)
+\quad\Longrightarrow\quad \pi_O(n_F)<\pi_F(n_F).
+$$
+Hold the customer base fixed. With a cheaper fallback, the partner would concede less. A demand would therefore expose buyers to more risk. To attract more buyers despite this and the cheaper Chinese offer, a positive fraction of elected administrations must abandon a demand they would previously have made. This is necessary even without Proposition 1's restriction on exception costs. A small change in incentives may still be insufficient (Appendix A.3).
 
 **Would Beijing pay under the prior rule?** Announce the rule before Beijing moves. Fix the same closed continuation in both comparisons. Let $A^P$ denote alignment given release under the prior rule and $A^D$ under discretion. Discretion induces release that Beijing would otherwise decline exactly when
 $$
@@ -309,7 +318,7 @@ B_j & \text{if }\mu\le K_j,\\
 n\in(r_j,B_j)&\text{whenever }M_j(n)=\mu .
 \end{array}
 $$
-Complete deterrence means that all administrations demand alignment under closed weights and none does after release. It occurs in at least one pair exactly when $L_F\le\mu\le K_O$. It is guaranteed in the strict interval
+Complete deterrence means $\pi_F=1$ and $\pi_O=0$. An administration indifferent at an endpoint has probability zero. It occurs in at least one pair exactly when $L_F\le\mu\le K_O$. It is guaranteed in the strict interval
 $$
 \max_{[r_F,B_F]}M_F<\mu<\min_{[r_O,B_O]}M_O .
 $$
@@ -350,7 +359,11 @@ The first condition asks whether perfectly secure access could win enough buyers
 
 **Two different political comparisons.** The local test requires $\pi_O(n_F)<\pi_F(n_F)$ at a single forecast. Proposition 1 compares $\pi_O(n_O)$ and $\pi_F(n_F)$ at the two actual shares. With several open equilibria, the latter comparison can hold even when the former fails.
 
-For example, suppose that 80% of firms choose the American service under closed weights. At that forecast every administration demands alignment under either policy. With open weights this forecast would attract fewer than 80% of buyers. Yet if 83% were expected to buy, no administration would make a demand and exactly 83% would buy. Both a share below 80% and the share of 83% are sustainable under open weights. This construction in Appendix A.5 also shows why a common rule that depends on the share cannot be treated as a constant demand frequency.
+**Expansion through a change of equilibrium.** Suppose 80% of firms choose the American service under closed weights. At that share every administration demands alignment under either policy. With open weights this forecast would attract fewer than 80% of buyers. Yet if 83% were expected to buy, no administration would make a demand and exactly 83% would buy. Both a share below 80% and the share of 83% are sustainable after release.
+
+At 83% Washington would already forgo every demand under closed weights. Release changes the value of a demand at both shares, yet changes no administration's decision at either. The entire fall in frequency survives imposing the closed decision rule under both policies (Appendix A.5). More customers give Washington more business to protect.
+
+Under closed weights, 84% is also an equilibrium. Comparing the largest shares gives a loss of one percentage point instead of a gain of three. The model supplies no reason for release to coordinate buyers on the favorable comparison. In the comparison starting at 80%, Beijing would pay exactly when $0.5v>C$. Starting at 84%, release would prevent no concession and Beijing would keep the weights closed.
 
 **How many administrations must reconsider?** If the electoral density is bounded by $\rho>0$, the strict local test implies
 $$
@@ -416,13 +429,13 @@ The comparison between universal release and retention lets risk change. The two
 
 A buyer can profit from a relationship that it knows will end. The work already done also explains why Washington and American suppliers might value customers whom Washington will later put at risk. The first sale is safe by then.
 
-When the probability of an exception rises at most proportionally with the customer base, Washington has to demand alignment less often for American suppliers even to maintain their initial share. This holds however buyers coordinate their expectations. A fall in demands may still leave the Chinese alternative attractive enough to win buyers. For the American share of first purchases to rise worldwide, Washington's response must reverse the direction of change in at least one country.
+When the probability of an exception rises at most proportionally with the customer base, even maintaining the American share requires less frequent demands at the open equilibrium share than at the closed one. For the American share to rise worldwide, at least one country must reverse the loss it would have suffered at the old frequency.
 
-Expectations can leave some predictions intact while changing others. In the same market, Washington can oppose release for every pair of forecasts while Beijing's decision depends on which concession firms expect it to prevent. A comparison at the original American share alone may miss an expansion sustained by a larger customer base.
+What a rise in sales reveals about political incentives depends on whether it is guaranteed. A change of equilibrium can account for the entire fall in demands that makes a gain possible. Washington may simply have more sales to protect under the same rule. A guaranteed expansion requires a change in incentives at every original customer base. Some administrations must abandon demands even holding sales fixed.
+
+Both comparisons take release as given. In the market with three open shares at $\mu=0.70$, Washington opposes release under every pair of forecasts, yet only one of three pairs gives Beijing enough reason to pay.
 
 Whether Beijing pays for release depends on the concessions it prevents. A partner whose concession alone would not justify the expense can still benefit from a worldwide release. Assessing the power conferred by technological leadership therefore requires knowing what buyers would lose in a suspension, how much business Washington would sacrifice to enforce it, and what the partner would concede to prevent it.
-
-\clearpage
 
 ## References
 
@@ -544,6 +557,14 @@ Expansion implies lower risk and higher profit, and requires $q_F>2d/(h+d)$. If 
 
 Write $x=n_F^+$. Guaranteed strict expansion is equivalent to $x<B_O$ and $S_O>0$ everywhere on $[B_O-h,x]$. Indeed $x>B_O-h$, and before the first open root the continuous residual is strictly positive by its left endpoint sign. Conversely positivity on that entire interval rules out every root there, including a tangency. For a weak target $z>0$, require $x+z\le B_O$ and strict positivity on $[B_O-h,x+z)$. A root at $x+z$ is allowed.
 
+**A change in incentives at the original share.** Under guaranteed expansion, every $n\in E_F$ lies in the interval just tested. Hence
+$$
+0<S_O(n)-S_F(n)=h[f(q_F(n))-f(q_O(n))]-d.
+$$
+Since $f$ increases strictly, $q_F(n)>q_O(n)$. But $\mathcal L_F(n)-\mathcal L_O(n)=nd>0$, so $Q_O(n)\ge Q_F(n)$. Thus $\pi_O(n)<\pi_F(n)$. In fact $q_F(n)>0$ implies $p(n)>0$ and $a_F(n)<1$, so $0<a_O(n)<a_F(n)$. Under discretion the electoral interval $T_F(n)<\beta\le T_O(n)$ has strictly positive probability. An imposed common rule cannot deliver this change at a fixed share.
+
+The frequency drop at every closed root is insufficient even with room to grow. Take $m_2=1$, $Z=2$ almost surely and $c>\mathcal L_F(B_F)$. Then $p=1$, $D=n$, $0<a_F<1$ and the unique forced share $r_F$ is below $B_F$. Choose $\max\{h,r_F\}<B_O<B_F$. For $\beta$ uniform on $[0,H]$ as $H$ grows, $\pi_F$ converges uniformly to one since $T_F$ is bounded. All closed roots approach $r_F$ by compactness and uniqueness of the limiting root. Hence for large finite $H$ they all lie below $B_O$. On the overlap $0<T_F<T_O<H$ for large $H$, so the frequency falls strictly everywhere there. Yet both frequencies approach one uniformly. Since $Q_O\ge Q_F$, the limiting difference $S_O-S_F$ is at most $-d$ throughout the overlap. For large finite $H$ the difference remains negative, ruling out guaranteed expansion.
+
 **Political effects.** In each pair,
 $$
 R_A=A_F-A_O=a_F(\pi_F-\pi_O)+\pi_O(a_F-a_O),\qquad
@@ -617,7 +638,9 @@ The last inequality uses $B_F>h$, hence $n/h>2(1-q)/(2-q)$. Multiply by $A_F$ an
 $$
 p=0.20,\quad \mathcal L_F=0.96,\quad a_F=0.50,\quad D=0.48,\quad T_F=0.48.
 $$
-Hence $\pi_F=1$ and $q_F=0.10$. Demand gives $0.84-0.76(0.10/1.90)=0.80$. At this same forecast in O, $\mathcal L_O=0.952$, $a_O=0.1904/0.384$ and $T_O<0.51$. Thus $\pi_O(0.80)=1$. Since $Q_O\ge Q_F$ there, $S_O(0.80)\le-d<0$. There is a smaller open root by continuity. Yet at $B_O=0.83$, $\mathcal L_O=0.97525$, $p=0.17$, $D=0.48555$ and $T_O>0.61$. No one demands and $0.83$ is an open root. The pair $(0.80,0.83)$ expands although the frequencies coincide at the initial forecast. At the two roots they fall from one to zero. With $\rho=10$, the claimed inequality would read $0.048>0.13775$, which is false. Use $\pi(n)=\pi_O(n)$ on $I_O$ and extend it by zero for $B_O<n\le B_F$, continuously since $\pi_O(B_O)=0$. Imposing this common rule on both regimes leaves this pair intact since the initial frequency is still one. Thus the ordering of extrema under a common rule does not extend to every pair.
+Hence $\pi_F=1$ and $q_F=0.10$. Demand gives $0.84-0.76(0.10/1.90)=0.80$. At this same forecast in O, $\mathcal L_O=0.952$, $a_O=0.1904/0.384$ and $T_O<0.51$. Thus $\pi_O(0.80)=1$. Since $Q_O\ge Q_F$ there, $S_O(0.80)\le-d<0$. There is a smaller open root by continuity. Yet at $B_O=0.83$, $\mathcal L_O=0.97525$, $p=0.17$, $D=0.48555$ and $T_O>0.61$. No one demands and $0.83$ is an open root. The pair $(0.80,0.83)$ expands although the frequencies coincide at the initial forecast. At the two roots they fall from one to zero. With $\rho=10$, the claimed inequality would read $0.048>0.13775$, which is false. At $0.83$ in F, $\mathcal L_F=0.98355$ and $a_F=0.17(0.98355)/0.384$. Thus $T_F(0.83)>0.61$ as well. The decision agrees under both policies at each of the two shares, although the thresholds differ. At $0.84$ in F, $a_F=0.413$ and $D=0.4872$, so $T_F>0.61$ and $0.84$ is itself a closed root. Comparing the two largest shares gives a loss.
+
+Impose $\pi(n)=\pi_F(n)$ on $I_F$ under both policies and extend it continuously by $\pi_F(B_F-h)$ below $B_F-h$ on $I_O$. The pair $(0.80,0.83)$ survives because the closed rule already prescribes no demands at $0.83$. No assertion of optimality elsewhere under open weights is needed. The change in equilibrium can account for the entire fall in frequency along a fixed rule. This exercise neither selects the pair nor implies that release causes buyers to coordinate on a higher share.
 
 **Partial demands.** Under unique adoption in both regimes, take brackets $[x,y]\subset I_j$ with $S_j(x)\ge0\ge S_j(y)$, allowing the full interval. The root lies inside. Because $\mathcal L_j$ increases and $p$ decreases weakly, lower and upper bounds on $a_j$ are $\min(1,p(y)\mathcal L_j(x)/c)$ and $\min(1,p(x)\mathcal L_j(y)/c)$. For $p>0$ throughout the brackets multiply these by $1-G(\max T_j-\mu)$ and $1-G(\min T_j-\mu)$ respectively, extrema on the bracket. Subtract the opposite bounds across regimes. Bisection retaining the signs converges to the roots and these bounds resolve every strict comparison by continuity. Tracking one sign change need not bound all solutions under multiplicity.
 
@@ -637,7 +660,7 @@ The examples are synthetic. The counterexample in A.5 has its own parameters and
 $$
 (B-n)(2-Q)-hQ=0,\qquad Q=(1-a)(1-n).
 $$
-On $[r,B]$ the function $M=T-e+2ew$ has positive denominator $a(h+B-n)Q$. Write $M=P/H$ after clearing fractions. Isolate the roots of $P'H-PH'$ for extrema and $P-\mu H$ for interior shares. Apply the endpoint tests in A.3 separately. The reproduction code uses rational coefficients, Descartes' rule after mapping each open interval to the positive half-line, and bisection to width at most $10^{-16}$. It checks the adoption residuals to $10^{-12}$. Only the drawing of the curves uses a grid.
+On $[r,B]$ the function $M=T-e+2ew$ has positive denominator $a(h+B-n)Q$. Write $M=P/H$ after clearing fractions. Isolate the roots of $P'H-PH'$ for extrema and $P-\mu H$ for interior shares. Apply the endpoint tests in A.4 separately. The reproduction code uses rational coefficients, Descartes' rule after mapping each open interval to the positive half-line, and bisection to width at most $10^{-16}$. It checks the adoption residuals to $10^{-12}$. Only the drawing of the curves uses a grid.
 
 \begin{table}[!ht]
 \centering

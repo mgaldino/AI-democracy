@@ -68,6 +68,11 @@ def verify_counterexample():
     closed = point(bf, n0)
     same = point(bo, n0)
     upper = point(bo, bo)
+    prior_at_upper = point(bf, bo)
+    prior_max = point(bf, bf)
+    assert prior_at_upper[4] > mu+e and prior_at_upper[5] == 0
+    assert prior_at_upper[-1] == bf-bo > 0
+    assert prior_max[4] > mu+e and prior_max[5] == prior_max[-1] == 0
     assert closed == tuple(map(F, (".20", ".96", ".50", ".48", ".48", "1", ".10", "0")))
     assert same[1] == F(".952") and same[2] == F(".1904")/c
     assert same[4] < mu-e and same[5] == 1 and same[-1] <= -(bf-bo)
@@ -81,10 +86,11 @@ def verify_counterexample():
     ip.emit("\n## Contraexemplo analítico da seção A.5\n")
     ip.emit("Z uniforme unitário, margem final 1, B em F e O de 0,84 e 0,83, "
             "h=0,76, c=0,384, μ=0,56, e=0,05. Comparações com frações exatas, "
-            "exibição arredondada. A segunda linha é previsão, não equilíbrio.\n")
+            "exibição arredondada. As linhas com resíduo não nulo são previsões fora do equilíbrio.\n")
     ip.emit("| Regime e base | p | perda | a | D | T | π | q | resíduo |")
     ip.emit("|"+"---|"*9)
-    for label, row in (("F 0,80",closed), ("O 0,80",same), ("O 0,83",upper)):
+    for label, row in (("F 0,80",closed), ("O 0,80",same), ("O 0,83",upper),
+                       ("F 0,83",prior_at_upper), ("F 0,84",prior_max)):
         ip.emit("| "+label+" | "+ip.fmt(*row)+" |")
     ip.emit("\nResíduo na borda inferior aberta e lados esquerdo e direito "
             "da desigualdade de densidade\n")

@@ -129,13 +129,15 @@ T fechado na raiz r, T aberto na raiz r, T fechado em B, T aberto em B.
 
 ## Contraexemplo analítico da seção A.5
 
-Z uniforme unitário, margem final 1, B em F e O de 0,84 e 0,83, h=0,76, c=0,384, μ=0,56, e=0,05. Comparações com frações exatas, exibição arredondada. A segunda linha é previsão, não equilíbrio.
+Z uniforme unitário, margem final 1, B em F e O de 0,84 e 0,83, h=0,76, c=0,384, μ=0,56, e=0,05. Comparações com frações exatas, exibição arredondada. As linhas com resíduo não nulo são previsões fora do equilíbrio.
 
 | Regime e base | p | perda | a | D | T | π | q | resíduo |
 |---|---|---|---|---|---|---|---|---|
 | F 0,80 | 0.20000000 | 0.96000000 | 0.50000000 | 0.48000000 | 0.48000000 | 1.00000000 | 0.10000000 | 0.00000000 |
 | O 0,80 | 0.20000000 | 0.95200000 | 0.49583333 | 0.48000000 | 0.48806723 | 1.00000000 | 0.10083333 | -0.01035103 |
 | O 0,83 | 0.17000000 | 0.97525000 | 0.43175130 | 0.48555000 | 0.63905576 | 0.00000000 | 0.00000000 | 0.00000000 |
+| F 0,83 | 0.17000000 | 0.98355000 | 0.43542578 | 0.48555000 | 0.62956541 | 0.00000000 | 0.00000000 | 0.01000000 |
+| F 0,84 | 0.16000000 | 0.99120000 | 0.41300000 | 0.48720000 | 0.69246102 | 0.00000000 | 0.00000000 | 0.00000000 |
 
 Resíduo na borda inferior aberta e lados esquerdo e direito da desigualdade de densidade
 
