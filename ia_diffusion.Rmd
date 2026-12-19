@@ -1,7 +1,7 @@
 ---
 title: "AI Diffusion under the Threat of Economic Coercion"
 author: "Manoel Galdino^[Department of Political Science, University of São Paulo.]"
-date: "December 18, 2026"
+date: "December 19, 2026"
 output:
   pdf_document:
     number_sections: false
@@ -19,7 +19,7 @@ header-includes:
   - \clubpenalty=10000
   - \raggedbottom
 abstract: |
-  Can a rival's technological advance expand a leading power's market while reducing its political influence? Releasing Chinese model weights makes switching away from American AI cheaper. It can also make American service safer by reducing what a partner would concede to avert a cutoff. I show that for American suppliers to gain customers under every equilibrium comparison, some administrations must abandon demands for alignment even at the original customer base. A gain in one comparison can survive even if we hold Washington's decision rule fixed. When buyers expect more firms to choose American AI, Washington has more sales to protect and may demand less often under the same rule. Washington's freedom to reconsider its demand can induce Beijing to pay for a release that both governments prefer. A single release can expand American market share in one country and reduce it in another.
+  Why would a rival pay to make a leading power's exports more reliable? Releasing Chinese model weights makes switching away from American AI cheaper. It can also make American service safer by reducing what a partner would concede to avert a cutoff. American suppliers can gain customers under an unchanged policy rule. With more sales to protect, Washington may demand alignment less often. But if suppliers gain under every equilibrium comparison, then at each original customer base some administrations must abandon their demands. This distinction can determine whether Beijing pays for release. I identify conditions under which Beijing declines to pay if Washington responds to sales as before, yet pays if Washington reconsiders whether to demand alignment at a given level of sales. American suppliers gain customers and both governments prefer release. A single release can have opposite commercial effects across countries.
 ---
 
 Suppose a Brazilian insurer must choose an AI model to process claims before and after a US election. It could use the American service now and switch immediately to a Chinese model if Washington later cuts access. Why sign the American contract if the insurer were certain that Washington would do so?
@@ -30,13 +30,15 @@ Now suppose Beijing pays a developer to release its model weights, the parameter
 
 The answer depends on Washington's willingness to demand alignment. The cheaper alternative improves the payoff to starting with China as well as the payoff to switching later. For a given base of American customers, Brazil has less to lose in a cutoff and may concede less. A demand that Washington maintains can become more likely to end in suspension.
 
-This is also why Washington may forgo the demand. The smaller concession may no longer justify putting American sales at risk. A technological leader can gain customers precisely because it has lost the ability to extract a concession from their government. In the hypothetical market below, cheaper Chinese AI costs the American supplier six percentage points of market share at unchanged risk. Safer access adds 6.99 points, leaving a gain of 0.99 point.
+Washington may still be able to extract a concession and decide that it is too small to justify risking American sales. Forgoing the demand makes American service safer. In the hypothetical market below, cheaper Chinese AI costs the American supplier six percentage points of market share at unchanged risk. Safer access adds 6.99 points, leaving a gain of 0.99 point.
 
 Does a rise in American sales mean the cheaper Chinese alternative changed Washington's incentives enough to alter its decision at the original share? Suppose firms expect many other buyers to sign American contracts. With more sales at stake, Washington may refrain from making a demand. The forecast can fulfill itself. Even if Washington followed the same rule for every possible customer base before and after release, a change of equilibrium could generate a gain.
 
-A guaranteed expansion makes a stronger prediction. If American suppliers gain under every combination of equilibrium forecasts, some administrations must abandon their demands even when we hold the customer base at its original size. This has to happen at every share that firms could sustain with closed weights. A smaller concession alone need not change a single decision.
+A guaranteed expansion makes a stronger prediction. If American suppliers gain under every combination of equilibrium forecasts, then at each share sustainable with closed weights, some administrations must abandon their demands even holding sales fixed.
 
-Consider firms in two countries choosing a supplier for the same task they already perform with AI. One Chinese release can expand the American market in one country and shrink it in another with the same prices, technology and distribution of buyer needs. Only the value Washington places on a further concession differs.
+The distinction matters to Beijing before it pays for release. Suppose Washington adjusts its demands to the number of Brazilian firms buying American AI just as it would with closed weights. I show that Brazil may still concede enough to make publication a poor investment for Beijing. Let Washington reconsider whether to press Brazil at a given level of sales, and Beijing can find it worth paying. American suppliers then gain customers and Washington itself prefers release. These incentives can hold across all equilibrium forecasts.
+
+One Chinese release can expand the American market in one country and shrink it in another with the same prices, technology and distribution of buyer needs. Only the value Washington places on a further concession differs.
 
 How much would pressure buy Washington at a strategic port? Little if the partner would deny a rival access anyway, however valuable the port. In the interwar period, states sharing a rival were more likely to trade arms (Mehrl, Seussler, and Thurner 2025). A patron can arm a state without promising to defend it (Yarhi-Milo, Lanoszka, and Cooper 2016). Neither an arms sale nor an alliance tells us the value of an additional concession.
 
@@ -44,7 +46,7 @@ A threat can secure a concession before sanctions are imposed (Drezner 2003). He
 
 An outside patron can improve a weaker state's bargaining position (Cooley and Nexon 2020, Lyra and Galdino 2026). A supplier can reassure buyers by inviting competition (Shepard 1987, Farrell and Gallini 1988), and a dominant power can attract partners by limiting its discretion (Ikenberry 1998, Clayton, Maggiori, and Schreger 2026). Can a rival make American service more reliable even if Washington makes no promise of restraint?
 
-Suppose Beijing wants to prevent Brazil from aligning more closely with Washington. A better Chinese alternative may reduce what Brazil would concede if pressed. Beijing might find that reduction too small to justify paying for release. But would Washington still risk American sales for the smaller concession? If Washington forgoes the demand, Brazil makes no additional concession at all. Anticipating that response can make release worth financing even if more Brazilian firms then buy American AI.
+Beijing may find it worth paying to avert a demand. If Washington still presses Brazil, a smaller concession may save Beijing too little to cover the cost of publication. If Washington forgoes the demand, Beijing prevents the entire concession.
 
 Open models may limit American leverage by taking over routine tasks while firms reserve harder ones for American models (Bessler 2026). Here the local model can win business for its American competitor on the very task it could perform.
 
@@ -297,23 +299,24 @@ We cannot predict whether Beijing pays. If we learn that it has paid, we can inf
 
 Return to Figure 1. If Washington had to keep demanding alignment, release would leave the partner conceding 0.1413 instead of 0.2401. Beijing's net gain would be $-0.0607$. Free to reconsider, Washington abandons the demand. Preventing the entire concession gives Beijing a net gain of 0.0240.
 
-Impose the prior rule before Beijing moves. The prescribed decision need not be optimal after release. Use the same closed equilibrium $n_F$ under both rules. Let $A^P$ and $A^D$ denote expected alignment given release under the prior rule and under discretion, respectively. Discretion induces release that Beijing would otherwise decline exactly when
+The prior rule fixes each administration's decision at the closed equilibrium share $n_F$. What if Washington can still respond to changes in sales? Consider a common rule that preserves the entire *closed schedule*. At each share, each administration makes the decision it would make there with closed weights. Below the lowest feasible closed share, use the decision at that lower bound. Discretion lets Washington reconsider at a given share as well.
+
+Specify the rule before Beijing moves. Under either imposed rule the demand need not be optimal after release. Use the same closed equilibrium throughout. Let $A^P$, $A^S$ and $A^D$ denote expected alignment upon release under the prior rule, the closed schedule and discretion. Beijing declines to pay under both imposed rules and pays under discretion exactly when
 $$
-v(A_F-A^P)\le C<v(A_F-A^D).
+v\max\{A_F-A^P,A_F-A^S\}\le C<v(A_F-A^D).
 $$
-Could Washington itself welcome the release that its discretion induces?
 
-**Proposition 3 (American discretion and Chinese financing).** On a nonempty relatively open set of admissible primitives (Appendix A.4), Beijing strictly prefers retention under the prior rule and strictly prefers release under discretion. Under discretion, release raises the initial American share, reduces expected additional alignment and leaves Washington strictly better off before the election. All five comparisons hold for every admissible combination of continuations using the same closed reference across rules.
+**Proposition 3 (American discretion and Chinese financing).** On a nonempty relatively open set of admissible primitives, Beijing strictly prefers retention under both the prior rule and the closed schedule. Under discretion Beijing strictly prefers release. Release then raises the initial American share, reduces expected additional alignment and leaves Washington strictly better off before the election. All six comparisons hold for every admissible combination of continuations with the same closed equilibrium across rules.
 
-To see how the five comparisons fit together, consider *complete deterrence*. Washington demands alignment with probability one under closed weights and zero under open weights. Suppose each policy yields a unique share under discretion and a unique share $r_j$ when every administration must demand alignment. Let $\alpha_j=a_j(r_j)>0$ be the concession under mandatory demands. The reduction in expected alignment is $\alpha_F-\alpha_O$ under the prior rule and $\alpha_F$ under discretion. For $v>0$ the interval of positive costs that strictly reverse Beijing's preference has width $v\min\{\alpha_F,\alpha_O\}$.
+In the market constructed in Appendix A.4, the partner concedes $2/3$ with closed weights. Beijing needs a reduction greater than $0.40$ to pay. Even after allowing Washington to respond to sales along the closed schedule, expected alignment exceeds $0.48$ at every open equilibrium. The reduction falls short of Beijing's threshold. Under discretion all administrations forgo the demand. Beijing pays to prevent the entire concession.
 
-Washington retains the option to demand alignment, but release drives its value to zero. Washington welcomes release exactly when the additional business on both dates outweighs the loss in option value,
+Why does Washington welcome release? Under *complete deterrence*, every administration demands alignment with closed weights and none does after release. Let $r_F$ be the closed share in such a pair and $\alpha_F=a_F(r_F)$. Washington prefers release exactly when
 $$
 (m_1+m_2)(B_O-r_F)>\alpha_F[\mu-T_F(r_F)] .
 $$
-The first sale counts here even though only the second is at risk when Washington decides on an exception. Appendix A.4 constructs a market in which these incentives coexist and proves that the five comparisons survive small changes in the primitives. Appendix A.7 verifies them separately around the example in Figure 1.
+The first sale counts here even though only the second is at risk when Washington decides on an exception. Both margins on the additional customers can outweigh the value of the lost concession net of enforcement costs.
 
-With several forecasts, reversal is guaranteed if and only if the largest benefit under the prior rule is at most $C$ and the smallest under discretion exceeds $C$. Reversal is possible if and only if, at some common closed forecast, the smallest benefit under the prior rule is at most $C$ and the largest under discretion exceeds $C$. Beijing retains in a tie.
+Appendix A.4 shows why the two restrictions on Washington can lead to different financing decisions at lower costs. The separate illustration around Figure 1 in Appendix A.7 compares discretion with the prior rule alone.
 
 \newpage
 
@@ -331,7 +334,7 @@ Buyers can sustain any combination of national shares in equilibrium despite the
 
 Under Proposition 1 fix any vector of closed equilibria. Given release, the prior rule strictly reduces the American share in every country. For any vector of discretionary open equilibria, a rise in the worldwide share relative to the same closed vector requires at least one country where the national effect turns positive and Washington demands alignment less often.
 
-For general continuous $p$ and unique shares under each rule, the national sign reversal remains necessary by the common-rule comparison in Appendix A.2. The comparison of demand probabilities at different equilibrium shares uses Proposition 1's ratio assumption. For given continuations, discretion changes Beijing's decision from retention to release exactly when
+For general continuous $p$ and unique shares under each rule, the national sign reversal remains necessary by the common-rule comparison in Appendix A.2. The comparison of demand probabilities at different equilibrium shares uses Proposition 1's ratio assumption. For given continuations, moving from the prior rule to discretion changes Beijing's decision from retention to release exactly when
 $$
 v\sum_i(A_{Fi}-A_i^P)\le C<v\sum_i(A_{Fi}-A_i^D).
 $$
@@ -487,11 +490,11 @@ Such a design could estimate how often demands change with coverage. Testing the
 
 A buyer can profit from a relationship that it knows will end. The work already done also explains why Washington and American suppliers might value customers whom Washington will later put at risk. The first sale is safe by then.
 
-When the probability of an exception rises at most proportionally with the customer base, even maintaining the American share requires less frequent demands at the open equilibrium share than at the closed one. For the American share to rise worldwide, at least one country must reverse the loss it would have suffered at the old frequency.
+When the probability of an exception after failed certification rises at most proportionally with the customer base, even maintaining the American share requires less frequent demands at the open equilibrium share than at the closed one.
 
-What a rise in sales reveals about political incentives depends on whether it is guaranteed. A change of equilibrium can account for the entire fall in demands that makes a gain possible. Washington may simply have more sales to protect under the same rule. A guaranteed expansion requires a change in incentives at every original customer base. Some administrations must abandon demands even holding sales fixed.
+A rise in sales can reflect a change of equilibrium. With more sales to protect, Washington may demand less often under the same rule. In a market where expansion is guaranteed, however, at each original equilibrium share some administrations must abandon demands even holding sales fixed. A worldwide guarantee requires at least one such market.
 
-Both comparisons take release as given. Washington's discretion can also determine whether Beijing pays. If Washington had to keep making its demand, the concession Beijing could prevent might be too small to justify publication. When Washington can reconsider, Beijing may pay to avert the entire concession. American suppliers can gain customers and Washington itself can welcome the exchange of influence for sales.
+Beijing's decision to pay for release can turn on this distinction. As long as Washington responds to sales as it did before, the partner may still concede enough to make publication too costly for Beijing. What can reverse that calculation is Washington's willingness to drop a demand it would have made at the very same level of sales. Beijing then pays to release a competing model that brings American suppliers more customers. Washington can value those sales more than the influence it gives up.
 
 A partner whose concession alone would not justify the expense may still face a different American demand because Beijing pays for a worldwide release. Assessing the power conferred by technological leadership therefore requires knowing what buyers would lose in a suspension, how much business Washington would sacrifice to enforce it, and what the partner would concede to prevent it.
 
@@ -657,16 +660,23 @@ Ordinary service yields both margins and the option value $V_j$ in A.1 already d
 
 ### A.4. Proposition 3 and Corollary 1
 
-**The prior rule.** For each $n_F\in E_F$ impose the frequency $\lambda=\pi_F(n_F)$. Let $u\in E_O^\lambda$ be an open share under that rule (A.2) and $n_O\in E_O$ an open share under discretion. Beijing's gross benefits are
+**Three rules for demands.** Fix $n_F\in E_F$. Under the prior rule let $u\in E_O^{\pi_F(n_F)}$ be an open share at the constant demand frequency $\pi_F(n_F)$. Under the closed schedule let $w\in E_O^\pi$ with $\pi(n)=\pi_F(\max\{n,B_F-h\})$ on $I_O$. For each election only the decision to demand alignment is imposed. The partner chooses effort and Washington decides on exceptions optimally under open weights. Under discretion let $n_O\in E_O$. Beijing's gross benefits from release are
 $$
 \begin{aligned}
 b^P(n_F,u)&=v[A_F(n_F)-\pi_F(n_F)a_O(u)],\\
+b^S(n_F,w)&=v[A_F(n_F)-\pi(w)a_O(w)],\\
 b^D(n_F,n_O)&=v[A_F(n_F)-A_O(n_O)].
 \end{aligned}
 $$
-Discretion induces a release otherwise withheld iff $b^P\le C<b^D$. The triples form a compact set because the prior residual is continuous jointly in $n_F,u$ by A.1, and every $n_F$ admits both kinds of open continuation. Reversal is guaranteed iff $\max b^P\le C<\min b^D$ over feasible triples. It is possible iff $\min_u b^P(n_F,u)\le C<\max_{n_O}b^D(n_F,n_O)$ for some common $n_F$. The two open continuations can be combined only after fixing the closed reference.
+Each $n_F$ admits all three kinds of open continuation by A.1. The quadruples $(n_F,u,w,n_O)$ form a compact set since the residuals are continuous, including jointly in $n_F,u$ under the prior rule. Holding $n_F$ fixed, the three open shares can be chosen independently. Beijing retains in a tie.
 
-**Proof of Proposition 3.** I first construct a market with a unique share in each of the three continuations. I then allow all the primitives to vary and check the comparisons for every admissible triple.
+For either imposed rule $k=P,S$, discretion induces release otherwise withheld iff $b^k\le C<b^D$. For reversal against both rules replace $b^k$ by $b^*=\max\{b^P,b^S\}$. Thus reversal against both is guaranteed iff $\max b^*\le C<\min b^D$ over feasible quadruples. It is possible iff at some common $n_F$,
+$$
+\max\{\min_u b^P(n_F,u),\min_w b^S(n_F,w)\}\le C<\max_{n_O} b^D(n_F,n_O).
+$$
+Dropping either term inside the maximum gives the corresponding test for one imposed rule.
+
+**Proof of Proposition 3.** I first construct a market where release eliminates demands under discretion. I bound the concession that survives when Washington can still respond to sales along the closed schedule. Finally I allow all primitives to vary and check every admissible continuation.
 
 *Construction.* Set $Z=2$ almost surely, $m_1=m_2=1$ and
 $$
@@ -691,28 +701,53 @@ T_O(B_O)=0.4125/0.51-0.52>0.28=\max\beta .
 $$
 No administration demands alignment. The unique open share is $B_O=0.52$.
 
-*Financing and American preferences.* Since $r_O\ge B_O-h=0.27$ and $\mathcal L_O$ increases, $\alpha_O\ge0.27(0.77-0.135)/0.4125>0.40$. Thus $\alpha_F-\alpha_O<C/v<\alpha_F$. The first inequality gives strict retention under the prior rule. The second gives strict release under discretion. More generally these inequalities intersected with $C>0$ give the interval of width $v\min\{\alpha_F,\alpha_O\}$ in the text.
+*The prior rule.* At $n_F=1/2$ the prior decision requires certification after every election, so $u=r_O$. Since $r_O\ge B_O-h=0.27$ and $\mathcal L_O$ increases, $\alpha_O=a_O(r_O)\ge0.27(0.77-0.135)/0.4125>0.40$. Thus $\alpha_F-\alpha_O<C/v<\alpha_F$. Beijing strictly prefers retention under the prior rule and release under discretion. More generally, under complete deterrence with unique mandatory shares, the interval of positive costs giving this strict reversal against the prior rule has width $v\min\{\alpha_F,\alpha_O\}$ for $v>0$.
 
-American share rises by two percentage points and expected alignment falls from $2/3$ to zero. Under complete deterrence $V_O=0$ and $V_F=\alpha_F[\mu-T_F(r_F)]$ because the closed demand is made with probability one. Washington gains
+*The closed schedule.* At any feasible open share $a_O(n)>0.40$, so even certain demands give risk below $0.60$. Every open root under the schedule therefore satisfies
+$$
+w>0.52-0.25 f(0.60)=0.52-0.25(3/7)>0.40.
+$$
+In particular, $w$ lies in both feasible intervals. Since $T_F$ falls, $\pi$ is nondecreasing there. At $0.46$ the closed demand frequency is
+$$
+\pi_F(0.46)=\frac{0.28-(0.4125/0.57-0.46)}{0.02}=\frac{31}{38}.
+$$
+If $w\le0.46$, then $\pi(w)<0.82$ and $a_O(w)>a_O(0.40)>0.55$. But
+$$
+\pi(w)Q_O(w)<0.82(0.45)=0.369<\frac{12}{31}
+=\frac{2(0.52-0.46)}{0.25+0.52-0.46}.
+$$
+The last fraction is the risk that reproduces a share of $0.46$. Lower risk attracts more buyers, contradicting $w\le0.46$. Thus every such root exceeds $0.46$, giving
+$$
+\pi(w)a_O(w)\ge (31/38)a_O(0.46)>0.80(0.60)=0.48.
+$$
+Beijing can prevent less than $2/3-0.48<0.40=C/v$. It strictly prefers retention even when Washington can adjust its decision to sales.
+
+*American preferences.* Under discretion the American share rises by two percentage points and expected alignment falls from $2/3$ to zero. Under complete deterrence $V_O=0$ and $V_F=\alpha_F[\mu-T_F(r_F)]$ because the closed demand is made with probability one. Washington gains
 $$
 U_O-U_F=2(0.52-0.50)-\tfrac23(0.27-0.25)=\tfrac{2}{75}>0 .
 $$
 
-*An open set of primitives.* The four margins
+*An open set of primitives.* The five margins
 $$
- C-b^P(n_F,u),\quad b^D(n_F,n_O)-C,\quad n_O-n_F,\quad U_O(n_O)-U_F(n_F)
+C-b^P,\quad C-b^S,\quad b^D-C,\quad n_O-n_F,\quad U_O(n_O)-U_F(n_F)
 $$
-are strictly positive at the constructed triple. The second already implies $A_F(n_F)>A_O(n_O)$ since $C,v>0$. Suppose arbitrarily small perturbations admitted a triple violating one of these tests. Along a sequence approaching the construction, take a subsequence with the same nonpositive margin and triples converging in $[0,1]^3$. The limiting shares belong to the limiting feasible intervals.
+are strictly positive at every constructed quadruple. The third implies $A_F(n_F)>A_O(n_O)$ since $C,v>0$. Suppose arbitrarily small perturbations admitted a quadruple violating one of these tests. Take a sequence tending to the construction and a subsequence with the same nonpositive margin and quadruples converging in $[0,1]^4$. The limiting shares belong to their limiting feasible intervals.
 
-Use the ordinary topology for the scalar parameters. Within the admissible laws allow weak convergence of both shocks, with convergence of the first absolute moment of the electoral shock. At the construction no relevant $m_2n$ is an atom of $Z$. Thus $p$ converges even at moving cutoffs, and $D$ converges because the truncated costs are bounded locally and Lipschitz in the cutoff. Since $p>0$ and $0<a_j<1$ at the limit, the thresholds converge. Continuity of the limiting electoral distribution gives convergence of demand probabilities. All three residuals converge, including the one imposing $\pi_F(n_F)$ at $u$. The limiting triple is therefore admissible. The option values converge too, by truncation and uniform integrability of $\beta$, which bounds the positive part.
+Use the ordinary topology for scalar parameters. Within the admissible laws allow weak convergence of both shocks, with convergence of the first absolute moment of the electoral shock. At the construction no relevant $m_2n$ is an atom of $Z$. Thus $p$ converges even at moving cutoffs, and $D$ converges because the truncated costs are bounded locally and Lipschitz in the cutoff. Since $p>0$ and $0<a_j<1$ at the limit, the thresholds converge. Continuity of the limiting electoral distribution gives convergence of demand probabilities.
 
-The same margin would be nonpositive at the constructed triple, a contradiction. Hence the five comparisons hold on a relatively open neighborhood, even if new equilibria appear. This argument requires neither preservation of complete deterrence nor uniqueness throughout the neighborhood.
+For each perturbation the schedule is that economy's closed schedule. Its argument $\max\{w,B_F-h\}$ converges to the corresponding limiting argument, so $\pi(w)$ converges as well. All four residuals therefore converge, including the one imposing $\pi_F(n_F)$ at $u$. The limiting quadruple is admissible. The option values converge by truncation and uniform integrability of $\beta$, which bounds the positive part.
+
+The same margin would be nonpositive at a limiting quadruple, a contradiction. Hence all six comparisons hold on a relatively open neighborhood, even if new equilibria appear. Neither complete deterrence nor uniqueness need persist. The extension below $B_F-h$ is immaterial locally. Even with certain demands the open residual is strictly positive on $[0.27,0.30]$ at the construction. A sequence of nonpositive residuals on the corresponding moving intervals would contradict this strict sign by the same compactness argument.
+
+**Why the two restrictions differ.** Change only $R$ to $0.0225$, so $C/v=0.09$. Forecasts are unchanged. Since $a_O(0.44)>0.58$, the mandatory residual at $0.44$ exceeds $0.08-0.25f(0.42)>0$. Hence $r_O>0.44$ by uniqueness, and $2/3-\alpha_O<0.09$. Beijing still retains under the prior rule and pays under discretion.
+
+Under the closed schedule, $0.92<\pi(0.466)=(0.28+0.466-0.4125/0.567)/0.02<0.93$ and $a_O(0.466)<0.61$. Risk exceeds $0.92(0.39)>27/76$, the risk that reproduces $0.466$. The residual is negative there and positive at $0.30$. At a root between them, expected alignment is below $0.93(0.61)$ by monotonicity. Since $2/3-0.93(0.61)>0.09$, Beijing pays at this root even under the closed schedule.
 
 **Corollary 1.** With additive payoffs and unrestricted country decisions, optimization separates for every common election draw. Each partner faces only its local decisions and the forecasts are combinable across markets. For positive buyer weights summing to one (here $1/J$), guaranteed strict expansion given release is therefore equivalent to
 $$
 \sum_i\omega_i n_{Oi}^->\sum_i\omega_i n_{Fi}^+.
 $$
-Possibility reverses the superscripts, keeping the inequality direction. The extrema are simultaneously attainable. Guaranteed actual expansion additionally requires $v\sum_i R_{A,i}^->C$. Each unit market contributes its alignment reduction and $C$ enters once. Washington compares the sum of its national payoff changes to zero. Replace $b^P,b^D$ by their sums in the preceding tests, linking the two outcomes to the same closed vector.
+Possibility reverses the superscripts, keeping the inequality direction. The extrema are simultaneously attainable. Guaranteed actual expansion additionally requires $v\sum_i R_{A,i}^->C$. Washington compares the sum of its national payoff changes to zero. For each rule $k=P,S,D$, sum $b_i^k$ across countries using the same closed vector throughout. Apply the financing tests to these sums, counting $C$ once. For reversal against both rules, take the larger of the two sums under the imposed rules.
 
 Under Proposition 1 each fixed closed vector implies strictly lower prior shares in every market. A worldwide gain under discretion therefore requires a national sign reversal and a strict drop in demand frequency there, for any discretionary pair of vectors. This compares shares given release. Even without the ratio restriction, a positive weighted sum of $n_{Oi}^- - n_{Fi}^+$ requires at least one strictly positive term.
 
@@ -850,7 +885,7 @@ At 0.63 the closed share is 0.20014301. Conditional alignment is 0.24007665 and 
 
 **An induced demand.** For $(B_F,B_O,h,c)=(0.628,0.56,0.50,0.50)$ both curves increase strictly, with $L_F\simeq0.60155$ and $K_O\simeq0.59575$. At $\mu=0.60$ the sole shares are $B_F$ and $r_O\simeq0.46698$. Expected alignment would rise from zero to 0.41145. This is a conditional comparison since Beijing retains exclusivity.
 
-**A region around Figure 1.** With the technology, margins and shock distributions of Table 1, the five strict comparisons of Proposition 3 hold throughout
+**A region around Figure 1.** This illustration compares discretion with the prior rule. It does not test retention under the entire closed schedule. With the technology, margins and shock distributions of Table 1, the five comparisons involving the prior rule and discretion hold throughout
 $$
 0.625\le\mu\le0.640,\qquad 0.12\le C/v\le0.23,\qquad v>0.
 $$

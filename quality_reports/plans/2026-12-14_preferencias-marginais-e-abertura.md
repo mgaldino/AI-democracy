@@ -75,7 +75,7 @@ A figura 3 de [Ruan et al.](https://arxiv.org/html/2405.10938v1#S3) dá motivaç
 
 ## Estado
 
-A versão vigente tem 28 páginas. Ver [revisão e ressubmissão](2026-12-18_ia_diffusion_ressubmissao.md#estado) para os arquivos e as decisões. A [etapa da Proposição 3](2026-12-18_ia_diffusion_proposicoes.md#estado) documenta a prova analítica da reversão do financiamento e o Corolário 1.
+A versão vigente tem 29 páginas. A [Proposição 3 ampliada em 19/12](2026-12-19_ia_diffusion_p3_regra_fechada.md#estado) incorpora retenção sob toda a função fechada de decisões, com prova em A.4. A [ressubmissão](2026-12-18_ia_diffusion_ressubmissao.md#estado) avaliou a versão anterior de 28 páginas.
 
 ### Decisão vigente de Manoel em 18/12/2026
 

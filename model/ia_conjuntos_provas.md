@@ -117,16 +117,23 @@ Ordinary service yields both margins and the option value $V_j$ in A.1 already d
 
 ### A.4. Proposition 3 and Corollary 1
 
-**The prior rule.** For each $n_F\in E_F$ impose the frequency $\lambda=\pi_F(n_F)$. Let $u\in E_O^\lambda$ be an open share under that rule (A.2) and $n_O\in E_O$ an open share under discretion. Beijing's gross benefits are
+**Three rules for demands.** Fix $n_F\in E_F$. Under the prior rule let $u\in E_O^{\pi_F(n_F)}$ be an open share at the constant demand frequency $\pi_F(n_F)$. Under the closed schedule let $w\in E_O^\pi$ with $\pi(n)=\pi_F(\max\{n,B_F-h\})$ on $I_O$. For each election only the decision to demand alignment is imposed. The partner chooses effort and Washington decides on exceptions optimally under open weights. Under discretion let $n_O\in E_O$. Beijing's gross benefits from release are
 $$
 \begin{aligned}
 b^P(n_F,u)&=v[A_F(n_F)-\pi_F(n_F)a_O(u)],\\
+b^S(n_F,w)&=v[A_F(n_F)-\pi(w)a_O(w)],\\
 b^D(n_F,n_O)&=v[A_F(n_F)-A_O(n_O)].
 \end{aligned}
 $$
-Discretion induces a release otherwise withheld iff $b^P\le C<b^D$. The triples form a compact set because the prior residual is continuous jointly in $n_F,u$ by A.1, and every $n_F$ admits both kinds of open continuation. Reversal is guaranteed iff $\max b^P\le C<\min b^D$ over feasible triples. It is possible iff $\min_u b^P(n_F,u)\le C<\max_{n_O}b^D(n_F,n_O)$ for some common $n_F$. The two open continuations can be combined only after fixing the closed reference.
+Each $n_F$ admits all three kinds of open continuation by A.1. The quadruples $(n_F,u,w,n_O)$ form a compact set since the residuals are continuous, including jointly in $n_F,u$ under the prior rule. Holding $n_F$ fixed, the three open shares can be chosen independently. Beijing retains in a tie.
 
-**Proof of Proposition 3.** I first construct a market with a unique share in each of the three continuations. I then allow all the primitives to vary and check the comparisons for every admissible triple.
+For either imposed rule $k=P,S$, discretion induces release otherwise withheld iff $b^k\le C<b^D$. For reversal against both rules replace $b^k$ by $b^*=\max\{b^P,b^S\}$. Thus reversal against both is guaranteed iff $\max b^*\le C<\min b^D$ over feasible quadruples. It is possible iff at some common $n_F$,
+$$
+\max\{\min_u b^P(n_F,u),\min_w b^S(n_F,w)\}\le C<\max_{n_O} b^D(n_F,n_O).
+$$
+Dropping either term inside the maximum gives the corresponding test for one imposed rule.
+
+**Proof of Proposition 3.** I first construct a market where release eliminates demands under discretion. I bound the concession that survives when Washington can still respond to sales along the closed schedule. Finally I allow all primitives to vary and check every admissible continuation.
 
 *Construction.* Set $Z=2$ almost surely, $m_1=m_2=1$ and
 $$
@@ -151,28 +158,53 @@ T_O(B_O)=0.4125/0.51-0.52>0.28=\max\beta .
 $$
 No administration demands alignment. The unique open share is $B_O=0.52$.
 
-*Financing and American preferences.* Since $r_O\ge B_O-h=0.27$ and $\mathcal L_O$ increases, $\alpha_O\ge0.27(0.77-0.135)/0.4125>0.40$. Thus $\alpha_F-\alpha_O<C/v<\alpha_F$. The first inequality gives strict retention under the prior rule. The second gives strict release under discretion. More generally these inequalities intersected with $C>0$ give the interval of width $v\min\{\alpha_F,\alpha_O\}$ in the text.
+*The prior rule.* At $n_F=1/2$ the prior decision requires certification after every election, so $u=r_O$. Since $r_O\ge B_O-h=0.27$ and $\mathcal L_O$ increases, $\alpha_O=a_O(r_O)\ge0.27(0.77-0.135)/0.4125>0.40$. Thus $\alpha_F-\alpha_O<C/v<\alpha_F$. Beijing strictly prefers retention under the prior rule and release under discretion. More generally, under complete deterrence with unique mandatory shares, the interval of positive costs giving this strict reversal against the prior rule has width $v\min\{\alpha_F,\alpha_O\}$ for $v>0$.
 
-American share rises by two percentage points and expected alignment falls from $2/3$ to zero. Under complete deterrence $V_O=0$ and $V_F=\alpha_F[\mu-T_F(r_F)]$ because the closed demand is made with probability one. Washington gains
+*The closed schedule.* At any feasible open share $a_O(n)>0.40$, so even certain demands give risk below $0.60$. Every open root under the schedule therefore satisfies
+$$
+w>0.52-0.25 f(0.60)=0.52-0.25(3/7)>0.40.
+$$
+In particular, $w$ lies in both feasible intervals. Since $T_F$ falls, $\pi$ is nondecreasing there. At $0.46$ the closed demand frequency is
+$$
+\pi_F(0.46)=\frac{0.28-(0.4125/0.57-0.46)}{0.02}=\frac{31}{38}.
+$$
+If $w\le0.46$, then $\pi(w)<0.82$ and $a_O(w)>a_O(0.40)>0.55$. But
+$$
+\pi(w)Q_O(w)<0.82(0.45)=0.369<\frac{12}{31}
+=\frac{2(0.52-0.46)}{0.25+0.52-0.46}.
+$$
+The last fraction is the risk that reproduces a share of $0.46$. Lower risk attracts more buyers, contradicting $w\le0.46$. Thus every such root exceeds $0.46$, giving
+$$
+\pi(w)a_O(w)\ge (31/38)a_O(0.46)>0.80(0.60)=0.48.
+$$
+Beijing can prevent less than $2/3-0.48<0.40=C/v$. It strictly prefers retention even when Washington can adjust its decision to sales.
+
+*American preferences.* Under discretion the American share rises by two percentage points and expected alignment falls from $2/3$ to zero. Under complete deterrence $V_O=0$ and $V_F=\alpha_F[\mu-T_F(r_F)]$ because the closed demand is made with probability one. Washington gains
 $$
 U_O-U_F=2(0.52-0.50)-\tfrac23(0.27-0.25)=\tfrac{2}{75}>0 .
 $$
 
-*An open set of primitives.* The four margins
+*An open set of primitives.* The five margins
 $$
- C-b^P(n_F,u),\quad b^D(n_F,n_O)-C,\quad n_O-n_F,\quad U_O(n_O)-U_F(n_F)
+C-b^P,\quad C-b^S,\quad b^D-C,\quad n_O-n_F,\quad U_O(n_O)-U_F(n_F)
 $$
-are strictly positive at the constructed triple. The second already implies $A_F(n_F)>A_O(n_O)$ since $C,v>0$. Suppose arbitrarily small perturbations admitted a triple violating one of these tests. Along a sequence approaching the construction, take a subsequence with the same nonpositive margin and triples converging in $[0,1]^3$. The limiting shares belong to the limiting feasible intervals.
+are strictly positive at every constructed quadruple. The third implies $A_F(n_F)>A_O(n_O)$ since $C,v>0$. Suppose arbitrarily small perturbations admitted a quadruple violating one of these tests. Take a sequence tending to the construction and a subsequence with the same nonpositive margin and quadruples converging in $[0,1]^4$. The limiting shares belong to their limiting feasible intervals.
 
-Use the ordinary topology for the scalar parameters. Within the admissible laws allow weak convergence of both shocks, with convergence of the first absolute moment of the electoral shock. At the construction no relevant $m_2n$ is an atom of $Z$. Thus $p$ converges even at moving cutoffs, and $D$ converges because the truncated costs are bounded locally and Lipschitz in the cutoff. Since $p>0$ and $0<a_j<1$ at the limit, the thresholds converge. Continuity of the limiting electoral distribution gives convergence of demand probabilities. All three residuals converge, including the one imposing $\pi_F(n_F)$ at $u$. The limiting triple is therefore admissible. The option values converge too, by truncation and uniform integrability of $\beta$, which bounds the positive part.
+Use the ordinary topology for scalar parameters. Within the admissible laws allow weak convergence of both shocks, with convergence of the first absolute moment of the electoral shock. At the construction no relevant $m_2n$ is an atom of $Z$. Thus $p$ converges even at moving cutoffs, and $D$ converges because the truncated costs are bounded locally and Lipschitz in the cutoff. Since $p>0$ and $0<a_j<1$ at the limit, the thresholds converge. Continuity of the limiting electoral distribution gives convergence of demand probabilities.
 
-The same margin would be nonpositive at the constructed triple, a contradiction. Hence the five comparisons hold on a relatively open neighborhood, even if new equilibria appear. This argument requires neither preservation of complete deterrence nor uniqueness throughout the neighborhood.
+For each perturbation the schedule is that economy's closed schedule. Its argument $\max\{w,B_F-h\}$ converges to the corresponding limiting argument, so $\pi(w)$ converges as well. All four residuals therefore converge, including the one imposing $\pi_F(n_F)$ at $u$. The limiting quadruple is admissible. The option values converge by truncation and uniform integrability of $\beta$, which bounds the positive part.
+
+The same margin would be nonpositive at a limiting quadruple, a contradiction. Hence all six comparisons hold on a relatively open neighborhood, even if new equilibria appear. Neither complete deterrence nor uniqueness need persist. The extension below $B_F-h$ is immaterial locally. Even with certain demands the open residual is strictly positive on $[0.27,0.30]$ at the construction. A sequence of nonpositive residuals on the corresponding moving intervals would contradict this strict sign by the same compactness argument.
+
+**Why the two restrictions differ.** Change only $R$ to $0.0225$, so $C/v=0.09$. Forecasts are unchanged. Since $a_O(0.44)>0.58$, the mandatory residual at $0.44$ exceeds $0.08-0.25f(0.42)>0$. Hence $r_O>0.44$ by uniqueness, and $2/3-\alpha_O<0.09$. Beijing still retains under the prior rule and pays under discretion.
+
+Under the closed schedule, $0.92<\pi(0.466)=(0.28+0.466-0.4125/0.567)/0.02<0.93$ and $a_O(0.466)<0.61$. Risk exceeds $0.92(0.39)>27/76$, the risk that reproduces $0.466$. The residual is negative there and positive at $0.30$. At a root between them, expected alignment is below $0.93(0.61)$ by monotonicity. Since $2/3-0.93(0.61)>0.09$, Beijing pays at this root even under the closed schedule.
 
 **Corollary 1.** With additive payoffs and unrestricted country decisions, optimization separates for every common election draw. Each partner faces only its local decisions and the forecasts are combinable across markets. For positive buyer weights summing to one (here $1/J$), guaranteed strict expansion given release is therefore equivalent to
 $$
 \sum_i\omega_i n_{Oi}^->\sum_i\omega_i n_{Fi}^+.
 $$
-Possibility reverses the superscripts, keeping the inequality direction. The extrema are simultaneously attainable. Guaranteed actual expansion additionally requires $v\sum_i R_{A,i}^->C$. Each unit market contributes its alignment reduction and $C$ enters once. Washington compares the sum of its national payoff changes to zero. Replace $b^P,b^D$ by their sums in the preceding tests, linking the two outcomes to the same closed vector.
+Possibility reverses the superscripts, keeping the inequality direction. The extrema are simultaneously attainable. Guaranteed actual expansion additionally requires $v\sum_i R_{A,i}^->C$. Washington compares the sum of its national payoff changes to zero. For each rule $k=P,S,D$, sum $b_i^k$ across countries using the same closed vector throughout. Apply the financing tests to these sums, counting $C$ once. For reversal against both rules, take the larger of the two sums under the imposed rules.
 
 Under Proposition 1 each fixed closed vector implies strictly lower prior shares in every market. A worldwide gain under discretion therefore requires a national sign reversal and a strict drop in demand frequency there, for any discretionary pair of vectors. This compares shares given release. Even without the ratio restriction, a positive weighted sum of $n_{Oi}^- - n_{Fi}^+$ requires at least one strictly positive term.
 

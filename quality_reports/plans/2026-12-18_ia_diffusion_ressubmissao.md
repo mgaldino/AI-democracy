@@ -2,7 +2,9 @@
 
 ## Estado
 
-[Artigo em 28 páginas](../../output/pdf/ia_diffusion.pdf) · [Fonte](../../ia_diffusion.Rmd) · [Pacote reproduzível](../../output/ia_diffusion_fontes.zip) · [Decisões por sugestão](../ressubmissao/ia_diffusion_2026-12-18/decisoes.md) · [Diff desde a versão de 25 páginas](../review-formal-model/52f14a68037b-revisao/alteracoes.diff).
+Etapa arquivada. Ver a [versão vigente com P3 ampliada](2026-12-19_ia_diffusion_p3_regra_fechada.md#estado) para o tratamento de RD-01.
+
+[Artigo em 28 páginas](../../output/ia_diffusion_4b58fa9c845b/ia_diffusion.pdf) · [Fonte](../../output/ia_diffusion_4b58fa9c845b/ia_diffusion.Rmd) · [Pacote reproduzível](../../output/ia_diffusion_4b58fa9c845b/ia_diffusion_fontes.zip) · [Decisões por sugestão](../ressubmissao/ia_diffusion_2026-12-18/decisoes.md) · [Diff desde a versão de 25 páginas](../review-formal-model/52f14a68037b-revisao/alteracoes.diff).
 
 Manoel autorizou uma agente a resolver D3–D8 e pediu revisão independente com iteração. Depois autorizou os ajustes pertinentes dos dois pareceres sobre a versão 4e8b72c9f99a, mantendo os pontos de divergência, e a ressubmissão interna com resposta aos dois editores simulados. Sem envio a periódico, commit ou publicação.
 
