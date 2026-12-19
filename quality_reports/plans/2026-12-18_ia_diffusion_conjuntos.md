@@ -2,7 +2,19 @@
 
 ## Estado
 
-**Entregue em 18/12/2026 com PASS independente sem ressalvas.** [Artigo de 22 páginas](../../output/pdf/ia_diffusion.pdf) · [Fonte](../../ia_diffusion.Rmd) · [Pacote de reprodução](../../output/ia_diffusion_fontes.zip) · [Mudanças desde dd17cb5df7e1](2026-12-18_ia_diffusion_conjuntos.diff). O [registro das duas datas](2026-12-18_ia_diffusion_duas_datas.md) descreve a etapa anterior de 20 páginas. O outro artigo, paper.Rmd, não mudou nesta entrega.
+**Versão atual de 18/12/2026.** [Artigo de 22 páginas](../../output/pdf/ia_diffusion.pdf) · [Fonte](../../ia_diffusion.Rmd) · [Pacote de reprodução](../../output/ia_diffusion_fontes.zip). Após os pareceres, Manoel autorizou o ajuste referente a EC-01. O resumo, a introdução e a explicação da Figura 1 mostram por que a liberdade de Washington para desistir da exigência pode tornar a abertura atraente para Pequim. A simples troca de pagador deixaria implícito o mecanismo. A comparação preserva a mesma referência fechada. Nenhuma mudança no jogo, nos resultados ou nas provas. Não se afirma prioridade na literatura.
+
+Conferência independente do diff e das páginas 1–14 sem ressalvas. Texto extraído do apêndice idêntico. Os 43 itens do manifesto conferem e a renderização do ZIP em pasta limpa reproduziu o texto do PDF. Não houve reestimação. Para retomar, ler primeiro as pp. 1–3 e o teste de financiamento sob a regra anterior, depois A.3 e A.7. As demais sugestões dos pareceres continuam sem decisão de implementação.
+
+~~~text
+fca4074c8ea48545c01e0da3e57eefb1381407c1f72c02920c6cf1cdf5800533  ia_diffusion.Rmd
+7bab57c2549682da9377bc043c708a219cab96349230211ff9539cd177e4395d  output/pdf/ia_diffusion.pdf
+a1f5a631349fabb12422c9d82fdff5ff8c1a4165cdaf2c16409ae4230e2c37a3  output/ia_diffusion_fontes.zip
+~~~
+
+### Base dos pareceres
+
+Os [pareceres Edmans](../../reports/edmans_review_ia_diffusion_2026-12-18_3/carta_editorial.md), a [revisão formal](../2026-12-18_review-formal-model_ia_diffusion_22p.md), o contrato e os controles abaixo referem-se à [versão anterior arquivada](../../output/ia_diffusion_4e8b72c9f99a/). O [diff desde dd17cb5df7e1](2026-12-18_ia_diffusion_conjuntos.diff) termina nessa versão. O [registro das duas datas](2026-12-18_ia_diffusion_duas_datas.md) descreve a etapa anterior de 20 páginas. O outro artigo, paper.Rmd, não mudou nesta entrega.
 
 ### Decisões e interpretação
 

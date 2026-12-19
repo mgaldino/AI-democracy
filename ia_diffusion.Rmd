@@ -19,7 +19,7 @@ header-includes:
   - \clubpenalty=10000
   - \raggedbottom
 abstract: |
-  Can a rival's technological advance expand a leading power's market while reducing its political influence? Releasing Chinese model weights makes switching away from American AI cheaper. It can also make American service safer by reducing what a partner would concede to avert a cutoff. I show that for American suppliers to gain customers under every equilibrium comparison, some administrations must abandon demands for alignment even at the original customer base. A gain in one comparison can survive even if we hold Washington's decision rule fixed. When buyers expect more firms to choose American AI, Washington has more sales to protect and may demand less often under the same rule. I derive conditions for each outcome and for Beijing to finance release. A single release can expand American market share in one country and reduce it in another.
+  Can a rival's technological advance expand a leading power's market while reducing its political influence? Releasing Chinese model weights makes switching away from American AI cheaper. It can also make American service safer by reducing what a partner would concede to avert a cutoff. I show that for American suppliers to gain customers under every equilibrium comparison, some administrations must abandon demands for alignment even at the original customer base. A gain in one comparison can survive even if we hold Washington's decision rule fixed. When buyers expect more firms to choose American AI, Washington has more sales to protect and may demand less often under the same rule. Beijing may pay for release precisely because Washington is free to reconsider its demand. A single release can expand American market share in one country and reduce it in another.
 ---
 
 Suppose a Brazilian insurer must choose an AI model to process claims before and after a US election. It could use the American service now and switch immediately to a Chinese model if Washington later cuts access. Why sign the American contract if the insurer were certain that Washington would do so?
@@ -40,7 +40,9 @@ Is the global diffusion of artificial intelligence shaped by the expectation of 
 
 The politics of alliances suggests why. A patron can arm a state without promising to defend it (Yarhi-Milo, Lanoszka, and Cooper 2016). In the interwar period, states sharing a rival were more likely to trade arms (Mehrl, Seussler, and Thurner 2025). Washington might prize a partner's willingness to deny a rival access to a strategic port even if they rarely agree elsewhere. If the partner would deny access anyway, pressure buys Washington little.
 
-An outside patron can improve a weaker state's bargaining position (Cooley and Nexon 2020, Lyra and Galdino 2026). A supplier can reassure buyers by inviting competition (Shepard 1987, Farrell and Gallini 1988), and a dominant power can attract partners by limiting its discretion (Ikenberry 1998, Clayton, Maggiori, and Schreger 2026). Here a rival pays for protection and Washington retains discretion. The value of exercising it differs across partners, so a single intervention can have opposite commercial effects.
+An outside patron can improve a weaker state's bargaining position (Cooley and Nexon 2020, Lyra and Galdino 2026). A supplier can reassure buyers by inviting competition (Shepard 1987, Farrell and Gallini 1988), and a dominant power can attract partners by limiting its discretion (Ikenberry 1998, Clayton, Maggiori, and Schreger 2026). Can a rival make American service more reliable even if Washington makes no promise of restraint?
+
+Suppose Beijing wants to prevent Brazil from aligning more closely with Washington. A better Chinese alternative may reduce what Brazil would concede if pressed. Beijing might find that reduction too small to justify paying for release. But would Washington still risk American sales for the smaller concession? If Washington forgoes the demand, Brazil makes no additional concession at all. Anticipating that response can make release worth financing even if more Brazilian firms then buy American AI.
 
 Open models may limit American leverage by taking over routine tasks while firms reserve harder ones for American models (Bessler 2026). Here the local model can win business for its American competitor on the very task it could perform.
 
@@ -56,7 +58,9 @@ Suppose instead that firms anticipate a 60.78% risk of suspension with the weigh
 \caption{One release and two possible American responses at $\mu=0.63$. US share is the percentage of all firms choosing the American service initially. Risk is the probability of a subsequent cutoff. Expected additional alignment ranges from zero to one. Each column uses its own scale. Both open rows take release as given.}
 \end{figure}
 
-Figure 1 shows what happens once governments respond. With the weights closed, every administration demands alignment. If Washington still required it after release, the partner would concede less. The risk of suspension would rise to 76.31% and only 11.13% would sign. Free to reconsider, Washington instead drops the demand after every electoral outcome. The American share reaches 21%. Beijing pays to avoid the concession. Washington values the additional business more than the influence it loses.
+Figure 1 shows what happens once governments respond. With the weights closed, every administration demands alignment. If Washington had to keep making that demand after release, the partner would concede less. The risk of suspension would rise to 76.31% and only 11.13% would sign. Beijing would decline to pay for so small a reduction in alignment, leaving the weights closed and the American share at 20.01%.
+
+Free to reconsider, Washington instead drops the demand after every electoral outcome. Beijing pays to prevent the entire concession. The American share reaches 21%. Washington values the additional business more than the influence it loses.
 
 \begin{table}[!ht]
 \centering
