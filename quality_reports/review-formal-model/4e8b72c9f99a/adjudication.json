@@ -1,0 +1,669 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "reviewed_artifact": "ia_diffusion.Rmd",
+    "sha256": "4e8b72c9f99af64d9f88ad0b9c28a5dcfe84496355f51c59ff82715d0b9fcba7",
+    "artifact_intact": true
+  },
+  "contract": {
+    "required": true,
+    "path": "quality_reports/argument_contracts/ia_diffusion/4e8b72c9f99a/argument_contract.json",
+    "sha256": "43d15eb2e81677e974024849b53ed223e77436f12f112aea966fcdc350f64619",
+    "contract_id": "ia_diffusion:4e8b72c9f99a:round1",
+    "artifact_sha256": "4e8b72c9f99af64d9f88ad0b9c28a5dcfe84496355f51c59ff82715d0b9fcba7",
+    "status": "PASS",
+    "stale": false
+  },
+  "adjudication_id": "ia_diffusion:4e8b72c9f99a:round1",
+  "review_sources": [
+    {
+      "review_id": "D",
+      "path": "quality_reports/review-formal-model/4e8b72c9f99a/design.md",
+      "sha256": "9b8df146dcbac87062486fba6b42c6c73c3d49f0ccc21187671f861a499db57a"
+    },
+    {
+      "review_id": "T",
+      "path": "quality_reports/review-formal-model/4e8b72c9f99a/technical-writing.md",
+      "sha256": "16f5353cbd23bf60ffa2236abfaf925fedbf760dfdc8e62eb5737efb2fb7c69a"
+    },
+    {
+      "review_id": "X",
+      "path": "quality_reports/review-formal-model/4e8b72c9f99a/exposition.md",
+      "sha256": "2b49a08f7e30504e287166ed20abdf4a194174063975a7261657f63282f5be96"
+    }
+  ],
+  "findings": [
+    {
+      "finding_id": "D01",
+      "source_review": "D",
+      "quoted_finding": "Operational fallback is economically a price improvement.",
+      "type": "scope_or_consistency",
+      "severity": "medium",
+      "scientific_dimension": "scope",
+      "held_decision": true,
+      "status": "PARTIAL",
+      "source_locations": [
+        "22–39,86–94,481"
+      ],
+      "defect_evidence": [
+        "Release is presented through local operation while Chinese hosting already survives a cutoff."
+      ],
+      "refuting_evidence": [
+        "L86 states survival under both policies."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "Any continually available equivalent offer yields the same g. The channel is narrow and already specified.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Name the equivalence early. Do not introduce outages."
+    },
+    {
+      "finding_id": "D02",
+      "source_review": "D",
+      "quoted_finding": "The role of experience deserves a limiting comparison.",
+      "type": "exposition",
+      "severity": "medium",
+      "scientific_dimension": "mechanism",
+      "held_decision": true,
+      "status": "PARTIAL",
+      "source_locations": [
+        "90–94,127–135,188,485–491"
+      ],
+      "defect_evidence": [
+        "The zero-learning limit is not interpreted."
+      ],
+      "refuting_evidence": [
+        "The risk threshold already implies h>d for growth."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "At h=0 both continuation maxima coincide across starters, leaving n=B. This is outside the strict domain.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Explain as a benchmark. No inference that common h is necessary across models."
+    },
+    {
+      "finding_id": "D03a",
+      "source_review": "D",
+      "quoted_finding": "The institutional source of commitment needs explanation.",
+      "type": "method",
+      "severity": "major",
+      "scientific_dimension": "mechanism",
+      "held_decision": true,
+      "status": "PARTIAL",
+      "source_locations": [
+        "43,119–123,137–150,497–513"
+      ],
+      "defect_evidence": [
+        "Only waiving after failure costs Z. Why ordinary service avoids the same cost is left largely implicit."
+      ],
+      "refuting_evidence": [
+        "Advocates observe failure and hold Washington to its word. The game specifies the asymmetry."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "If Z vanishes, p and D vanish, a=0 and Beijing retains. This is conditional discretion.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Motivate the public pledge and the zero-cost benchmark."
+    },
+    {
+      "finding_id": "D03b",
+      "source_review": "D",
+      "quoted_finding": "Payment in political value survives failed certification.",
+      "type": "exposition",
+      "severity": "medium",
+      "scientific_dimension": "mechanism",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "119–121,143–150,497–507"
+      ],
+      "defect_evidence": [
+        "No concrete example separates valuable alignment from passing the test."
+      ],
+      "refuting_evidence": [
+        "βa is clearly unconditional in the payoff."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "Real effort and verification are distinct. Conditioning the payoff on success would change incentives.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Give one example of valued effort even after failure."
+    },
+    {
+      "finding_id": "D05",
+      "source_review": "D",
+      "quoted_finding": "Funding narrows the admissible outcomes at .70.",
+      "type": "exposition",
+      "severity": "medium",
+      "scientific_dimension": "inference",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "214–235,577,685"
+      ],
+      "defect_evidence": [
+        "The conclusion for share among funded pairs is left implicit."
+      ],
+      "refuting_evidence": [
+        "L214 singles out the funded pair and L235 explains joint feasibility."
+      ],
+      "mechanical_checks": [
+        "Inspected 2026-12-18_ia_duas_contas.md lines 18–20. Net gains −.06074, −.05578, +.02405."
+      ],
+      "reasoning": "Only 21% beats 20.01% and clears the cutoff. This does not guarantee publication.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Make the conditional prediction explicit."
+    },
+    {
+      "finding_id": "D06",
+      "source_review": "D",
+      "quoted_finding": "Payment-invariant forecasts constrain the interpretation of financing.",
+      "type": "method",
+      "severity": "medium",
+      "scientific_dimension": "scope",
+      "held_decision": true,
+      "status": "PARTIAL",
+      "source_locations": [
+        "121–123,250–256,519,573–584"
+      ],
+      "defect_evidence": [
+        "Little motivation for excluding coordination via payment."
+      ],
+      "refuting_evidence": [
+        "The restriction is explicit, as is the omission of additional hosting gains."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "R suffices under regime-only forecasts. Treating different offers as coordination devices changes the comparison.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Explain why the amount has no independent informational role."
+    },
+    {
+      "finding_id": "D07",
+      "source_review": "D",
+      "quoted_finding": "The empirical discussion could distinguish tests of the political inference.",
+      "type": "method",
+      "severity": "medium",
+      "scientific_dimension": "identification",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "188–192,382–426,651–657"
+      ],
+      "defect_evidence": [
+        "No observation scheme for holding the customer base fixed is tied to the guarantee."
+      ],
+      "refuting_evidence": [
+        "The paper expressly limits the experiment to an offer effect."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "One realized pair cannot establish all-pair growth. The risk screen can reject feasibility under the maintained model.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Explain the screen and what further evidence would be needed."
+    },
+    {
+      "finding_id": "TW-01",
+      "source_review": "T",
+      "quoted_finding": "The named results separate the inference and the counterexample.",
+      "type": "exposition",
+      "severity": "high",
+      "scientific_dimension": "communication",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "162–175,218–248,354–366,566,643"
+      ],
+      "defect_evidence": [
+        "Neither the necessity statement nor its limit appears in P2’s displayed tests."
+      ],
+      "refuting_evidence": [
+        "Both are present with proofs and correct qualifications."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "See EX01. The problem is visibility.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Give the result formal prominence. Preserve the same-pair condition."
+    },
+    {
+      "finding_id": "TW-02",
+      "source_review": "T",
+      "quoted_finding": "The prose misinterprets what the displayed density restriction bounds.",
+      "type": "scope_or_consistency",
+      "severity": "high",
+      "scientific_dimension": "inference",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "368–372,620–635"
+      ],
+      "defect_evidence": [
+        "L372 assigns the probability cap to the displayed conclusion. Under the local test Dq>0, so the conclusion instead requires ρ>A_F(2−q_F)(3−q_F)/(2Dq_F)."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [],
+      "reasoning": "The assumption bounds the interval mass from above. L626–628 requires a sufficiently large drop. A loose upper bound can pass the necessary test even when no decisions switch.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Clarify the direction and keep the mathematical inequality."
+    },
+    {
+      "finding_id": "TW-03a",
+      "source_review": "T",
+      "quoted_finding": "Fixed frequency and a common rule need earlier differentiation.",
+      "type": "exposition",
+      "severity": "medium",
+      "scientific_dimension": "communication",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "51–59,160–177,254"
+      ],
+      "defect_evidence": [
+        "The comparisons are introduced on separate pages."
+      ],
+      "refuting_evidence": [
+        "They are individually defined."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "See EX03a and EX05a. At fixed π the partner can still respond.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Identify fixed objects explicitly."
+    },
+    {
+      "finding_id": "TW-03b",
+      "source_review": "T",
+      "quoted_finding": "Equal forecasts within a regime deserve a motivation.",
+      "type": "method",
+      "severity": "medium",
+      "scientific_dimension": "scope",
+      "held_decision": true,
+      "status": "PARTIAL",
+      "source_locations": [
+        "123,519"
+      ],
+      "defect_evidence": [
+        "The exclusion of payment as a coordinating device is implicit in the economics."
+      ],
+      "refuting_evidence": [
+        "The restriction itself is explicit."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "See D06.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Explain the informational role of the regime."
+    },
+    {
+      "finding_id": "TW-04a",
+      "source_review": "T",
+      "quoted_finding": "Notation reuses R, N and x for distinct quantities.",
+      "type": "exposition",
+      "severity": "medium",
+      "scientific_dimension": "notation",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "88,121,164,196–237,260,495,579"
+      ],
+      "defect_evidence": [
+        "R± and R have different units. N and x change roles across the text."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [],
+      "reasoning": "Definitions prevent algebraic confusion but the indexing cost is real.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Prefer R_A±. Other choices are local."
+    },
+    {
+      "finding_id": "TW-04b",
+      "source_review": "T",
+      "quoted_finding": "Conditional Q needs a meaning at zero demand probability.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "145–150,497–507"
+      ],
+      "defect_evidence": [
+        "The verbal conditional can refer to a zero-probability event."
+      ],
+      "refuting_evidence": [
+        "The function is defined by continuation strategies at all shares."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "Only interpretation needs clarification.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Use if certification were imposed."
+    },
+    {
+      "finding_id": "TW-05a",
+      "source_review": "T",
+      "quoted_finding": "N increases from B_O to B_F is ambiguous and the ratio is interpreted late.",
+      "type": "exposition",
+      "severity": "medium",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "162–164,432,523–538,671–676"
+      ],
+      "defect_evidence": [
+        "The phrasing suggests share levels. Forced shares can lie below both benchmarks."
+      ],
+      "refuting_evidence": [
+        "A.2 proves the correct strict comparison in B, and L432 interprets the ratio."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The restriction limits the growth of the exception probability over feasible shares.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "State N(B_O,λ)<N(B_F,λ) and interpret the ratio at first use."
+    },
+    {
+      "finding_id": "TW-05b",
+      "source_review": "T",
+      "quoted_finding": "A.5 points imprecisely to A.2 under forced uniqueness.",
+      "type": "logic_or_proof",
+      "severity": "medium",
+      "scientific_dimension": "proof",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "374,523,546,647"
+      ],
+      "defect_evidence": [
+        "The first comparison in A.2 imposes an extra ratio restriction."
+      ],
+      "refuting_evidence": [
+        "The common continuous rule argument L546 with π=1 orders extrema, hence unique roots."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The inequality holds. The cited subsection contains two routes with different premises.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Point to the common-rule paragraph."
+    },
+    {
+      "finding_id": "TW-05c",
+      "source_review": "T",
+      "quoted_finding": "P3 combines general monotonicity and restricted inversion.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "307–325,594–606"
+      ],
+      "defect_evidence": [
+        "Inversion appears before the full support conditions."
+      ],
+      "refuting_evidence": [
+        "P3 explicitly separates those conditions with a sentence."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "A reader can miss the change in scope.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Separate the parts if desired."
+    },
+    {
+      "finding_id": "TW-06",
+      "source_review": "T",
+      "quoted_finding": "Proof landmarks in A.5 are sparse.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "communication",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "558–566,620–641"
+      ],
+      "defect_evidence": [
+        "Several cases share one paragraph at 641."
+      ],
+      "refuting_evidence": [
+        "A.3 already separates necessity from insufficiency."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "A readability issue only.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Break A.5 by forecast."
+    },
+    {
+      "finding_id": "TW-07",
+      "source_review": "T",
+      "quoted_finding": "Figure 3A nearly hides the endpoint gap.",
+      "type": "artifact",
+      "severity": "minor",
+      "scientific_dimension": "presentation",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "330–338,673,685"
+      ],
+      "defect_evidence": [
+        "Endpoint and guide almost coincide at page scale."
+      ],
+      "refuting_evidence": [
+        "Caption names the gap, as verified by both visual readers."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "See EX05c. The caption and root count agree.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Consider marking values directly."
+    },
+    {
+      "finding_id": "EX01",
+      "source_review": "X",
+      "quoted_finding": "The main political implication and its limit are separated.",
+      "type": "exposition",
+      "severity": "high",
+      "scientific_dimension": "communication",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "218–248,352–366"
+      ],
+      "defect_evidence": [
+        "The numbered table omits the same-base inference. The example appears after P3."
+      ],
+      "refuting_evidence": [
+        "Both are stated clearly in prose."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The joint contrast is difficult to recover by scanning the formal claims.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Pair the implication with the example near P2."
+    },
+    {
+      "finding_id": "EX02",
+      "source_review": "X",
+      "quoted_finding": "Scope and Beijing’s motive arrive late in the framing.",
+      "type": "exposition",
+      "severity": "medium",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "22,39–45,194–210"
+      ],
+      "defect_evidence": [
+        "The abstract asks about funding without specifying Beijing’s avoided cost."
+      ],
+      "refuting_evidence": [
+        "L39 explicitly limits the task to existing use."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "A title about diffusion invites broader readings, although the paper defines the margin.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "State the margin and incentive together early."
+    },
+    {
+      "finding_id": "EX03a",
+      "source_review": "X",
+      "quoted_finding": "Prior rule can be mistaken for the share-dependent schedule.",
+      "type": "exposition",
+      "severity": "medium",
+      "scientific_dimension": "communication",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "56–59,160–177,643"
+      ],
+      "defect_evidence": [
+        "Figure 1 uses the term ahead of its formal definition."
+      ],
+      "refuting_evidence": [
+        "The text defines both comparisons precisely."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "Holding electoral decisions fixed at one base differs from retaining a schedule at every base.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Label the frequency held fixed in Figure 1."
+    },
+    {
+      "finding_id": "EX03b",
+      "source_review": "X",
+      "quoted_finding": "Certain certification and the pronoun following endpoint indifference are ambiguous.",
+      "type": "exposition",
+      "severity": "medium",
+      "scientific_dimension": "communication",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "119,307–321,338,596–606"
+      ],
+      "defect_evidence": [
+        "The success draw is distinct from imposing the test. The nearest antecedent of It is ambiguous."
+      ],
+      "refuting_evidence": [
+        "The definition in probabilities and proof settle the intended reading."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "This affects reading rather than endpoint validity.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Say certification always required and repeat complete deterrence."
+    },
+    {
+      "finding_id": "EX04a",
+      "source_review": "X",
+      "quoted_finding": "The density heading promises a count.",
+      "type": "exposition",
+      "severity": "medium",
+      "scientific_dimension": "inference",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "368–372,620–635"
+      ],
+      "defect_evidence": [
+        "The inequality restricts a density cap under a strict local test. No count is derived."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [],
+      "reasoning": "The proof bounds the available probability mass and implies a necessary feasibility condition.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Replace the heading with a question about feasibility."
+    },
+    {
+      "finding_id": "EX04b",
+      "source_review": "X",
+      "quoted_finding": "Secondary bounds and ordered bands interrupt the central argument.",
+      "type": "exposition",
+      "severity": "medium",
+      "scientific_dimension": "communication",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "188–192,328,374–378,647–649,685"
+      ],
+      "defect_evidence": [
+        "The additional symbols introduce a special case different from the illustration."
+      ],
+      "refuting_evidence": [
+        "The text expressly separates those cases."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "Differences in assumptions merit a signpost. Location is discretionary.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Consider shortening. Retain the risk threshold."
+    },
+    {
+      "finding_id": "EX05a",
+      "source_review": "X",
+      "quoted_finding": "The opening separates three open counterfactuals weakly.",
+      "type": "exposition",
+      "severity": "high",
+      "scientific_dimension": "communication",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "49–59,90–94,254,419–426"
+      ],
+      "defect_evidence": [
+        "Readers must infer why 14.01 and 11.13 differ and wait to learn about funding under the prior rule."
+      ],
+      "refuting_evidence": [
+        "Figure 1 says both rows presume release, and L51 holds risk fixed."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "These are distinct experiments. L254 documents retention under the old frequency.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Distinguish fixed q, fixed π and discretion in one place."
+    },
+    {
+      "finding_id": "EX05b",
+      "source_review": "X",
+      "quoted_finding": "The stronger conditional inference at .70 goes unstated.",
+      "type": "exposition",
+      "severity": "high",
+      "scientific_dimension": "inference",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "214–235,575–577,685"
+      ],
+      "defect_evidence": [
+        "No direct statement that all funded pairs expand here."
+      ],
+      "refuting_evidence": [
+        "All information is given, including the only paid pair."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "See D05. Count the same priority only once.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Explain the inference under known primitives."
+    },
+    {
+      "finding_id": "EX05c",
+      "source_review": "X",
+      "quoted_finding": "A small gap in Figure 3A is hard to read.",
+      "type": "artifact",
+      "severity": "minor",
+      "scientific_dimension": "presentation",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "330–338,673,685"
+      ],
+      "defect_evidence": [
+        "Independent visual inspection found near overlap. L_F≈.620123 lies just above .62."
+      ],
+      "refuting_evidence": [
+        "The caption explicitly states the gap and different scales."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The geometry is correct. Readability at page scale is the only issue.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Label the endpoint if space permits."
+    }
+  ],
+  "summary": {
+    "total": 27,
+    "confirmed": 3,
+    "partial": 24,
+    "refuted": 0,
+    "unresolved": 0,
+    "held_decisions": 5
+  },
+  "adjudication": {
+    "verdict": "READY_FOR_IMPLEMENTATION",
+    "checked_at": "2026-12-18T21:47:23-03:00",
+    "reasons": [
+      "Formal panel. The density gloss needs correction. Other issues concern interpretation, scope and organization. Overlapping diagnoses count once in priorities. D04 contains two optional deductions, assessed in the letter outside defect counts. Source hash and all nine related entries passed shasum -a 256 -c against sha256.txt. The readers covered lines 1–696 and PDF pages 1–22. No replication was run."
+    ]
+  }
+}

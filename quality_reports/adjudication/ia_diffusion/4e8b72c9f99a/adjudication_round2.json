@@ -1,0 +1,631 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "reviewed_artifact": "ia_diffusion.Rmd",
+    "sha256": "4e8b72c9f99af64d9f88ad0b9c28a5dcfe84496355f51c59ff82715d0b9fcba7",
+    "artifact_intact": true
+  },
+  "contract": {
+    "required": true,
+    "path": "quality_reports/argument_contracts/ia_diffusion/4e8b72c9f99a/argument_contract.json",
+    "sha256": "43d15eb2e81677e974024849b53ed223e77436f12f112aea966fcdc350f64619",
+    "contract_id": "ia_diffusion:4e8b72c9f99a:round1",
+    "artifact_sha256": "4e8b72c9f99af64d9f88ad0b9c28a5dcfe84496355f51c59ff82715d0b9fcba7",
+    "status": "PASS",
+    "stale": false
+  },
+  "adjudication_id": "ia_diffusion:4e8b72c9f99a:round2",
+  "review_sources": [
+    {
+      "review_id": "C",
+      "path": "reports/edmans_review_ia_diffusion_2026-12-18_3/parecer_contribution.md",
+      "sha256": "77c689db33b4fcfd75cc9e85da9c00787c0cda84a9737f29a1f9f8debe829589"
+    },
+    {
+      "review_id": "E",
+      "path": "reports/edmans_review_ia_diffusion_2026-12-18_3/parecer_execution.md",
+      "sha256": "3e34d107b0cb31e923bf543034e0eaabf024f93fbcad273d9481aadbf463c137"
+    },
+    {
+      "review_id": "P",
+      "path": "reports/edmans_review_ia_diffusion_2026-12-18_3/parecer_exposition.md",
+      "sha256": "ff4692e2300e267b8f248b179bb86de48d4d0f0e852e0362e70970976d7f69a0"
+    }
+  ],
+  "findings": [
+    {
+      "finding_id": "EC-01",
+      "source_review": "C",
+      "quoted_finding": "Distinction from commitment models is too compressed.",
+      "type": "exposition",
+      "severity": "major",
+      "scientific_dimension": "contribution",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "31–45,158–177,237–256,637–643"
+      ],
+      "defect_evidence": [
+        "The short comparison does not draw out how observing lower demand frequency can mislead."
+      ],
+      "refuting_evidence": [
+        "L43 recognizes competition and restraint, identifies the sponsor and preserves discretion."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The public abstracts linked by EC-01 support the limited comparison. Novelty priority is not established by them.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Develop the counterfactual and the inference together."
+    },
+    {
+      "finding_id": "EC-02",
+      "source_review": "C",
+      "quoted_finding": "The article leaves the conditional prediction at .70 implicit.",
+      "type": "exposition",
+      "severity": "major",
+      "scientific_dimension": "inference",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "214–235,575–577,685"
+      ],
+      "defect_evidence": [
+        "The one paid forecast alone raises the initial share. The text stops at funding."
+      ],
+      "refuting_evidence": [
+        "Both the membership test and the numbers are given."
+      ],
+      "mechanical_checks": [
+        "Inspected 2026-12-18_ia_duas_contas.md L18–20. The positive Beijing payoff is attached only to .21."
+      ],
+      "reasoning": "Under these primitives observed payment narrows the set. An all-pair guarantee cannot be inferred.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Spell out the three conditioning events."
+    },
+    {
+      "finding_id": "EC-03",
+      "source_review": "C",
+      "quoted_finding": "The link to sanctions avoided before implementation is underdeveloped.",
+      "type": "exposition",
+      "severity": "major",
+      "scientific_dimension": "contribution",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "39–45,119–150,440–470"
+      ],
+      "defect_evidence": [
+        "No comparison with the threat-stage argument appears among the references."
+      ],
+      "refuting_evidence": [
+        "The draft already speaks to strategic restraint and outside patrons."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "Drezner’s abstract supports a distinction between threats and sanctions. Here a rival can prevent the demand that would precede either enforcement or waiver.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Use the comparison for positioning. The particular citation is optional."
+    },
+    {
+      "finding_id": "EC-04",
+      "source_review": "C",
+      "quoted_finding": "Applicability of the risk and experience conditions is unclear.",
+      "type": "scope_or_consistency",
+      "severity": "major",
+      "scientific_dimension": "external validity",
+      "held_decision": true,
+      "status": "PARTIAL",
+      "source_locations": [
+        "49–59,86–94,188–192,415–426,657"
+      ],
+      "defect_evidence": [
+        "No task-level evidence places buyers relative to the >54.55% risk screen in the first illustration."
+      ],
+      "refuting_evidence": [
+        "Examples are explicitly synthetic and the restriction is stated."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "h>d is necessary because f≤1. The numerical cutoff depends on h and d. No claim of prevalence is made.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Treat these as applicability conditions, preserving common h."
+    },
+    {
+      "finding_id": "EC-05",
+      "source_review": "C",
+      "quoted_finding": "Beijing's alignment inference is imposed by its objective.",
+      "type": "method",
+      "severity": "moderate",
+      "scientific_dimension": "mechanism",
+      "held_decision": true,
+      "status": "PARTIAL",
+      "source_locations": [
+        "121,206–210,268–274,573–590"
+      ],
+      "defect_evidence": [
+        "Political losses avoided are the sole variable return to Beijing. This origin could be highlighted."
+      ],
+      "refuting_evidence": [
+        "The omitted hosting gains and strict funding criterion are explicit."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "For positive v payment implies a reduction above C/v bilaterally, and only in the sum globally.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Distinguish that implication from joint compatibility with US gains."
+    },
+    {
+      "finding_id": "EC-06",
+      "source_review": "C",
+      "quoted_finding": "An individual offer or one market comparison cannot establish the universal inference.",
+      "type": "method",
+      "severity": "moderate",
+      "scientific_dimension": "identification",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "380–426,651–653"
+      ],
+      "defect_evidence": [
+        "There is no bridge from one observed pair to a bound over all pairs."
+      ],
+      "refuting_evidence": [
+        "L426 explicitly limits the one-coverage design."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "Political evidence at comparable bases is more informative about changed decisions.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Identify the required observation and retain descriptive limits."
+    },
+    {
+      "finding_id": "EX-01",
+      "source_review": "E",
+      "quoted_finding": "Table 3 needs more self-contained measurement details.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "measurement",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "386–411"
+      ],
+      "defect_evidence": [
+        "The table note omits exact windows and the threshold for a moderate change."
+      ],
+      "refuting_evidence": [
+        "Text distinguishes year, levels and changes and disclaims access measurement."
+      ],
+      "mechanical_checks": [
+        "Compared the six continente, comum and acesso rows in data/difusao_ia/processed/modelos.csv against the table. N and rounded intervals agree."
+      ],
+      "reasoning": "Check the source categories before adding numbers. Coefficients describe probabilities of classifications.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Clarify windows and source coding, without inventing cutpoints."
+    },
+    {
+      "finding_id": "EX-03",
+      "source_review": "E",
+      "quoted_finding": "The substantive exclusion in the ratio assumption is underexplained.",
+      "type": "exposition",
+      "severity": "high",
+      "scientific_dimension": "mechanism",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "162–175,432,523–546"
+      ],
+      "defect_evidence": [
+        "The example meets the ratio condition without showing a violation."
+      ],
+      "refuting_evidence": [
+        "The condition is explicit and interpreted in the conclusion."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The reviewer example violates the ratio while preserving continuity. In F the residual changes sign from .12 to .20 because .20(.916/1.084)>.12. In O it changes sign from .22 to .30 because .20(.30/1.70)<.08 and risk stays positive. The threshold is at most .32/.0135<25. Thus both frequencies equal one. The alignment gap is at least .0552−.0315>.02.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Explain steep exemption responses as a boundary. P1 stands."
+    },
+    {
+      "finding_id": "EX-04",
+      "source_review": "E",
+      "quoted_finding": "Separate the role of uniform types and common learning.",
+      "type": "exposition",
+      "severity": "medium",
+      "scientific_dimension": "scope",
+      "held_decision": true,
+      "status": "PARTIAL",
+      "source_locations": [
+        "86–94,419–426,481–495,560–564"
+      ],
+      "defect_evidence": [
+        "The proof does not identify which element of the inference survives a change of distribution."
+      ],
+      "refuting_evidence": [
+        "The private effect already lists its assumptions."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "With a common strictly increasing continuous CDF, the common-base difference in loss is nd. Inverting the share restores the strict ordering of risks. This does not establish P1 for general distributions.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Optional clarification only. Do not change the model."
+    },
+    {
+      "finding_id": "EX-05a",
+      "source_review": "E",
+      "quoted_finding": "Funding and universal comparisons need clearer separation.",
+      "type": "exposition",
+      "severity": "high",
+      "scientific_dimension": "inference",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "214–256,568–590"
+      ],
+      "defect_evidence": [
+        "The paid subset is not used to extract the .70 prediction."
+      ],
+      "refuting_evidence": [
+        "Same-pair and common-reference conditions are stated."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "See EC-02 and EC-05. Distinct readings of the same omission count once.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Use the existing illustration."
+    },
+    {
+      "finding_id": "EX-05b",
+      "source_review": "E",
+      "quoted_finding": "Within-regime forecast invariance excludes coordination on the amount.",
+      "type": "scope_or_consistency",
+      "severity": "medium",
+      "scientific_dimension": "scope",
+      "held_decision": true,
+      "status": "PARTIAL",
+      "source_locations": [
+        "123,519,573"
+      ],
+      "defect_evidence": [
+        "The motivation for the exclusion is implicit."
+      ],
+      "refuting_evidence": [
+        "It is imposed explicitly and used consistently."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The transfer cannot coordinate firms in this class.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Explain the restriction briefly."
+    },
+    {
+      "finding_id": "EX-06",
+      "source_review": "E",
+      "quoted_finding": "Cross-market coverage could be confounded with stakes.",
+      "type": "method",
+      "severity": "medium",
+      "scientific_dimension": "identification",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "413–426,651–653"
+      ],
+      "defect_evidence": [
+        "The assignment of different coverage levels to markets is unspecified."
+      ],
+      "refuting_evidence": [
+        "The text states a necessary condition and gives no claim of sufficient identification."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "Randomizing offers within a market differs from assigning coverage across markets.",
+      "proposed_fix_assessment": "needs_design",
+      "disposition": "A detailed design would require a separate decision. Mark the limit."
+    },
+    {
+      "finding_id": "EXP-01",
+      "source_review": "P",
+      "quoted_finding": "P2 does not give the central implication formal visibility.",
+      "type": "exposition",
+      "severity": "high",
+      "scientific_dimension": "communication",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "218–248,360–366,560–566,637–643"
+      ],
+      "defect_evidence": [
+        "P2 displays extrema and the example is several pages later."
+      ],
+      "refuting_evidence": [
+        "The main inference is stated immediately after the residual test."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The distance impedes reading the necessity and its limit together.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Put the two passages together."
+    },
+    {
+      "finding_id": "EXP-02a",
+      "source_review": "P",
+      "quoted_finding": "Quantitative illustration absent from abstract and introduction.",
+      "type": "exposition",
+      "severity": "medium",
+      "scientific_dimension": "communication",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "22–49,426,657"
+      ],
+      "defect_evidence": [
+        "No magnitudes before L49."
+      ],
+      "refuting_evidence": [
+        "The worked example starts early and the synthetic label matters."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "Whether to put a number in the abstract is a preference.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Optional. Attribute 6.99 points to the change from frozen risk."
+    },
+    {
+      "finding_id": "EXP-02b",
+      "source_review": "P",
+      "quoted_finding": "Prior-rule funding is clarified late.",
+      "type": "exposition",
+      "severity": "medium",
+      "scientific_dimension": "communication",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "56,254,295"
+      ],
+      "defect_evidence": [
+        "Figure 1 does not say Beijing would decline."
+      ],
+      "refuting_evidence": [
+        "It does condition on release."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The counterfactual is explicit but easy to misread.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Note retention in the caption."
+    },
+    {
+      "finding_id": "EXP-03",
+      "source_review": "P",
+      "quoted_finding": "The cancellation of experience could be made explicit.",
+      "type": "exposition",
+      "severity": "medium",
+      "scientific_dimension": "mechanism",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "90–94,129,419–426,485–495"
+      ],
+      "defect_evidence": [
+        "The private offer result is distant from the marginal condition."
+      ],
+      "refuting_evidence": [
+        "The derivation and equal learning assumption are correct."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "Equal rewards cancel with access. Losing access gives up the alternative learning benefit.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Tie the economic intuition to the common-risk calculation."
+    },
+    {
+      "finding_id": "EXP-04",
+      "source_review": "P",
+      "quoted_finding": "Prior rule and same schedule sound interchangeable.",
+      "type": "exposition",
+      "severity": "high",
+      "scientific_dimension": "communication",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "35,51–59,160–177,643"
+      ],
+      "defect_evidence": [
+        "Labels alone do not specify what is held fixed."
+      ],
+      "refuting_evidence": [
+        "Definitions and the A.5 example distinguish the exercises."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "A common function may change frequency between shares.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Use labels stating which quantity is fixed."
+    },
+    {
+      "finding_id": "EXP-05a",
+      "source_review": "P",
+      "quoted_finding": "P1 can be read as giving levels rather than ordering.",
+      "type": "exposition",
+      "severity": "high",
+      "scientific_dimension": "communication",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "164,538–542,673–676"
+      ],
+      "defect_evidence": [
+        "The words from and to can mislead."
+      ],
+      "refuting_evidence": [
+        "A.2 proves the ordering for fixed λ."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "At λ=1 the forced shares are below their respective secure values.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Display the strict comparison."
+    },
+    {
+      "finding_id": "EXP-05b",
+      "source_review": "P",
+      "quoted_finding": "Certain certification can suggest certain success.",
+      "type": "exposition",
+      "severity": "high",
+      "scientific_dimension": "communication",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "119,307,321,596,692"
+      ],
+      "defect_evidence": [
+        "The term and adjacent pronoun are ambiguous."
+      ],
+      "refuting_evidence": [
+        "The success process and probability plateaus are unambiguous in the proof."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "A sure demand can still fail.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Refer to the requirement and repeat the event name."
+    },
+    {
+      "finding_id": "EXP-06a",
+      "source_review": "P",
+      "quoted_finding": "Table 1 and the hypothetical risk label are underspecified.",
+      "type": "exposition",
+      "severity": "medium",
+      "scientific_dimension": "measurement",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "67–82,150,184"
+      ],
+      "defect_evidence": [
+        "US firms does not specify profit. Conditional Q can be read as an observed frequency."
+      ],
+      "refuting_evidence": [
+        "The surrounding text defines the profit and the hypothetical risk function."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The continuation has meaning at π=0.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Label profit and define Q under an imposed demand."
+    },
+    {
+      "finding_id": "EXP-06b",
+      "source_review": "P",
+      "quoted_finding": "Partner benefit could suggest an unreported welfare comparison.",
+      "type": "scope_or_consistency",
+      "severity": "medium",
+      "scientific_dimension": "inference",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "119,438,694"
+      ],
+      "defect_evidence": [
+        "The partner’s gain is not quantified in A.7."
+      ],
+      "refuting_evidence": [
+        "The sentence claims a possibility only."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "No demonstrated error in welfare. Avoided concessions are measured directly.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Specify the benefit meant."
+    },
+    {
+      "finding_id": "EXP-07",
+      "source_review": "P",
+      "quoted_finding": "Global diffusion can sound like entry into AI use.",
+      "type": "exposition",
+      "severity": "medium",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "39,86–88"
+      ],
+      "defect_evidence": [
+        "The broad question briefly suggests a different margin."
+      ],
+      "refuting_evidence": [
+        "L39 immediately specifies an existing task."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The scope is correct but can be announced earlier.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Name supplier choice early."
+    },
+    {
+      "finding_id": "EXP-08",
+      "source_review": "P",
+      "quoted_finding": "Density and ordered bands delay the transition to evidence.",
+      "type": "exposition",
+      "severity": "medium",
+      "scientific_dimension": "communication",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "368–378,620–635,647–649"
+      ],
+      "defect_evidence": [
+        "Secondary displays intervene between example and measurement."
+      ],
+      "refuting_evidence": [
+        "They have stated hypotheses and are relevant to scope."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "Moving them is discretionary.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Retain conditions if shortening."
+    },
+    {
+      "finding_id": "EXP-09",
+      "source_review": "P",
+      "quoted_finding": "Shared rivals do not directly motivate marginal concessions.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "contribution",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "41"
+      ],
+      "defect_evidence": [
+        "Shared interests and extra willingness to align differ."
+      ],
+      "refuting_evidence": [
+        "The port example already makes the distinction."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "This is relevance within the paragraph, not a verified misquotation.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Consider leading with the port."
+    },
+    {
+      "finding_id": "EXP-10",
+      "source_review": "P",
+      "quoted_finding": "The date of the access list is missing in the table.",
+      "type": "exposition",
+      "severity": "medium",
+      "scientific_dimension": "measurement",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "396–409"
+      ],
+      "defect_evidence": [
+        "The table omits December 2026."
+      ],
+      "refuting_evidence": [
+        "The paragraph explicitly warns about timing."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "Standalone readers may assume contemporaneous eligibility.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Include the date with the row."
+    }
+  ],
+  "summary": {
+    "total": 25,
+    "confirmed": 0,
+    "partial": 25,
+    "refuted": 0,
+    "unresolved": 0,
+    "held_decisions": 4
+  },
+  "adjudication": {
+    "verdict": "READY_FOR_IMPLEMENTATION",
+    "checked_at": "2026-12-18T21:49:24-03:00",
+    "reasons": [
+      "Edmans panel only. This second record concerns a separate set of readers on identical bytes. All 25 reservations are qualified by text already present or limited to the presentation of a scoped result. They do not establish a failed proposition. EX-02 is a positive proof assessment. The highest priorities concern the contribution and what observed funding reveals. Reader reports, full coverage and contract were checked against the Rmd and PDF identities."
+    ]
+  }
+}
