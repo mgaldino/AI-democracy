@@ -1,0 +1,324 @@
+{
+  "schema_version": "1.0",
+  "adjudication_id": "ia_diffusion:4b58fa9c845b:round1",
+  "source": {
+    "reviewed_artifact": "ia_diffusion.Rmd",
+    "sha256": "4b58fa9c845bc397db8ab3b95d3c03b4ec4fa5d60ca2008b8d05816248416d70",
+    "artifact_intact": true
+  },
+  "contract": {
+    "required": true,
+    "path": "quality_reports/argument_contracts/ia_diffusion/4b58fa9c845b/argument_contract.json",
+    "sha256": "1a7b8a0b8078bc25d214a0539694af9564e4a065a6768a53d7524c30a09592e1",
+    "contract_id": "ia_diffusion:4b58fa9c845b:round1",
+    "artifact_sha256": "4b58fa9c845bc397db8ab3b95d3c03b4ec4fa5d60ca2008b8d05816248416d70",
+    "status": "PASS",
+    "stale": false
+  },
+  "review_sources": [
+    {
+      "review_id": "D",
+      "path": "quality_reports/review-formal-model/4b58fa9c845b/design.md",
+      "sha256": "10d15b65977d8b238203c00ac6d3c119fc35d85040c4a63c3c0a97771213fd58"
+    },
+    {
+      "review_id": "T",
+      "path": "quality_reports/review-formal-model/4b58fa9c845b/technical-writing.md",
+      "sha256": "afe0d3710eaf4a6ddcf6c3384d9d417dca652a56d5a74a10bf524854f32088b1"
+    },
+    {
+      "review_id": "X",
+      "path": "quality_reports/review-formal-model/4b58fa9c845b/exposition.md",
+      "sha256": "17b3c24b69976cbfb572be79b010d989a82ab26368cdf0713fa250539af8d844"
+    }
+  ],
+  "findings": [
+    {
+      "finding_id": "RD-01",
+      "source_review": "D",
+      "quoted_finding": "The prior-rule comparison freezes responses both to the base and to technology.",
+      "type": "scope_or_consistency",
+      "severity": "moderate",
+      "scientific_dimension": "mechanism",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "172–176, 300–316, 587–600, 671–709, 792"
+      ],
+      "defect_evidence": [
+        "The phrase freedom to reconsider leaves the separate contributions of the two responses open."
+      ],
+      "refuting_evidence": [
+        "The stated P3 and proof compare the correct rules. They make no general decomposition claim."
+      ],
+      "mechanical_checks": [
+        "With the extension at 792, frequency increases weakly as the threshold falls. Required survival per buyer rises and actual survival per buyer falls weakly by A.2, giving a unique crossing. At 0.46, the closed threshold is 0.263684… and the frequency is 0.815789… . Open effort exceeds 0.60. Since 0.25(0.328)/1.672 < 0.06, the open residual is positive. The unique root is larger and effort and frequency are nondecreasing, so the prevented alignment is below 2/3 − 0.48 < 0.40. Hence strict retention under this schedule."
+      ],
+      "reasoning": "The proof is intact. A useful additional comparison holds the entire closed schedule fixed. Its effect is established here only in the constructed economy.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Name both restrictions. Consider the example without enlarging the proposition."
+    },
+    {
+      "finding_id": "RD-02",
+      "source_review": "D",
+      "quoted_finding": "Baseline denial at a port should be distinguished from the marginal action.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "41, 127, 153–157, 322"
+      ],
+      "defect_evidence": [
+        "The port example omits the further action that could be induced."
+      ],
+      "refuting_evidence": [
+        "The text already asks about additional concessions."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "A concrete extra action would link the port to the intensive alignment choice.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Illustrate the additional action and keep the baseline fixed."
+    },
+    {
+      "finding_id": "RD-03",
+      "source_review": "D",
+      "quoted_finding": "Drawing an inference from payment presumes fixed commercial loss.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "inference",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "131, 218–224, 290–292"
+      ],
+      "defect_evidence": [
+        "The example does not repeat the restriction on Chinese commercial returns."
+      ],
+      "refuting_evidence": [
+        "The objective and cost are explicit and the example belongs to that economy."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "A changing return per hosting customer would alter which pairs are funded.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Optional payoff reminder. No extra return in this submission."
+    },
+    {
+      "finding_id": "RTW-01",
+      "source_review": "T",
+      "quoted_finding": "The conclusion could extend the national condition to every country.",
+      "type": "exposition",
+      "severity": "moderate",
+      "scientific_dimension": "inference",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "232–242, 324–334, 351–365, 490–492, 717"
+      ],
+      "defect_evidence": [
+        "The text goes directly from world growth to every original customer base without identifying the country."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [],
+      "reasoning": "A positive weighted sum of national minimum changes implies at least one positive minimum. Table 3 allows a national loss. Within a guaranteed market the switch applies at each closed root, possibly by different administrations.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Restore both geographical quantifiers."
+    },
+    {
+      "finding_id": "RTW-02",
+      "source_review": "T",
+      "quoted_finding": "Imposed release and observed funding are verbally close.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "232, 260, 266–292, 624, 656"
+      ],
+      "defect_evidence": [
+        "Readers must distinguish three populations across sections. The transition at 260 leaves the open share implicit."
+      ],
+      "refuting_evidence": [
+        "The payment example and A.3 correctly narrow the comparison. At 84% closed there is zero alignment to prevent regardless of the alternative."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The full product, full game with retention and funded subset answer distinct questions.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Name the three populations and fix the comparison at 83% when moving between closed forecasts."
+    },
+    {
+      "finding_id": "RTW-03",
+      "source_review": "T",
+      "quoted_finding": "The numerical rejection needs a direct link to the density cap.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "assumptions",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "432, 753–780, 794"
+      ],
+      "defect_evidence": [
+        "The main text omits the density used for the rejection."
+      ],
+      "refuting_evidence": [
+        "A.5 gives the correct condition and value."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The uniform support has length 0.10, so a density bound of 10 is valid. The left side 0.048 is below 0.13775. A looser cap could leave the test inconclusive.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Name the cap. Preserve necessity only."
+    },
+    {
+      "finding_id": "RTW-04",
+      "source_review": "T",
+      "quoted_finding": "The scalar forced-share formula needs a reminder of uniqueness.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "assumptions",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "308, 373, 410–420, 741–747"
+      ],
+      "defect_evidence": [
+        "The payoff discussion does not restate the assumptions defining a common forced root."
+      ],
+      "refuting_evidence": [
+        "P4 explicitly imposes uniqueness and the formula applies to a designated complete-deterrence pair."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "With more forced roots, alignment could depend on the reference. Inversion assumptions should not be read into P3.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Point to P4(b) for this paragraph."
+    },
+    {
+      "finding_id": "RX01",
+      "source_review": "X",
+      "quoted_finding": "The introduction overstates the loss of capacity to induce alignment.",
+      "type": "exposition",
+      "severity": "moderate",
+      "scientific_dimension": "mechanism",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "33, 63–65, 153–162, 298, 845"
+      ],
+      "defect_evidence": [
+        "The claim that ability is lost conflicts with positive alignment of 0.1413 under the imposed prior decision."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [],
+      "reasoning": "The imposed path uses a different forecast. Even at the discretionary open base a demand would yield positive effort, from positive enforcement and exposure. The missing object is willingness.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Say the smaller concession no longer justifies risking sales."
+    },
+    {
+      "finding_id": "RX02",
+      "source_review": "X",
+      "quoted_finding": "The conclusion omits the national scope and conditions for exceptions.",
+      "type": "exposition",
+      "severity": "moderate",
+      "scientific_dimension": "inference",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "149–162, 330, 490–492, 717"
+      ],
+      "defect_evidence": [
+        "The return from worldwide expansion to a single market lacks a scope marker. Exception probability is conditional on failure."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [],
+      "reasoning": "This overlaps RTW-01 and is counted once in the decision. The set of administrations can vary by share.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Name failed certification and separate one country from all countries."
+    },
+    {
+      "finding_id": "RX03",
+      "source_review": "X",
+      "quoted_finding": "The payment illustration leaves the source of 0.50 and a second open root to the appendix.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "244–260, 780–792"
+      ],
+      "defect_evidence": [
+        "The transition uses 0.5v without computing the alignment reduction locally."
+      ],
+      "refuting_evidence": [
+        "A.5 proves both steps."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The open residual is negative at 80% and nonnegative at the lower endpoint. Alignment equals 1 times 0.50 at 80% and zero at 83%.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Link the numbers in the example."
+    },
+    {
+      "finding_id": "RX04",
+      "source_review": "X",
+      "quoted_finding": "Benefit can be confused with net gain.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "300–316, 660–667"
+      ],
+      "defect_evidence": [
+        "The prose changes from net gains to benefits without explicitly saying gross."
+      ],
+      "refuting_evidence": [
+        "The displayed inequalities and A.4 subtract cost once."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The benefit compared to cost is gross prevented alignment valued by Beijing.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Use gross benefit at 316."
+    },
+    {
+      "finding_id": "RX05",
+      "source_review": "X",
+      "quoted_finding": "The heading promises a classification of administrations instead of sustainable shares.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "157–162, 290–292, 367–408"
+      ],
+      "defect_evidence": [
+        "The heading does not anticipate the inversion exercise."
+      ],
+      "refuting_evidence": [
+        "The electoral rule is related and the payment implication is already illustrated."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The suggestion would improve navigation only.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Optional heading and cross-reference to the 21% share."
+    }
+  ],
+  "summary": {
+    "total": 12,
+    "confirmed": 3,
+    "partial": 9,
+    "refuted": 0,
+    "unresolved": 0,
+    "held_decisions": 0
+  },
+  "adjudication": {
+    "verdict": "READY_FOR_IMPLEMENTATION",
+    "checked_at": "2026-12-18T23:12:57-0300",
+    "reasons": [
+      "The main results and proof scope survive. Tighten language on incentives and geography. The full-schedule comparison is a useful additional calculation at the constructed point. No selection mechanism is needed. RTW-01 and RX02 refer to the same geographic issue."
+    ]
+  }
+}

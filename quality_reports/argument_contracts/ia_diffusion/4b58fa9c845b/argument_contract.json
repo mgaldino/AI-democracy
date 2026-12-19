@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "contract_id": "ia_diffusion:4b58fa9c845b:round1",
+  "profile": "formal",
+  "source": {
+    "reviewed_artifact": "ia_diffusion.Rmd",
+    "sha256": "4b58fa9c845bc397db8ab3b95d3c03b4ec4fa5d60ca2008b8d05816248416d70",
+    "pdf": {"path":"output/pdf/ia_diffusion.pdf","sha256":"60870740880eaffa6e1232ef65e20576d90420b3e1c5e33d5bd69c210bc3bd1f"},
+    "manifest": "sha256.txt",
+    "editable_sources": [
+      {"path":"ia_diffusion.Rmd","sha256":"4b58fa9c845bc397db8ab3b95d3c03b4ec4fa5d60ca2008b8d05816248416d70"},
+      {"path":"model/render_ia_diffusion.R","sha256":"8364f545081736de76c1590ad6b45424fd2a3c05007b76fe9ec082ca0d750994"},
+      {"path":"model/figuras_ia_duas.R","sha256":"514d3f46bbd1b8180432e2123d07503ff1ff01c85d00905afaa7fcaa282474a1"},
+      {"path":"model/ia_duas_artigo.py","sha256":"2a7a263b452a4e83e5613ec86c9cfcd5a20c68104ba9b25130810ea5b2c9f99f"},
+      {"path":"model/ia_permanente.py","sha256":"9bac3e0451988b421401b79ce88ea6f430fdac67e2bf360cdeeb216c588499ed"},
+      {"path":"model/ia_h_comum.py","sha256":"c00bba0d4d336dd971e5c1525fe72046f588b99e9861495ece25b398ca9e71f8"},
+      {"path":"model/ia_reversao_certificado.py","sha256":"9e519bc4bc42f92f1fdb92a42e4096421c3c4ff70e47ea815b1f389c08c4794b"},
+      {"path":"model/ia_conjuntos_provas.md","sha256":"7c427d4dea3cbb6753a103e91beb99a9e793ec1ec644f15451dea045b48a9da8"},
+      {"path":"figures/ia_duas_curvas.pdf","sha256":"817b359a5596a92da4dbd0b7e13e962dc7dc6c93db65cb790aa3d555c68267b0"},
+      {"path":"figures/ia_duas_curvas.csv","sha256":"3cce0c00f8ade2322fc08f74d132faf185583d21af62c4db2642aa14eb785b80"},
+      {"path":"figures/ia_duas_reacao.pdf","sha256":"ea6b0e0584c74a2cfaf94d29bc90a57f38e0a5b8d9477d8e1f6bf73bc309376c"},
+      {"path":"figures/ia_duas_reacao.csv","sha256":"e56ab41e447f707accb3844a8afe7a50c0fc36684aa0516644cf9c996fb7a163"},
+      {"path":"quality_reports/2026-12-18_ia_duas_contas.md","sha256":"79c3cd9473e1ecfea08a94327fd6e6eea39cac92bb1cf10543fbdd55fe394e01"},
+      {"path":"quality_reports/2026-12-18_ia_reversao_certificado.md","sha256":"8815c0bf46fe1765eab1883c67d7c6d895e1a6598daa4fe49d3c88dbf1c79ec4"},
+      {"path":"data/difusao_ia/processed/modelos.csv","sha256":"7890d8b1be32e2545a13ec2887ad06c938313888e91744d916f3cf0883ff198c"}
+    ]
+  },
+  "document":{"title":"AI Diffusion under the Threat of Economic Coercion","language":"en","format":"Rmd and PDF","word_count":13116,"page_count":28,"substantive_sections":6},
+  "section_map":[
+    {"section_id":"S01","reader_id":"gate_framing","title":"Question and implications","locator":"1–91, 486–499","function":"Positioning and example","claims":["C01","C05","C12","C14","C17"],"evidence":["Figure 1, Table 1, references 500–533"],"non_claims":["No estimated Brazilian effect"],"ambiguities":[]},
+    {"section_id":"S02","reader_id":"gate_model","title":"Model and forecasts","locator":"92–169","function":"Institution and solution","claims":["C01","C02","C04","C19"],"evidence":["Figure 2, A.1"],"non_claims":["No payment-based selection"],"ambiguities":[]},
+    {"section_id":"S03","reader_id":"gate_results","title":"Results","locator":"170–435","function":"Political inference and equilibrium comparisons","claims":["C02","C04","C05","C07","C12","C13","C14","C15","C16","C17","C18","C19","C20"],"evidence":["Propositions 1–4, Corollary 1, Tables 2–3, Figure 3"],"non_claims":["Funding alone does not imply expansion"],"ambiguities":[]},
+    {"section_id":"S04","reader_id":"gate_evidence","title":"Country evidence and designs","locator":"436–485, 802–805","function":"Observations versus proposed tests","claims":["C08","C09"],"evidence":["Table 4, A.6"],"non_claims":["No identification of political responses from maps"],"ambiguities":[]},
+    {"section_id":"S05","reader_id":"gate_proofs","title":"A.1–A.4","locator":"534–722","function":"Derivations and counterexamples","claims":["C02","C04","C12","C13","C14","C16","C17","C18","C19"],"evidence":["Propositions 1–3, Corollary 1"],"non_claims":["No uniqueness throughout the reversal region"],"ambiguities":[]},
+    {"section_id":"S06","reader_id":"gate_extensions","title":"A.5 and A.7","locator":"723–801, 806–871","function":"Inversion, tests and examples","claims":["C05","C07","C12","C14","C15","C16","C17","C19","C20"],"evidence":["Proposition 4, Table 5, bounds"],"non_claims":["No prevalence estimate"],"ambiguities":[]}
+  ],
+  "synthesis":{
+    "thesis":"A rival's cheaper fallback can bring the leading supplier more customers by reducing the return to pressing their government for alignment.",
+    "research_question":"When does higher market share reveal a change in political decisions at fixed sales, and when does discretion over demands make the rival pay for release?",
+    "contribution":"The rival can induce reliability on the same task without a US promise. The paper separates inference across equilibrium sets from one-pair possibilities and shows when both governments can welcome the resulting exchange of influence for sales (22–49, 490–496).",
+    "claim_type":"Conditional theory, existence results, synthetic illustrations, descriptive associations and proposed designs",
+    "core_claims":[
+      {"claim_id":"C01","text":"Chinese release can expand US sales on the same task by deterring demands.","strength":"possibility"},
+      {"claim_id":"C02","text":"Expansion requires lower risk and implies higher supplier profit. Profit can rise despite contraction.","strength":"any pair"},
+      {"claim_id":"C04","text":"Beijing can pay for a release Washington welcomes.","strength":"separate payoff tests"},
+      {"claim_id":"C05","text":"Identical supplier gains can accompany opposite US preferences.","strength":"illustration"},
+      {"claim_id":"C07","text":"Payment can depend on forecasts despite universal US opposition and can narrow inference once observed.","strength":"illustration"},
+      {"claim_id":"C08","text":"Diplomatic distance predicts classified traffic gains in the full eligible RAND sample.","strength":"association"},
+      {"claim_id":"C09","text":"Early assistance can reduce US purchases while universal release increases them.","strength":"proposed design and conditional prediction"},
+      {"claim_id":"C12","text":"One publication can benefit both governments and have opposite national share effects.","strength":"Corollary 1 and illustration"},
+      {"claim_id":"C13","text":"Fixed demand frequency gives a unique share. Even maintaining share under discretion requires less frequent demands across equilibrium bases.","strength":"Proposition 1 under ratio restriction"},
+      {"claim_id":"C14","text":"Guaranteed growth given release requires changed decisions at every closed root. A gain in one pair need not.","strength":"Proposition 2, necessary only"},
+      {"claim_id":"C15","text":"Higher μ weakly lowers both share extrema. Inversion recovers all shares under additional conditions.","strength":"Proposition 4"},
+      {"claim_id":"C16","text":"A common continuous rule lowers corresponding extrema but can preserve a gain across different roots.","strength":"ordering and counterexample"},
+      {"claim_id":"C17","text":"Discretion can strictly reverse Beijing's preference, raise US share and US payoff and lower expected alignment for every admissible triple on a relatively open set.","strength":"Proposition 3, existence"},
+      {"claim_id":"C18","text":"Outside the ratio condition, a paid release can expand US sales with all administrations still demanding alignment.","strength":"counterexample"},
+      {"claim_id":"C19","text":"Forecast comparisons, actual expansion and inference conditional on payment have distinct tests.","strength":"Table 2 and A.3"},
+      {"claim_id":"C20","text":"One closed forecast suffices for a local expansion test if the open root is unique. A bounded electoral density adds a necessary test.","strength":"conditional equivalence and bound"}
+    ],
+    "evidence_map":[
+      {"claim_id":"C01","source_locator":"22–49, 53–65, 845","evidence":"At μ=.63 initial share rises from 20.01% to 21%. Fixed risk gives 14.01%, prior demands given release 11.13%.","scope":"Same recurring task. Prior rule would induce retention."},
+      {"claim_id":"C02","source_locator":"78–90, 197–204, 547–553, 616–620","evidence":"Δn=h[f(qF)−f(qO)]−d, Π=n[m1+m2(1−q)]. Growth needs qF>2d/(h+d), hence h>d. Profit rises at .62 despite lost buyers.","scope":"Common h, fixed margins. L620 also bounds initial share for a target under a risk ceiling."},
+      {"claim_id":"C04","source_locator":"131–133, 206–224, 647–656","evidence":"RA=AF−AO=aF(πF−πO)+πO(aF−aO). Beijing pays R iff vRA>C=(1+φ)R. Washington welcomes iff (m1+m2)Δn>VF−VO.","scope":"V is the expected positive part of the demand increment, net of failure costs. No veto."},
+      {"claim_id":"C05","source_locator":"75–90, 416–420, 741–745, 845","evidence":"At .63 and .68 profits rise .1414 while US payoff changes sign. μ*=TF(rF)+(m1+m2)(BO−rF)/αF.","scope":"Separate bilateral markets. Cutoff applies during complete deterrence with αF>0."},
+      {"claim_id":"C07","source_locator":"288–292, 408, 838","evidence":"At .70 Beijing pays only at 21%, above 20.01% closed. Washington opposes all three open shares.","scope":"No general commercial sign follows from payment."},
+      {"claim_id":"C08","source_locator":"438–467, Table 4","evidence":"23.1 percentage points [7.9,38.3] per SD, N=109. Listed subset interval contains zero. Microsoft levels above 5% yield imprecise results.","scope":"2023 UN gap scaled on 105 common countries, log income and continent controls, HC3 omits map uncertainty. Neither μ nor beliefs observed."},
+      {"claim_id":"C09","source_locator":"471–484, 804","evidence":"Early versus help after decision two at fixed coverage gives an offer effect. Exactly −d under common q and h, unchanged US prices, effective two-date treatment, uniform types and interior cutoffs. Total effect positive iff h[f(qF)−f(qO)]>d.","scope":"Coverage randomization across independent markets could test frequency. Fixed-base response needs separate variation. A guarantee needs set bounds."},
+      {"claim_id":"C12","source_locator":"322–365, 711–719, 798–800, 849","evidence":"Compare buyer-weighted open minima with closed maxima for a guarantee, opposite extrema for possibility. Actual guarantee also needs vΣRA_i^−>C. Table 3 shows gains to both governments. A.4 separately constructs opposite signs.","scope":"Only μ varies, common election, separate decisions, additive unit markets, one cost. World guarantee needs some national guarantee. Any world gain needs a national reversal with fewer demands under P1. Unique shares under each rule retain sign reversal without the ratio."},
+      {"claim_id":"C13","source_locator":"172–189, 406, 585–606","evidence":"Required survival per share rises, actual ratio weakly falls. N rises strictly in B and falls weakly in λ. Prior rule lowers share. Lower frequency alone fails at .62.","scope":"(1−p)/n nonincreasing on each feasible interval. Includes capped effort. No discretionary uniqueness."},
+      {"claim_id":"C14","source_locator":"230–254, 624–645, 780–792","evidence":"Guarantee iff max EF<BO and SO positive from BO−h through max EF. At each closed root QO≥QF, so lower q needs positive mass in (TF,TO]. A diffuse uniform law defeats the converse.","scope":"No ratio restriction. With neither base switching in an expanding pair both regimes must have multiple roots. Weak targets allow equality at the target."},
+      {"claim_id":"C15","source_locator":"369–414, 725–747, 798–800, 810–843","evidence":"Pointwise residual ordering. Include forced r for μ≥L, secure B for μ≤K, interior M(n)=μ. Complete deterrence possible iff LF≤μ≤KO. Guarantee additionally needs MF<μ away from rF and MO>μ away from BO.","scope":"Ordering concerns extrema. Inversion assumes unique forced roots, p>0, interior a, continuous strictly increasing G on [−e,e], μ≥e>0. RA=αF under deterrence. Global bound uses JF maximized at rF. Three ranges need rising curves and e<LF<KF<LO<KO."},
+      {"claim_id":"C16","source_locator":"174–176, 191, 244–248, 608–610, 780–794","evidence":"Open residual under common rule falls by at least d on overlap. 80% to 83% survives extended closed schedule, while 84% to 83% loses.","scope":"No ratio required for ordering. Schedule can vary with n and need not be optimal elsewhere."},
+      {"claim_id":"C17","source_locator":"296–316, 660–709, 853–871","evidence":"At a common nF compare prior open u and discretionary nO. Decision reversal iff bP≤C<bD. Guarantee uses max bP and min bD. Possibility uses min bP and max bD at some common nF. Strict construction has .50 to .52, 2/3 to zero alignment, US gain 2/75.","scope":"Strict retention in P3. Scalar topology, weak shock convergence plus electoral first absolute moment convergence. Neither uniqueness nor complete deterrence required throughout. Separate sufficient region near Figure 1 admits exceptions."},
+      {"claim_id":"C18","source_locator":"178, 612–614","evidence":"Concentrated exception costs allow a low closed and high open share under π=1 with RA>C/v.","scope":"One pair only. Distinct from A.5."},
+      {"claim_id":"C19","source_locator":"232, 260–292, 575–581, 624–626, 647–656, 851","evidence":"For each continuous outcome compare opposite extrema. RA^−=AF^−−AO^+, RA^+=AF^+−AO^−. Realized loss ≥δ>0 needs RA≥δ and funding. Retention gives zero. A.7's induced demand is unfunded.","scope":"Possible actual expansion needs both funding and growth in one pair. Guarantee needs both universally. After observing payment restrict to funded pairs, potentially noncompact."},
+      {"claim_id":"C20","source_locator":"424–434, 751–776, 794–800","evidence":"For unique O require nF<BO and SO(nF)>0. For density bounded by ρ, local success implies Dq>A_F(2−q)(3−q)/(2ρ) at nF.","scope":"Guarantee needs the local test at all closed roots even with multiplicity. One expanding pair may fail it. Sign bracketing alone may miss other roots."}
+    ],
+    "scope_conditions":["Training complete, independent Chinese service available both dates, release only lowers B (94–102).","At fixed μ all pairs are compared before imposing Beijing's choice (133, 168, 232, 656)."],
+    "non_claims":["No selection, weighting, interpolation or coordination by publication (133, 581, 624, 792).","No further hosting profit adjustment or US veto (131, 220).","No general inference of reduced demands from continued service, observed payment or a single gain alone (43, 218, 612–614).","No calibration, map identification of anticipation, implemented experiment or observed guarantee (467–484, 810)."],
+    "terminology":[
+      {"preferred":"initial US share n","avoid":["total AI adoption","second demand n2 off path"],"reason":"60, 96, 557"},
+      {"preferred":"π demand, p cutoff after failure, Q cutoff if demand imposed, q overall cutoff","avoid":["interchanging risks"],"reason":"149–162"},
+      {"preferred":"conditional effort a and expected additional alignment A=πa","avoid":["aggregate exposure ℒ","failure cost D"],"reason":"143–162, 206–210"},
+      {"preferred":"prior rule, common rule, discretion","avoid":["fixed risk as a decision rule"],"reason":"172–176"}
+    ],
+    "ambiguities":[],
+    "profile_fields":{
+      "players":"Beijing, developer, atomistic firms, Washington, partner (94–133).",
+      "timing":"Offer and acceptance, first service, public election, access terms, effort and possible certification, exception after failure, second purchase (112–124, 545).",
+      "information":"Permanent private x uniform [0,1], public n and β=μ+ε≥0 with continuous mean-zero shock law, independent Z≥0 learned only after failure. Success conditional on a (96,127–129,559).",
+      "actions_strategies":"Lowest types start US. Grant exception iff Z≤m2n on path. Under certification choose a=min(1,pℒ/c), otherwise zero. Demand iff βa>(1−a)D, D=E min(Z,m2n). Developer accepts τ≥R. Beijing retains ties and minimizes payment among tied accepted offers (133, 547–569, 652).",
+      "equilibrium_concept":"Sequential optimality and correct aggregate forecasts, same within access regime. Unexpected shares assigned lowest types, use continuation maxima for n2 and loss. E is compact nonempty zero set of S=B−hq/(2−q)−n on [B−h,B]. Every pair supports the corresponding financing choice (133, 164–168, 557–581).",
+      "assumptions":"Equal dates, free switching, common repeat gain 0<h<BO<BF<1, g=B−x. Fixed positive margins, only m2 at risk. Continuous p over feasible intervals (94–102, 131, 153, 543).",
+      "propositions":"P1 C13, P2 C14, P3 C17, Corollary 1 C12, P4 C15.",
+      "mechanisms":"At fixed feasible n release lowers ℒ=n(B+h)−n²/2 by nd. Smaller effort may raise Q while reducing π. More customers increase the cost of enforcing a cutoff (143–162, 365).",
+      "comparative_statics":"C02, C12–C20. Higher μ orders corresponding extreme shares. Only enforcement excludes the sunk first margin from the two-date commercial accounting (416–420)."
+    },
+    "not_applicable":{"preferred_specification":"Formal paper. Table 4 gives descriptive linear probability models, with no preferred causal specification."}
+  },
+  "reconciliation":{
+    "questions":["S01–S03 Which share and rule?","S02–S05 Which pairs count?","S01, S03, S05 Which financing reference and world comparison?","S04 What can each experiment recover?","S05–S06 Which counterexample and deterrence claim?"],
+    "responses":["168, 172–176, 183, 234–242 distinguish own shares from a common base. Fixed risk is arithmetic, prior fixes each election decision at nF, common fixes the schedule, discretion reoptimizes.","284–292, 624, 656 distinguish all pairs given release, actual gains with payment in the pair, and inference restricted to funded pairs.","86, 300–338, 667, 715 use one closed reference or vector and one world cost. General retention admits ties, P3 is strict. Table 1 games are separate.","438, 473–484, 804 refer to discretionary Table 3 outcomes, private offers and separate coverage tests. Intermediate coverage mapping is unspecified. A single pair cannot prove a guarantee.","612–614 fixes certain demands outside P1. 780–794 varies frequency under one schedule. 735–747 separates existence, exclusivity and funding. 851 is an unfunded comparison."],
+    "unresolved":[]
+  },
+  "gate":{"status":"PASS","round":1,"checked_at":"2026-12-19T02:04:33Z","checks":{"coverage":true,"anchors":true,"scope":true,"nonclaims":true,"preferred_specification":true,"ambiguities":true,"source_hash":true},"reasons":["Full revalidation.md, six new independent reads and complete source synthesis. Hashes match sha256.txt. Interpretive fidelity only."]}
+}

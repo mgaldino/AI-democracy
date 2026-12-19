@@ -1,0 +1,45 @@
+# S06. Political stakes, expansion tests and verification of illustrations
+
+- reader_id = gate_extensions
+- Independent fresh reading, formal profile. Source lines 723–801 and 806–871 of ia_diffusion.Rmd, Appendix A.5 and A.7, PDF pp. 24–28. A.6 on p. 26 belongs to another section. Localizers below refer to source lines.
+- Source SHA-256 = 4b58fa9c845bc397db8ab3b95d3c03b4ec4fa5d60ca2008b8d05816248416d70
+- PDF SHA-256 = 60870740880eaffa6e1232ef65e20576d90420b3e1c5e33d5bd69c210bc3bd1f
+- Evidence recorded from the manuscript. No replication or independent certification of computations in this reading. Empirical estimands and preferred regressions are inapplicable to these analytic results and synthetic illustrations (810–816).
+
+## Section thesis
+
+Higher political stakes order the extreme adoption shares. Counting all qualifying forecasts separates possible deterrence from deterrence in every continuation. A gain in one pair can survive imposing a common decision rule, whereas a guaranteed gain requires sufficient electoral mass to switch at each original share. The appendix also reports how the illustrative economies were checked and bounds a region exhibiting the financing reversal (725–747, 751–800, 810–871).
+
+## Claims and evidence
+
+| Claim | Locator | Evidence | Scope / hedge |
+|---|---|---|---|
+| Increasing $\mu$ weakly lowers both extreme shares within each policy. | 725, 733 | The residual falls weakly pointwise. Its boundary signs locate the new extremes. Both open endpoints solve at distinct means in the Table 1 example. | Arbitrary cross-mean pairs need not be ordered. The derivative formula requires a continuously differentiable neighborhood and a unique interior root with nonzero share derivative of the residual. |
+| All discretionary shares can be recovered by endpoint tests and interior intersections. | 727–733, assumptions at 373–389 | The forced residual excludes shares below $r$. Divide required buyer risk by $Q$ to obtain $w$. Invert the electoral distribution to obtain $M$. Include $r$ for $\mu\ge L$, $B$ for $\mu\le K$ and all distinct interior intersections. | Unique mandatory share, positive $p$, interior $a$ on the feasible interval, continuous strictly increasing $G$ on its support, $\mu\ge e>0$. Strictly increasing $M$ gives three roots between thresholds, two at either boundary. Strictly decreasing $M$ gives one everywhere. |
+| Complete deterrence is possible iff $L_F\le\mu\le K_O$. Its guarantee requires excluding all other roots. | 735–739, 391–396 | Require $M_F<\mu$ away from $r_F$ and $M_O>\mu$ away from $B_O$. Strict separation of the extrema suffices. | Same inversion assumptions. Equality at the maximum or minimum is admissible only if attained solely at the relevant endpoint. Intersect with $\mu\ge e$. |
+| Complete deterrence yields $R_A=\alpha_F$ and a cutoff $\mu^*$ for Washington's preference. | 741–745, 416–420 | A target $\delta$ requires $p(r_F)\mathcal L_F(r_F)\ge c\delta$. Compare both sales margins with the closed option value $\alpha_F[\mu-T_F(r_F)]$. | Realization additionally requires $v\alpha_F>C$. Preference switches only conditional on this pattern. Only the second margin enters enforcement. |
+| $\alpha_F$ bounds reductions across all pairs if $J_F=w_Fa_F$ is maximized at $r_F$. | 747 | Closed expected alignment equals $J_F$ at every root. Nonincreasing $p\mathcal L_F$ suffices. A complete-deterrence pair attains the bound. | Given attainability at some admissible mean, a realized loss of at least $\delta>0$ is possible across means and pairs iff $\alpha_F\ge\delta$ and $v\alpha_F>C$. No guarantee at that mean follows. |
+| A single closed forecast suffices to test a gain against a unique open share. | 751, 424–430 | For fixed $n_F$, require $n_F<B_O$ and $S_O(n_F)>0$. For a gain of at least $z>0$, test $n_F+z$ with weak inequalities. | With multiple open roots, guaranteed expansion still implies the strict test at every closed share. A single local comparison cannot establish the full guarantee there (250–254). |
+| The electoral density must permit enough administrations to abandon demands at the same base. | 753–776 | Required risk reduction exceeds $2hd/[(h+t)(h+t-d)]$ with $t=B_F-n$. Bounding the switching probability above by $\rho(T_O-T_F)$ gives $Dq>A_F(2-q)(3-q)/(2\rho)$ at the closed root. | Assumes a density bounded by $\rho>0$ and the strict local test. Necessary only. |
+| An expanding pair can coexist with no switching across policies at either of its two bases. | 780–794, 244–248 | At 80% all demand under both policies, at 83% none do. The pair survives imposing the closed decision schedule. There is a lower open root, and the largest shares move from 84% to 83%. At 80% the density test fails. | This common schedule varies with the forecast. Its decisions need not be optimal elsewhere under release. Neither coordination nor guaranteed expansion follows. |
+| Under uniqueness, bounds on partial demands can resolve strict comparisons. | 796 | Sign brackets bound concessions via opposite endpoints of $p$ and $\mathcal L$, then threshold extrema bound demand frequencies. Bisection contracts the brackets. | Unique adoption in both policies and positive $p$ over the brackets for the threshold step. One sign change may miss other roots under multiplicity. |
+| A special ordering yields three unique-adoption ranges with the greatest alignment loss in the middle. | 798–800 | Under $e<L_F<K_F<L_O<K_O$ and strictly rising curves, reductions are $0,\alpha_F,\alpha_F-\alpha_O$. Worldwide gain requires $\omega_M(B_O-r_F)>\omega_Ld+\omega_H(r_F-r_O)$. | Inversion assumptions, outside both closed multiplicity bands, conditional on release. With only the first two patterns and $B_O>r_F$, require $\omega_L<(B_O-r_F)/(B_F-r_F)$. Illustrations need not obey the ordering. |
+| Table 5 reports endpoint and extremum checks for the synthetic economies of Tables 1 and 3. | 810–836 | The text describes rational polynomial root isolation, bisection to width at most $10^{-16}$ and residual checks to $10^{-12}$. The grid is for plots. | Exploratory choice of examples. A.2 and A.5 have separate direct substitutions. |
+| Table 1 illustrates continuation-dependent funding and the value of discretion. | 838–845 | At $\mu=0.70$ the three ascending open shares yield net gains to Beijing of $-0.06074,-0.05578,0.02405$. At 0.63 discretion gives 21% with zero alignment and Washington gains about 0.00534. The derivative check places the maximum of $J_F$ at $r_F$. | Example-specific. At 0.63 the mandatory open share of 0.11128339 assumes release. |
+| Table 3 combines opposite commercial effects. Another economy induces demands. | 849–851 | With equal buyer masses and one cost, Beijing gains 0.01895 under discretion versus $-0.06410$ under the prior rule. In the separate example at $\mu=0.60$ alignment would rise to 0.41145 from zero. | The latter comparison is conditional because Beijing retains. |
+| The five strict comparisons of Proposition 3 also hold in a specified region with positive exception probability. | 853–871, 306 | Forced-root brackets bound $\alpha_j$. Polynomial signs exclude other discretionary roots. The cost ratio lies between $\alpha_F-\alpha_O$ and $\alpha_F$. Share and alignment changes exceed 0.009 and 0.23 in the stated directions, with Washington's gain above 0.00038. | Table 1 technology, margins and shock distributions, $0.625\le\mu\le0.640$, $0.12\le C/v\le0.23$, $v>0$. A sufficient region. The broader openness argument is in A.4 (669–709). |
+
+## Explicit exclusions
+
+- No ordering of arbitrary roots, selection or probability attached to the illustrated pair (725, 733, 792).
+- Neither the density bound alone nor one sign-changing bracket under multiplicity establishes a guarantee (776, 796). Attainable alignment reductions may fail in other pairs (747).
+- No inference about prevalence from the search or actual publication in the induced-demand example (810, 851).
+
+## Ambiguities and terms to preserve
+
+No unresolved material ambiguity found. The phrase “unchanged decision rule” at 780 is resolved by 792 and 174–176. A common rule fixes the schedule by election and forecast, while the prior rule freezes decisions at the chosen closed share. Matching decisions at two forecasts permits distinct thresholds (786–792). “Forced” means mandatory demands, with $r$ the resulting share. $w$ is the frequency required to reproduce a forecast, $\pi$ the actual demand frequency, $Q$ the suspension risk if certification were required even when $\pi=0$, and $q$ the unconditional risk (162, 727–731, 753–766). Distinguish $L,K$ as valuation thresholds from $\mathcal L$ as the loss entering concessions (731, 741).
+
+## Questions for macro synthesis
+
+1. Does the synthesis preserve the difference between the common schedule in Proposition 2 and the fixed prior decisions in Proposition 3 (174–176, 660–668, 792)?
+2. Does it separate existence of a complete-deterrence pair, its uniqueness, and Beijing's additional financing condition (735–747), including the conditional induced-demand example (851)?

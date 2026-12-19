@@ -1,0 +1,374 @@
+{
+  "schema_version": "1.0",
+  "adjudication_id": "ia_diffusion:4b58fa9c845b:round2",
+  "source": {
+    "reviewed_artifact": "ia_diffusion.Rmd",
+    "sha256": "4b58fa9c845bc397db8ab3b95d3c03b4ec4fa5d60ca2008b8d05816248416d70",
+    "artifact_intact": true
+  },
+  "contract": {
+    "required": true,
+    "path": "quality_reports/argument_contracts/ia_diffusion/4b58fa9c845b/argument_contract.json",
+    "sha256": "1a7b8a0b8078bc25d214a0539694af9564e4a065a6768a53d7524c30a09592e1",
+    "contract_id": "ia_diffusion:4b58fa9c845b:round1",
+    "artifact_sha256": "4b58fa9c845bc397db8ab3b95d3c03b4ec4fa5d60ca2008b8d05816248416d70",
+    "status": "PASS",
+    "stale": false
+  },
+  "review_sources": [
+    {
+      "review_id": "C",
+      "path": "reports/edmans_review_ia_diffusion_2026-12-18_4/parecer_contribution.md",
+      "sha256": "ccfb939be1b25580849dac58f35e0095192d813c908ac7f40c564718dd6ec6f2"
+    },
+    {
+      "review_id": "E",
+      "path": "reports/edmans_review_ia_diffusion_2026-12-18_4/parecer_execution.md",
+      "sha256": "e859332fe33f30ce8b8b34764a45e1f2d04db0e615eaa71582752935ed0b35a4"
+    },
+    {
+      "review_id": "P",
+      "path": "reports/edmans_review_ia_diffusion_2026-12-18_4/parecer_exposition.md",
+      "sha256": "fb9d936c375a74f5bcf7f6467a0aba1fd6b6676ed636c3a3215ffb1772cd1264"
+    }
+  ],
+  "findings": [
+    {
+      "finding_id": "C-R1",
+      "source_review": "C",
+      "quoted_finding": "The paper misses close work on the initiation of coercion when alternatives exist.",
+      "type": "scope_or_consistency",
+      "severity": "major",
+      "scientific_dimension": "contribution",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "31–49, 296–316, 500–532, 660–709"
+      ],
+      "defect_evidence": [
+        "The bibliography and the discussion omit Peksen and Peterson on alternate markets and Cilizoglu and Bapat on sanctions-proofing."
+      ],
+      "refuting_evidence": [
+        "The paper distinguishes a concession without imposed sanctions from no demand, and P3 compares the rival’s financing decision on a common closed continuation."
+      ],
+      "mechanical_checks": [
+        "Checked [Peksen and Peterson](https://doi.org/10.1177/1065912915620049) and [Cilizoglu and Bapat](https://doi.org/10.1177/0738894218783296) against publisher abstracts on 18 December 2026."
+      ],
+      "reasoning": "Publisher abstracts corroborate the antecedents, especially alternate markets. They do not establish priority over the conjunction in P3. The framing gap is specific.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Contrast the financed substitute and commercial gain with the closest initiation result. Avoid claiming a first."
+    },
+    {
+      "finding_id": "C-R2",
+      "source_review": "C",
+      "quoted_finding": "A costless binding promise would clarify the institutional comparison.",
+      "type": "scope_or_consistency",
+      "severity": "minor",
+      "scientific_dimension": "institution",
+      "held_decision": true,
+      "status": "PARTIAL",
+      "source_locations": [
+        "45–49, 127–133, 174–176, 298–316"
+      ],
+      "defect_evidence": [
+        "The paper gives no payoff comparison to a binding promise of ordinary service under either policy."
+      ],
+      "refuting_evidence": [
+        "A binding promise is unavailable in the stated game. No claim that discretion is optimal among constitutions appears."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "With the suggested commitment, alignment is zero and Beijing retains. The US earns both margins on B_F, exceeding their value on B_O after complete deterrence. This insight applies to a different strategic opportunity.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Optional benchmark. Do not treat the missing alternative as a failed result."
+    },
+    {
+      "finding_id": "C-R4",
+      "source_review": "C",
+      "quoted_finding": "Map associations carry little weight for the specific political contribution.",
+      "type": "scope_or_consistency",
+      "severity": "minor",
+      "scientific_dimension": "measurement",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "436–467, 469–484"
+      ],
+      "defect_evidence": [
+        "Neither map observes renewal incentives or a case in which a demand disappears."
+      ],
+      "refuting_evidence": [
+        "The manuscript explicitly limits the regressions to illustrating observational ambiguity."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The limitation governs interpretation, not the sign or size of the coefficient.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Do not weight this exercise as validation of the mechanism."
+    },
+    {
+      "finding_id": "C-R5",
+      "source_review": "C",
+      "quoted_finding": "It is difficult to judge which actual contracts meet the institutional and risk restrictions.",
+      "type": "scope_or_consistency",
+      "severity": "moderate",
+      "scientific_dimension": "external validity",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "94–102, 127–133, 162, 204, 471–484"
+      ],
+      "defect_evidence": [
+        "The insurer is hypothetical. There is no worked application documenting a binding public condition and sufficiently high perceived risk."
+      ],
+      "refuting_evidence": [
+        "The operational fallback, free-exception limit and quantitative exclusion threshold are already explicit."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "An institutional example would strengthen application. It is not needed to prove existence.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Identify a bounded use case if feasible. Avoid imposing a new calibration requirement."
+    },
+    {
+      "finding_id": "C-R7",
+      "source_review": "C",
+      "quoted_finding": "The payment example could yield a short general inference test.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "inference",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "288–292, 624–626, 652–656"
+      ],
+      "defect_evidence": [
+        "The paper does not give the maximum over nonexpanding pairs."
+      ],
+      "refuting_evidence": [
+        "It already gives the logically equivalent test on funded pairs and warns of noncompactness."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "When a funded pair exists, the closed set of nonexpanding pairs is compact. Excluding payments there is necessary and sufficient for growth conditional on payment, with an empty set handled separately.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Useful optional reformulation. Do not convert a conditional observation to a universal claim."
+    },
+    {
+      "finding_id": "EXR-05a",
+      "source_review": "E",
+      "quoted_finding": "The largest commercial gain and political loss need not coincide, but the paper gives no witness.",
+      "type": "logic_or_proof",
+      "severity": "minor",
+      "scientific_dimension": "mechanism",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "288, 624–626, 656, 838"
+      ],
+      "defect_evidence": [
+        "The .70 illustration places both favorable extrema at 21%. The general joint test by itself does not prove different maximizers."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Substitution in the reviewer's example gives 3/1.0011 − 0.0078 < 2.98895 and 3/1.00075 − 0.0085 > 2.98905. The lowest open threshold is 3/1.0005 − 0.001 > 2.98905. For the mandatory root 0.007(1.0015)/3 > 0.002/0.998 and 0.0076(1.0012)/3 < 0.0026/0.9974. The upper bound 0.0076(1.005)/3 < 0.00256 rules out payment there. For the intervening root, 0.993/0.9965 > 0.996 and 0.996(0.0078)/3 > 0.00256 imply payment. The latter root is larger, so the expansion is smaller."
+      ],
+      "reasoning": "The additional possibility is true. The execution reader supplies an independently checkable witness, distinct from an example in the submission.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Support the sentence or restrict the text to the joint test."
+    },
+    {
+      "finding_id": "EXR-05b",
+      "source_review": "E",
+      "quoted_finding": "The wording may suggest separate favorable rows can coexist with no jointly favorable pair.",
+      "type": "scope_or_consistency",
+      "severity": "minor",
+      "scientific_dimension": "inference",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "288, 656"
+      ],
+      "defect_evidence": [
+        "The last sentence about combining favorable extrema could be read as claiming this stronger possibility."
+      ],
+      "refuting_evidence": [
+        "The main text only asserts that maximizers can differ, and the joint test follows directly from financing."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The new witness actually includes a funded expanding pair. It does not prove the stronger interpretation. No rejection of the joint test follows.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Clarify that separate extrema cannot simply be combined into a forecast. Avoid the stronger assertion absent a proof."
+    },
+    {
+      "finding_id": "EXR-06",
+      "source_review": "E",
+      "quoted_finding": "An empirical fixed-base comparison needs comparable customer composition.",
+      "type": "method",
+      "severity": "minor",
+      "scientific_dimension": "identification",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "143–149, 471–484, 553–557, 802–804"
+      ],
+      "defect_evidence": [
+        "The proposal names a predetermined share without specifying how users are kept comparable."
+      ],
+      "refuting_evidence": [
+        "A.1 identifies the customers in a threshold allocation and explains how other compositions affect second demand and losses. No experiment has been run."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "Equal counts need not preserve the loss distribution in an intervention.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Keep a contracted cohort fixed or measure composition and task-specific exposure separately."
+    },
+    {
+      "finding_id": "E4-01a",
+      "source_review": "P",
+      "quoted_finding": "The lead conflates loss of ability with a choice to forgo a concession.",
+      "type": "exposition",
+      "severity": "moderate",
+      "scientific_dimension": "mechanism",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "33, 63–65, 153–162, 845"
+      ],
+      "defect_evidence": [
+        "The leader is said to have lost the ability to extract a concession. Positive effort is still available when the partner is pressed."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [],
+      "reasoning": "The forced comparison at a different share gives 0.1413. At the discretionary open share the model also gives positive effort if pressed, because exposure and conditional enforcement are positive. The number 0.1413 cannot be transferred to that share.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Describe the smaller concession as no longer worth risking sales."
+    },
+    {
+      "finding_id": "E4-01b",
+      "source_review": "P",
+      "quoted_finding": "The abstract's technological advance can suggest improved quality.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "22, 94–102"
+      ],
+      "defect_evidence": [
+        "The opening phrase is broader than a cost reduction."
+      ],
+      "refuting_evidence": [
+        "The next sentence specifies the channel, and the primitives hold quality fixed."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "A cheaper alternative is precise even if training is complete.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Prefer price or access language."
+    },
+    {
+      "finding_id": "E4-02",
+      "source_review": "P",
+      "quoted_finding": "The unit of measurement behind the risk screen is implicit.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "measurement",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "96–102, 133, 471, 620"
+      ],
+      "defect_evidence": [
+        "An individual insurer's answer does not by itself supply a credible market bound."
+      ],
+      "refuting_evidence": [
+        "The model assumes a common forecast and application is prospective."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The threshold is a statement about shared risk for this task under specified costs.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "State the target of elicitation and the evidence needed to bound it."
+    },
+    {
+      "finding_id": "E4-03",
+      "source_review": "P",
+      "quoted_finding": "Table 2 lacks an explicit payment-conditioned inference.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "232, 266–292, 656"
+      ],
+      "defect_evidence": [
+        "A skimmer could use the full-product criterion in the table after observing payment."
+      ],
+      "refuting_evidence": [
+        "The worked example and A.3 correctly restrict to pairs with strict funding."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The minimum on a noncompact funded set need not exist. Direct quantification works.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Add a note stating nonemptiness and growth for every funded pair."
+    },
+    {
+      "finding_id": "E4-04",
+      "source_review": "P",
+      "quoted_finding": "The country comparison leaves the common quantity implicit and calls a hypothetical cutoff actual.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "351–365, 438, 849"
+      ],
+      "defect_evidence": [
+        "Only initial US shares under open discretion are equal. Other country outcomes differ."
+      ],
+      "refuting_evidence": [
+        "The conditional verb at 365 and zero open demands already imply that harm is hypothetical."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "There is scope for a mistaken reading about realized harm.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Name the share and make suspension counterfactual."
+    },
+    {
+      "finding_id": "E4-05",
+      "source_review": "P",
+      "quoted_finding": "The arms examples interrupt the move from incremental concessions to payment.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "presentation",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "37–49, 127, 524, 532"
+      ],
+      "defect_evidence": [
+        "The port example is followed by two further applications before financing returns."
+      ],
+      "refuting_evidence": [
+        "The cited material addresses distinct political examples. No error of attribution has been established."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "This is an optional pacing choice. Retain a clear example of marginal compliance.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Condense only if economy is preferred. Do not automatically remove references."
+    }
+  ],
+  "summary": {
+    "total": 14,
+    "confirmed": 2,
+    "partial": 12,
+    "refuted": 0,
+    "unresolved": 0,
+    "held_decisions": 1
+  },
+  "adjudication": {
+    "verdict": "READY_FOR_IMPLEMENTATION",
+    "checked_at": "2026-12-18T23:12:16-0300",
+    "reasons": [
+      "The contribution is credible but needs a sharper comparison to coercion initiation. The key distinctions survive review. A claim about distinct maximizers needs support and one sentence overstates lost ability. Remaining qualifications concern evidence, conditioning and scope. The commitment benchmark remains an author decision."
+    ]
+  }
+}

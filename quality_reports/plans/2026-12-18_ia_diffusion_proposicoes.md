@@ -2,7 +2,9 @@
 
 ## Estado
 
-Versão de 18/12/2026 incorporada por autorização de Manoel. [PDF de 25 páginas](../../output/pdf/ia_diffusion.pdf) · [Rmd](../../ia_diffusion.Rmd) · [Fontes para reprodução](../../output/ia_diffusion_fontes.zip) · [Diferenças no artigo](2026-12-18_ia_diffusion_proposicoes.diff). A [versão anterior de 22 páginas](../../output/ia_diffusion_fca4074c8ea4/ia_diffusion.pdf), seu Rmd e seu ZIP foram preservados na mesma pasta de arquivo. Sem commit ou envio externo.
+A etapa atual está em [revisão e ressubmissão](2026-12-18_ia_diffusion_ressubmissao.md#estado). Os resultados a seguir registram a versão preservada antes dos ajustes de apresentação.
+
+Versão de 18/12/2026 incorporada por autorização de Manoel. [PDF de 25 páginas](../../output/ia_diffusion_52f14a68037b/ia_diffusion.pdf) · [Rmd](../../output/ia_diffusion_52f14a68037b/ia_diffusion.Rmd) · [Fontes para reprodução](../../output/ia_diffusion_52f14a68037b/ia_diffusion_fontes.zip) · [Diferenças no artigo](2026-12-18_ia_diffusion_proposicoes.diff). A [versão anterior de 22 páginas](../../output/ia_diffusion_fca4074c8ea4/ia_diffusion.pdf), seu Rmd e seu ZIP foram preservados na mesma pasta de arquivo. Sem commit ou envio externo.
 
 ### Decisões
 

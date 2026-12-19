@@ -75,7 +75,7 @@ A figura 3 de [Ruan et al.](https://arxiv.org/html/2405.10938v1#S3) dá motivaç
 
 ## Estado
 
-A versão vigente tem 25 páginas. Ver [Proposição 3 e reorganização do artigo](2026-12-18_ia_diffusion_proposicoes.md#estado) para a prova analítica da reversão do financiamento, o Corolário 1 e o pacote reproduzido.
+A versão vigente tem 28 páginas. Ver [revisão e ressubmissão](2026-12-18_ia_diffusion_ressubmissao.md#estado) para os arquivos e as decisões. A [etapa da Proposição 3](2026-12-18_ia_diffusion_proposicoes.md#estado) documenta a prova analítica da reversão do financiamento e o Corolário 1.
 
 ### Decisão vigente de Manoel em 18/12/2026
 

@@ -45,11 +45,39 @@ reaction_figure <- function(x) {
   segments(1,.23,99,.23,col=rule)
 }
 
+# A magnified view of the same polyline and reference level as panel A.
+# The dark corner marks the start of the ray, not another equilibrium.
+closed_detail <- function(share_pct, valuation, reference, crossing) {
+  left <- 19.56
+  right <- 24.77
+  bottom <- .6011
+  top <- .6121
+  endpoint <- share_pct[1]
+  # Keep the two relevant shares at 15% and 85% of the inset width.
+  sx <- function(n) left + (right-left)*(.15 + .70*(n-endpoint)/(crossing-endpoint))
+  sy <- function(mu) bottom + (top-bottom)*(.31 + .42*(mu-reference)/(max(valuation)-reference))
+  last <- which(share_pct > crossing + .10)[1]
+  stopifnot(is.finite(last), valuation[1] > reference, max(valuation) > valuation[1],
+            all(diff(share_pct) > 0), sx(share_pct[last]) < right,
+            sy(valuation[last]) > bottom, min(valuation[share_pct <= right]) > top)
+  focus <- seq_len(last)
+  rect(left, bottom, right, top, col="white", border=rule, lwd=1.1)
+  segments(left+.10, sy(reference), right-.10, sy(reference), col=rust, lty=2, lwd=1.2)
+  lines(sx(share_pct[focus]), sy(valuation[focus]), col=ink, lwd=1.8)
+  segments(sx(endpoint), sy(valuation[1]), sx(endpoint), top-.0023, col=ink, lwd=1.8)
+  points(sx(endpoint), sy(valuation[1]), pch=16, col=ink, cex=.65)
+  points(sx(crossing), sy(reference), pch=21, col="white", bg=rust, cex=1.1)
+  text((left+right)/2, top-.0011,
+       bquote("Detail:" ~~ L[F] == .(sprintf("%.6f", valuation[1]))), col=ink, cex=.84)
+  text(sx(c(endpoint,crossing)), bottom+.00125,
+       sprintf("%.2f%%", c(endpoint,crossing)), col=grey, cex=.78)
+}
+
 roots_figure <- function(dat) {
-  pdf("figures/ia_duas_curvas.pdf", width=7, height=3.28,
+  pdf("figures/ia_duas_curvas.pdf", width=7, height=3.60,
       pointsize=11, useDingbats=FALSE, family="Helvetica")
   on.exit(dev.off())
-  par(mfrow=c(1,2), mar=c(3.45,3.6,1.95,.85), mgp=c(2.25,.5,0),
+  par(mfrow=c(1,2), mar=c(3.35,4.55,1.95,.55), mgp=c(2.15,.5,0),
       xaxs="i", yaxs="i", las=1, tcl=-.18, col.axis=grey, col.lab=ink, fg=ink)
   for (j in c("F","O")) {
     z <- dat[dat$regime == j, ]
@@ -67,6 +95,7 @@ roots_figure <- function(dat) {
          xlab="Initial US share (%)", ylab="")
     axis(1, if(left) seq(20,27,2) else seq(11,21,2), lwd=0, lwd.ticks=1)
     axis(2,ticks,sprintf("%.3f",ticks),lwd=0,lwd.ticks=1,cex.axis=.9)
+    mtext(expression("Mean valuation" ~ mu), side=2, line=3, las=0, col=ink, cex=.92)
     abline(h=ticks,col=rule,lwd=.75)
     mtext(if(left) "A   Closed weights" else "B   Open weights", side=3,
           line=.55,adj=0,col=ink,font=2)
@@ -81,8 +110,11 @@ roots_figure <- function(dat) {
     hits <- c(X[1][ref>=Y[1]],cross,tail(X,1)[ref<=tail(Y,1)])
     stopifnot(length(hits)==if(left) 1L else 3L)
     points(hits,rep(ref,length(hits)),pch=21,bg=rust,col="white",lwd=1.2,cex=1.2)
+    text(if(left) 26.98 else 19, ref + (if(left) .065 else -.068)*diff(yr),
+         bquote(mu == .(sprintf("%.3f", ref))), col=rust, adj=1, cex=.93)
+    if (left) closed_detail(X, Y, ref, cross)
     label <- if(left) "One equilibrium" else "Three equilibria"
-    text(if(left) 20 else 14, yr[1]+.15*diff(yr), label, col=rust, adj=0, cex=.85, font=2)
+    text(if(left) 20 else 14, yr[1]+.040*diff(yr), label, col=rust, adj=0, cex=.87, font=2)
   }
 }
 reaction_figure(cases)
