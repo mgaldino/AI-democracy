@@ -75,6 +75,8 @@ A figura 3 de [Ruan et al.](https://arxiv.org/html/2405.10938v1#S3) dá motivaç
 
 ## Estado
 
+A versão vigente tem 25 páginas. Ver [Proposição 3 e reorganização do artigo](2026-12-18_ia_diffusion_proposicoes.md#estado) para a prova analítica da reversão do financiamento, o Corolário 1 e o pacote reproduzido.
+
 ### Decisão vigente de Manoel em 18/12/2026
 
 **Atualização expressa de apresentação.** O autor aprovou organizar o artigo por resultados válidos para todo par de continuações, garantias e possibilidades sob multiplicidade e simplificações de previsão sob unicidade, nessa ordem. Isto substitui a prioridade editorial anterior às regiões de adoção única. Mantém-se a decisão de não selecionar nem ponderar equilíbrios. A mesma continuação fechada ancora o contrafactual de regra anterior. Ver [estado da extensão](2026-12-18_ia_diffusion_conjuntos.md#estado).

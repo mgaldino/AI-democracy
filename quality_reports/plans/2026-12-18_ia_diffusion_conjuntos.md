@@ -2,7 +2,11 @@
 
 ## Estado
 
-**Versão atual de 18/12/2026.** [Artigo de 22 páginas](../../output/pdf/ia_diffusion.pdf) · [Fonte](../../ia_diffusion.Rmd) · [Pacote de reprodução](../../output/ia_diffusion_fontes.zip). Após os pareceres, Manoel autorizou o ajuste referente a EC-01. O resumo, a introdução e a explicação da Figura 1 mostram por que a liberdade de Washington para desistir da exigência pode tornar a abertura atraente para Pequim. A simples troca de pagador deixaria implícito o mecanismo. A comparação preserva a mesma referência fechada. Nenhuma mudança no jogo, nos resultados ou nas provas. Não se afirma prioridade na literatura.
+A versão vigente incorpora a prova analítica e dá prioridade à inferência política sob multiplicidade. Ver [artigo de 25 páginas e verificações](2026-12-18_ia_diffusion_proposicoes.md#estado).
+
+### Versão anterior de 22 páginas
+
+**Versão arquivada de 18/12/2026.** [Artigo de 22 páginas](../../output/ia_diffusion_fca4074c8ea4/ia_diffusion.pdf) · [Fonte](../../output/ia_diffusion_fca4074c8ea4/ia_diffusion.Rmd) · [Pacote de reprodução](../../output/ia_diffusion_fca4074c8ea4/ia_diffusion_fontes.zip). Após os pareceres, Manoel autorizou o ajuste referente a EC-01. O resumo, a introdução e a explicação da Figura 1 mostram por que a liberdade de Washington para desistir da exigência pode tornar a abertura atraente para Pequim. A simples troca de pagador deixaria implícito o mecanismo. A comparação preserva a mesma referência fechada. Nenhuma mudança no jogo, nos resultados ou nas provas. Não se afirma prioridade na literatura.
 
 Conferência independente do diff e das páginas 1–14 sem ressalvas. Texto extraído do apêndice idêntico. Os 43 itens do manifesto conferem e a renderização do ZIP em pasta limpa reproduziu o texto do PDF. Não houve reestimação. Para retomar, ler primeiro as pp. 1–3 e o teste de financiamento sob a regra anterior, depois A.3 e A.7. As demais sugestões dos pareceres continuam sem decisão de implementação.
 
