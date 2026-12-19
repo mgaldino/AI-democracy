@@ -1,0 +1,21 @@
+# S05 · A.1–A.3
+
+Checked by fidelidade_final at lines 494–640, pp. 16–20. [Previous reading](../../b31e34bc5502/section_reads/section_05_proofs.md) links to the original by r4proofs. Historical coordinates apply only to those versions. See [hashes](../previous.sha256) and [verification](../revalidation.md).
+
+The endpoint signs and constant-frequency residuals at 533–545 and 579–581 support the new proof in S07. The paid counterexample at 583–585 uses multiple roots. Lines 595–597 compare given margins and 605–618 use fixed sales.
+
+|Claim|Current lines|Evidence|Scope|
+|---|---|---|---|
+|C02|74–86, 183–190, 432, 507–519, 587–593|Δn=h[f(qF)−f(qO)]−d, Π=n[m1+m2(1−q)]. Growth needs qF>2d/(h+d), hence h>d. Profit rises at .62 despite lost buyers.|Common h and fixed margins. L593 further bounds initial share under a risk ceiling.|
+|C04|127–129, 194–206, 624–633|RA=AF−AO=aF(πF−πO)+πO(aF−aO). Beijing pays R iff vRA>C=(1+φ)R. Washington welcomes iff (m1+m2)Δn>VF−VO.|V is the expected positive part of the demand increment net of failure costs. No US veto.|
+|C13|166–179, 210, 381, 446, 549–577|Required survival per share rises, actual ratio weakly falls. N rises strictly in B and falls weakly in λ. Prior rule lowers share. Lower frequency alone fails at .62.|(1−p)/n nonincreasing on each feasible interval. For a continuous density of Z, compare density at m2n with mean density from zero to m2n. The former must be weakly lower. Includes capped effort. No discretionary uniqueness. A density rising strictly from zero up to its mode fails the test below its mode. C25 gives a different sufficient condition.|
+|C14|212–234, 601–622, 831–845|Guarantee iff max EF<BO and SO positive from BO−h through max EF. At each closed root QO≥QF, so lower q requires mass in (TF,TO]. A diffuse electoral law defeats the converse.|No ratio condition. Unchanged decisions at both bases in an expanding pair require multiplicity under both policies. Weak targets allow equality at the target.|
+|C16|168–170, 181, 224–228, 238, 579–581, 831–845|Open residual falls by at least d on overlap. Forecasting 80% after release attracts fewer than 80%. The gain from 80% to 83% survives the closed schedule while 84% to 83% loses.|No ratio condition. Frequency may vary with sales. Imposed decisions need not be optimal at other open shares.|
+|C18|179, 583–585, 734|Concentrated exception costs permit a low closed and high open share under π=1 with RA>C/v. Replicating that pair across countries produces an isolated worldwide gain with no fall in frequency.|Existence for one pair. This example has multiple prior roots and does not require a unimodal density.|
+|C19|162, 212, 238–270, 539–545, 601, 629–633, 919|Take extrema of each outcome itself. RA^−=AF^−−AO^+, RA^+=AF^+−AO^−. Realized loss ≥δ>0 needs RA≥δ and funding. Retention gives zero. A.7's induced demand is unfunded.|Possible actual growth needs payment and growth in one pair. Guarantee requires both universally. After payment check every member of the nonempty, potentially noncompact funded subset.|
+|C23|127, 143–156, 208, 450, 503, 595–597, 749–751|At given n and B, a smaller m2 weakly raises p and weakly reduces D. T may fall. Expansion need not improve profits when margins change. A.2 holds buyer terms and second margins fixed and varies first unit costs, leaving later decisions unchanged. At fixed n a higher open B further raises the loss from suspension. Effort can rise along with p, so the sign of the change in Q is undetermined.|Fixed rates and costs in the baseline. No equilibrium pricing game.|
+|C24|127, 200, 262–270, 297–309, 450, 624–639|Within each rule, at a given pair of forecasts, pay iff vRA + ΔH > (1+φ)R(nF). Sum gains worldwide and count the cost once. Apply the payment filter again using the modified gain.|Buyers’ terms fixed. ΔH concerns other providers only. The developer loses R(nF)>0. No assertion that P3 persists with arbitrary hosting losses. Table 2 still uses fixed R and zero ΔH.|
+
+Nonclaim. The density condition is sufficient for the pairwise result. The guarantee argument does not use it.
+
+Terms follow the [current contract](../argument_contract.md#terminology). No unresolved question or material ambiguity after reconciliation.

@@ -1,0 +1,19 @@
+# AI Diffusion under the Threat of Economic Coercion
+
+## Estado
+
+**Revisão encerrada por decisão de Manoel Galdino em 19/12/2026.** A IA redigiu 100% da versão atual sob a direção do autor. A única pendência é a reescrita integral do artigo pelo autor. Esta decisão diz respeito a `ia_diffusion.Rmd`. O projeto sobre interesses materiais e democracia no mesmo repositório segue separado.
+
+[PDF](../../output/pdf/ia_diffusion.pdf) · [Fonte 1b7adc9af9db](../../ia_diffusion.Rmd) · [Pacote de reprodução](../../output/ia_diffusion_fontes.zip) · [Carta copiável](../ressubmissao/ia_diffusion_deep_review_2026-12-19/ia_diffusion_response_deep_review.md) · [PDF da carta](../../output/pdf/ia_diffusion_response_deep_review.pdf)
+
+### Decisões para a reescrita
+
+- **Organização.** Seis títulos no corpo em lugar de 14. O exemplo abre o argumento, as comparações bilaterais e internacionais de financiamento ficam juntas e os testes empíricos seguem a evidência entre países. Mantidos os enunciados, a ordem dos resultados e as demonstrações integrais no apêndice. Corpo nas pp. 1–14, referências na p. 15 e apêndice nas pp. 16–30. A página nova contém os limites de compressão de margens.
+- **Proposições 1 e 2 e Corolário 1, pp. 6–7, 10 e 23.** Mantêm-se as duas datas, a experiência comum e a comparação entre todos os pares sem selecionar equilíbrios. Uma densidade crescente até a moda pode violar a hipótese da Proposição 1. Um ganho isolado pode decorrer de exceções. A expansão garantida implica mudança nas decisões à base inicial em cada equilíbrio fechado, sem hipótese da razão ou de unicidade. Uma garantia mundial requer garantia em pelo menos um país. Para um ganho mundial isolado, a unicidade da participação aberta sob a regra anterior em cada país basta para obter tanto a inversão nacional quanto a queda de frequência. A.4 demonstra por que seria excessivo exigir a razão nesse caso.
+- **Proposição 3, pp. 9 e 24.** Preços permanecem dados. A.4 recalcula todas as continuações a cada conjunto de termos abertos, com referência fechada comum. O maior benefício para Pequim sob as regras impostas deve permanecer estritamente abaixo do custo e o menor sob discrição, acima. A folga de Washington leva em conta as novas vendas e o novo valor da opção. Na agregação mundial somam-se os benefícios por regra antes de tomar extremos e conta-se a publicação uma vez. O teto de 2/39 vale apenas para aumento isolado do custo unitário inicial no exemplo. Não há percentual universal para cortes que alteram a demanda e a margem na renovação. O limite para dissuasão completa difere do teste de financiamento.
+
+### Verificação e retomada
+
+A [conferência visual](../ressubmissao/ia_diffusion_final_2026-12-19/visual.md) abrangeu as 30 páginas do artigo e as duas da carta. A [revalidação do argumento](../argument_contracts/ia_diffusion/1b7adc9af9db/revalidation.md) conferiu 22 afirmações. O [painel central](../../../../DASHBOARD.md) registra AI Diffusion em entrada própria, com uma única pendência.
+
+Ler o PDF, o [extrato A.1–A.6](../../model/ia_conjuntos_provas.md) e o [registro das decisões do modelo](2026-12-14_preferencias-marginais-e-abertura.md#estado). A [revisão independente](../ressubmissao/ia_diffusion_final_2026-12-19/revisao_independente.md) é algébrica e textual. O [roteiro de verificação](../ressubmissao/ia_diffusion_final_2026-12-19/verificar.sh) compara com a [versão anterior](../../output/ia_diffusion_b31e34bc5502/ia_diffusion.pdf), verifica os [arquivos e hashes](../ressubmissao/ia_diffusion_final_2026-12-19/sha256.txt) e [reproduz o artigo e a carta](../ressubmissao/ia_diffusion_final_2026-12-19/reproducao.md). A Tabela 4 foi preservada, sem reestimação. Ver as diferenças do [artigo](../ressubmissao/ia_diffusion_final_2026-12-19/artigo.diff) e da [carta](../ressubmissao/ia_diffusion_final_2026-12-19/carta.diff). Nenhum envio, publicação ou commit.

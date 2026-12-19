@@ -2,7 +2,7 @@
 
 ## Estado
 
-A versão `b31e34bc5502` de 19/12/2026 incorpora a decisão de Manoel de retirar as demonstrações do corpo e de não economizar texto nas provas. [PDF vigente](../../output/pdf/ia_diffusion.pdf) · [Fonte](../../ia_diffusion.Rmd) · [Pacote de reprodução](../../output/ia_diffusion_fontes.zip) · [Versão anterior](../../output/ia_diffusion_3774ed244a64/ia_diffusion.pdf) · [Diff do artigo](../ressubmissao/ia_diffusion_demonstracoes_2026-12-19/artigo.diff).
+Registro histórico anterior ao [encerramento](2026-12-19_ia_diffusion_encerramento.md#estado). A versão `b31e34bc5502` de 19/12/2026 incorpora a decisão de Manoel de retirar as demonstrações do corpo e de não economizar texto nas provas. [PDF arquivado](../../output/ia_diffusion_b31e34bc5502/ia_diffusion.pdf) · [Fonte](../../output/ia_diffusion_b31e34bc5502/ia_diffusion.Rmd) · [Pacote de reprodução](../../output/ia_diffusion_b31e34bc5502/ia_diffusion_fontes.zip) · [Versão anterior](../../output/ia_diffusion_3774ed244a64/ia_diffusion.pdf) · [Diff do artigo](../ressubmissao/ia_diffusion_demonstracoes_2026-12-19/artigo.diff).
 
 O corpo ocupa as pp. 1–14, as referências a p. 15 e as demonstrações as pp. 16–29. Antes eram 16, 1 e 12 páginas. A [contagem no fonte](../ressubmissao/ia_diffusion_demonstracoes_2026-12-19/reproducao.md) passou de 7.628 a 6.963 no corpo e de 5.456 a 6.481 no apêndice. Inclui notação e marcação. O texto total cresceu de 13.430 a 13.790. Não houve compressão tipográfica nem transferência para um suplemento.
 

@@ -75,7 +75,7 @@ A figura 3 de [Ruan et al.](https://arxiv.org/html/2405.10938v1#S3) dá motivaç
 
 ## Estado
 
-A versão vigente tem 14 páginas de texto, uma de referências e 14 de demonstrações. Ler [cortes no corpo e demonstrações integrais no apêndice](2026-12-19_ia_diffusion_demonstracoes.md#estado). A [revisão do Deep Review](2026-12-19_ia_diffusion_deep_review.md#estado), os [ajustes posteriores ao parecer formal](2026-12-19_ia_diffusion_pos_parecer.md#estado) e a [ressubmissão formal de 19/12](2026-12-19_ia_diffusion_ressubmissao_formal.md#estado) documentam versões anteriores. A [Proposição 3 ampliada](2026-12-19_ia_diffusion_p3_regra_fechada.md#estado) incorpora retenção sob toda a função fechada de decisões, com prova em A.4.
+**Revisão encerrada em 19/12/2026.** Ler primeiro o [estado final de AI Diffusion](2026-12-19_ia_diffusion_encerramento.md#estado). O autor dirigiu a elaboração do artigo e a IA redigiu 100% do texto atual. Resta apenas a reescrita integral pelo autor. O PDF tem 14 páginas de corpo, uma de referências e 15 de apêndice. Os [cortes e a transferência das demonstrações](2026-12-19_ia_diffusion_demonstracoes.md#estado) precedem os últimos ajustes. A [revisão do Deep Review](2026-12-19_ia_diffusion_deep_review.md#estado), os [ajustes posteriores ao parecer formal](2026-12-19_ia_diffusion_pos_parecer.md#estado) e a [ressubmissão formal de 19/12](2026-12-19_ia_diffusion_ressubmissao_formal.md#estado) documentam versões anteriores. A [Proposição 3 ampliada](2026-12-19_ia_diffusion_p3_regra_fechada.md#estado) incorpora retenção sob toda a função fechada de decisões, com prova em A.4.
 
 ### Decisão vigente de Manoel em 18/12/2026
 

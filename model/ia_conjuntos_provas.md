@@ -231,7 +231,7 @@ Possibility reverses the superscripts, keeping the inequality direction. The ext
 
 Under Proposition 1 each fixed closed vector implies strictly lower prior shares in every market. A worldwide gain under discretion therefore requires a national sign reversal and a strict drop in demand frequency there, for any discretionary pair of vectors. This compares shares given release. Even without the ratio restriction, a positive weighted sum of $n_{Oi}^- - n_{Fi}^+$ requires at least one strictly positive term.
 
-Without the ratio restriction, suppose instead that shares are unique under each rule. For each country fix $\lambda_i=\pi_{Fi}(n_{Fi})$. Its closed share solves the constant-frequency problem at $\lambda_i$. Even if other closed shares solve that imposed problem, A.2 places its smallest open solution strictly below its smallest closed solution. Uniqueness under the prior rule makes that open solution the only one. Thus every country loses customers under the prior rule. If the weighted gain under discretion is positive, at least one country's effect changes sign. This reasoning does not compare frequencies at different shares.
+Without the ratio restriction, fix a closed vector and let $\lambda_i=\pi_{Fi}(n_{Fi})$. Since $n_{Fi}$ solves the constant-frequency problem at $\lambda_i$, A.2 puts the smallest open solution strictly below $n_{Fi}$. If it is unique in each country, all lose customers under the prior rule. A worldwide gain under discretion then reverses the sign somewhere. In any gaining country $n_{Oi}>n_{Fi}$ lies above the unique prior root. Continuity and the right endpoint sign imply $S_{Oi}^{\lambda_i}(n_{Oi})<0=S_{Oi}(n_{Oi})$. Since the residual weakly decreases in demand frequency, $\pi_{Oi}(n_{Oi})<\lambda_i$. With multiple prior roots, A.2's funded example can be repeated across countries to give a worldwide gain with no drop in frequency or change of rule.
 
 For given continuations, the reversal from retention under the prior rule to payment under discretion and Washington's preference under discretion have the respective tests
 $$
@@ -243,6 +243,31 @@ $$
 The first applies the bilateral payment rule to the sum of benefits. The second sums $U_{Oi}-U_{Fi}$ from A.3. Equal country masses give each national term the same weight.
 
 For opposite national effects, add a second country to the construction in Proposition 3 with $\mu_2=0.02$ and the same election. There $\beta_2\le0.03$. Both thresholds decrease to minima above $0.03$, since $T_F(B_F)=0.4125/0.525-0.55>0.03$ and $T_O(B_O)>0.28$. Ordinary service prevails. The American share falls from $0.55$ to $0.52$ while it rises from $0.50$ to $0.52$ in the first country. The second contributes zero alignment under either policy, so Beijing still pays for release under discretion.
+
+\newpage
+
+**How much margin compression can the two governments tolerate?** Keep closed terms fixed. After release let US margins be $m_t-\kappa_t>0$ on dates $t=1,2$, with $\kappa_t\ge0$. Let $B$ denote the revised $B_O$, common to both dates, with $h<B<B_F$. Use the same terms under all three rules. For example, a price cut of $x$ on each date at unchanged unit costs gives $\kappa_1=\kappa_2=x$ and $B=B_O+x$.
+
+Write $s=(\kappa_1,\kappa_2,B)$ and $s_0=(0,0,B_O)$. At each $s$, use $(m_2-\kappa_2)n$ for open exceptions and $B$ for the partner's loss and buyers' choices. Keep the continuity assumption on $p$. At fixed $n$, raising $B$ increases $\mathcal L_O$ by $n$ times the increase in $B$. Together with A.2 this weakly raises $a_O$ and weakly lowers $T_O$. Since both $p$ and $a_O$ can rise, $p(1-a_O)$ need not fall. Recompute all open roots, imposing only the demand decision under $P$ and $S$.
+
+Let $L(s)=\max b^*$ and $H(s)=\min b^D$ over the resulting quadruples. Beijing's strict reversal holds for all quadruples exactly when
+$$
+L(s)-L(s_0)<C-L(s_0),\qquad H(s_0)-H(s)<H(s_0)-C .
+$$
+Indeed these inequalities rearrange to $L(s)<C<H(s)$. The first bounds the increase in the largest benefit under either imposed rule. The second bounds the loss in the smallest benefit under discretion. At equality on the left Beijing still retains in the binding comparison but loses its strict preference.
+
+For each discretionary pair, Washington loses $(\kappa_1+\kappa_2)n_O$ relative to valuing the new customer base at the old margins, holding the new option value fixed. Subtracting $U_F$ and dividing by $n_O>0$ gives the exact condition for a strict preference across all pairs,
+$$
+\kappa_1+\kappa_2 <
+\min_{n_F,n_O}\frac{(m_1+m_2)(n_O-n_F)+V_O-V_F}{n_O}.
+$$
+Here $n_O$ and $V_O$ incorporate the new terms. For all of Proposition 3 also check $\min E_O>\max E_F$. Lower alignment follows from $H(s)>C$. For worldwide release sum benefits by rule before taking extrema and count $C$ once. For common cuts sum the numerator and denominator separately across countries before minimizing over vectors.
+
+In the construction $A_F-C/v=2/3-2/5=4/15$. Thus both imposed rules must keep expected alignment strictly above $4/15$ at every root and discretion must keep it strictly below. With only a first-period cost increase, roots and option values stay fixed, so Washington's ceiling is $(2/75)/0.52=2/39$. For the equal price cut $0\le x<0.03$, $p=1$ still holds and $T_O$ still decreases since its derivative is $(1-x)[c/(2(B+h-n/2)^2)-1]<0$. Hence all administrations forgo demands at every open forecast exactly when
+$$
+(1-x)\left[\frac{0.4125}{0.51+x/2}-0.52-x\right]\ge 0.28.
+$$
+Substitute $n=B$ in $T_O$ and compare with $\max\beta$. This bound tests complete deterrence. The financing test allows demands as long as expected alignment stays below $4/15$ under discretion and above it under both imposed rules.
 
 \newpage
 
