@@ -1,0 +1,108 @@
+AI Diffusion under the Threat of Economic Coercion                 Nota ao autor   19 de dezembro de 2026
+
+
+
+Onde encurtar o artigo
+Eu começaria pelas páginas 11 a 14. Na página 10, o leitor já entendeu por que a liberdade
+de Washington para rever uma exigência pode levar Pequim a financiar um concorrente. Em
+seguida, o artigo traz outra descoberta importante. Uma só publicação pode produzir efeitos
+comerciais opostos em dois países. Antes de chegar às implicações observáveis, porém, o leitor
+precisa acompanhar uma sequência de testes, limiares e casos especiais. É aí que a pergunta
+política perde espaço.
+Minha proposta é manter no corpo o que muda a interpretação de um resultado. Quando uma
+passagem apenas ensina a calculá-lo, vale recorrer à demonstração que já está no apêndice.
+
+1. Dar uma função a cada apresentação do mesmo resultado                                   pp. 10, 13 e 25
+A primeira venda. Na p. 10, a desigualdade mostra por que Washington pode preferir a abertura
+mesmo perdendo influência. Na p. 13, o texto resolve a mesma desigualdade para o valor médio
+do alinhamento, µ. A.5 faz essa conta mais uma vez. Manteria a desigualdade na p. 10, a fórmula
+do limiar em A.5 e o exemplo na p. 13. O exemplo responde a uma dúvida substantiva. Ignorar
+a primeira margem muda até o sinal do ganho americano.
+Uma redação possível para a p. 13, sem alterar o fonte
+
+      At µ = 0.63, counting only the margin at risk would give Washington a loss of 0.00452 from
+      release. Counting the first sale as well turns that loss into a gain of 0.00534. Appendix A.5
+      derives the valuation at which Washington is indifferent.
+
+
+Magnitude da perda de influência. Na p. 13, conservaria a condição sob a qual a dissuasão
+completa atinge a perda máxima e a ressalva de que outros equilíbrios podem coexistir. Abrevi-
+aria a nova enumeração dos resultados em 0,62 e 0,80. A Tabela 1 já mostra se Pequim paga em
+cada caso. A.7 permite conferir as contas.
+
+2. Mostrar por que dois países chegam aos mesmos 25%                                       pp. 11–12 e 29
+Com abertura e discricionariedade, 25% das firmas de cada país compram o serviço americano.
+Em A, a participação cai de 29% para 25%. Em B, sobe de 17,95% para 25%. A fotografia final
+apaga o sinal da mudança. Esse exemplo faz a ligação com os limites dos dados internacionais.
+Preservaria o custo mundial pago uma vez, a condição da Proposição 1 para comparar frequên-
+cias e a distinção entre abertura hipotética e financiada. Em seguida, resumiria em prosa a soma
+dos ganhos por regra. A.4 já formaliza a agregação. Deixaria em A.7 a fração crítica de 63,80%
+e os ganhos dos dois governos. Manteria na p. 12 o resultado mais revelador. Em B, aumenta a
+perda agregada que um corte causaria, embora Washington perca influência.
+
+3. Limitar o que a unicidade precisa ensinar                                                          p. 14
+Preservaria o teste na base original e a diferença entre comparar decisões com a mesma clientela
+e comparar as duas clientelas de equilíbrio. Basta então lembrar que o teste pode falhar a 80%
+mesmo existindo um equilíbrio a 83%. A restrição de densidade eleitoral e o caso das três faixas
+já estão em A.5. Esse caso exige curvas estritamente crescentes, enquanto as duas curvas da
+Figura 3 têm máximos interiores.
+
+
+
+
+Propostas para discussão   Manuscrito preservado                                                         1
+AI Diffusion under the Threat of Economic Coercion                    Nota ao autor   19 de dezembro de 2026
+
+
+
+O que cortaria depois
+4. Encurtar a exposição de dois testes                                                       pp. 7–8 e 20–21
+Na p. 7, manteria a decomposição da influência entre a frequência das exigências e o tamanho
+da concessão. A condição para atingir uma perda arbitrária δ pode ficar em A.3, inclusive o caso
+em que a concessão sob abertura é zero. Preservaria a frase sobre a abertura poder induzir uma
+nova exigência.
+Na p. 8, manteria a condição de expansão estrita e a advertência de que uma única tangência
+pode invalidar a garantia. A versão para um ganho mínimo z > 0 fica em A.3. A conta distin-
+gue uma raiz exatamente na meta de uma raiz que impede expansão estrita. Cortá-la dos dois
+lugares perderia essa distinção.
+
+5. Retirar repetições do apêndice                                                         pp. 18, 20–21 e 27
+A.6 primeiro. A p. 15 já deduz o efeito de −d e explicita as hipóteses. Incorporaria ali a ressalva
+sobre mudanças distintas nas crenças dos grupos e eliminaria A.6 como seção separada. Se a
+carta acompanhar uma versão assim alterada, atualizar a remissão à prova, a numeração de A.7,
+o extrato de provas e as instruções de replicação.
+A.1 depois. Abriria a prova com a vantagem corrente g = Bj − x, a distribuição dos tipos, o
+ganho de experiência e os pressupostos necessários à comparação intertemporal. A descrição
+das oito unidades comuns, a fração da nona e a cronologia já estão no modelo e na Figura 2.
+Preservaria os valores de continuação para todos os tipos, a composição dos compradores fora
+da trajetória e a construção de cada par de equilíbrios.
+A.3 por último. Usaria uma vez o argumento dos extremos atingíveis para justificar as linhas
+da Tabela 2. Permanecem explícitos o pagamento mínimo, o empate, v = 0, a ausência de perda
+realizada sem pagamento e a exigência de que financiamento e expansão ocorram no mesmo
+par. O conjunto de pares pagantes pode não ser compacto. Cortar essa ressalva convidaria a
+aplicar um teste de extremos onde ele pode falhar.
+
+Quanto texto está em discussão?                                                         Versão de 29 páginas
+
+
+Trechos do fonte                                                       Linhas                Extensão atual
+Agregação e exemplo internacional                                 335–341, 366                     139 + 70
+Magnitude e primeira venda                                    413–417, 419–423                     159 + 88
+Densidade eleitoral e três faixas                                      435–437                          126
+Testes no corpo                                               210–214, 250–254                      51 + 58
+Apêndices A.1, A.3 e A.6                             552–554, 656–665, 843–845              186 + 222 + 112
+
+
+Tabela 1. Extensão dos blocos antes de qualquer edição. A contagem por espaços inclui fórmulas e mar-
+cação. Parte de cada bloco deve permanecer. Os números não estimam a economia líquida.
+Onde eu pararia. Preservaria a seguradora brasileira, a sequência 80%, 83% e 84%, a prova de
+A.4 e as qualificações da Tabela 4. Transferir A.7 para um suplemento retiraria duas páginas
+do arquivo principal sem encurtar a leitura completa. A primeira meta seria tentar acomodar a
+conclusão na p. 15. Há quebras manuais, inclusive antes da conclusão. Só uma nova compilação
+após a decisão do autor poderá confirmar o ganho em páginas.
+
+
+
+
+Propostas para discussão   Manuscrito preservado                                                          2
+
