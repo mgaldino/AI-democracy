@@ -1,0 +1,298 @@
+### A.1. Buyer choice, continuation and equilibrium
+
+A unit mass of firms has permanent types $x$ uniform on $[0,1]$. The US and Chinese technologies cover nested sets of nine and eight units of work. A firm needs $9-x$ in each period and saves one per unit covered. The US price premium net of all costs is $1-B_j$ for access regime $j=F,O$. Thus the current advantage is $g=B_j-x$. Release only improves the Chinese offer, with $0<h<B_O<B_F<1$, $d=B_F-B_O$. In either regime repeating either supplier adds $h$ in period two. Switching is free and immediate. Evaluate both dates with equal weight. US margins per customer are $m_1,m_2>0$ independent of policy. The first service is delivered before any cutoff. Chinese service remains available.
+
+Beijing first decides whether to offer payment for release and the developer accepts or refuses. Firms observe the access regime and simultaneously choose their first supplier before the election. Service is delivered and the first margins earned. The election publicly reveals $\beta$. Washington chooses whether to demand alignment, the partner responds and certification, if required, follows. Only failure brings the exception decision. Firms observe access before freely choosing their second supplier.
+
+Normalize the Chinese payoff without experience to zero. If access continues, the second-period values for US and Chinese starters are respectively $\max(g+h,0)$ and $\max(g,h)$. Under a US cutoff they are $0$ and $h$. A firm takes the probability $q$ of a cutoff as given. The difference between starting with the US and China is
+$$
+g+(1-q)[\max(g+h,0)-\max(g,h)]-qh.
+$$
+For $g>h$ it equals $g+(1-2q)h>0$, for $g<-h$ it equals $g-h<0$, and in between it equals $(2-q)g-qh$. The marginal type satisfies $g=h f(q)$ where $f(q)=q/(2-q)$. Hence $n=B_j-h f(q)$ in $I_j=[B_j-h,B_j]$. Even a certain cutoff leaves the first service and sacrifices the experience a Chinese start would have earned.
+
+On any such threshold allocation, US starters have $g\ge0$ and Chinese starters have $g\le h$. Up to null ties all repeat with access. Losing access therefore costs the partner
+$$
+\mathcal L_j(n)=\int_0^n (B_j-x+h)\,dx=n(B_j+h)-n^2/2 .
+$$
+The public history records the share. For unexpected shares, assign the lowest $n$ types to US starts. For any composition use the same continuation maxima to calculate the mass $n_2$ that would use US service with access and the total loss from a cutoff. In the decisions below use $m_2n_2$ as the margin at risk and the corresponding loss. No individual deviation changes the share. On $I_j$ under these beliefs $n_2=n$.
+
+A mean-zero shock $\varepsilon$ with continuous CDF $G$ reveals $\beta=\mu+\varepsilon\ge0$. The independent domestic cost of an exception $Z\ge0$ is learned only after failure. Under ordinary service the partner minimizes $ca^2/2$ at zero, $c>0$. Under certification the partner chooses $a\in[0,1]$, additional alignment, and fails with probability $1-a$. Washington values alignment at $\beta a$ and receives both US margins on service actually delivered. After failure an exception costs $Z$, suspension sacrifices $m_2 n$. Washington grants the exception at equality. Define
+$$
+p(n)=\Pr(Z>m_2n),\quad D(n)=\mathbb E\min(Z,m_2n),\quad
+a_j(n)=\min\{1,p(n)\mathcal L_j(n)/c\}.
+$$
+The last expression uniquely minimizes $ca^2/2+(1-a)p\mathcal L_j$. Comparing certification with ordinary service gives the increment $\beta a_j-(1-a_j)D$. Demand alignment only for a positive increment. Hence
+$$
+T_j=D(1-a_j)/a_j,\quad \pi_j=1-G(T_j-\mu),\quad
+Q_j=p(1-a_j),\quad q_j=\pi_jQ_j,\quad A_j=\pi_j a_j.
+$$
+Use $T_j=\infty$ at $a_j=0$. At $a_j=1$ a demand involves no suspension. $A_j$ is expected additional alignment. Assume $p$ continuous on the feasible intervals. Since $D$ is Lipschitz and $q_j\le p$, the residual
+$$
+S_j(n)=B_j-h f(q_j(n))-n
+$$
+is continuous even where $p=0$. It is nonnegative on the left endpoint and nonpositive on the right. Its zeros are necessary by buyer optimality and sufficient by the continuation strategies just constructed. With one zero its sign is strictly positive below and strictly negative above that zero. This argument also applies to an imposed continuous demand probability. Unless an argument is shown, evaluate each variable at its own policy's root.
+
+**Attainability.** At fixed $\mu$ write $E_j=\{n\in I_j:S_j(n)=0\}$. This nonempty closed subset of a compact interval is compact. The functions $\mathcal L_j,a_j,q_j$ are continuous. So are $A_j$ and $\pi_j$. In fact, where $p=0$, $A_j\le a_j$ tends to zero, and if $\Pr(Z>0)>0$ then $D(n)>0$ for $n>0$, so $T_j$ tends to infinity as $a_j$ tends to zero. If $Z=0$ almost surely then $\pi_j=0$ everywhere. Moreover,
+$$
+V_j(n)=\mathbb E[(\beta a_j(n)-(1-a_j(n))D(n))_+]
+$$
+is continuous by dominated convergence with integrable bound $\beta$ and is at most $\mu a_j(n)$. Profits and government values are continuous as well. For each continuous outcome $X_j$ denote its attained extrema on $E_j$ by $X_j^-,X_j^+$. These need not occur at the smallest or largest share.
+
+Choose any pair in $E_F\times E_O$. Use the specified closed continuation after no offer and after any rejected offer, and the specified open continuation after every accepted offer. Complete play by A.1 and the optimal financing decision below. No forecast depends on the payment within an access regime. Every such pair therefore supports the associated optimal choice. A counterfactual share in an unreached continuation need not be observed. We attach no probabilities to pairs.
+
+### A.2. Proposition 1 and its limits
+
+**Constant frequency.** Let $p$ be continuous and nonincreasing. Assume in addition that $(1-p(n))/n$ is nonincreasing on each feasible interval under comparison. A unit second margin and $Z$ uniform on $[0,1]$ give $p(n)=1-n$ and a constant ratio. For a fixed demand probability $\lambda\in[0,1]$ independent of the forecast, buyer types and $Z$, put
+$$
+a_B(n)=\min\{1,p(n)n(B+h-n/2)/c\},\qquad q=\lambda p(n)[1-a_B(n)].
+$$
+A.1 gives existence. Inverting demand gives $q=2(B-n)/(B+h-n)$. Divide the required and actual probabilities of uninterrupted service by $n$. The fixed point is equivalent to $P_B^{\rm req}(n)=P_{B,\lambda}^{\rm act}(n)$, where
+$$
+\begin{aligned}
+P_B^{\rm req}(n)&=\frac{1-(B-h)/n}{B+h-n},\\
+P_{B,\lambda}^{\rm act}(n)&=\frac{1-\lambda p(n)[1-a_B(n)]}{n}\\
+&=\min\left\{\frac1n,\frac{1-\lambda}{n}
++\lambda\frac{1-p(n)}{n}+\frac{\lambda p(n)^2(B+h-n/2)}{c}\right\}.
+\end{aligned}
+$$
+All denominators are positive on $I_B=[B-h,B]$. The minimum implements the alignment cap, including $a_B=1$ on any number of subintervals. The numerator of $P_B^{\rm req}$ is nonnegative and strictly increasing and its denominator strictly decreases. Both entries of the minimum are nonincreasing by the ratio assumption and the monotonicity of $p$ and $B+h-n/2$. Thus $P_B^{\rm req}-P_{B,\lambda}^{\rm act}$ strictly increases. There is exactly one zero $N(B,\lambda)$, even for $\lambda=0,1$ or an endpoint solution.
+
+At fixed $\lambda$ let $B_2>B_1$. If $N(B_1,\lambda)<B_2-h$, the second share is strictly larger. Otherwise the first root is in both intervals since it is at most $B_1<B_2$. There $P_B^{\rm req}$ falls strictly with $B$ and $P_{B,\lambda}^{\rm act}$ rises weakly. Hence the new difference is strictly negative and its zero strictly higher. At fixed $B,n$, $P_{B,\lambda}^{\rm act}$ is weakly decreasing in $\lambda$, even at saturation. The zero therefore moves weakly left.
+
+Take any two discretionary equilibria. Atomistic buyers treat the base as given. Replacing the decision by its frequency at the root preserves the adoption equation at that point. Hence if $\pi_O(n_O)\ge\pi_F(n_F)$,
+$$
+n_O=N(B_O,\pi_O)\le N(B_O,\pi_F)<N(B_F,\pi_F)=n_F .
+$$
+This proves necessity without ordering the discretionary roots within either regime. Insufficiency follows at $\mu=0.62$ in Table 1.
+
+**A common rule depending on the share.** Drop the ratio assumption. For a common continuous rule $\pi(n)$ let $S_j^\pi=B_j-hf(\pi Q_j)-n$ and $E_j^\pi$ be its zero set on $I_j$. On the overlap $\mathcal L_F-\mathcal L_O=nd>0$ implies $Q_O\ge Q_F$ and $S_O^\pi\le S_F^\pi-d$.
+
+Any closed extremum above $B_O$ exceeds every open root. Otherwise it lies in the overlap. At $\min E_F^\pi$ the open residual is then strictly negative, so the left endpoint sign gives a smaller open root. At and above $\max E_F^\pi$ in the overlap the closed residual is nonpositive, so the open residual is strictly negative throughout. Thus $\min E_O^\pi<\min E_F^\pi$ and $\max E_O^\pi<\max E_F^\pi$. This orders corresponding extrema without ordering every pair.
+
+**A funded gain through exceptions.** Outside the ratio restriction, set $m_1=m_2=c=v=1$, $R=0.02$, $\phi=0$, $(B_F,B_O,h)=(0.32,0.30,0.20)$ and $\beta$ uniform on $[25,26]$. With probability $0.7$ draw $Z$ uniformly on $[0.20,0.22]$ and otherwise set $Z=1$. Across that band $p$ falls continuously from one to $0.3$ and $(1-p)/n$ rises. On both feasible intervals $\mathcal L_j\ge0.045$, $a_j\ge0.0135$ and $D\le0.32$. Thus $T_j<25$ and every administration demands alignment.
+
+In F, $q_F(0.12)<1$ and $q_F(0.20)=0.916$, so $S_F(0.12)>0>S_F(0.20)$. In O, $q_O(0.22)\le0.30$ and $q_O(0.30)>0$, so $S_O(0.22)>0>S_O(0.30)$. Choose one root in each bracket. Then $A_F\ge\mathcal L_F(0.12)=0.0552$ and $A_O\le0.3\mathcal L_O(0.30)=0.0315$. Beijing pays since $R_A>C/v=0.02$. More frequent exceptions after failure sustain expansion in this pair. The common rule $\pi\equiv1$ precludes a guarantee.
+
+**Size of the gain.** For every pair, with $f(q)=q/(2-q)$,
+$$
+\Delta n=h[f(q_F)-f(q_O)]-d,\qquad \Pi_j=n_j[m_1+m_2(1-q_j)].
+$$
+Expansion implies lower risk and higher profit, and requires $q_F>2d/(h+d)$. If $q_F\le\bar q\in(0,1]$ and $\Delta n\ge z>0$, put $k=(2-\bar q)/\bar q$. Then $t=B_F-n_F=h f(q_F)\ge d+z$, so $h\ge kt\ge k(d+z)$ and $d+z<1/k$. Since $h<B_O=n_F+t-d$, we obtain $n_F>h-t+d\ge(k-1)z+kd$.
+
+### A.3. Proposition 2 and the tests in Table 2
+
+**Commercial effects.** By A.1, for continuous outcomes the extrema of $X_O-X_F$ are $X_O^--X_F^+$ and $X_O^+-X_F^-$. They are attainable but intermediate differences may be absent. Imposing publication in every pair, strict expansion is guaranteed iff $n_O^->n_F^+$ and possible iff $n_O^+>n_F^-$. A positive effect depends on expectations exactly when it is possible and not guaranteed, including ties in the other pairs.
+
+Guaranteed strict expansion is equivalent to $n_F^+<B_O$ and $S_O>0$ everywhere on $[B_O-h,n_F^+]$. Indeed $n_F^+\ge B_F-h>B_O-h$, and before the first open root the continuous residual is strictly positive by its left endpoint sign. Conversely positivity on that entire interval rules out every root there, including a tangency. For a weak target $z>0$, require $n_F^++z\le B_O$ and strict positivity on $[B_O-h,n_F^++z)$. A root at $n_F^++z$ is allowed.
+
+**A change in incentives at the original share.** Under guaranteed expansion, every $n\in E_F$ lies in the interval just tested. Hence
+$$
+0<S_O(n)-S_F(n)=h[f(q_F(n))-f(q_O(n))]-d.
+$$
+Since $f$ increases strictly, $q_F(n)>q_O(n)$. But $\mathcal L_F(n)-\mathcal L_O(n)=nd>0$, so $Q_O(n)\ge Q_F(n)$. Thus $\pi_O(n)<\pi_F(n)$. In fact $q_F(n)>0$ implies $p(n)>0$ and $a_F(n)<1$, so $0<a_O(n)<a_F(n)$. The electoral interval $T_F(n)<\beta\le T_O(n)$ has strictly positive probability at every closed root. This proves necessity in Proposition 2.
+
+**Either base in a single pair.** Suppose $n_F<n_O$. Both shares lie in the overlap since $B_O-h<B_F-h\le n_F<n_O\le B_O<B_F$. By the endpoint signs in A.1,
+$$
+\begin{aligned}
+n_F<\min E_O &\implies S_O(n_F)>0=S_F(n_F),\\
+n_O>\max E_F &\implies S_O(n_O)=0>S_F(n_O).
+\end{aligned}
+$$
+The preceding argument gives $\pi_O<\pi_F$ at the corresponding base in each case. If decisions stay unchanged at both bases, $\min E_O\le n_F<n_O\le\max E_F$, requiring multiplicity under both policies. Neither implication uses Proposition 1.
+
+**Why the converse fails.** Take $m_2=1$, $Z=2$ almost surely and $c>\mathcal L_F(B_F)$. Then $p=1$, $D=n$, $0<a_F<1$ and Proposition 1 gives a unique forced share $r_F<B_F$. Choose $\max\{h,r_F\}<B_O<B_F$. For $\beta$ uniform on $[0,H]$ as $H$ grows, $\pi_F$ converges uniformly to one since $T_F$ is bounded. All closed roots approach $r_F$ by compactness and uniqueness of the limiting root. Hence for large finite $H$ they all lie below $B_O$.
+
+On the overlap $0<T_F<T_O<H$ for large $H$, so the frequency falls strictly everywhere there. Yet both frequencies approach one uniformly. Since $Q_O\ge Q_F$, the limiting difference $S_O-S_F$ is at most $-d$ throughout the overlap. For large finite $H$ the open residual is therefore negative at every closed root, ruling out guaranteed expansion. A.5 proves the remaining claim of Proposition 2 for an expanding pair.
+
+**Political effects.** In each pair,
+$$
+R_A=A_F-A_O=a_F(\pi_F-\pi_O)+\pi_O(a_F-a_O),\qquad
+\pi_F-\pi_O=G(T_O-\mu)-G(T_F-\mu).
+$$
+For $\delta\in[0,1]$, $R_A\ge\delta$ iff $A_F\ge\delta$ and, if $a_O>0$, $\pi_O\le(A_F-\delta)/a_O$. The developer forgoes foreign exclusivity income $R>0$ and accepts $\tau\ge R$. Domestic transfers cancel and raising funds costs $\phi\tau$. With the tie rules the cheapest accepted payment $\tau=R$ is optimal among successful offers. Beijing releases iff $vR_A>C=(1+\phi)R$ and otherwise retains.
+
+Write $R_A^-=A_F^--A_O^+$ and $R_A^+=A_F^+-A_O^-$. These are exactly the extrema of $R_A$. Therefore Beijing always publishes iff $vR_A^->C$, never publishes iff $vR_A^+\le C$ and its choice depends on expectations iff $vR_A^-\le C<vR_A^+$. This includes $v=0$. Actual loss relative to retention equals $R_A$ on funded pairs and zero elsewhere. For $\delta>0$, a realized loss of at least $\delta$ is guaranteed iff $R_A^-\ge\delta$ and $vR_A^->C$. Possibility uses the same two tests with $R_A^+$.
+
+Ordinary service yields both margins and the option value $V_j$ in A.1 already deducts expected costs of failure. Thus $U_j=(m_1+m_2)n_j+V_j$. Washington strictly prefers release in all pairs iff $U_O^->U_F^+$ and in some pair iff $U_O^+>U_F^-$. These tests compare policies regardless of funding. Observing payment restricts attention to pairs with $vR_A>C$. This set need not be compact. To infer expansion, check directly that this set is nonempty and $n_O>n_F$ for every member. Actual expansion relative to retention is possible iff both inequalities hold in the same pair and guaranteed iff both hold in every pair.
+
+### A.4. Proposition 3 and Corollary 1
+
+**Three rules for demands.** Fix $n_F\in E_F$. Under the prior rule let $u\in E_O^{\pi_F(n_F)}$ be an open share at the constant demand frequency $\pi_F(n_F)$. Under the closed schedule let $w\in E_O^\pi$ with $\pi(n)=\pi_F(\max\{n,B_F-h\})$ on $I_O$. For each election only the decision to demand alignment is imposed. The partner chooses effort and Washington decides on exceptions optimally under open weights. Under discretion let $n_O\in E_O$. Beijing's gross benefits from release are
+$$
+\begin{aligned}
+b^P(n_F,u)&=v[A_F(n_F)-\pi_F(n_F)a_O(u)],\\
+b^S(n_F,w)&=v[A_F(n_F)-\pi(w)a_O(w)],\\
+b^D(n_F,n_O)&=v[A_F(n_F)-A_O(n_O)].
+\end{aligned}
+$$
+Each $n_F$ admits all three kinds of open continuation by A.1. The quadruples $(n_F,u,w,n_O)$ form a compact set since the residuals are continuous, including jointly in $n_F,u$ under the prior rule. Holding $n_F$ fixed, the three open shares can be chosen independently. Beijing retains in a tie.
+
+For either imposed rule $k=P,S$, discretion induces release otherwise withheld iff $b^k\le C<b^D$. For reversal against both rules replace $b^k$ by $b^*=\max\{b^P,b^S\}$. Thus reversal against both is guaranteed iff $\max b^*\le C<\min b^D$ over feasible quadruples. It is possible iff at some common $n_F$,
+$$
+\max\{\min_u b^P(n_F,u),\min_w b^S(n_F,w)\}\le C<\max_{n_O} b^D(n_F,n_O).
+$$
+Dropping either term inside the maximum gives the corresponding test for one imposed rule.
+
+**Proof of Proposition 3.** I first construct a market where release eliminates demands under discretion. I bound the concession that survives when Washington can still respond to sales along the closed schedule. Finally I allow all primitives to vary and check every admissible continuation.
+
+*Construction.* Set $Z=2$ almost surely, $m_1=m_2=1$ and
+$$
+\begin{gathered}
+(h,B_F,B_O,c)=(0.25,0.55,0.52,0.4125),\qquad
+\mu=0.27,\quad \varepsilon\sim U[-0.01,0.01],\\
+(v,R,\phi)=(0.30,0.10,0.20).
+\end{gathered}
+$$
+Thus $C/v=0.40$. Each failure ends in suspension since $m_2n<2$. Hence $p=1$, $D=n$ and $(1-p)/n=0$. Proposition 1 gives a unique share $r_j$ under mandatory demands in each policy. On each feasible interval,
+$$
+0<\mathcal L_j(n)\le\mathcal L_F(B_F)=0.28875<c,\qquad
+a_j(n)=\mathcal L_j(n)/c,\qquad T_j(n)=\frac{c}{B_j+h-n/2}-n .
+$$
+Both thresholds decrease strictly because $B_j+h-n/2\ge0.51$ and $c<2(0.51)^2$.
+
+At $n=1/2$ in $F$, the partner stands to lose $0.275$ and concedes $2/3$ if pressed. The resulting risk of $1/3$ reproduces the forecast since $0.55-0.25f(1/3)=0.50$. Thus $r_F=1/2$, $\alpha_F=2/3$ and $T_F(r_F)=1/4$.
+
+*Discretion.* Below $r_F$ the residual under mandatory demands is strictly positive by A.1. Discretion can only reduce risk at a given share, so no lower share solves. At and above $r_F$, $T_F(n)\le0.25<0.26=\min\beta$. Every administration demands alignment and the only solution is $r_F$. In $O$, even the lowest threshold satisfies
+$$
+T_O(B_O)=0.4125/0.51-0.52>0.28=\max\beta .
+$$
+No administration demands alignment. The unique open share is $B_O=0.52$.
+
+*The prior rule.* At $n_F=1/2$ the prior decision requires certification after every election, so $u=r_O$. Since $r_O\ge B_O-h=0.27$ and $\mathcal L_O$ increases, $\alpha_O=a_O(r_O)\ge0.27(0.77-0.135)/0.4125>0.40$. Thus $\alpha_F-\alpha_O<C/v<\alpha_F$. Beijing strictly prefers retention under the prior rule and release under discretion. More generally, under complete deterrence with unique mandatory shares, the interval of positive costs giving this strict reversal against the prior rule has width $v\min\{\alpha_F,\alpha_O\}$ for $v>0$.
+
+*The closed schedule.* At any feasible open share $a_O(n)>0.40$, so even certain demands give risk below $0.60$. Every open root under the schedule therefore satisfies
+$$
+w>0.52-0.25 f(0.60)=0.52-0.25(3/7)>0.40.
+$$
+In particular, $w$ lies in both feasible intervals. Since $T_F$ falls, $\pi$ is nondecreasing there. At $0.46$ the closed demand frequency is
+$$
+\pi_F(0.46)=\frac{0.28-(0.4125/0.57-0.46)}{0.02}=\frac{31}{38}.
+$$
+If $w\le0.46$, then $\pi(w)<0.82$ and $a_O(w)>a_O(0.40)>0.55$. But
+$$
+\pi(w)Q_O(w)<0.82(0.45)=0.369<\frac{12}{31}
+=\frac{2(0.52-0.46)}{0.25+0.52-0.46}.
+$$
+The last fraction is the risk that reproduces a share of $0.46$. Lower risk attracts more buyers, contradicting $w\le0.46$. Thus every such root exceeds $0.46$, giving
+$$
+\pi(w)a_O(w)\ge (31/38)a_O(0.46)>0.80(0.60)=0.48.
+$$
+Beijing can prevent less than $2/3-0.48<0.40=C/v$. It strictly prefers retention even when Washington can adjust its decision to sales.
+
+*American preferences.* Under discretion the American share rises by two percentage points and expected alignment falls from $2/3$ to zero. Under complete deterrence $V_O=0$ and $V_F=\alpha_F[\mu-T_F(r_F)]$ because the closed demand is made with probability one. Washington gains
+$$
+U_O-U_F=2(0.52-0.50)-\tfrac23(0.27-0.25)=\tfrac{2}{75}>0 .
+$$
+
+*An open set of primitives.* The five margins
+$$
+C-b^P,\quad C-b^S,\quad b^D-C,\quad n_O-n_F,\quad U_O(n_O)-U_F(n_F)
+$$
+are strictly positive at every constructed quadruple. The third implies $A_F(n_F)>A_O(n_O)$ since $C,v>0$. Suppose arbitrarily small perturbations admitted a quadruple violating one of these tests. Take a sequence tending to the construction and a subsequence with the same nonpositive margin and quadruples converging in $[0,1]^4$. The limiting shares belong to their limiting feasible intervals.
+
+Use the ordinary topology for scalar parameters. Within the admissible laws allow weak convergence of both shocks, with convergence of the first absolute moment of the electoral shock. At the construction no relevant $m_2n$ is an atom of $Z$. Thus $p$ converges even at moving cutoffs, and $D$ converges because the truncated costs are bounded locally and Lipschitz in the cutoff. Since $p>0$ and $0<a_j<1$ at the limit, the thresholds converge. Continuity of the limiting electoral distribution gives convergence of demand probabilities.
+
+For each perturbation the schedule is that economy's closed schedule. Its argument $\max\{w,B_F-h\}$ converges to the corresponding limiting argument, so $\pi(w)$ converges as well. All four residuals therefore converge, including the one imposing $\pi_F(n_F)$ at $u$. The limiting quadruple is admissible. The option values converge by truncation and uniform integrability of $\beta$, which bounds the positive part.
+
+The same margin would be nonpositive at a limiting quadruple, a contradiction. Hence all six comparisons hold on a relatively open neighborhood, even if new equilibria appear. Neither complete deterrence nor uniqueness need persist. The extension below $B_F-h$ is immaterial locally. Even with certain demands the open residual is strictly positive on $[0.27,0.30]$ at the construction. A sequence of nonpositive residuals on the corresponding moving intervals would contradict this strict sign by the same compactness argument.
+
+**Why the two restrictions differ.** Change only $R$ to $0.0225$, so $C/v=0.09$. Forecasts are unchanged. Since $a_O(0.44)>0.58$, the mandatory residual at $0.44$ exceeds $0.08-0.25f(0.42)>0$. Hence $r_O>0.44$ by uniqueness, and $2/3-\alpha_O<0.09$. Beijing still retains under the prior rule and pays under discretion.
+
+Under the closed schedule, $0.92<\pi(0.466)=(0.28+0.466-0.4125/0.567)/0.02<0.93$ and $a_O(0.466)<0.61$. Risk exceeds $0.92(0.39)>27/76$, the risk that reproduces $0.466$. The residual is negative there and positive at $0.30$. At a root between them, expected alignment is below $0.93(0.61)$ by monotonicity. Since $2/3-0.93(0.61)>0.09$, Beijing pays at this root even under the closed schedule.
+
+**Corollary 1.** With additive payoffs and unrestricted country decisions, optimization separates for every common election draw. Each partner faces only its local decisions and the forecasts are combinable across markets. For positive buyer weights summing to one (here $1/J$), guaranteed strict expansion given release is therefore equivalent to
+$$
+\sum_i\omega_i n_{Oi}^->\sum_i\omega_i n_{Fi}^+.
+$$
+Possibility reverses the superscripts, keeping the inequality direction. The extrema are simultaneously attainable. Guaranteed actual expansion additionally requires $v\sum_i R_{A,i}^->C$. Washington compares the sum of its national payoff changes to zero. For each rule $k=P,S,D$, sum $b_i^k$ across countries using the same closed vector throughout. Apply the financing tests to these sums, counting $C$ once. For reversal against both rules, take the larger of the two sums under the imposed rules.
+
+Under Proposition 1 each fixed closed vector implies strictly lower prior shares in every market. A worldwide gain under discretion therefore requires a national sign reversal and a strict drop in demand frequency there, for any discretionary pair of vectors. This compares shares given release. Even without the ratio restriction, a positive weighted sum of $n_{Oi}^- - n_{Fi}^+$ requires at least one strictly positive term.
+
+For opposite national effects, add a second country to the construction in Proposition 3 with $\mu_2=0.02$ and the same election. There $\beta_2\le0.03$. Both thresholds decrease to minima above $0.03$, since $T_F(B_F)=0.4125/0.525-0.55>0.03$ and $T_O(B_O)>0.28$. Ordinary service prevails. The American share falls from $0.55$ to $0.52$ while it rises from $0.50$ to $0.52$ in the first country. The second contributes zero alignment under either policy, so Beijing still pays for release under discretion.
+
+\newpage
+
+### A.5. Proposition 4. Political stakes and the roots
+
+**(a) Ordering.** Raising $\mu$ weakly increases $\pi_j$ at every forecast, so the residual weakly decreases. It is nonpositive at the old smallest root and remains nonnegative at the left endpoint. Thus the new smallest root is weakly lower. Above the old largest root the residual was already strictly negative and stays so. The largest root also weakly falls. At a unique interior root where $S$ is continuously differentiable nearby and $S_n\ne0$, the crossing implies $S_n<0$ and the local branch satisfies $dn/d\mu=-S_\mu/S_n$. Neither argument orders arbitrary roots.
+
+**(b) Inversion.** Under the assumptions of part (b), suppress $j$. Since $0<Q<1$ on $I$, the unique forced share satisfies $B-h<r<B$. Below $r$ the forced residual is positive, hence so is the discretionary residual. For $n\in[r,B]$ the risk required by buyers is $2(B-n)/(h+B-n)$. Divide by $Q(n)$ to obtain the required frequency
+$$
+w(n)=\frac{2(B-n)}{(h+B-n)Q(n)}.
+$$
+At $r$, $w=1$. Above $r$ the forced residual is negative, so required risk is below $Q$. Thus $0<w<1$ in the interior and $w(B)=0$. In the interior $\pi=w$ iff $\mu=M(n)=T(n)-G^{-1}(1-w(n))$. Using the support endpoints for the extreme quantiles extends $M$ continuously to $L=M(r)=T(r)+e$ and $K=M(B)=T(B)-e$. At $r$ every $\mu\ge L$ gives the required probability one. At $B$ every $\mu\le K$ gives zero. These conditions are necessary too, since $G$ increases strictly on its support.
+
+Count the qualifying endpoints and all distinct interior intersections. If $M$ strictly increases there are two roots at $L,K$, three between and one elsewhere. If it strictly decreases there is one root everywhere, interior for $K<\mu<L$. In Table 1's economy $L_O<K_O$. For any $\mu_1<\mu_2$ between them both $r_O$ and $B_O$ solve at both means. Comparing $r_O$ at the lower mean with $B_O$ at the higher gives the increase allowed by part (a).
+
+**(c) Complete deterrence.** A pair with certain demands in F and none in O exists iff $L_F\le\mu\le K_O$. Only that pair survives throughout
+$$
+\max M_F<\mu<\min M_O.
+$$
+Unique complete deterrence requires the corresponding weak inequalities. Indeed $r_F$ alone requires $\mu\ge L_F$, $\mu>K_F$ and no interior intersection, so by continuity $M_F(n)<\mu$ for all $n>r_F$ in its domain. Symmetrically $B_O$ alone requires $\mu\le K_O$ and $M_O(n)>\mu$ for all $n<B_O$. At equality with the maximum only $r_F$ may attain it, and at equality with the minimum only $B_O$ may attain it. These rules allow a singleton. Always intersect with $\mu\ge e$.
+
+**Influence under complete deterrence.** In such a pair $R_A=\alpha_F=a_F(r_F)$, so for $\delta\in(0,1]$ the target is met iff $p(r_F)\mathcal L_F(r_F)\ge c\delta$. It is realized if in addition $v\alpha_F>C$. Washington has $V_O=0$ and $V_F=\alpha_F[\mu-T_F(r_F)]$, so prefers release below
+$$
+\mu^*=T_F(r_F)+(m_1+m_2)(B_O-r_F)/\alpha_F
+$$
+and opposes it above for that pattern. The first margin affects preferences before the election but only the second enters enforcement.
+
+At every closed root $A_F=J_F(n_F)$ with $J_F(n)=w_F(n)a_F(n)$ on $[r_F,B_F]$. If $J_F$ is maximized at $r_F$, then $R_A\le\alpha_F$ in all pairs. A sufficient condition is nonincreasing $p\mathcal L_F$ there since $w_F\le1$. If there exists a complete deterrence pair at some admissible mean, this upper bound is attained. Over all means and pairs a realized reduction of at least $\delta>0$ is then possible iff $\alpha_F\ge\delta$ and $v\alpha_F>C$. This need not guarantee that loss at that mean.
+
+\newpage
+
+**A test at one forecast under uniqueness.** Fix any closed root $n=n_F$. If O has a unique root, then $n_O>n$ iff $n<B_O$ and $S_O(n)>0$, by the sign property on $I_O$ and $n>B_O-h$. Equivalently the second test is $q_O(n)<2(B_O-n)/(h+B_O-n)$. For a gain of at least $z>0$, replace $n$ in these tests by $n+z$ and allow equality. Because $Q_O(n)\ge Q_F(n)$ on the overlap, the strict test requires $\pi_O(n)<\pi_F(n)$. Guaranteed expansion across all pairs also gives the strict test at every closed root by A.3, even with many open roots.
+
+**Electoral mass.** *Required risk reduction.* Fix $n=n_F$ passing the strict local test. Write $q=q_F$, $t=B_F-n$ and suppress the common argument $n$ throughout. Since $n<B_O$, $t>d$. Subtract the maximum risk compatible with keeping the original share from $q=2t/(h+t)$ to obtain
+$$
+q-q_O>\frac{2t}{h+t}-\frac{2(t-d)}{h+t-d}
+=\frac{2hd}{(h+t)(h+t-d)}.
+$$
+
+*Administrations that switch.* Since $Q_O\ge Q_F>0$, the risk reduction is at most $Q_F(\pi_F-\pi_O)$. If the electoral density is bounded by $\rho>0$, then
+$$
+\frac{2hd}{(h+t)(h+t-d)Q_F}<\pi_F-\pi_O
+\le \rho(T_O-T_F).
+$$
+The left side is a lower bound on the drop the cheaper Chinese offer requires. The right side caps the electoral probability between the thresholds.
+
+*Necessary bound.* Write $\ell=\mathcal L_F(n)/n=h+t+n/2$. Since $q>0$, $0<a_O=a_F(\ell-d)/\ell<a_F<1$. Thus $T_O-T_F=Dd/[a_F(\ell-d)]$. Substitute this difference and $Q_F=p(1-a_F)$, cancel $d$ and use $h+t=2h/(2-q)$. Then
+$$
+pT_F>\frac{2h(\ell-d)}{\rho(h+t)(h+t-d)}
+\ge\frac{2-q}{\rho}\left(1+\frac{n(2-q)}{4h}\right)
+>\frac{(2-q)(3-q)}{2\rho}.
+$$
+The weak inequality uses $(\ell-d)/(h+t-d)=1+n/[2(h+t-d)]$. The last step uses $B_F>h$, hence $n/h>2(1-q)/(2-q)$. Multiplying by $A_F>0$ and using $A_F pT_F=Dq$ gives
+$$
+D(n_F)q_F>\frac{A_F(2-q_F)(3-q_F)}{2\rho}.
+$$
+Passing this test alone does not ensure enough administrations switch.
+
+\newpage
+
+**Proposition 2. Expansion under an unchanged decision rule.** Set $m_2=1$, $Z$ uniform on $[0,1]$, $\beta$ uniform on $[0.51,0.61]$ and $(B_F,B_O,h,c)=(0.84,0.83,0.76,0.384)$.
+
+*At 80%* in F,
+$$
+p=0.20,\quad \mathcal L_F=0.96,\quad a_F=0.50,\quad D=0.48,\quad T_F=0.48.
+$$
+Hence $\pi_F=1$ and $q_F=0.10$. Buyers reproduce the forecast since $0.84-0.76(0.10/1.90)=0.80$. At this same forecast in O, $\mathcal L_O=0.952$, $a_O=0.1904/0.384$ and $T_O<0.51$. Every administration still demands alignment. Since $Q_O\ge Q_F$ there, $S_O(0.80)\le-d<0$. There is a smaller open root by continuity.
+
+*At 83%* in O, $\mathcal L_O=0.97525$, $p=0.17$, $D=0.48555$ and $T_O>0.61$. No one demands and $B_O=0.83$ is an open root. In F, $\mathcal L_F=0.98355$ and $a_F=0.17(0.98355)/0.384$, so $T_F(0.83)>0.61$ as well. The decisions agree across policies at both forecasts, although the thresholds differ.
+
+*At 84%* in F, $a_F=0.413$ and $D=0.4872$, so $T_F>0.61$ and $B_F=0.84$ is a closed root. Comparing the two largest shares gives a loss.
+
+Impose the closed decision at every election and share under both policies, using the decision at $B_F-h$ for lower forecasts. This gives a continuous frequency $\pi(n)=\pi_F(\max\{n,B_F-h\})$. The pair $(0.80,0.83)$ survives, with demand frequency falling from one to zero. The imposed decisions need not be optimal elsewhere under open weights. This proves the possibility in Proposition 2 without implying that release coordinates buyers on this pair.
+
+The strict local test fails at $0.80$. With $\rho=10$, the two sides of the necessary density inequality are $0.048$ and $0.13775$. The inequality fails too, despite the gain in this pair.
+
+**Partial demands.** Under unique adoption in both regimes, take brackets $[l,u]\subseteq I_j$ with $S_j(l)\ge0\ge S_j(u)$. The root lies inside. Because $\mathcal L_j$ increases and $p$ decreases weakly, lower and upper bounds on $a_j$ are $\min(1,p(u)\mathcal L_j(l)/c)$ and $\min(1,p(l)\mathcal L_j(u)/c)$. For $p>0$ throughout the brackets multiply these by $1-G(\max T_j-\mu)$ and $1-G(\min T_j-\mu)$ respectively, taking extrema on the bracket. Subtract the opposite bounds across regimes to bound $R_A$. Bisection retaining the signs converges to the roots and these bounds resolve every strict comparison by continuity. Tracking one sign change need not bound all solutions under multiplicity.
+
+As a special case, under A.5's inversion assumptions, if both $M_j$ increase strictly and $e<L_F<K_F<L_O<K_O$, the unique pairs outside the two closed bands are $(B_F,B_O),(r_F,B_O),(r_F,r_O)$ in order. The respective reductions are $0,\alpha_F,\alpha_F-\alpha_O$ with $\alpha_j=a_j(r_j)>0$, so the middle reduction is strictly largest even without the bound on $J_F$. The corresponding share changes are $-d,B_O-r_F,r_O-r_F$. The last is strictly negative by A.2's common-rule comparison with $\pi\equiv1$ and unique forced shares. The illustrations do not assume this ordering of bands.
+
+For buyer fractions $\omega_L,\omega_M,\omega_H$ in those three ranges, the aggregate change is $-\omega_Ld+\omega_M(B_O-r_F)-\omega_H(r_F-r_O)$. Hence worldwide expansion given release occurs iff $\omega_M(B_O-r_F)>\omega_Ld+\omega_H(r_F-r_O)$. With only the first two patterns and $B_O>r_F$, the change is positive iff $\omega_L<(B_O-r_F)/(B_F-r_F)$. The same averaging applies to any given pair of countries displaying just these two patterns.
+
+### A.6. Individual offers
+
+At a common risk $q$, give the treatment group the improved Chinese option for both dates and the control group access to the improvement only after the second decision. Perfect delivery, common $h$ and unchanged American prices shift the first US purchase threshold by exactly $-d$. With interior thresholds the uniform type law turns this into a share change of $-d$. The aggregate effect of universal release compared with retention is positive iff $h[f(q_F)-f(q_O)]>d$. An intervention changing experience, prices of US service or individual beliefs differently would not isolate that private channel. An individual offer experiment at one coverage cannot by itself identify the political effect of coverage.
+
+\clearpage

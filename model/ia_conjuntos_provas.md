@@ -81,7 +81,7 @@ Expansion implies lower risk and higher profit, and requires $q_F>2d/(h+d)$. If 
 
 ### A.3. Proposition 2 and the tests in Table 2
 
-**Commercial effects.** By A.1, for continuous outcomes the extrema of $X_O-X_F$ are $X_O^--X_F^+$ and $X_O^+-X_F^-$. They are attainable but intermediate differences may be absent. Strict expansion conditional on publication is guaranteed iff $n_O^->n_F^+$ and possible iff $n_O^+>n_F^-$. In particular a positive effect depends on expectations exactly when it is possible and not guaranteed, including ties in the other pairs.
+**Commercial effects.** By A.1, for continuous outcomes the extrema of $X_O-X_F$ are $X_O^--X_F^+$ and $X_O^+-X_F^-$. They are attainable but intermediate differences may be absent. Imposing publication in every pair, strict expansion is guaranteed iff $n_O^->n_F^+$ and possible iff $n_O^+>n_F^-$. A positive effect depends on expectations exactly when it is possible and not guaranteed, including ties in the other pairs.
 
 Guaranteed strict expansion is equivalent to $n_F^+<B_O$ and $S_O>0$ everywhere on $[B_O-h,n_F^+]$. Indeed $n_F^+\ge B_F-h>B_O-h$, and before the first open root the continuous residual is strictly positive by its left endpoint sign. Conversely positivity on that entire interval rules out every root there, including a tangency. For a weak target $z>0$, require $n_F^++z\le B_O$ and strict positivity on $[B_O-h,n_F^++z)$. A root at $n_F^++z$ is allowed.
 
@@ -113,7 +113,7 @@ For $\delta\in[0,1]$, $R_A\ge\delta$ iff $A_F\ge\delta$ and, if $a_O>0$, $\pi_O\
 
 Write $R_A^-=A_F^--A_O^+$ and $R_A^+=A_F^+-A_O^-$. These are exactly the extrema of $R_A$. Therefore Beijing always publishes iff $vR_A^->C$, never publishes iff $vR_A^+\le C$ and its choice depends on expectations iff $vR_A^-\le C<vR_A^+$. This includes $v=0$. Actual loss relative to retention equals $R_A$ on funded pairs and zero elsewhere. For $\delta>0$, a realized loss of at least $\delta$ is guaranteed iff $R_A^-\ge\delta$ and $vR_A^->C$. Possibility uses the same two tests with $R_A^+$.
 
-Ordinary service yields both margins and the option value $V_j$ in A.1 already deducts expected costs of failure. Thus $U_j=(m_1+m_2)n_j+V_j$. Washington strictly prefers release in all pairs iff $U_O^->U_F^+$ and in some pair iff $U_O^+>U_F^-$. These tests compare policies before conditioning on funding. For predictions given actual release use only the pairs with $vR_A>C$. This subset may be empty or noncompact. Directly test the inequalities on its members. In particular possible funded expansion requires a single pair satisfying both inequalities. Combining separate favorable extrema need not work. Guaranteed actual expansion relative to retention requires both universal funding and universal conditional expansion and these conditions suffice.
+Ordinary service yields both margins and the option value $V_j$ in A.1 already deducts expected costs of failure. Thus $U_j=(m_1+m_2)n_j+V_j$. Washington strictly prefers release in all pairs iff $U_O^->U_F^+$ and in some pair iff $U_O^+>U_F^-$. These tests compare policies regardless of funding. Observing payment restricts attention to pairs with $vR_A>C$. This set need not be compact. To infer expansion, check directly that this set is nonempty and $n_O>n_F$ for every member. Actual expansion relative to retention is possible iff both inequalities hold in the same pair and guaranteed iff both hold in every pair.
 
 ### A.4. Proposition 3 and Corollary 1
 

@@ -2,7 +2,9 @@
 
 ## Estado
 
-Versão de 19/12/2026, 29 páginas. Manoel autorizou incorporar a extensão diretamente à Proposição 3, com prova no apêndice, e destacar o resultado na introdução e na conclusão. [PDF](../../output/pdf/ia_diffusion.pdf) · [Fonte](../../ia_diffusion.Rmd) · [ZIP reproduzível](../../output/ia_diffusion_fontes.zip) · [Mudanças no artigo](../2026-12-19_ia_diffusion_p3_regra_fechada.diff) · [Versão anterior de 28 páginas](../../output/ia_diffusion_4b58fa9c845b/ia_diffusion.pdf).
+Esta etapa está arquivada. Para a versão vigente, ver [literatura e ressubmissão formal](2026-12-19_ia_diffusion_ressubmissao_formal.md#estado).
+
+Versão de 19/12/2026, 29 páginas. Manoel autorizou incorporar a extensão diretamente à Proposição 3, com prova no apêndice, e destacar o resultado na introdução e na conclusão. [PDF](../../output/ia_diffusion_4257845e4e2d/ia_diffusion.pdf) · [Fonte](../../output/ia_diffusion_4257845e4e2d/ia_diffusion.Rmd) · [ZIP reproduzível](../../output/ia_diffusion_4257845e4e2d/ia_diffusion_fontes.zip) · [Mudanças no artigo](../2026-12-19_ia_diffusion_p3_regra_fechada.diff) · [Versão anterior de 28 páginas](../../output/ia_diffusion_4b58fa9c845b/ia_diffusion.pdf).
 
 ### Decisão e alcance
 

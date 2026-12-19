@@ -36,17 +36,13 @@ Does a rise in American sales mean the cheaper Chinese alternative changed Washi
 
 A guaranteed expansion makes a stronger prediction. If American suppliers gain under every combination of equilibrium forecasts, then at each share sustainable with closed weights, some administrations must abandon their demands even holding sales fixed.
 
-The distinction matters to Beijing before it pays for release. Suppose Washington adjusts its demands to the number of Brazilian firms buying American AI just as it would with closed weights. I show that Brazil may still concede enough to make publication a poor investment for Beijing. Let Washington reconsider whether to press Brazil at a given level of sales, and Beijing can find it worth paying. American suppliers then gain customers and Washington itself prefers release. These incentives can hold across all equilibrium forecasts.
+Even the prospect of help from a third party can discourage coercion. Peksen and Peterson (2016) find that the association between dependence on US trade and the onset of sanctions weakens as the economic weight of the target's allies rises. They suggest that Washington may refrain to preserve trade. Cilizoglu and Bapat (2020) show how uncertainty about access to interest-free loans from a patron shapes the sender's decision to carry out a threat. A threat can secure a concession without sanctions (Drezner 2003). Continued service can also follow an exception or no demand at all.
 
-One Chinese release can expand the American market in one country and shrink it in another with the same prices, technology and distribution of buyer needs. Only the value Washington places on a further concession differs.
+Why would a rival pay for an alternative that brings the sender more customers? Beijing decides whether to pay before firms choose a supplier. Firms choose before Washington decides whether to press Brazil. Suppose Washington adjusts its demands to sales just as it would with closed weights. Brazil may still concede enough to make publication a poor investment for Beijing. I show that letting Washington reconsider its demand at a given level of sales can reverse Beijing's decision. Beijing pays to avert the concession, American suppliers gain customers and Washington itself prefers release. These comparisons can hold across all equilibrium forecasts.
 
-How much would pressure buy Washington at a strategic port? Little if the partner would deny a rival access anyway, however valuable the port. In the interwar period, states sharing a rival were more likely to trade arms (Mehrl, Seussler, and Thurner 2025). A patron can arm a state without promising to defend it (Yarhi-Milo, Lanoszka, and Cooper 2016). Neither an arms sale nor an alliance tells us the value of an additional concession.
+One release can expand American sales in one country and shrink them in another even if only the value Washington places on a further concession differs. At a strategic port, tighter inspections may add little if the partner already denies a rival access. In the interwar period, states sharing a rival were more likely to trade arms (Mehrl, Seussler, and Thurner 2025). A patron can arm a state without promising to defend it (Yarhi-Milo, Lanoszka, and Cooper 2016). Neither arms sales nor alliances measure the value of that extra concession.
 
-A threat can secure a concession before sanctions are imposed (Drezner 2003). Here a better fallback can prevent Washington from making the demand in the first place. Continued service is consistent with successful pressure, an exception after the partner fails a public test, or no demand at all. Beijing may pay for release to bring about the last outcome.
-
-An outside patron can improve a weaker state's bargaining position (Cooley and Nexon 2020, Lyra and Galdino 2026). A supplier can reassure buyers by inviting competition (Shepard 1987, Farrell and Gallini 1988), and a dominant power can attract partners by limiting its discretion (Ikenberry 1998, Clayton, Maggiori, and Schreger 2026). Can a rival make American service more reliable even if Washington makes no promise of restraint?
-
-Beijing may find it worth paying to avert a demand. If Washington still presses Brazil, a smaller concession may save Beijing too little to cover the cost of publication. If Washington forgoes the demand, Beijing prevents the entire concession.
+An outside patron can improve a weaker state's bargaining position (Cooley and Nexon 2020, Lyra and Galdino 2026). A supplier can reassure buyers by inviting competition (Shepard 1987, Farrell and Gallini 1988), and a dominant power can attract partners by limiting its discretion (Ikenberry 1998, Clayton, Maggiori, and Schreger 2026). Here a rival can make American service more reliable without any American promise of restraint.
 
 Open models may limit American leverage by taking over routine tasks while firms reserve harder ones for American models (Bessler 2026). Here the local model can win business for its American competitor on the very task it could perform.
 
@@ -231,7 +227,7 @@ The first term values uninterrupted business. The positive part in $V_j$ values 
 
 Suppose American suppliers gain customers and Washington demands alignment less often. Would any administration have abandoned its demand if the number of American customers had stayed the same? Proposition 1 compares decisions at two different customer bases. To answer this question we have to compare decisions at the same base.
 
-Fix $\mu$. Call an outcome *guaranteed* if it holds for every pair in $E_F\times E_O$ and *possible* if it holds for at least one. For now take release as given.
+Fix $\mu$. An outcome is *guaranteed* if it holds for every pair in $E_F\times E_O$ and *possible* if it holds for at least one. Here we impose release in every pair. Observing payment would restrict the comparison to pairs in which Beijing pays.
 
 **Proposition 2 (When expansion reveals a change in policy).** If expansion is guaranteed, then at every closed equilibrium share a positive fraction of administrations that would have demanded alignment with closed weights forgo the demand with open weights. That is,
 $$
@@ -243,7 +239,7 @@ The converse fails. An expansion in a single pair can occur with no change in an
 
 If every open share is higher, each closed share lies in $I_O$ and the open residual must be positive there. Otherwise it would have a zero at or below that share. To attract more customers despite the cheaper Chinese offer, American service must be safer at the original share. Yet the partner has less to lose and would concede weakly less if pressed. A demand is therefore at least as likely to end in suspension. Risk can fall only if some administrations abandon their demands. Too few may do so to offset the competitive loss (Appendix A.3).
 
-**A gain under the same rule.** Suppose 80% of firms start with American AI under closed weights. At that share every administration demands alignment under either policy. With open weights this forecast would attract fewer than 80% of buyers. Yet if 83% were expected to buy, no administration would make a demand and exactly 83% would buy. Washington would already forgo every demand at 83% with the weights closed.
+**A gain under the same rule.** Suppose 80% of firms start with American AI under closed weights. At 80% every administration demands alignment under either policy. With open weights fewer than 80% would buy, so by continuity a lower open equilibrium exists. Yet at a forecast of 83% no administration would make a demand and exactly 83% would buy. Washington would also forgo every demand at 83% with closed weights.
 
 The entire fall in frequency survives imposing the closed rule under both policies. Its decisions coincide with discretionary choices at these two shares even though the thresholds differ. The rule need not be optimal elsewhere after release (Appendix A.5). Under closed weights, 84% is also an equilibrium. Comparing the largest shares gives a loss of one percentage point instead of a gain of three.
 
@@ -259,13 +255,13 @@ A single zero, even a tangency, sustains a share no larger than $n_F^+$. For a g
 
 ## What can we infer if Beijing pays?
 
-In the comparison from 80% to 83%, Beijing would pay exactly when $0.5v>C$. Starting at 84%, release would prevent no concession and Beijing would keep the weights closed. Whether the commercial gain can actually occur depends on the financing decision in the very pair that produces it.
+Hold the open forecast fixed at 83%. Starting at 80%, expected alignment falls from 0.50 to zero and Beijing pays exactly when $0.5v>C$. Starting at 84%, alignment is already zero. Release averts no concession and Beijing keeps the weights closed.
 
 For any continuous outcome $X_j$, write $X_j^-$ and $X_j^+$ for its minimum and maximum over $E_j(\mu)$. In particular, the smallest and largest reductions in alignment given release are
 $$
 R_A^-=A_F^--A_O^+,\qquad R_A^+=A_F^+-A_O^- .
 $$
-Table 2 gives necessary and sufficient tests. A realized loss of influence compares alignment under Beijing's actual decision with retention in the same pair. The loss is zero if Beijing retains.
+Table 2 compares policies and predicts Beijing's choice. Realized changes compare that choice with retention in the same pair. If Beijing retains, both the change in purchases and the loss of influence are zero.
 
 \begin{table}[!ht]
 \centering
@@ -283,15 +279,15 @@ Washington prefers release & $U_O^->U_F^+$ & $U_O^+>U_F^-$\\
 \end{tabular*}
 \par\smallskip
 \begin{minipage}{0.99\linewidth}\footnotesize
-Guaranteed means every pair and possible means at least one pair at a given $\mu$. The first and last rows compare policies whether or not Beijing pays. Each extremum is taken over the outcome in that row. Beijing retains in a tie.
+At fixed $\mu$, guaranteed means every pair and possible means at least one. Rows one and four impose release regardless of payment. Beijing retains in a tie. After observing payment, infer expansion iff the set of pairs with $vR_A>C$ is nonempty and $n_O>n_F$ in every such pair.
 \end{minipage}
 \end{table}
 
-Actual expansion is guaranteed if and only if the first two rows both hold for every pair. For actual expansion to be possible, a single pair must satisfy $n_O>n_F$ and $vR_A>C$. The largest commercial gain and the largest political loss need not occur together. Beijing's choice depends on expectations exactly when $vR_A^-\le C<vR_A^+$.
+Actual expansion is guaranteed if and only if the first two rows both hold for every pair. It is possible if and only if at least one pair satisfies $n_O>n_F$ and $vR_A>C$. Beijing's choice depends on expectations exactly when $vR_A^-\le C<vR_A^+$.
 
 Consider $\mu=0.70$ in Table 1's economy. The closed share is 20.01%. Washington opposes release at all three open shares. At 11.13% and 14.91%, expected alignment falls by 0.0988 and 0.1070, respectively. Beijing retains. At 21% the reduction is 0.2401, above Beijing's threshold of 0.20. Beijing pays.
 
-We cannot predict whether Beijing pays. If we learn that it has paid, we can infer that American suppliers gained customers. Beijing's choice rules out two forecasts. The guarantee in Proposition 2 covers all pairs, including those in which Beijing would decline to pay.
+Before the offer, either decision is possible. Payment rules out two forecasts and reveals a gain from 20.01% to 21%. This inference assumes that Chinese hosting profits do not vary with sales. Proposition 2's guarantee requires a gain even in the pairs that payment rules out.
 
 \newpage
 
@@ -367,7 +363,7 @@ In Table 3, both markets end up at 25%. In A the local copy wins buyers. In B it
 
 In B the loss from an actual cutoff would rise from 0.07903 to 0.09125. Each original American customer has a better alternative, but there are more American customers. Washington would have more business to sacrifice after failure. Greater aggregate exposure to a cutoff coexists with less political influence.
 
-## Which administrations demand alignment?
+## Which market shares can political incentives sustain?
 
 How can we find all the shares that enter the tests in Table 2? A larger customer base gives Washington more business to protect. Buyers who expect many other firms to choose the American service may therefore anticipate a more reliable supplier. This feedback can sustain several shares or leave a single share at which only some administrations demand alignment.
 
@@ -408,9 +404,9 @@ If $M_j$ increases strictly, both endpoints and one interior share solve for $L_
 
 At $\mu=0.62$ the frequency of demands falls from 81.19% to zero, yet the American share falls from 22.01% to 21%. The political response in Proposition 1 is necessary but insufficient. At $\mu=0.63$ every administration demands alignment under closed weights and none does after release. The gain in reliability now suffices.
 
-Panel B explains the three open shares at $\mu=0.70$. At the lowest share every administration requires certification, at the middle share only some do and at the highest share none does. Both endpoint shares are also equilibria at $\mu=0.69$. Comparing the lowest at 0.69 with the highest at 0.70 would yield an increase despite the weak decline of both extremes in Proposition 4.
+In panel B at $\mu=0.70$, all administrations demand alignment at the lowest open share, some at the middle share and none at the highest. Only the highest, 21%, induces Beijing to pay. Both endpoints also solve at $\mu=0.69$. Moving from the lowest at 0.69 to the highest at 0.70 gives a gain despite the weak decline of both extremes in Proposition 4.
 
-**How much leverage can disappear?** Under complete deterrence, $R_A=\alpha_F=a_F(r_F)$. A reduction of at least $\delta\in(0,1]$ then occurs given release if and only if $p(r_F)\mathcal L_F(r_F)\ge c\delta$. Beijing must also find the reduction worth its cost. The extent of the interval of deterrence and the size of the concession at risk answer different questions.
+**How much leverage can disappear?** Maintain Proposition 4(b)'s assumptions, including a unique share under mandatory demands in each regime. Under complete deterrence, $R_A=\alpha_F=a_F(r_F)$. Release then reduces alignment by at least $\delta\in(0,1]$ if and only if $p(r_F)\mathcal L_F(r_F)\ge c\delta$. Beijing must still find the concession worth averting.
 
 Consider $J_F(n)=w_F(n)a_F(n)$ under the inversion assumptions of Proposition 4. Every closed equilibrium yields expected alignment $J_F(n_F)$. If $J_F$ is maximized at $r_F$, the alignment reduction in any pair is at most $\alpha_F$. Even one pair with complete deterrence attains this bound. Finding such a pair does not guarantee that reduction in the presence of other equilibria.
 
@@ -432,7 +428,7 @@ The first condition asks whether perfectly secure access could win enough buyers
 
 **Two different political comparisons.** The local test requires $\pi_O(n_F)<\pi_F(n_F)$ at a single forecast. Proposition 1 compares $\pi_O(n_O)$ and $\pi_F(n_F)$ at the two actual shares. With several open equilibria, the latter comparison can hold even when the former fails.
 
-**Can enough administrations reconsider?** If electoral valuations are too diffuse, too few administrations can lie between the two thresholds. Appendix A.5 tests whether an upper bound on the electoral density is high enough to allow the required drop in demand frequency. Passing is necessary for expansion with a unique open share, and at every closed share for guaranteed expansion. The gain from 80% to 83% fails this test.
+**Can enough administrations reconsider?** Appendix A.5 tests whether the electoral density bound allows enough administrations between the thresholds. Expansion with a unique open share requires passing at the original share. Guaranteed expansion requires passing at every closed share. With uniform electoral valuations and density bound 10, the test fails at 80% even though 83% is an open equilibrium.
 
 **When three ranges suffice.** Under Proposition 4's inversion assumptions, suppose both curves rise strictly and the closed band of multiplicity lies entirely below the open band, both above $e$. Among markets with unique adoption in both regimes, only those between the bands can gain American customers. In those markets Washington loses the most expected alignment. Appendix A.5 gives the worldwide comparison. The illustrations do not assume this ordering.
 
@@ -510,6 +506,8 @@ Bessler, Max. 2026. “[The Limits of AI as an Economic Weapon](https://www.pall
 
 Bianchi, Javier, and César Sosa-Padilla. 2025. “[International Sanctions and Dollar Dominance](https://doi.org/10.1093/ej/ueaf052).” *Economic Journal* 135 (672), 2567–2577.
 
+Cilizoglu, Menevis, and Navin A. Bapat. 2020. “[Economic Coercion and the Problem of Sanctions-Proofing](https://doi.org/10.1177/0738894218783296).” *Conflict Management and Peace Science* 37 (4), 385–408.
+
 Clayton, Christopher, Matteo Maggiori, and Jesse Schreger. 2026. “[A Theory of Economic Coercion and Fragmentation](https://doi.org/10.1086/744505).” *Journal of Political Economy*, forthcoming.
 
 Cooley, Alexander, and Daniel Nexon. 2020. [*Exit from Hegemony: The Unraveling of the American Global Order*](https://academic.oup.com/book/33586). Oxford University Press.
@@ -527,6 +525,8 @@ Lyra, Rodrigo, and Manoel Galdino. 2026. “[When Weak States Win: A Supermodula
 Mehrl, Marius, Daniel Seussler, and Paul W. Thurner. 2025. “[Sharing Rivals, Sending Weapons: Rivalry and Cooperation in the International Arms Trade, 1920–1939](https://doi.org/10.1007/s11558-023-09501-8).” *Review of International Organizations* 20, 59–85.
 
 Microsoft AI Economy Institute. 2026. [*Global AI Adoption in 2025: A Widening Digital Divide*](https://www.microsoft.com/en-us/research/wp-content/uploads/2026/01/Microsoft-AI-Diffusion-Report-2025-H2.pdf). Microsoft, January.
+
+Peksen, Dursun, and Timothy M. Peterson. 2016. “[Sanctions and Alternate Markets: How Trade and Alliances Affect the Onset of Economic Coercion](https://doi.org/10.1177/1065912915620049).” *Political Research Quarterly* 69 (1), 4–16.
 
 Shepard, Andrea. 1987. “[Licensing to Enhance Demand for New Technologies](https://doi.org/10.2307/2555601).” *RAND Journal of Economics* 18 (3), 360–368.
 
@@ -624,7 +624,7 @@ Expansion implies lower risk and higher profit, and requires $q_F>2d/(h+d)$. If 
 
 ### A.3. Proposition 2 and the tests in Table 2
 
-**Commercial effects.** By A.1, for continuous outcomes the extrema of $X_O-X_F$ are $X_O^--X_F^+$ and $X_O^+-X_F^-$. They are attainable but intermediate differences may be absent. Strict expansion conditional on publication is guaranteed iff $n_O^->n_F^+$ and possible iff $n_O^+>n_F^-$. In particular a positive effect depends on expectations exactly when it is possible and not guaranteed, including ties in the other pairs.
+**Commercial effects.** By A.1, for continuous outcomes the extrema of $X_O-X_F$ are $X_O^--X_F^+$ and $X_O^+-X_F^-$. They are attainable but intermediate differences may be absent. Imposing publication in every pair, strict expansion is guaranteed iff $n_O^->n_F^+$ and possible iff $n_O^+>n_F^-$. A positive effect depends on expectations exactly when it is possible and not guaranteed, including ties in the other pairs.
 
 Guaranteed strict expansion is equivalent to $n_F^+<B_O$ and $S_O>0$ everywhere on $[B_O-h,n_F^+]$. Indeed $n_F^+\ge B_F-h>B_O-h$, and before the first open root the continuous residual is strictly positive by its left endpoint sign. Conversely positivity on that entire interval rules out every root there, including a tangency. For a weak target $z>0$, require $n_F^++z\le B_O$ and strict positivity on $[B_O-h,n_F^++z)$. A root at $n_F^++z$ is allowed.
 
@@ -656,7 +656,7 @@ For $\delta\in[0,1]$, $R_A\ge\delta$ iff $A_F\ge\delta$ and, if $a_O>0$, $\pi_O\
 
 Write $R_A^-=A_F^--A_O^+$ and $R_A^+=A_F^+-A_O^-$. These are exactly the extrema of $R_A$. Therefore Beijing always publishes iff $vR_A^->C$, never publishes iff $vR_A^+\le C$ and its choice depends on expectations iff $vR_A^-\le C<vR_A^+$. This includes $v=0$. Actual loss relative to retention equals $R_A$ on funded pairs and zero elsewhere. For $\delta>0$, a realized loss of at least $\delta$ is guaranteed iff $R_A^-\ge\delta$ and $vR_A^->C$. Possibility uses the same two tests with $R_A^+$.
 
-Ordinary service yields both margins and the option value $V_j$ in A.1 already deducts expected costs of failure. Thus $U_j=(m_1+m_2)n_j+V_j$. Washington strictly prefers release in all pairs iff $U_O^->U_F^+$ and in some pair iff $U_O^+>U_F^-$. These tests compare policies before conditioning on funding. For predictions given actual release use only the pairs with $vR_A>C$. This subset may be empty or noncompact. Directly test the inequalities on its members. In particular possible funded expansion requires a single pair satisfying both inequalities. Combining separate favorable extrema need not work. Guaranteed actual expansion relative to retention requires both universal funding and universal conditional expansion and these conditions suffice.
+Ordinary service yields both margins and the option value $V_j$ in A.1 already deducts expected costs of failure. Thus $U_j=(m_1+m_2)n_j+V_j$. Washington strictly prefers release in all pairs iff $U_O^->U_F^+$ and in some pair iff $U_O^+>U_F^-$. These tests compare policies regardless of funding. Observing payment restricts attention to pairs with $vR_A>C$. This set need not be compact. To infer expansion, check directly that this set is nonempty and $n_O>n_F$ for every member. Actual expansion relative to retention is possible iff both inequalities hold in the same pair and guaranteed iff both hold in every pair.
 
 ### A.4. Proposition 3 and Corollary 1
 

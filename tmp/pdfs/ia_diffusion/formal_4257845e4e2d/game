@@ -1,0 +1,78 @@
+## The model
+
+**Players and technology.** Training is complete. Beijing can offer a Chinese developer $\tau$ for verifiable release of its weights. With closed weights ($F$), Chinese hosted service already gives buyers a fallback after a US suspension. Release ($O$) adds a cheaper local copy that runs independently of American infrastructure. The Chinese option is available on both dates. American technology is unchanged. An equally cheap, independent hosted offer would have the same effect.
+
+A unit mass of firms needs the same work done twice. American AI covers nine units of work and Chinese AI covers eight of those nine. Firm $x$ needs $9-x$ units each time, with $x$ privately known and uniform on $[0,1]$. Each unit covered saves one. The American price premium over the best Chinese option, net of operating costs, is $1-B_j$ under policy $j$. Thus the current American advantage is $g=B_j-x$. With secure service, firms with $g>0$ start with American AI. They account for a share $B_j$ of buyers.
+
+Firms test available models before procurement. Evaluation costs are sunk. Running a model in production teaches a firm how to use that supplier on its own recurring task. Staying with either supplier in the second period earns an additional $h$. A firm can switch immediately at no charge. Release lowers the net price of the Chinese alternative. It does not make experience with an American supplier transferable. Assume
+$$
+0<h<B_O<B_F<1,\qquad d=B_F-B_O.
+$$
+The restriction $h<B_O$ leaves some firms willing to start with the American supplier even if a cutoff is certain. The two periods count equally. A cutoff can erase the return to repeating a supplier, but it cannot undo work already delivered.
+
+\begin{figure}[!ht]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small,
+  stage/.style={anchor=west,inner sep=0pt,font=\small\bfseries},
+  event/.style={anchor=west,inner sep=0pt},
+  tick/.style={circle,fill=teal!75!black,text=white,inner sep=0pt,minimum size=4.6mm,font=\footnotesize\bfseries}]
+  \draw[teal!65!black,line width=0.85pt] (0,0) -- (0,-3.90);
+  \foreach \i/\labeltext/\detail in {
+    1/Release/{Beijing can offer $\tau$. The developer accepts or refuses.},
+    2/First purchase/{Firms choose. Service is delivered and the share $n$ is public.},
+    3/Election/{Washington's value of additional alignment $\beta$ is revealed.},
+    4/Access terms/{Washington chooses ordinary service or certification.},
+    5/Alignment/{The partner chooses $a$. If required, certification follows.},
+    6/Only after failure/{Washington learns $Z$ and grants an exception or cuts service.},
+    7/Second purchase/{Firms observe access and choose again.}}{
+    \node[tick] at (0,{-0.65*(\i-1)}) {\i};
+    \node[stage] at (0.43,{-0.65*(\i-1)}) {\labeltext};
+    \node[event] at (3.65,{-0.65*(\i-1)}) {\detail};
+  }
+\end{tikzpicture}
+\caption{Two purchases separated by an election. Washington can put only second-period service at risk. Firms may change suppliers after observing the outcome.}
+\end{figure}
+
+**Political conditionality.** The election reveals $\beta=\mu+\varepsilon\ge0$. The mean-zero shock has continuous distribution function $G$. Washington can publicly require certification at no initial cost. The partner chooses additional alignment $a\in[0,1]$ at cost $ca^2/2$, $c>0$. Its other concern is the sum of domestic firms' net earnings. Certification fails with probability $1-a$. Washington values the effort even after failure. Tighter inspections at a port, for instance, can impede a rival even if an audit finds violations.
+
+After failure Washington must suspend service or bear the domestic political cost $Z\ge0$ of an exception. The public condition gives advocates of containing China a pledge against which to judge continued service. Ordinary service makes no such pledge. Washington learns $Z$ only after failure. The shocks are independent of buyer types and of each other, with certification success drawn conditional on $a$.
+
+**National payoffs.** Each unit of alignment is worth $\beta$ to Washington and costs Beijing $v\ge0$. Washington adds domestic suppliers' margins $m_1,m_2>0$ per customer served on the two dates and subtracts the political cost of any exception. The margins are fixed across policies. Publication sacrifices the developer's foreign exclusivity income $R>0$. The transfer stays in China but raising it costs $\phi\tau$, $\phi\ge0$. I omit further changes in Chinese hosting profits. All players maximize expected payoffs.
+
+**Equilibrium.** Actions are sequentially optimal after every public history. Firms choose simultaneously on each date, taking aggregate behavior as given and forecasting it correctly. The payment reveals no private information and leaves buyers' terms unchanged given access. I require the same forecast of initial American adoption within each regime, ruling out coordination through a rejected offer or the payment alone. In ties the developer accepts, Washington chooses ordinary service or grants an exception, and Beijing retains exclusivity or chooses the smallest payment among equally attractive accepted offers. I compare all admissible forecasts without selecting among them or assigning them probabilities.
+
+## How firms anticipate a suspension
+
+For a firm that starts with the American service, a cutoff sacrifices the second round's American advantage and the return to experience. For a firm at the margin between suppliers, uninterrupted access makes it optimal to stay with whichever supplier it chose. Starting with American AI therefore gives it $g$ today, another $g$ tomorrow if access continues, and a disadvantage of $h$ tomorrow if access ends. At cutoff probability $q$ it breaks even when
+$$
+g+(1-q)g-qh=0,\qquad g=h f(q),\qquad f(q)=\frac{q}{2-q}.
+$$
+If access continues, both choices earn the same $h$, which cancels in the comparison. If access ends, only firms that started with China earn it. Appendix A.1 verifies the choice for every type. The initial American share is $n=B_j-h f(q)$. With no learning ($h=0$), or with fully transferable experience, the second choice would be worth the same after either start and the first share would be $B_j$ regardless of risk.
+
+With continued access all customers repeat their supplier in the model. A cutoff costs the partner
+$$
+\mathcal L_j(n)=\int_0^n(B_j-x+h)\,dx=n(B_j+h)-n^2/2.
+$$
+At the same share, release reduces this loss by $nd$. At different equilibrium shares the country with the better fallback may have more customers exposed.
+
+After failed certification the first margin has already been earned. Washington grants an exception if $Z\le m_2n$. The probability of suspension after failure and the expected cost of failure for Washington are
+$$
+p(n)=\Pr(Z>m_2n),\qquad D(n)=\mathbb E[\min\{Z,m_2n\}].
+$$
+Assume $p$ is continuous on the feasible adoption intervals. With ordinary service the partner chooses zero additional alignment. Under certification it minimizes $ca^2/2+(1-a)p(n)\mathcal L_j(n)$ and chooses
+$$
+a_j(n)=\min\{1,p(n)\mathcal L_j(n)/c\}.
+$$
+More customers give the partner more to lose, but make Washington less willing to suspend service. Washington demands alignment if $\beta a_j>(1-a_j)D$. Define
+$$
+T_j=\frac{(1-a_j)D}{a_j},\qquad
+\pi_j=1-G(T_j-\mu),\qquad Q_j=p(1-a_j).
+$$
+Set $T_j=\infty$ if $a_j=0$. At share $n$, $\pi_j$ is the probability of a demand and $Q_j$ the probability of a cutoff if Washington required certification, even when $\pi_j=0$. The expected concession is $A_j=\pi_j a_j$ and the unconditional suspension risk is $q_j=\pi_j Q_j$. If exceptions were always free, $p=D=a_j=0$. Washington would choose ordinary service in both regimes and Beijing would have no reason to pay.
+
+**Correct forecasts.** A share must reproduce the choices it induces. Equivalently it must solve
+$$
+S_j(n)=B_j-h f(q_j(n))-n=0,\qquad n\in I_j=[B_j-h,B_j].
+$$
+The residual is continuous and goes from weakly positive to weakly negative across the interval. At least one solution exists. Write $E_j(\mu)$ for the set of all solutions in $I_j$. It is compact. Each pair $(n_F,n_O)\in E_F\times E_O$ specifies what buyers would do if Beijing retained the weights and if it released them. Beijing can then choose its best response to that pair (Appendices A.1 and A.3). Unless I show an argument, quantities refer to each policy's own share in the pair.
+

@@ -1,0 +1,54 @@
+## What can country data tell us about AI diffusion?
+
+A snapshot after release would show no difference between the two countries in Table 3. Testing the mechanism requires observing first purchases for the same task, what firms could still do after a cutoff, and Washington's incentive to seek additional cooperation. A common rival can make a partner valuable to Washington yet willing to cooperate without pressure.
+
+Suppose the Brazilian insurer chooses the American service twice. Visits to Chinese websites would reveal neither the insurer's fallback nor any concession Brazil avoided.
+
+Can country data distinguish insurance from substitution? Consider a pattern that could arise from restrictions already in force. Chinese providers might gain more ground in countries diplomatically distant from the United States. RAND maps the change in Chinese providers' share of each country's traffic to the language model websites it tracks around the release of DeepSeek R1 (Wang and Siler-Evans 2026, Figure 2). Microsoft AI Economy Institute (2026, 10) reports the level of DeepSeek's share in 2025. I recovered 114 and 145 country classifications, respectively.
+
+\begin{table}[!ht]
+\centering
+\caption{Diplomatic distance from the United States, gains in Chinese providers' web traffic share and DeepSeek's market share}
+\small
+\begin{tabular}{@{}lrr rr@{}}
+\toprule
+& \multicolumn{2}{c}{\shortstack{Moderate or large gain in\\Chinese traffic share (RAND)}} & \multicolumn{2}{c}{\shortstack{DeepSeek share above 5\%\\(Microsoft)}} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Sample & Estimate [95\% CI] & $N$ & Estimate [95\% CI] & $N$ \\
+\midrule
+All eligible countries & 23.1 [7.9, 38.3] & 109 & 8.2 [$-5.6$, 21.9] & 136 \\
+Eligible in both & 23.2 [7.1, 39.4] & 105 & 6.0 [$-14.3$, 26.3] & 105 \\
+Listed by OpenAI & 17.7 [$-0.4$, 35.8] & 107 & 4.4 [$-12.8$, 21.7] & 133 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}\footnotesize
+Entries are percentage points per standard deviation of diplomatic distance. RAND compares January--August 2025 with March--December 2024 (Wang and Siler-Evans 2026, Figure 2). I group the map labels $+5$ to $+10$ and $+10$ or more percentage points, leaving boundary cases as classified. Microsoft AI Economy Institute (2026, 10) reports the 2025 level. The December 2026 OpenAI list serves only as a sensitivity check. Linear probability models control for log GDP per capita and continent. After excluding the US and China, missing income or voting data exclude three further countries from RAND and seven from Microsoft. The 95\% intervals use HC3 standard errors and omit uncertainty in reading the maps.
+\end{minipage}
+\end{table}
+
+In the RAND sample, a country one standard deviation farther from the United States is 23.1 percentage points more likely to record a moderate or large gain, conditional on income and continent (Table 4).^[Distance is the absolute gap in [UN General Assembly ideal points](https://doi.org/10.7910/DVN/LEJUQZ) on final votes, scaled by its standard deviation across the 105 countries in both samples. Votes and [GDP per capita](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD) are from 2023.] The estimate changes little on the common sample. Excluding Russia and Belarus brings it down to 17.7 points and the interval includes zero. Those countries and, in the Microsoft sample, Iran are absent from [OpenAI's list of supported countries](https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories) in December 2026. The list cannot establish which services were available in 2025. All three estimates for the probability that DeepSeek's share exceeds 5% are imprecise.
+
+Anticipated sanctions can depress demand for assets such as dollar securities (Bianchi and Sosa-Padilla 2025). Here, restrictions already in force could explain the pattern even if firms never anticipated a cutoff. Voting distance measures neither buyers' beliefs nor the value Washington places on a country's alignment. Domestic policy also matters. Gao et al. (2026) find that Chinese firms more exposed to state priorities were slower to adopt Llama 2, an American model with accessible weights.
+
+## Testing the insurance mechanism
+
+Ask the insurer before its first purchase what it would save with the local copy, how much experience would be lost on switching, and how likely it thinks a cutoff is before renewal. Verify that the copy could run after suspension. With Figure 1's $d=0.06$ and $h=0.16$, the initial risk must exceed $2d/(h+d)$, about 54.55%. A credible upper bound below that threshold rules out expansion for that task even if release eliminates all risk.
+
+**Individual offers.** At fixed coverage, randomly offer firms help running the local model before the first purchase or only after the second decision. Compare first purchases of American service for the same task. Random assignment identifies the effect of the offer in that environment. Delaying help only until just after the first purchase would already change what firms expect at renewal.
+
+Suppose the early offer delivers the lower Chinese cost on both dates and the late group faces the old cost on both dates. Assume a common anticipated cutoff risk $q$, unchanged experience $h$ and American prices, and the same uniform buyer types in both groups. Both thresholds are interior. Then
+$$
+\Pr(\text{US first}\mid\text{early})-\Pr(\text{US first}\mid\text{late})
+=(B_O-h f(q))-(B_F-h f(q))=-d .
+$$
+Common experience keeps the risk adjustment fixed. Uniform types make the share change equal to the shift in the threshold. If assistance changes what firms learn, the offer need no longer isolate the price effect.
+
+**Political responses.** Universal release also changes incentives. The private effect and the total effect of universal release have opposite signs exactly when $h[f(q_F)-f(q_O)]>d$. To study the response to coverage, one could first randomize coverage across independent markets facing separate American decisions, then assign offers within markets. Randomizing coverage avoids systematically assigning it according to $\mu$. Record demands, concessions, certification outcomes and exceptions separately.
+
+Such a design could estimate how often demands change with coverage. Testing the decision at a fixed base would require independent variation in access at a predetermined share. A guarantee would require evidence bounding the equilibrium sets under both policies. Observing one pair cannot establish it.
+
+### A.6. Individual offers
+
+At a common risk $q$, give the treatment group the improved Chinese option for both dates and the control group access to the improvement only after the second decision. Perfect delivery, common $h$ and unchanged American prices shift the first US purchase threshold by exactly $-d$. With interior thresholds the uniform type law turns this into a share change of $-d$. The aggregate effect of universal release compared with retention is positive iff $h[f(q_F)-f(q_O)]>d$. An intervention changing experience, prices of US service or individual beliefs differently would not isolate that private channel. An individual offer experiment at one coverage cannot by itself identify the political effect of coverage.
+

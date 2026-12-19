@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0",
+  "adjudication_id": "ia_diffusion:bea28718a2bd:round1",
+  "source": {
+    "reviewed_artifact": "ia_diffusion.Rmd",
+    "sha256": "bea28718a2bddfe015f76bac15010061ddedec596fe238df216aa2c776a296ce",
+    "artifact_intact": true
+  },
+  "contract": {
+    "required": true,
+    "path": "quality_reports/argument_contracts/ia_diffusion/bea28718a2bd/argument_contract.json",
+    "sha256": "e80657b802c83a4c7e7d9b80a5d8d14f8414293539db4ddfd40de9760a661eaf",
+    "contract_id": "ia_diffusion:bea28718a2bd:round1",
+    "artifact_sha256": "bea28718a2bddfe015f76bac15010061ddedec596fe238df216aa2c776a296ce",
+    "status": "PASS",
+    "stale": false
+  },
+  "review_sources": [
+    {
+      "review_id": "D",
+      "path": "quality_reports/review-formal-model/bea28718a2bd/design.md",
+      "sha256": "1a14152c6e02b344357c53e5dab85552b002250b4394e6ab4dd0ae65c66f2ee0"
+    },
+    {
+      "review_id": "T",
+      "path": "quality_reports/review-formal-model/bea28718a2bd/technical-writing.md",
+      "sha256": "506d45363ff9227cf590daad03eb07a94b9e6f12562813334e643d4ce0cff1bd"
+    },
+    {
+      "review_id": "X",
+      "path": "quality_reports/review-formal-model/bea28718a2bd/exposition.md",
+      "sha256": "11d7086dbdb67823aa869446febec58418ca1739933807cf133815a486d0ff55"
+    }
+  ],
+  "findings": [
+    {
+      "finding_id": "D19-01",
+      "source_review": "D",
+      "quoted_finding": "Clarify the direction of the sales response in the financing construction.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "mechanism",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "35, 155–160, 307, 491, 689–723, 815–827"
+      ],
+      "defect_evidence": [
+        "The opening gives a reason for fewer demands as sales increase. The financing example omits the direction in its own market on p. 10. A.4 explicitly uses a nondecreasing frequency."
+      ],
+      "refuting_evidence": [
+        "The word ‘may’ is correct. The two examples use different primitives and P3 imposes no general sign."
+      ],
+      "mechanical_checks": [
+        "In A.4, T′ = c/[2(B_F+h−n/2)²]−1 < 0 by line 694. Thus 1−G(T−μ) weakly rises, with 31/38 at .46 and one at .50. In A.5 the same closed policy gives one at .80 and zero at .83 within that separate market."
+      ],
+      "reasoning": "Only the missing connection in the main text is at issue. Compare the two markets in a sentence. Restrict the sign to the witness, since the neighborhood proof preserves strict payoff comparisons.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Prioritize jointly with RX19-01. No new theorem or restriction."
+    },
+    {
+      "finding_id": "D19-02",
+      "source_review": "D",
+      "quoted_finding": "Make the fixed-base test concrete by varying access after procurement.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "identification",
+      "held_decision": false,
+      "status": "REFUTED",
+      "source_locations": [
+        "96, 131, 141–145, 481–483, 560, 839"
+      ],
+      "defect_evidence": [],
+      "refuting_evidence": [
+        "Line 483 already separates independent variation at a predetermined share from a coverage experiment and disclaims the universal inference. No identified fixed-base experiment is promised."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "I find no defect requiring this extension. A change after procurement would test a continuation, with type composition and experience held comparable. It would not reproduce the ex ante choice of supplier or the funding decision.",
+      "proposed_fix_assessment": "needs_design",
+      "disposition": "Decline as a required revision. A field protocol would need its own treatment timing and assumptions."
+    },
+    {
+      "finding_id": "TW19-01",
+      "source_review": "T",
+      "quoted_finding": "Define complete deterrence by probabilities throughout.",
+      "type": "scope_or_consistency",
+      "severity": "minor",
+      "scientific_dimension": "definitions",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "131, 155–160, 309, 380–395, 770–774, 861–862"
+      ],
+      "defect_evidence": [
+        "The universal wording at 309 excludes a possible tie included by P4(c)."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "At exact μ=L_F, β_min=μ−e=T_F(r_F), so Washington chooses ordinary access at the minimum. Continuity gives π_F=1. Table 5 gives L_F≈.620123 < K_O≈.702580, making the open endpoint feasible as well."
+      ],
+      "reasoning": "A zero-probability endpoint matters to a statement about every valuation. The probability formulation leaves all expected values and P4 intact.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Use probabilities one and zero at 309. Retain strict statements about the particular example at 307."
+    },
+    {
+      "finding_id": "TW19-02",
+      "source_review": "T",
+      "quoted_finding": "Specify the bundle of work in the buyer example.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "assumptions",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "94, 546"
+      ],
+      "defect_evidence": [
+        "The size of a firm's task and the overlap of the technologies do not specify the firm's own task composition if units are distinct."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "(1−x)−(1−B_j)=B_j−x when the firm needs the full common bundle."
+      ],
+      "reasoning": "All eight common units plus 1−x of the ninth deliver the intended savings. For example, a firm needing eight distinct units could otherwise need seven common units and the ninth.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "State the common bundle in the model and A.1. Preserve the reduced payoff."
+    },
+    {
+      "finding_id": "TW19-03",
+      "source_review": "T",
+      "quoted_finding": "Introduce the three open forecasts before the financing test.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "298–305, 663–677"
+      ],
+      "defect_evidence": [
+        "The display omits the share arguments, leaving the forecast for each open policy implicit."
+      ],
+      "refuting_evidence": [
+        "The proposition refers to all combinations and A.4 defines them separately with a single closed reference."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "A local reminder may help. The test already admits retention at equality, while the P3 region gives strict retention.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Optional clarification of notation only."
+    },
+    {
+      "finding_id": "TW19-04",
+      "source_review": "T",
+      "quoted_finding": "Give the counterexample a direct appendix locator.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "REFUTED",
+      "source_locations": [
+        "244, 648, 815"
+      ],
+      "defect_evidence": [],
+      "refuting_evidence": [
+        "The two passages both point to A.5 and the target bears the bold heading ‘Proposition 2. Expansion under an unchanged decision rule.’"
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The existing cross-reference reaches a section with a unique explicit heading. Adding its title would be a navigation preference.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "No correction required. Retain the present heading."
+    },
+    {
+      "finding_id": "RX19-01",
+      "source_review": "X",
+      "quoted_finding": "Explain the direction of the closed schedule in the proof example.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "mechanism",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "35, 307, 689–723, 815–827"
+      ],
+      "defect_evidence": [
+        "The text at 307 reports the alignment bound without saying which way the old frequency varies in A.4."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "At .50, T_F=.25<.26. The minimum open threshold exceeds .28, so discretion removes demands at that same feasible base. Under the imposed schedule 2/3−.48<.40 bounds the benefit per unit of v from above."
+      ],
+      "reasoning": "This is the communication issue isolated in D19-01. In the witness suspension follows every failure. A larger base raises the loss and effort. The threshold falls. Even a fall in demands as the base shrinks cannot reduce expected alignment enough to fund release under the schedule.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Explain the sign once in the text. Count the overlap with D19-01 only once."
+    },
+    {
+      "finding_id": "RX19-02",
+      "source_review": "X",
+      "quoted_finding": "Qualify the inference from payment.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "216, 282–290, 659, 873"
+      ],
+      "defect_evidence": [
+        "‘Payment alone says nothing’ can be read to preclude learning the sign even in a known market."
+      ],
+      "refuting_evidence": [
+        "As a general statement across environments it correctly denies a universal sign. The later conditional test is explicit."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "At μ=.70 the two negative financing margins exclude the lower two shares. Observing payment leaves .21, which exceeds .200143. No probability over forecasts is required.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Distinguish the general claim from inference at known primitives when introducing payment."
+    },
+    {
+      "finding_id": "RX19-03",
+      "source_review": "X",
+      "quoted_finding": "Use probabilities in the definition of complete deterrence.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "131, 309, 388–395, 698–702"
+      ],
+      "defect_evidence": [
+        "The verbal quantifier is stronger than π_F=1 at the lower endpoint."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [],
+      "reasoning": "The tie rule and continuity establish the difference in TW19-01. In the separate A.4 economy the minimum closed valuation strictly exceeds the threshold at the closed root.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Make the same local correction as TW19-01, with no second penalty."
+    },
+    {
+      "finding_id": "RX19-04",
+      "source_review": "X",
+      "quoted_finding": "Give the abstract the buyer's reason to care.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "22, 25–29, 94–100, 546"
+      ],
+      "defect_evidence": [
+        "The abstract says switching becomes cheaper without distinguishing the price of the alternative from a fee to switch."
+      ],
+      "refuting_evidence": [
+        "The net cost of using the fallback does fall. The body explicitly sets the switching fee to zero and defines the common return to repetition."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "A reader of the abstract could miss why a threat matters when substitution is free. The lower price and the return to repetition are separate.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Optional precision. Say that release lowers the price of the fallback and that switching forfeits the return to repeat use."
+    },
+    {
+      "finding_id": "RX19-05",
+      "source_review": "X",
+      "quoted_finding": "Separate the response to a forecast from an equilibrium outcome.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "242–244, 815–827"
+      ],
+      "defect_evidence": [
+        "The sentence about fewer than 80% buying leaves the conditioning forecast implicit."
+      ],
+      "refuting_evidence": [
+        "The immediately preceding reference to 80% and the explicit residual at 821 supply the intended interpretation. There is no incorrect equilibrium count."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "At .80 the open response is below .80. The .83 forecast reproduces itself. The first calculation establishes a lower root by continuity with the lower endpoint sign.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Name the .80 forecast in the buyer-response sentence."
+    }
+  ],
+  "summary": {
+    "total": 11,
+    "confirmed": 4,
+    "partial": 5,
+    "refuted": 2,
+    "unresolved": 0,
+    "held_decisions": 0
+  },
+  "adjudication": {
+    "verdict": "READY_FOR_IMPLEMENTATION",
+    "checked_at": "2026-12-19T07:47:02-0300",
+    "reasons": [
+      "The three reports support a minor revision. The material for a correction is local to the definition of deterrence, the illustration of task composition and the interpretation of the examples. D19-01 and RX19-01 describe one omission. TW19-01 and RX19-03 describe one endpoint issue. REFUTED denotes the absence of a required correction, including two optional suggestions examined as possible defects. The contract remains faithful. No changes were made to the submitted version."
+    ]
+  }
+}

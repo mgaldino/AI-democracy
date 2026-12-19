@@ -75,7 +75,7 @@ A figura 3 de [Ruan et al.](https://arxiv.org/html/2405.10938v1#S3) dá motivaç
 
 ## Estado
 
-A versão vigente tem 29 páginas. A [Proposição 3 ampliada em 19/12](2026-12-19_ia_diffusion_p3_regra_fechada.md#estado) incorpora retenção sob toda a função fechada de decisões, com prova em A.4. A [ressubmissão](2026-12-18_ia_diffusion_ressubmissao.md#estado) avaliou a versão anterior de 28 páginas.
+A versão vigente tem 29 páginas. Ver [literatura e ressubmissão formal de 19/12](2026-12-19_ia_diffusion_ressubmissao_formal.md#estado). A [Proposição 3 ampliada](2026-12-19_ia_diffusion_p3_regra_fechada.md#estado) incorpora retenção sob toda a função fechada de decisões, com prova em A.4. A [ressubmissão de 18/12](2026-12-18_ia_diffusion_ressubmissao.md#estado) avaliou a versão anterior de 28 páginas.
 
 ### Decisão vigente de Manoel em 18/12/2026
 
