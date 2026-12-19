@@ -1,0 +1,191 @@
+---
+title: "AI Diffusion under the Threat of Economic Coercion"
+author: "Manoel Galdino^[Department of Political Science, University of São Paulo.]"
+date: "December 19, 2026"
+output:
+  pdf_document:
+    number_sections: false
+    latex_engine: pdflatex
+fontsize: 11pt
+papersize: a4
+geometry: [hmargin=0.94in, vmargin=0.9in]
+colorlinks: true
+urlcolor: teal
+header-includes:
+  - \usepackage{amsmath,amssymb,booktabs,mathpazo}
+  - \usepackage{tikz}
+  - \setlength{\emergencystretch}{2em}
+  - \widowpenalty=10000
+  - \clubpenalty=10000
+  - \raggedbottom
+abstract: |
+  Why would a rival pay to make a leading power's exports more reliable? Firms can switch suppliers freely, but only repeat customers benefit from experience. Releasing Chinese model weights makes the fallback cheaper. It can make American service safer by reducing what a partner would concede to avert a cutoff. American suppliers can gain customers under an unchanged policy rule if higher sales discourage demands for alignment. But if suppliers gain under every equilibrium comparison, then at each original equilibrium share some administrations must abandon their demands. This distinction can determine whether Beijing pays for release. I identify conditions under which Beijing declines to pay if Washington responds to sales as before, yet pays if Washington reconsiders its demand at a given level of sales. American suppliers gain customers and both governments prefer release. One release can have opposite commercial effects across countries.
+---
+
+Suppose a Brazilian insurer must choose an AI model to process claims before and after a US election. It could use the American service now and switch immediately to a Chinese model if Washington later cuts access. Why sign the American contract if the insurer were certain that Washington would do so?
+
+The first round of claims would already have been processed. The insurer would keep the savings. But if it had started with the Chinese service, its staff would know how best to use that service in the second round. Even with free switching, the insurer gives something up by starting with the American model. The better the fit with today's claims, the more willing it is to take that risk.
+
+Now suppose Beijing pays a developer to release its model weights, the parameters that let firms with suitable equipment run the model themselves. The Chinese alternative becomes cheaper. It competes for today's business and gives American customers a better option if Washington cuts service tomorrow. Does this protection help American suppliers?
+
+The answer depends on Washington's willingness to demand alignment. The cheaper alternative improves the payoff to starting with China as well as the payoff to switching later. For a given base of American customers, Brazil has less to lose in a cutoff and may concede less. A demand that Washington maintains can become more likely to end in suspension.
+
+Washington may still be able to extract a concession and decide that it is too small to justify risking American sales. Forgoing the demand makes American service safer. In the hypothetical market below, cheaper Chinese AI costs the American supplier six percentage points of market share at unchanged risk. Safer access adds 6.99 points, leaving a gain of 0.99 point.
+
+Does a rise in American sales mean the cheaper Chinese alternative changed Washington's incentives enough to alter its decision at the original share? Suppose firms expect many other buyers to sign American contracts. With more sales at stake, Washington may refrain from making a demand. The forecast can fulfill itself. Even if Washington followed the same rule for every possible customer base before and after release, a change of equilibrium could generate a gain.
+
+A guaranteed expansion makes a stronger prediction. If American suppliers gain under every combination of equilibrium forecasts, then at each share sustainable with closed weights, some administrations must abandon their demands even holding sales fixed.
+
+Even the prospect of help from a third party can discourage coercion. Peksen and Peterson (2016) find that the association between dependence on US trade and the onset of sanctions weakens as the economic weight of the target's allies rises. They suggest that Washington may refrain to preserve trade. Cilizoglu and Bapat (2020) show how uncertainty about access to interest-free loans from a patron shapes the sender's decision to carry out a threat. A threat can secure a concession without sanctions (Drezner 2003). Continued service can also follow an exception or no demand at all.
+
+Why would a rival pay for an alternative that brings the sender more customers? Beijing decides whether to pay before firms choose a supplier. Firms choose before Washington decides whether to press Brazil. Suppose Washington adjusts its demands to sales just as it would with closed weights. Brazil may still concede enough to make publication a poor investment for Beijing. I show that letting Washington reconsider its demand at a given level of sales can reverse Beijing's decision. Beijing pays to avert the concession, American suppliers gain customers and Washington itself prefers release. These comparisons can hold across all equilibrium forecasts.
+
+One release can expand American sales in one country and shrink them in another even if only the value Washington places on a further concession differs. At a strategic port, tighter inspections may add little if the partner already denies a rival access. In the interwar period, states sharing a rival were more likely to trade arms (Mehrl, Seussler, and Thurner 2025). A patron can arm a state without promising to defend it (Yarhi-Milo, Lanoszka, and Cooper 2016). Neither arms sales nor alliances measure the value of that extra concession.
+
+An outside patron can improve a weaker state's bargaining position (Cooley and Nexon 2020, Lyra and Galdino 2026). A supplier can reassure buyers by inviting competition (Shepard 1987, Farrell and Gallini 1988), and a dominant power can attract partners by limiting its discretion (Ikenberry 1998, Clayton, Maggiori, and Schreger 2026). Here a rival can make American service more reliable without any American promise of restraint.
+
+Open models may limit American leverage by taking over routine tasks while firms reserve harder ones for American models (Bessler 2026). Here the local model can win business for its American competitor on the very task it could perform.
+
+## A market in which both governments favor release
+
+Consider a hypothetical market where 27% of firms would start with American AI if service were secure. A local Chinese copy reduces that share to 21%. Repeating a supplier adds 0.16 to the firm's second-period payoff. For a firm whose current American advantage is 0.20, even a certain cutoff leaves a gain of 0.04 over starting with China. For a firm with an advantage of 0.10, the same comparison yields a loss of 0.06.
+
+Suppose instead that firms anticipate a 60.78% risk of suspension with the weights closed. The marginal buyer now needs a current advantage of about 0.07 to choose American AI. The American share is 20.01%. Upon release, the Chinese offer improves by 0.06. Holding risk fixed would leave just 14.01% signing American contracts.
+
+\newpage\begin{figure}[!ht]
+\centering
+\IfFileExists{figures/ia_duas_reacao.pdf}{\includegraphics[width=\linewidth]{figures/ia_duas_reacao.pdf}}{\includegraphics[width=\linewidth]{../../figures/ia_duas_reacao.pdf}}
+\caption{Two American responses to release at a mean valuation of alignment $\mu=0.63$. US share measures initial purchases among all firms, risk the probability of a cutoff, and alignment the expected additional concession. Scales differ by column. Both open rows assume release. The prior rule fixes each administration's demand decision at the closed share. Proposition 3 also considers a rule that lets demands respond to sales as before.}
+\end{figure}
+
+With the weights closed, every administration demands alignment (Figure 1). Keeping those demands after release would elicit less alignment. Risk would rise to 76.31% and only 11.13% would sign. Beijing would decline to pay and the share would stay at 20.01%.
+
+Free to reconsider, Washington makes no demand after any electoral outcome. Beijing pays to prevent the entire concession. Removing the risk raises the American share from the fixed-risk benchmark of 14.01% to 21%. Washington values the additional business more than the influence it loses.
+
+\begin{table}[!ht]
+\centering
+\caption{The same release in five alternative bilateral markets}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrrl@{}}
+\toprule
+& \multicolumn{2}{c}{Initial US share} & \multicolumn{3}{c}{Payoff change upon release} & \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}
+$\mu$ & Closed & Open & US supplier profit & Washington & Beijing & Decision\\
+\midrule
+0.35 & 27.00\% & 21.00\% & $-0.1200$ & $-0.1200$ & $-0.1200$ & Retain\\
+0.62 & 22.01\% & 21.00\% & $+0.0843$ & $-0.0285$ & $+0.0016$ & Release\\
+0.63 & 20.01\% & 21.00\% & $+0.1414$ & $+0.0053$ & $+0.0240$ & Release\\
+0.68 & 20.01\% & 21.00\% & $+0.1414$ & $-0.0067$ & $+0.0240$ & Release\\
+0.80 & 20.01\% & 11.13\% & $-0.1410$ & $-0.2101$ & $-0.0607$ & Retain\\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\begin{minipage}{0.99\linewidth}\footnotesize
+Each row is a separate game with unique adoption under each policy. Only Washington's mean valuation of alignment varies. Shares refer to initial US customers among all firms. Payoff changes compare release under discretion with retention, net of the publication cost for Beijing. Open outcomes are counterfactual in the first and last rows. Appendix A.7 gives the calculations.
+\end{minipage}
+\end{table}
+
+Two comparisons in Table 1 separate the interests at stake. Moving from 0.63 to 0.68 leaves the same firms with the same suppliers. Washington now values the concession too much to welcome release. At 0.62 the American service loses buyers but its suppliers gain. Enough suspensions disappear that they earn more on their remaining business.
+
+## The model
+
+**Players and technology.** Training is complete. Beijing can offer a Chinese developer $\tau$ for verifiable release of its weights. With closed weights ($F$), Chinese hosted service already gives buyers a fallback after a US suspension. Release ($O$) adds a cheaper local copy that runs independently of American infrastructure. The Chinese option is available on both dates. American technology is unchanged. An equally cheap, independent hosted offer would have the same effect.
+
+A unit mass of firms needs the same work done twice. Both suppliers cover eight units of work. Only American AI covers a ninth. Firm $x$ needs all eight common units and a fraction $1-x$ of the ninth each time. Its type $x$ is private and uniform on $[0,1]$. Each unit covered saves one. The American price premium over the best Chinese option, net of operating costs, is $1-B_j$ under policy $j$. Thus the current American advantage is $g=(1-x)-(1-B_j)=B_j-x$. With secure service, firms with $g>0$ start with American AI. They account for a share $B_j$ of buyers.
+
+Firms test available models before procurement. Evaluation costs are sunk. Running a model in production teaches a firm how to use that supplier on its own recurring task. Staying with either supplier in the second period earns an additional $h$. A firm can switch immediately at no charge. Release lowers the net price of the Chinese alternative. It does not make experience with an American supplier transferable. Assume
+$$
+0<h<B_O<B_F<1,\qquad d=B_F-B_O.
+$$
+The restriction $h<B_O$ leaves some firms willing to start with the American supplier even if a cutoff is certain. The two periods count equally. A cutoff can erase the return to repeating a supplier, but it cannot undo work already delivered.
+
+\begin{figure}[!ht]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small,
+  stage/.style={anchor=west,inner sep=0pt,font=\small\bfseries},
+  event/.style={anchor=west,inner sep=0pt},
+  tick/.style={circle,fill=teal!75!black,text=white,inner sep=0pt,minimum size=4.6mm,font=\footnotesize\bfseries}]
+  \draw[teal!65!black,line width=0.85pt] (0,0) -- (0,-3.90);
+  \foreach \i/\labeltext/\detail in {
+    1/Release/{Beijing can offer $\tau$. The developer accepts or refuses.},
+    2/First purchase/{Firms choose. Service is delivered and the share $n$ is public.},
+    3/Election/{Washington's value of additional alignment $\beta$ is revealed.},
+    4/Access terms/{Washington chooses ordinary service or certification.},
+    5/Alignment/{The partner chooses $a$. If required, certification follows.},
+    6/Only after failure/{Washington learns $Z$ and grants an exception or cuts service.},
+    7/Second purchase/{Firms observe access and choose again.}}{
+    \node[tick] at (0,{-0.65*(\i-1)}) {\i};
+    \node[stage] at (0.43,{-0.65*(\i-1)}) {\labeltext};
+    \node[event] at (3.65,{-0.65*(\i-1)}) {\detail};
+  }
+\end{tikzpicture}
+\caption{Two purchases separated by an election. Washington can put only second-period service at risk. Firms may change suppliers after observing the outcome.}
+\end{figure}
+
+**Political conditionality.** The election reveals $\beta=\mu+\varepsilon\ge0$. The mean-zero shock has continuous distribution function $G$. Washington can publicly require certification at no initial cost. The partner chooses additional alignment $a\in[0,1]$ at cost $ca^2/2$, $c>0$. Its other concern is the sum of domestic firms' net earnings. Certification fails with probability $1-a$. Washington values the effort even after failure. Tighter inspections at a port, for instance, can impede a rival even if an audit finds violations.
+
+After failure Washington must suspend service or bear the domestic political cost $Z\ge0$ of an exception. The public condition gives advocates of containing China a pledge against which to judge continued service. Ordinary service makes no such pledge. Washington learns $Z$ only after failure. The shocks are independent of buyer types and of each other, with certification success drawn conditional on $a$.
+
+**National payoffs.** Each unit of alignment is worth $\beta$ to Washington and costs Beijing $v\ge0$. Washington adds domestic suppliers' margins $m_1,m_2>0$ per customer served and subtracts the political cost of any exception. Think of US rates and unit costs set for this model generation before Beijing moves. Publication costs the developer foreign exclusivity income $R>0$. The transfer stays in China but raising it costs $\phi\tau$, $\phi\ge0$. I omit other changes in Chinese hosting profits. All players maximize expected payoffs.
+
+**Equilibrium.** Actions are sequentially optimal after every public history. Firms choose simultaneously on each date, taking aggregate behavior as given and forecasting it correctly. The payment reveals no private information and leaves buyers' terms unchanged given access. I require the same forecast of initial American adoption within each regime, ruling out coordination through a rejected offer or the payment alone. In ties the developer accepts, Washington chooses ordinary service or grants an exception, and Beijing retains exclusivity or chooses the smallest payment among equally attractive accepted offers. I compare all admissible forecasts without selecting among them or assigning them probabilities.
+
+## How firms anticipate a suspension
+## Conclusion
+
+A buyer can profit from a relationship it knows will end. By the time Washington risks a cutoff, the buyer has done the work and the supplier has earned the first margin.
+
+If the probability of an exception after failure rises at most proportionally with sales, even maintaining the American share requires less frequent demands in equilibrium.
+
+Higher sales can reflect a change of equilibrium. With more sales to protect, Washington may demand less often under the same rule. For expansion to be guaranteed, at each original equilibrium share some administrations must abandon demands even holding sales fixed. A worldwide guarantee requires at least one such market.
+
+This distinction can determine whether Beijing pays. With US prices and margins fixed and other Chinese hosting profits set aside, Beijing may decline to pay if Washington responds to sales as before, yet pay if Washington reconsiders a demand at the same sales level. American suppliers can gain customers and Washington can value those sales more than the influence it gives up.
+
+A partner whose concession alone would not justify the expense may still face a different American demand because Beijing pays for a worldwide release. Assessing the power conferred by technological leadership therefore requires knowing what buyers would lose in a suspension, how much business Washington would sacrifice to enforce it, and what the partner would concede to prevent it.
+
+\clearpage
+
+## References
+
+\small
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+
+Bessler, Max. 2026. “[The Limits of AI as an Economic Weapon](https://www.palladiummag.com/2026/10/30/the-limits-of-ai-as-an-economic-weapon/).” *Palladium*, October 30.
+
+Bianchi, Javier, and César Sosa-Padilla. 2025. “[International Sanctions and Dollar Dominance](https://doi.org/10.1093/ej/ueaf052).” *Economic Journal* 135 (672), 2567–2577.
+
+Cilizoglu, Menevis, and Navin A. Bapat. 2020. “[Economic Coercion and the Problem of Sanctions-Proofing](https://doi.org/10.1177/0738894218783296).” *Conflict Management and Peace Science* 37 (4), 385–408.
+
+Clayton, Christopher, Matteo Maggiori, and Jesse Schreger. 2026. “[A Theory of Economic Coercion and Fragmentation](https://doi.org/10.1086/744505).” *Journal of Political Economy*, forthcoming.
+
+Cooley, Alexander, and Daniel Nexon. 2020. [*Exit from Hegemony: The Unraveling of the American Global Order*](https://academic.oup.com/book/33586). Oxford University Press.
+
+Drezner, Daniel W. 2003. “[The Hidden Hand of Economic Coercion](https://doi.org/10.1017/S0020818303573052).” *International Organization* 57 (3), 643–659.
+
+Farrell, Joseph, and Nancy T. Gallini. 1988. “[Second-Sourcing as a Commitment: Monopoly Incentives to Attract Competition](https://doi.org/10.2307/1886069).” *Quarterly Journal of Economics* 103 (4), 673–694.
+
+Gao, Zhenyu, Wenxi Jiang, Haohan Ren, Kemin Wang, and Yuezhi Wu. 2026. “[AI Sovereignty](https://www.voxchina.org/show-3-493.html).” *VoxChina*, December 16. [Working paper](https://www.aof.org.hk/docs/default-source/hkimr/conference-workshop/the-16th-annual-international-conference-on-the-chinese-economy/37-yuezhi-wu_zhenyu-gao_wenxi-jiang_haohan-ren_kemin-wang.pdf), November 2025.
+
+Ikenberry, G. John. 1998. “[Institutions, Strategic Restraint, and the Persistence of American Postwar Order](https://doi.org/10.2307/2539338).” *International Security* 23 (3), 43–78.
+
+Lyra, Rodrigo, and Manoel Galdino. 2026. “[When Weak States Win: A Supermodular Game-Theoretic Account of the 2006 Bolivia–Brazil Gas Crisis](https://doi.org/10.1590/0034-7329202600103).” *Revista Brasileira de Política Internacional* 69 (1).
+
+Mehrl, Marius, Daniel Seussler, and Paul W. Thurner. 2025. “[Sharing Rivals, Sending Weapons: Rivalry and Cooperation in the International Arms Trade, 1920–1939](https://doi.org/10.1007/s11558-023-09501-8).” *Review of International Organizations* 20, 59–85.
+
+Microsoft AI Economy Institute. 2026. [*Global AI Adoption in 2025: A Widening Digital Divide*](https://www.microsoft.com/en-us/research/wp-content/uploads/2026/01/Microsoft-AI-Diffusion-Report-2025-H2.pdf). Microsoft, January.
+
+Peksen, Dursun, and Timothy M. Peterson. 2016. “[Sanctions and Alternate Markets: How Trade and Alliances Affect the Onset of Economic Coercion](https://doi.org/10.1177/1065912915620049).” *Political Research Quarterly* 69 (1), 4–16.
+
+Shepard, Andrea. 1987. “[Licensing to Enhance Demand for New Technologies](https://doi.org/10.2307/2555601).” *RAND Journal of Economics* 18 (3), 360–368.
+
+Wang, Austin Horng-En, and Kyle Siler-Evans. 2026. [*U.S.-China Competition for Artificial Intelligence Markets: Analyzing Global Use Patterns of Large Language Models*](https://www.rand.org/pubs/research_reports/RRA4355-1.html). RAND, RR-A4355-1.
+
+Yarhi-Milo, Keren, Alexander Lanoszka, and Zack Cooper. 2016. “[To Arm or to Ally? The Patron's Dilemma and the Strategic Logic of Arms Transfers and Alliances](https://doi.org/10.1162/ISEC_a_00250).” *International Security* 41 (2), 90–139.
+
+\clearpage
+\normalsize
+\setlength{\parskip}{5pt}
+\appendix
+
+## Appendix. Proofs

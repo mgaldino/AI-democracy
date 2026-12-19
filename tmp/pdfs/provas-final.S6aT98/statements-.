@@ -1,0 +1,40 @@
+**Proposition 1 (Demand frequency at equilibrium shares).** Suppose $(1-p(n))/n$ is nonincreasing on each $I_j$. For example, if $Z$ is uniform on $[0,1]$ and $m_2=1$, then $1-p(n)=n$. No uniformity assumption on the election is needed.
+
+1. For every exogenous constant probability $\lambda\in[0,1]$ of requiring certification, there is a unique initial share $N(B,\lambda)$. At fixed $\lambda$, $N(B_O,\lambda)<N(B_F,\lambda)$. At fixed $B$ the share decreases weakly with $\lambda$. Under the prior rule, release strictly reduces the American share.
+2. Under discretion, for any pair of equilibrium shares, $n_O\ge n_F$ implies $\pi_O(n_O)<\pi_F(n_F)$.
+**Proposition 2 (When expansion reveals a change in policy).** If expansion is guaranteed, then at every closed equilibrium share a positive fraction of administrations that would have demanded alignment with closed weights forgo the demand with open weights. That is,
+$$
+\min E_O>\max E_F
+\quad\Longrightarrow\quad
+\pi_O(n)<\pi_F(n)\quad\text{for every }n\in E_F .
+$$
+The converse fails. An expansion in a single pair can occur with no change in any administration's decision at either of the two customer bases. None of these claims requires Proposition 1's restriction on exception costs.
+**Proposition 3 (American discretion and Chinese financing).** On a nonempty relatively open set of admissible primitives, Beijing strictly prefers retention under both the prior rule and the closed schedule. Under discretion Beijing strictly prefers release. Release then raises the initial American share, reduces expected additional alignment and leaves Washington strictly better off before the election. All six comparisons hold for every admissible combination of continuations with the same closed equilibrium across rules.
+**Corollary 1 (One release, opposite national effects).** A single release can increase the initial American share in one country and reduce it in another even if only $\mu_i$ differs. Let $\omega_i$ be the fraction of buyers in country $i$, here $1/J$. Given release, worldwide expansion is guaranteed if and only if
+$$
+\sum_i\omega_i n_{Oi}^->\sum_i\omega_i n_{Fi}^+ .
+$$
+It is possible if and only if $\sum_i\omega_i n_{Oi}^+>\sum_i\omega_i n_{Fi}^-$. Guaranteed expansion in the full game additionally requires $v\sum_i R_{A,i}^->C$. Here $R_{A,i}^-$ is the smallest reduction in expected alignment in country $i$. Together the two guarantees suffice.
+**Proposition 4 (Political stakes and equilibrium shares).** *(a) Ordering.* Under discretion, raising $\mu$ weakly lowers both the smallest and the largest equilibrium share in each regime. This need not order an arbitrary share at the lower mean against an arbitrary share at the higher mean.
+
+*(b) Finding all shares.* For this part and part (c), assume a unique share $r_j$ under mandatory demands in each regime, $p>0$ and $0<a_j<1$ on $I_j$, and $G$ continuous and strictly increasing on its support $[-e,e]$, with $\mu\ge e>0$. Proposition 1's ratio restriction suffices for uniqueness under mandatory demands.
+w_j(n)=\frac{2(B_j-n)}{(h+B_j-n)Q_j(n)},\qquad
+M_j(n)=T_j(n)-G^{-1}(1-w_j(n)).
+$$
+
+Use the support endpoints for the extreme quantiles. At $r_j$ and $B_j$ the curve gives the threshold means $L_j=T_j(r_j)+e$ and $K_j=T_j(B_j)-e$. The equilibrium set $E_j(\mu)$ is the union of all qualifying rows below.
+$$
+\begin{array}{ll}
+r_j & \text{if }\mu\ge L_j,\\
+B_j & \text{if }\mu\le K_j,\\
+n\in(r_j,B_j)&\text{whenever }M_j(n)=\mu .
+\end{array}
+$$
+Indifference at a support endpoint has probability zero.
+
+*(c) Complete deterrence.* At least one pair has $\pi_F=1$ and $\pi_O=0$ exactly when $L_F\le\mu\le K_O$. Every pair does so if and only if this interval condition holds and
+$$
+M_F(n)<\mu\quad\text{on }(r_F,B_F],\qquad
+M_O(n)>\mu\quad\text{on }[r_O,B_O).
+$$
+Thus $\max M_F<\mu<\min M_O$ suffices. Equality at the maximum is allowed only if $r_F$ alone attains it, and at the minimum only if $B_O$ alone attains it (Appendix A.5).

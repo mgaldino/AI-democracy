@@ -2,7 +2,7 @@
 
 ## Estado
 
-**Carta concluída e cortes em discussão.** A [carta em inglês](../../output/pdf/ia_diffusion_response_deep_review.pdf) responde ao parecer com base nas páginas da versão 3774ed244a64. A [nota ao autor](../../output/pdf/ia_diffusion_sugestoes_cortes.pdf) apresenta alternativas editoriais. Nenhum corte da nota foi aplicado. O pedido de Manoel é conhecer as propostas antes de qualquer implementação. Não houve envio. Os hashes dos 45 itens do pacote e do PDF permanecem iguais.
+**Etapa arquivada.** A [carta dessa etapa](../../output/ia_diffusion_3774ed244a64/ia_diffusion_response_deep_review.pdf) responde ao parecer com base nas páginas da versão 3774ed244a64. A [nota ao autor](../../output/pdf/ia_diffusion_sugestoes_cortes.pdf) apresenta alternativas editoriais. Manoel posteriormente autorizou os cortes de repetições no corpo, com todas as demonstrações preservadas no apêndice. Ler o [estado vigente](2026-12-19_ia_diffusion_demonstracoes.md#estado). Os itens seguintes documentam o momento anterior à decisão.
 
 1. Aguardar a decisão de Manoel. A recomendação inicial é condensar as pp. 11–14 e integrar a ressalva de A.6 à derivação da p. 15. Preservar a prova de A.4, as diferenças entre possibilidade e garantia e as qualificações comerciais e empíricas. Os [tamanhos dos blocos](../ressubmissao/ia_diffusion_deep_review_2026-12-19/trechos.md) incluem conteúdo a manter. Não equivalem à economia líquida.
 2. Apenas se houver autorização, ajustar os trechos escolhidos e as quebras de página, testar a paginação e revisar o resultado de forma independente. Omitir uma seção inteira, como A.6, exige conferir todas as remissões, o extrato de provas, o guia de reprodução e a carta. Mover a certificação a um suplemento não reduz a leitura total.
@@ -10,7 +10,7 @@
 
 ### Versão à qual a carta responde
 
-Revisão incorporada ao [fonte atual](../../ia_diffusion.Rmd) a partir do [Deep Review](../ia_diffusion%20-%20Deep%20Review%20Report.pdf). [Artigo revisado](../../output/pdf/ia_diffusion.pdf) · [Fontes e dados](../../output/ia_diffusion_fontes.zip) · [Diff](../ressubmissao/ia_diffusion_deep_review_2026-12-19/artigo.diff) · [PDF anterior](../../output/ia_diffusion_98e9edd967b4/ia_diffusion.pdf) · [Fonte anterior](../../output/ia_diffusion_98e9edd967b4/ia_diffusion.Rmd) · [Estado anterior](2026-12-19_ia_diffusion_pos_parecer.md#estado).
+Revisão incorporada ao [fonte arquivado](../../output/ia_diffusion_3774ed244a64/ia_diffusion.Rmd) a partir do [Deep Review](../ia_diffusion%20-%20Deep%20Review%20Report.pdf). [Artigo revisado](../../output/ia_diffusion_3774ed244a64/ia_diffusion.pdf) · [Fontes e dados](../../output/ia_diffusion_3774ed244a64/ia_diffusion_fontes.zip) · [Diff](../ressubmissao/ia_diffusion_deep_review_2026-12-19/artigo.diff) · [PDF anterior](../../output/ia_diffusion_98e9edd967b4/ia_diffusion.pdf) · [Fonte anterior](../../output/ia_diffusion_98e9edd967b4/ia_diffusion.Rmd) · [Estado anterior](2026-12-19_ia_diffusion_pos_parecer.md#estado).
 
 O artigo continua com 29 páginas e a conclusão ocupa a p. 16. A contagem por espaços com `wc -w` no Rmd caiu de 13.642 para 13.430, incluindo a marcação. A diferença de 212 unidades está toda antes das referências. A contagem do texto extraído das páginas 1 a 16 com `pdftotext` passou de 8.631 para 8.424 e inclui fórmulas e tabelas. Mesma configuração tipográfica. Resumo, enunciados, bibliografia e apêndice preservados.
 

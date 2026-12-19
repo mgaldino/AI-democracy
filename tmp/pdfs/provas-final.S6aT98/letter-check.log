@@ -1,0 +1,8 @@
+output/pdf/ia_diffusion_response_deep_review.pdf: OK
+output/pdf/ia_diffusion_sugestoes_cortes.pdf: OK
+quality_reports/ressubmissao/ia_diffusion_deep_review_2026-12-19/ia_diffusion_response_deep_review.tex: OK
+quality_reports/ressubmissao/ia_diffusion_deep_review_2026-12-19/ia_diffusion_sugestoes_cortes.tex: OK
+quality_reports/ressubmissao/ia_diffusion_deep_review_2026-12-19/trechos.md: OK
+quality_reports/ressubmissao/ia_diffusion_deep_review_2026-12-19/medir_trechos.sh: OK
+quality_reports/ressubmissao/ia_diffusion_deep_review_2026-12-19/compilar_resposta.sh: OK
+quality_reports/ressubmissao/ia_diffusion_deep_review_2026-12-19/ia_diffusion_response_deep_review.md: OK

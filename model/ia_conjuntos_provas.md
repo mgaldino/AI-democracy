@@ -10,10 +10,14 @@ g+(1-q)[\max(g+h,0)-\max(g,h)]-qh.
 $$
 For $g>h$ it equals $g+(1-2q)h>0$, for $g<-h$ it equals $g-h<0$, and in between it equals $(2-q)g-qh$. The marginal type satisfies $g=h f(q)$ where $f(q)=q/(2-q)$. Hence $n=B_j-h f(q)$ in $I_j=[B_j-h,B_j]$. Even a certain cutoff leaves the first service and sacrifices the experience a Chinese start would have earned.
 
+In particular, the marginal buyer compares the current gain $g$, the additional gain $g$ if service continues and the loss of experience $h$ otherwise. Its indifference equation is $g+(1-q)g-qh=0$. If instead $h=0$, both continuation maxima are $\max(g,0)$ with access and zero without it. With fully transferable experience either start adds $h$ to both of these continuation values. In either benchmark the continuation difference vanishes, so the initial choice depends only on the sign of $g$ and the American share is $B_j$.
+
 On any such threshold allocation, US starters have $g\ge0$ and Chinese starters have $g\le h$. Up to null ties all repeat with access. Losing access therefore costs the partner
 $$
 \mathcal L_j(n)=\int_0^n (B_j-x+h)\,dx=n(B_j+h)-n^2/2 .
 $$
+Since $\mathcal L_j'(n)=B_j+h-n\ge h$ on $I_j$, exposure rises with the number of American customers. For a given share in the overlap, $\mathcal L_F(n)-\mathcal L_O(n)=nd$. The two signs put no general ordering on losses evaluated at different equilibrium shares.
+
 The public history records the share. For unexpected shares, assign the lowest $n$ types to US starts. For any composition use the same continuation maxima to calculate the mass $n_2$ that would use US service with access and the total loss from a cutoff. In the decisions below use $m_2n_2$ as the margin at risk and the corresponding loss. No individual deviation changes the share. On $I_j$ under these beliefs $n_2=n$.
 
 A mean-zero shock $\varepsilon$ with continuous CDF $G$ reveals $\beta=\mu+\varepsilon\ge0$. The independent domestic cost of an exception $Z\ge0$ is learned only after failure. Under ordinary service the partner minimizes $ca^2/2$ at zero, $c>0$. Under certification the partner chooses $a\in[0,1]$, additional alignment, and fails with probability $1-a$. Washington values alignment at $\beta a$ and receives both US margins on service actually delivered. After failure an exception costs $Z$, suspension sacrifices $m_2 n$. Washington grants the exception at equality. Define
@@ -21,7 +25,7 @@ $$
 p(n)=\Pr(Z>m_2n),\quad D(n)=\mathbb E\min(Z,m_2n),\quad
 a_j(n)=\min\{1,p(n)\mathcal L_j(n)/c\}.
 $$
-The last expression uniquely minimizes $ca^2/2+(1-a)p\mathcal L_j$. Comparing certification with ordinary service gives the increment $\beta a_j-(1-a_j)D$. Demand alignment only for a positive increment. Hence
+The partner loses $\mathcal L_j$ with probability $(1-a)p$ under certification. Its objective $ca^2/2+(1-a)p\mathcal L_j$ has derivative $ca-p\mathcal L_j$ and second derivative $c>0$. Projecting the unconstrained optimum onto $[0,1]$ gives the unique minimizer $a_j$ above. Washington keeps the first margin either way. Relative to uninterrupted service, failure costs the smaller of the second margin and the political cost of an exception, while the effort is valuable even if certification fails. Comparing certification with ordinary service gives the increment $\beta a_j-(1-a_j)D$. Demand alignment only for a positive increment. Hence
 $$
 T_j=D(1-a_j)/a_j,\quad \pi_j=1-G(T_j-\mu),\quad
 Q_j=p(1-a_j),\quad q_j=\pi_jQ_j,\quad A_j=\pi_j a_j.
@@ -41,6 +45,13 @@ is continuous by dominated convergence with integrable bound $\beta$ and is at m
 Choose any pair in $E_F\times E_O$. Use the specified closed continuation after no offer and after any rejected offer, and the specified open continuation after every accepted offer. Complete play by A.1 and the optimal financing decision below. No forecast depends on the payment within an access regime. Every such pair therefore supports the associated optimal choice. A counterfactual share in an unreached continuation need not be observed. We attach no probabilities to pairs.
 
 ### A.2. Proposition 1 and its limits
+
+**The restriction on exceptions.** If $Z$ has continuous density $f_Z$ and distribution function $F_Z$, set $z=m_2n>0$. Differentiating gives
+$$
+\frac{d}{dn}\frac{1-p(n)}{n}
+=\frac{z f_Z(z)-F_Z(z)}{n^2}.
+$$
+On each feasible interval the derivative is nonpositive exactly when $f_Z(z)\le F_Z(z)/z$. The right side averages the density over $[0,z]$. Strict increase over that whole range implies a strict violation, whereas a positive slope near $z$ alone does not establish one. The proof below uses the ratio directly and does not require a density.
 
 **Constant frequency.** Let $p$ be continuous and nonincreasing. Assume in addition that $(1-p(n))/n$ is nonincreasing on each feasible interval under comparison. A unit second margin and $Z$ uniform on $[0,1]$ give $p(n)=1-n$ and a constant ratio. For a fixed demand probability $\lambda\in[0,1]$ independent of the forecast, buyer types and $Z$, put
 $$
@@ -77,7 +88,13 @@ In F, $q_F(0.12)<1$ and $q_F(0.20)=0.916$, so $S_F(0.12)>0>S_F(0.20)$. In O, $q_
 $$
 \Delta n=h[f(q_F)-f(q_O)]-d,\qquad \Pi_j=n_j[m_1+m_2(1-q_j)].
 $$
+Subtract the shares in A.1 and count $n_j$ sales today and $(1-q_j)n_j$ in expectation tomorrow. Since $f'(q)=2/(2-q)^2>0$, $n_O>n_F$ requires $q_O<q_F$. Hence $(1-q_O)n_O>(1-q_F)n_F$. Even with fewer initial sales the second margin can cover the loss (Table 1, $\mu=0.62$). A gain in share requires $h f(q_F)>d$ even at $q_O=0$. Multiplying by $2-q_F>0$ gives $(h+d)q_F>2d$, impossible if $h\le d$.
+
 Expansion implies lower risk and higher profit, and requires $q_F>2d/(h+d)$. If $q_F\le\bar q\in(0,1]$ and $\Delta n\ge z>0$, put $k=(2-\bar q)/\bar q$. Then $t=B_F-n_F=h f(q_F)\ge d+z$, so $h\ge kt\ge k(d+z)$ and $d+z<1/k$. Since $h<B_O=n_F+t-d$, we obtain $n_F>h-t+d\ge(k-1)z+kd$.
+
+**Sensitivity to American margins.** At fixed $n,B_j$, a fall in $m_2$ expands the event $Z>m_2n$ weakly and lowers $\min\{Z,m_2n\}$ weakly for each $Z$. Hence $p$ weakly increases, $D$ weakly decreases and $a_j$ weakly increases. Where $a_j>0$, both nonnegative factors in $T_j=D(1/a_j-1)$ weakly decrease. Starting from $a_j=0$, the old threshold is infinite. A price cut that also changes $B_j$ or equilibrium adoption need not have just this effect.
+
+With policy-specific margins, uninterrupted business is worth $(m_{1j}+m_{2j})n_j$ to Washington, while suppliers earn $[m_{1j}+m_{2j}(1-q_j)]n_j$. To see why a gain in customers need not raise either amount, fix an expanding pair from A.4. Hold buyers' terms and $m_2$ fixed and vary the first margin through unit costs. Neither the adoption equation nor the demand decision depends on $m_1$. Since $n_F>0$, taking $m_{1F}$ sufficiently large relative to fixed $m_{1O}$ makes both amounts larger under retention. This is a comparison of given margins, without an optimal pricing assumption.
 
 ### A.3. Proposition 2 and the tests in Table 2
 
@@ -114,6 +131,12 @@ For $\delta\in[0,1]$, $R_A\ge\delta$ iff $A_F\ge\delta$ and, if $a_O>0$, $\pi_O\
 Write $R_A^-=A_F^--A_O^+$ and $R_A^+=A_F^+-A_O^-$. These are exactly the extrema of $R_A$. Therefore Beijing always publishes iff $vR_A^->C$, never publishes iff $vR_A^+\le C$ and its choice depends on expectations iff $vR_A^-\le C<vR_A^+$. This includes $v=0$. Actual loss relative to retention equals $R_A$ on funded pairs and zero elsewhere. For $\delta>0$, a realized loss of at least $\delta$ is guaranteed iff $R_A^-\ge\delta$ and $vR_A^->C$. Possibility uses the same two tests with $R_A^+$.
 
 Ordinary service yields both margins and the option value $V_j$ in A.1 already deducts expected costs of failure. Thus $U_j=(m_1+m_2)n_j+V_j$. Washington strictly prefers release in all pairs iff $U_O^->U_F^+$ and in some pair iff $U_O^+>U_F^-$. These tests compare policies regardless of funding. Observing payment restricts attention to pairs with $vR_A>C$. This set need not be compact. To infer expansion, check directly that this set is nonempty and $n_O>n_F$ for every member. Actual expansion relative to retention is possible iff both inequalities hold in the same pair and guaranteed iff both hold in every pair.
+
+**Sensitivity to Chinese profits.** Fix a closed equilibrium and a rule for demands. Suppose the developer forgoes $R(n_F)>0$ on publication and the change in other Chinese providers' profits is $\Delta H$ for the chosen pair. The smallest accepted offer is now $\tau=R(n_F)$. The transfer cancels in national income, leaving the developer's loss and the cost of raising funds. Relative to retention Beijing gains
+$$
+v(A_F-A_O)+\Delta H-R(n_F)-\phi R(n_F).
+$$
+Strict positivity is necessary and sufficient for payment. A negative $\Delta H$ can reverse the sign of a positive baseline gain. Local use need not involve a purchase from a Chinese host, so market shares alone do not determine $\Delta H$. For inference after payment, retain exactly the pairs with positive gain under the rule in question and apply the same nonempty-set test as above. For one worldwide release sum the national alignment and hosting terms and subtract $(1+\phi)$ times the developer's total forgone rent once.
 
 ### A.4. Proposition 3 and Corollary 1
 
@@ -208,6 +231,17 @@ Possibility reverses the superscripts, keeping the inequality direction. The ext
 
 Under Proposition 1 each fixed closed vector implies strictly lower prior shares in every market. A worldwide gain under discretion therefore requires a national sign reversal and a strict drop in demand frequency there, for any discretionary pair of vectors. This compares shares given release. Even without the ratio restriction, a positive weighted sum of $n_{Oi}^- - n_{Fi}^+$ requires at least one strictly positive term.
 
+Without the ratio restriction, suppose instead that shares are unique under each rule. For each country fix $\lambda_i=\pi_{Fi}(n_{Fi})$. Its closed share solves the constant-frequency problem at $\lambda_i$. Even if other closed shares solve that imposed problem, A.2 places its smallest open solution strictly below its smallest closed solution. Uniqueness under the prior rule makes that open solution the only one. Thus every country loses customers under the prior rule. If the weighted gain under discretion is positive, at least one country's effect changes sign. This reasoning does not compare frequencies at different shares.
+
+For given continuations, the reversal from retention under the prior rule to payment under discretion and Washington's preference under discretion have the respective tests
+$$
+\begin{aligned}
+v\sum_i(A_{Fi}-A_i^P)&\le C<v\sum_i(A_{Fi}-A_i^D),\\
+(m_1+m_2)\sum_i(n_{Oi}-n_{Fi})&>\sum_i(V_{Fi}-V_{Oi}).
+\end{aligned}
+$$
+The first applies the bilateral payment rule to the sum of benefits. The second sums $U_{Oi}-U_{Fi}$ from A.3. Equal country masses give each national term the same weight.
+
 For opposite national effects, add a second country to the construction in Proposition 3 with $\mu_2=0.02$ and the same election. There $\beta_2\le0.03$. Both thresholds decrease to minima above $0.03$, since $T_F(B_F)=0.4125/0.525-0.55>0.03$ and $T_O(B_O)>0.28$. Ordinary service prevails. The American share falls from $0.55$ to $0.52$ while it rises from $0.50$ to $0.52$ in the first country. The second contributes zero alignment under either policy, so Beijing still pays for release under discretion.
 
 \newpage
@@ -291,8 +325,23 @@ As a special case, under A.5's inversion assumptions, if both $M_j$ increase str
 
 For buyer fractions $\omega_L,\omega_M,\omega_H$ in those three ranges, the aggregate change is $-\omega_Ld+\omega_M(B_O-r_F)-\omega_H(r_F-r_O)$. Hence worldwide expansion given release occurs iff $\omega_M(B_O-r_F)>\omega_Ld+\omega_H(r_F-r_O)$. With only the first two patterns and $B_O>r_F$, the change is positive iff $\omega_L<(B_O-r_F)/(B_F-r_F)$. The same averaging applies to any given pair of countries displaying just these two patterns.
 
+\newpage
+
 ### A.6. Individual offers
 
-At a common risk $q$, give the treatment group the improved Chinese option for both dates and the control group access to the improvement only after the second decision. Perfect delivery, common $h$ and unchanged American prices shift the first US purchase threshold by exactly $-d$. With interior thresholds the uniform type law turns this into a share change of $-d$. The aggregate effect of universal release compared with retention is positive iff $h[f(q_F)-f(q_O)]>d$. An intervention changing experience, prices of US service or individual beliefs differently would not isolate that private channel. An individual offer experiment at one coverage cannot by itself identify the political effect of coverage.
+**The offer at fixed coverage.** At a common risk $q$, give the treatment group the improved Chinese option for both dates and the control group access to the improvement only after the second decision. Fix the fraction offered early help and randomize the offer independently of permanent type. In each group the population distribution of $x$ remains uniform on $[0,1]$. An individual firm's assignment leaves the aggregate environment unchanged.
+
+**The private contrast.** Perfect delivery, common $h$ and unchanged American prices shift the first US purchase threshold by exactly $-d$. To see this, apply A.1 with $B_O$ to early recipients and $B_F$ to late recipients. The latter cannot use the improvement on either date. The thresholds are interior because $0\le f(q)\le 1$ and $0<h<B_O<B_F<1$. For either threshold $t$ the share buying American service is $\Pr(x<t)=t$. Thus
+$$
+\begin{aligned}
+&\Pr(\text{US first}\mid\text{early})-\Pr(\text{US first}\mid\text{late})\\
+&\qquad=(B_O-h f(q))-(B_F-h f(q))=-d .
+\end{aligned}
+$$
+The risk adjustment cancels because the two groups anticipate the same risk and earn the same return to experience. An intervention changing experience, prices of US service or individual beliefs differently would not isolate that private channel.
+
+**The policy contrast.** Under universal release the risks need not agree. Subtracting the two policy shares in A.2 instead gives $-d+h[f(q_F)-f(q_O)]$. Since $d>0$, this reverses the sign of the individual contrast exactly when $h[f(q_F)-f(q_O)]>d$. An individual offer experiment at one coverage cannot by itself identify the political effect of coverage.
+
+The distinction persists across markets. For country $i$ at a given share $n$, the demand indicator under discretion is $\mathbf 1\{\varepsilon>T_j(n)-\mu_i\}$. Its expectation over elections is $1-G(T_j(n)-\mu_i)$. In a single election all markets share the same draw of $\varepsilon$. Variation across those markets therefore compares decisions conditional on that draw. The two policy regimes supply no decision rule for intermediate coverage rates.
 
 \clearpage

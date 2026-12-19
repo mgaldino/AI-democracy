@@ -1,0 +1,1519 @@
+      AI Diffusion under the Threat of Economic Coercion
+
+                                               Manoel Galdino*
+
+                                             December 19, 2026
+
+                                                     Abstract
+         Why would a rival pay to make a leading power’s exports more reliable? Firms can switch
+     suppliers freely, but only repeat customers benefit from experience. Releasing Chinese model
+     weights makes the fallback cheaper. It can make American service safer by reducing what a
+     partner would concede to avert a cutoff. American suppliers can gain customers under an
+     unchanged policy rule if higher sales discourage demands for alignment. But if suppliers
+     gain under every equilibrium comparison, then at each original equilibrium share some ad-
+     ministrations must abandon their demands. This distinction can determine whether Beijing
+     pays for release. I identify conditions under which Beijing declines to pay if Washington re-
+     sponds to sales as before, yet pays if Washington reconsiders its demand at a given level of
+     sales. American suppliers gain customers and both governments prefer release. One release
+     can have opposite commercial effects across countries.
+
+Suppose a Brazilian insurer must choose an AI model to process claims before and after a US
+election. It could use the American service now and switch immediately to a Chinese model if
+Washington later cuts access. Why sign the American contract if the insurer were certain that
+Washington would do so?
+The first round of claims would already have been processed. The insurer would keep the sav-
+ings. But if it had started with the Chinese service, its staff would know how best to use that
+service in the second round. Even with free switching, the insurer gives something up by start-
+ing with the American model. The better the fit with today’s claims, the more willing it is to take
+that risk.
+Now suppose Beijing pays a developer to release its model weights, the parameters that let firms
+with suitable equipment run the model themselves. The Chinese alternative becomes cheaper. It
+competes for today’s business and gives American customers a better option if Washington cuts
+service tomorrow. Does this protection help American suppliers?
+The answer depends on Washington’s willingness to demand alignment. The cheaper alterna-
+tive improves the payoff to starting with China as well as the payoff to switching later. For a
+given base of American customers, Brazil has less to lose in a cutoff and may concede less. A
+demand that Washington maintains can become more likely to end in suspension.
+Washington may still be able to extract a concession and decide that it is too small to justify
+risking American sales. Forgoing the demand makes American service safer. In the hypothetical
+market below, cheaper Chinese AI costs the American supplier six percentage points of market
+share at unchanged risk. Safer access adds 6.99 points, leaving a gain of 0.99 point.
+Does a rise in American sales mean the cheaper Chinese alternative changed Washington’s in-
+centives enough to alter its decision at the original share? Suppose firms expect many other
+buyers to sign American contracts. With more sales at stake, Washington may refrain from mak-
+ing a demand. The forecast can fulfill itself. Even if Washington followed the same rule for every
+possible customer base before and after release, a change of equilibrium could generate a gain.
+  * Department of Political Science, University of São Paulo.
+
+
+
+                                                         1
+A guaranteed expansion makes a stronger prediction. If American suppliers gain under every
+combination of equilibrium forecasts, then at each share sustainable with closed weights, some
+administrations must abandon their demands even holding sales fixed.
+Even the prospect of help from a third party can discourage coercion. Peksen and Peterson (2016)
+find that the association between dependence on US trade and the onset of sanctions weakens
+as the economic weight of the target’s allies rises. They suggest that Washington may refrain to
+preserve trade. Cilizoglu and Bapat (2020) show how uncertainty about access to interest-free
+loans from a patron shapes the sender’s decision to carry out a threat. A threat can secure a
+concession without sanctions (Drezner 2003). Continued service can also follow an exception or
+no demand at all.
+Why would a rival pay for an alternative that brings the sender more customers? Beijing de-
+cides whether to pay before firms choose a supplier. Firms choose before Washington decides
+whether to press Brazil. Suppose Washington adjusts its demands to sales just as it would with
+closed weights. Brazil may still concede enough to make publication a poor investment for Bei-
+jing. I show that letting Washington reconsider its demand at a given level of sales can reverse
+Beijing’s decision. Beijing pays to avert the concession, American suppliers gain customers and
+Washington itself prefers release. These comparisons can hold across all equilibrium forecasts.
+One release can expand American sales in one country and shrink them in another even if only
+the value Washington places on a further concession differs. At a strategic port, tighter inspec-
+tions may add little if the partner already denies a rival access. In the interwar period, states
+sharing a rival were more likely to trade arms (Mehrl, Seussler, and Thurner 2025). A patron can
+arm a state without promising to defend it (Yarhi-Milo, Lanoszka, and Cooper 2016). Neither
+arms sales nor alliances measure the value of that extra concession.
+An outside patron can improve a weaker state’s bargaining position (Cooley and Nexon 2020,
+Lyra and Galdino 2026). A supplier can reassure buyers by inviting competition (Shepard 1987,
+Farrell and Gallini 1988), and a dominant power can attract partners by limiting its discretion
+(Ikenberry 1998, Clayton, Maggiori, and Schreger 2026). Here a rival can make American service
+more reliable without any American promise of restraint.
+Open models may limit American leverage by taking over routine tasks while firms reserve
+harder ones for American models (Bessler 2026). Here the local model can win business for its
+American competitor on the very task it could perform.
+
+A market in which both governments favor release
+Consider a hypothetical market where 27% of firms would start with American AI if service
+were secure. A local Chinese copy reduces that share to 21%. Repeating a supplier adds 0.16
+to the firm’s second-period payoff. For a firm whose current American advantage is 0.20, even
+a certain cutoff leaves a gain of 0.04 over starting with China. For a firm with an advantage of
+0.10, the same comparison yields a loss of 0.06.
+Suppose instead that firms anticipate a 60.78% risk of suspension with the weights closed. The
+marginal buyer now needs a current advantage of about 0.07 to choose American AI. The Amer-
+ican share is 20.01%. Upon release, the Chinese offer improves by 0.06. Holding risk fixed would
+leave just 14.01% signing American contracts.
+
+
+
+
+                                               2
+ Access and rule                   US share                    Cutoff risk                 Alignment
+
+
+ Closed                                            20.01%                       60.78%                        0.240
+
+
+ Open, prior rule                                  11.13%                       76.31%                        0.141
+
+
+ Open, discretion                                  21.00%                        0.00%                        0.000
+
+
+
+
+Figure 1: Two American responses to release at a mean valuation of alignment µ = 0.63. US
+share measures initial purchases among all firms, risk the probability of a cutoff, and alignment
+the expected additional concession. Scales differ by column. Both open rows assume release.
+The prior rule fixes each administration’s demand decision at the closed share. Proposition 3
+also considers a rule that lets demands respond to sales as before.
+
+With the weights closed, every administration demands alignment (Figure 1). Keeping those
+demands after release would elicit less alignment. Risk would rise to 76.31% and only 11.13%
+would sign. Beijing would decline to pay and the share would stay at 20.01%.
+Free to reconsider, Washington makes no demand after any electoral outcome. Beijing pays to
+prevent the entire concession. Removing the risk raises the American share from the fixed-risk
+benchmark of 14.01% to 21%. Washington values the additional business more than the influence
+it loses.
+
+                    Table 1: The same release in five alternative bilateral markets
+              Initial US share                         Payoff change upon release
+  µ        Closed           Open          US supplier profit          Washington            Beijing        Decision
+0.35       27.00%         21.00%                     −0.1200              −0.1200          −0.1200         Retain
+0.62       22.01%         21.00%                     +0.0843              −0.0285          +0.0016         Release
+0.63       20.01%         21.00%                     +0.1414              +0.0053          +0.0240         Release
+0.68       20.01%         21.00%                     +0.1414              −0.0067          +0.0240         Release
+0.80       20.01%         11.13%                     −0.1410              −0.2101          −0.0607         Retain
+Each row is a separate game with unique adoption under each policy. Only Washington’s mean valuation of align-
+ment varies. Shares refer to initial US customers among all firms. Payoff changes compare release under discretion
+with retention, net of the publication cost for Beijing. Open outcomes are counterfactual in the first and last rows.
+Appendix A.7 gives the calculations.
+
+
+Two comparisons in Table 1 separate the interests at stake. Moving from 0.63 to 0.68 leaves
+the same firms with the same suppliers. Washington now values the concession too much to
+welcome release. At 0.62 the American service loses buyers but its suppliers gain. Enough
+suspensions disappear that they earn more on their remaining business.
+
+The model
+Players and technology. Training is complete. Beijing can offer a Chinese developer τ for verifi-
+able release of its weights. With closed weights (F), Chinese hosted service already gives buyers
+a fallback after a US suspension. Release (O) adds a cheaper local copy that runs independently
+of American infrastructure. The Chinese option is available on both dates. American technology
+is unchanged. An equally cheap, independent hosted offer would have the same effect.
+A unit mass of firms needs the same work done twice. Both suppliers cover eight units of work.
+Only American AI covers a ninth. Firm x needs all eight common units and a fraction 1 − x of
+
+                                                         3
+the ninth each time. Its type x is private and uniform on [0, 1]. Each unit covered saves one. The
+American price premium over the best Chinese option, net of operating costs, is 1 − Bj under
+policy j. Thus the current American advantage is g = (1 − x ) − (1 − Bj ) = Bj − x. With secure
+service, firms with g > 0 start with American AI. They account for a share Bj of buyers.
+Firms test available models before procurement. Evaluation costs are sunk. Running a model
+in production teaches a firm how to use that supplier on its own recurring task. Staying with
+either supplier in the second period earns an additional h. A firm can switch immediately at no
+charge. Release lowers the net price of the Chinese alternative. It does not make experience with
+an American supplier transferable. Assume
+
+                               0 < h < BO < BF < 1,          d = BF − BO .
+
+The restriction h < BO leaves some firms willing to start with the American supplier even if a
+cutoff is certain. The two periods count equally. A cutoff can erase the return to repeating a
+supplier, but it cannot undo work already delivered.
+
+          1   Release              Beijing can offer τ. The developer accepts or refuses.
+          2   First purchase       Firms choose. Service is delivered and the share n is public.
+          3   Election             Washington’s value of additional alignment β is revealed.
+          4   Access terms         Washington chooses ordinary service or certification.
+          5   Alignment            The partner chooses a. If required, certification follows.
+          6   Only after failure   Washington learns Z and grants an exception or cuts service.
+          7   Second purchase      Firms observe access and choose again.
+
+Figure 2: Two purchases separated by an election. Washington can put only second-period
+service at risk. Firms may change suppliers after observing the outcome.
+
+Political conditionality. The election reveals β = µ + ε ≥ 0. The mean-zero shock has continu-
+ous distribution function G. Washington can publicly require certification at no initial cost. The
+partner chooses additional alignment a ∈ [0, 1] at cost ca2 /2, c > 0. Its other concern is the sum
+of domestic firms’ net earnings. Certification fails with probability 1 − a. Washington values the
+effort even after failure. Tighter inspections at a port, for instance, can impede a rival even if an
+audit finds violations.
+After failure Washington must suspend service or bear the domestic political cost Z ≥ 0 of an
+exception. The public condition gives advocates of containing China a pledge against which to
+judge continued service. Ordinary service makes no such pledge. Washington learns Z only
+after failure. The shocks are independent of buyer types and of each other, with certification
+success drawn conditional on a.
+National payoffs. Each unit of alignment is worth β to Washington and costs Beijing v ≥ 0.
+Washington adds domestic suppliers’ margins m1 , m2 > 0 per customer served and subtracts
+the political cost of any exception. Think of US rates and unit costs set for this model generation
+before Beijing moves. Publication costs the developer foreign exclusivity income R > 0. The
+transfer stays in China but raising it costs ϕτ, ϕ ≥ 0. I omit other changes in Chinese hosting
+profits. All players maximize expected payoffs.
+Equilibrium. Actions are sequentially optimal after every public history. Firms choose simul-
+taneously on each date, taking aggregate behavior as given and forecasting it correctly. The
+payment reveals no private information and leaves buyers’ terms unchanged given access. I re-
+quire the same forecast of initial American adoption within each regime, ruling out coordination
+through a rejected offer or the payment alone. In ties the developer accepts, Washington chooses
+
+
+                                                     4
+ordinary service or grants an exception, and Beijing retains exclusivity or chooses the smallest
+payment among equally attractive accepted offers. I compare all admissible forecasts without
+selecting among them or assigning them probabilities.
+
+How firms anticipate a suspension
+The Brazilian insurer can switch after a cutoff, but it cannot recover the experience it would have
+gained by starting with the Chinese supplier. The greater the risk q of a cutoff, the larger the
+current American advantage the insurer needs to sign. The marginal buyer requires g = h f (q).
+Initial American market share is
+                                                                         q
+                                   n = B j − h f ( q ),       f (q) =       .
+                                                                        2−q
+
+With no learning or fully transferable experience, the share would be Bj regardless of risk. Ap-
+pendix A.1 derives buyer choices and the political decisions below.
+With continued access, customers repeat their supplier. A cutoff costs the partner the American
+advantage and the return to experience across all American customers,
+
+                                          L j (n) = n( Bj + h) − n2 /2.
+
+At the same share, release reduces this loss by nd. At different equilibrium shares the country
+with the better fallback may have more customers exposed.
+After failed certification the first margin has already been earned. Washington grants an excep-
+tion if Z ≤ m2 n. The probability of suspension after failure and the expected cost of failure for
+Washington are
+                         p(n) = Pr( Z > m2 n),      D (n) = E[min{ Z, m2 n}].
+Assume p is continuous on the feasible adoption intervals. With ordinary service the partner
+chooses zero additional alignment. Under certification it weighs the cost of effort against the
+expected loss it can avert and chooses
+
+                                      a j (n) = min{1, p(n)L j (n)/c}.
+
+More customers give the partner more to lose, but make Washington less willing to suspend
+service. Washington demands alignment if βa j > (1 − a j ) D. Define
+
+                         (1 − a j ) D
+                  Tj =                ,      π j = 1 − G ( Tj − µ),        Q j = p (1 − a j ).
+                             aj
+
+Set Tj = ∞ if a j = 0. At share n, π j is the probability of a demand and Q j the probability of
+a cutoff if Washington required certification, even when π j = 0. The expected concession is
+A j = π j a j and the unconditional suspension risk is q j = π j Q j . If exceptions were always free,
+p = D = a j = 0. Washington would choose ordinary service in both regimes and Beijing would
+have no reason to pay.
+Correct forecasts. A share must reproduce the choices it induces. Equivalently it must solve
+
+                    S j (n) = Bj − h f (q j (n)) − n = 0,         n ∈ Ij = [ Bj − h, Bj ].
+
+The set Ej (µ) of solutions in Ij is nonempty and compact. Each pair (n F , nO ) ∈ EF × EO spec-
+ifies what buyers would do if Beijing retained the weights and if it released them. Beijing can
+choose its best response to any such pair (Appendices A.1 and A.3). Unless I show an argument,
+quantities refer to each policy’s own share in the pair.
+
+
+
+                                                          5
+When must Washington demand alignment less often?
+Consider three rules for demands. Under each, the partner chooses its concession and Washing-
+ton decides on exceptions after failure.
+   • The prior rule imposes the decision Washington would make for each electoral outcome at
+     a specified closed equilibrium n F . The demand frequency stays at π F (n F ) whatever share
+     buyers forecast after release.
+   • A common rule imposes the same decision for each election and share under both policies.
+     Its frequency π (n) can change with the forecast.
+   • Under discretion, Washington decides optimally for each policy, election and share. Even
+     at the same share, π F (n) and πO (n) can differ.
+The next result allows the probability of an exception to rise at most proportionally with sales.
+For a continuous density of Z, its value at each feasible margin at risk m2 n must be no higher
+than its average from zero to that margin. A unimodal density rising strictly from zero to its
+mode fails this test at margins below the mode.
+Proposition 1 (Demand frequency at equilibrium shares). Suppose (1 − p(n))/n is nonin-
+creasing on each Ij . For example, if Z is uniform on [0, 1] and m2 = 1, then 1 − p(n) = n. No
+uniformity assumption on the election is needed.
+  1. For every exogenous constant probability λ ∈ [0, 1] of requiring certification, there is a
+     unique initial share N ( B, λ). At fixed λ, N ( BO , λ) < N ( BF , λ). At fixed B the share de-
+     creases weakly with λ. Under the prior rule, release strictly reduces the American share.
+  2. Under discretion, for any pair of equilibrium shares, nO ≥ n F implies πO (nO ) < π F (n F ).
+More customers make suspension costlier for Washington. But each additional buyer gains less
+from American service and needs more reliable access. Under the restriction in Proposition 1,
+exceptions alone cannot offset the cheaper Chinese offer. Even preserving the American share
+requires fewer demands. Appendix A.2 proves the result and shows how it can fail. When ex-
+ceptions become sufficiently more likely, Beijing can finance a gain even as every administration
+continues to demand alignment.
+What can change with expectations alone? A change of equilibrium can move buyers along a
+common rule to a larger share at which Washington demands less often. Even without the ratio
+restriction, release strictly lowers both the smallest and the largest shares under any continuous
+common rule (Appendix A.2). Such a rule can permit a gain for some pair of forecasts, as in
+Appendix A.5, but can never guarantee it.
+
+What follows for any two continuations?
+Customers and profits. The gain from safer service competes with the direct loss of customers
+to the cheaper alternative. For any pair, the change in initial share and American supplier profit
+in each regime are
+
+             ∆n = nO − n F = h[ f (q F ) − f (qO )] − d,   Π j = n j [m1 + m2 (1 − q j )].
+
+Expansion requires lower cutoff risk and raises American supplier profit. Suppliers can also
+profit with fewer initial buyers if enough retain service.
+Even eliminating all risk cannot generate expansion unless q F > 2d/(h + d). A gain is impossible
+if h ≤ d. Appendix A.2 derives these bounds and the further restriction imposed by a low initial
+share.
+
+
+
+
+                                                   6
+Influence. A concession may be small because Washington seldom asks or because the partner
+has little reason to concede. Measure influence by expected additional alignment. Its reduction
+given release is
+                          R A = A F − AO = a F ( π F − πO ) + πO ( a F − aO ) .
+The first term values the change in demand frequency at the original concession. The second
+values the change in concessions at the new frequency. Exposure can change both. Appendix
+A.3 gives the test for a reduction of any specified size. Influence can even rise. With fewer
+customers at risk, an exception may become so unattractive that release induces a new demand
+(Appendix A.7).
+Who wants release? The developer accepts τ ≥ R. Beijing pays τ = R exactly when vR A > C =
+(1 + ϕ) R, retaining exclusivity in a tie. Payment implies v > 0 and R A > C/v. American sales
+can rise or fall, though in a given market payment can reveal which way they move.
+Washington has no veto. Its payoff before the election is
+
+                  Uj = (m1 + m2 )n j + Vj ,     Vj = E[( βa j − (1 − a j ) D (n j ))+ ].
+
+Washington prefers release exactly when the gain from uninterrupted business (m1 + m2 )∆n
+exceeds the loss of option value VF − VO from demanding alignment, net of enforcement costs.
+US price cuts could narrow d but compress margins. At fixed n, Bj , a smaller m2 weakly raises p
+and weakly lowers D. With less business at risk, Washington may demand alignment at a lower
+threshold Tj . If margins fall, even expansion need not raise supplier profit or Washington’s
+commercial payoff.
+
+What does a gain in customers reveal about Washington?
+Proposition 1 compares Washington’s decisions at two different customer bases. Would any
+administration have dropped its demand if the number of American customers had stayed the
+same?
+Fix µ. An outcome is guaranteed if it holds for every pair in EF × EO and possible if it holds
+for at least one. Here we impose release in every pair. Observing payment would restrict the
+comparison to pairs in which Beijing pays.
+Proposition 2 (When expansion reveals a change in policy). If expansion is guaranteed, then at
+every closed equilibrium share a positive fraction of administrations that would have demanded
+alignment with closed weights forgo the demand with open weights. That is,
+
+                 min EO > max EF      =⇒      πO ( n ) < π F ( n )   for every n ∈ EF .
+
+The converse fails. An expansion in a single pair can occur with no change in any administra-
+tion’s decision at either of the two customer bases. None of these claims requires Proposition 1’s
+restriction on exception costs.
+The obstacle to a guaranteed gain is the partner’s own response. With the same customers and
+a better fallback, the partner has less reason to concede. Buyers cannot count on greater com-
+pliance to make American service safer. What can reassure them is Washington’s willingness to
+forgo a demand. Too few administrations may do so to offset the competitive loss (Appendix
+A.3).
+A gain under the same rule. Suppose 80% of firms start with American AI under closed weights.
+At 80% every administration demands alignment under either policy. If firms forecast an 80%
+American share after release, fewer than 80% choose the American service. One open equi-
+librium lies below 80%. Yet at a forecast of 83% no administration would make a demand and
+exactly 83% would buy. Washington would also forgo every demand at 83% with closed weights.
+
+                                                  7
+The entire fall in frequency survives imposing the closed rule under both policies. Its decisions
+coincide with discretionary choices at these two shares even though the thresholds differ. The
+rule need not be optimal elsewhere after release (Appendix A.5). Under closed weights, 84% is
+also an equilibrium. Comparing the largest shares gives a loss of one percentage point instead
+of a gain of three.
+A gain without a switch at either base requires multiple equilibria under both policies. If the
+original share lies below every open share, some administrations switch at the original base. If
+the new share exceeds every closed share, some switch at the new base (Appendix A.3). Multi-
+plicity alone neither ensures a gain nor selects a pair.
+How to check a guarantee. Let n+
+                               F = max EF . Expansion is guaranteed given release exactly
+when
+                  n+F < BO ,    SO (n) > 0 for every n ∈ [ BO − h, n+
+                                                                    F ].
+
+A single zero in this interval, even a tangency, defeats a strict guarantee. Appendix A.3 also
+gives the test for a minimum gain of a specified size.
+
+What can we infer if Beijing pays?
+Fix the open forecast at 83%. Starting at 80%, expected alignment falls from 0.50 to zero and
+Beijing pays iff 0.5v > C. Starting at 84%, alignment is already zero. Beijing retains.
+Write X j− and X j+ for the minimum and maximum of any continuous outcome over Ej (µ). The
+extreme reductions in alignment given release are
+
+                                   R−     −    +
+                                    A = A F − AO ,             R+     +    −
+                                                                A = A F − AO .
+
+Table 2 compares policies. Realized changes in purchases and influence compare Beijing’s choice
+with retention in the same pair. Both are zero if Beijing retains.
+
+
+          Table 2: What is guaranteed and what is possible across equilibrium forecasts?
+Outcome                                                       Guaranteed                          Possible
+                                                               −
+More US buyers given release                                  nO  > n+
+                                                                     F
+                                                                                                   +
+                                                                                                  nO  > n−
+                                                                                                         F
+                                                                 −                                   +
+Beijing pays                                                  vR A > C                            vR A > C
+Realized influence loss of at least δ > 0                     R−         −
+                                                               A ≥ δ, vR A > C                    R+         +
+                                                                                                   A ≥ δ, vR A > C
+                                                               −       +                           +       −
+Washington prefers release                                    UO > UF                             UO > UF
+At fixed µ, guaranteed means every pair and possible means at least one. Rows one and four impose release regard-
+less of payment. Beijing retains in a tie. After observing payment, infer expansion iff the set of pairs with vR A > C
+is nonempty and nO > n F in every such pair.
+
+Actual expansion is guaranteed iff the first two outcomes hold in every pair and possible iff at
+least one pair satisfies both. Beijing’s choice depends on expectations exactly when vR−
+                                                                                       A ≤ C <
+vR+A .
+At µ = 0.70 in Table 1’s economy, Washington opposes release at all three open shares. At 11.13%
+and 14.91%, expected alignment falls by 0.0988 and 0.1070. Only at 21% does the reduction,
+0.2401, exceed Beijing’s threshold of 0.20. Payment reveals expansion from 20.01% to 21%. A
+guarantee would require expansion even in the pairs payment rules out.
+As a sensitivity check, let R(n F ) > 0 be the developer’s forgone rent and ∆H the change in other
+Chinese providers’ profits, holding buyers’ terms fixed. A local copy need generate no hosting
+revenue. Under each rule, Beijing pays iff vR A + ∆H > (1 + ϕ) R(n F ). Hosting losses could
+rule out payment precisely where American sales rise. Infer expansion only if every paying pair
+delivers it. For worldwide release sum the gains across markets and count the cost once.
+
+
+                                                          8
+When does American discretion induce Chinese release?
+Return to Figure 1. If Washington had to keep demanding alignment, release would leave the
+partner conceding 0.1413 instead of 0.2401. Beijing’s net gain would be −0.0607. Free to recon-
+sider, Washington abandons the demand. Preventing the entire concession gives Beijing a net
+gain of 0.0240.
+The prior rule fixes each administration’s decision at the closed equilibrium share n F . What
+if Washington can still respond to changes in sales? Consider a common rule that preserves
+the entire closed schedule. At each share, each administration makes the decision it would make
+there with closed weights. Below the lowest feasible closed share, use the decision at that lower
+bound. Discretion lets Washington reconsider at a given share as well.
+Specify the rule before Beijing moves. Neither imposed rule need be optimal after release. Fix
+one closed equilibrium and choose an admissible open forecast for each rule. Let A P , AS and A D
+denote expected alignment at the respective forecasts under the prior rule, the closed schedule
+and discretion. Beijing declines to pay under both imposed rules and pays under discretion
+exactly when
+                         v max{ A F − A P , A F − AS } ≤ C < v( A F − A D ).
+
+Proposition 3 (American discretion and Chinese financing). On a nonempty relatively open
+set of admissible primitives, Beijing strictly prefers retention under both the prior rule and the
+closed schedule. Under discretion Beijing strictly prefers release. Release then raises the initial
+American share, reduces expected additional alignment and leaves Washington strictly better off
+before the election. All six comparisons hold for every admissible combination of continuations
+with the same closed equilibrium across rules.
+In the earlier example, demands disappeared as the American share rose from 80% to 83% under
+the closed schedule. The incentive runs the other way in the market constructed in Appendix
+A.4. Every failed certification leads to suspension. With more customers at risk, the partner
+concedes more if pressed. As sales rise, the frequency of demands under the closed schedule
+can rise but never falls.
+Could a fall in sales then discourage enough demands to make Beijing pay? The partner con-
+cedes 2/3 with closed weights. Under the closed schedule expected alignment exceeds 0.48 at
+every open equilibrium. The reduction falls short of the 0.40 Beijing needs. With discretion,
+Washington drops the demand even at the original 50% share. Beijing pays, alignment falls to
+zero and the American share rises to 52%.
+Why does Washington welcome release? Under complete deterrence, Washington demands align-
+ment with probability one under closed weights and zero after release. Let r F be the closed share
+in such a pair and α F = a F (r F ). Washington prefers release exactly when
+
+                             (m1 + m2 )( BO − r F ) > α F [µ − TF (r F )].
+
+The first sale counts here even though only the second is at risk when Washington decides on
+an exception. Both margins on the additional customers can outweigh the value of the lost
+concession net of enforcement costs.
+Appendix A.4 proves Proposition 3 and shows why the two restrictions on Washington can lead
+to different financing decisions at lower costs.
+
+
+
+
+                                                  9
+One release, different national markets
+Beijing makes one offer for worldwide publication. Each of J countries has a unit mass of buyers.
+Only µi varies. The same election gives β i = µi + ε. Washington sets terms separately for
+each partner. Decisions at a given stage are simultaneous across countries, with independent
+certification and exception shocks. Payoffs add, with no common constraint on exceptions.
+Corollary 1 (One release, opposite national effects). A single release can increase the initial
+American share in one country and reduce it in another even if only µi differs. Let ωi be the
+fraction of buyers in country i, here 1/J. Given release, worldwide expansion is guaranteed if
+and only if
+                                       ∑ ωi nOi
+                                             −
+                                                > ∑ ωi n +
+                                                         Fi .
+                                               i              i
+                                     +
+It is possible if and only if ∑i ωi nOi > ∑ i ωi n −
+                                                   Fi . Guaranteed expansion in the full game addition-
+                      −                 −
+ally requires v ∑i R A,i > C. Here R A,i is the smallest reduction in expected alignment in country
+i. Together the two guarantees suffice.
+Despite the common election, any combination of national equilibrium shares is feasible. A
+guaranteed worldwide gain given release requires a guaranteed gain in at least one country.
+Proposition 2 applies at every original equilibrium share there.
+Given release, the prior rule costs American suppliers customers in every country under Propo-
+sition 1. A worldwide gain under discretion requires a national gain somewhere, with Washing-
+ton demanding alignment less often there. With unique shares under each rule, the national sign
+reversal still follows without the ratio restriction. The comparison of demand frequencies uses
+that restriction.
+Beijing compares the total value of concessions averted under each rule with one publication
+cost. No country has to justify that cost alone. Washington weighs the total gain in business
+against the aggregate loss of influence net of enforcement costs (Appendix A.4).
+
+
+            Table 3: Percentage of firms initially choosing American AI in two markets
+                                                   Closed         Open weights
+                              Market               weights    Prior rule   Discretion
+                              A (µ A = 0.35)       29.00%         25.00%      25.00%
+                              B (µ B = 0.61)       17.95%          9.73%      25.00%
+                              World                23.48%         17.36%      25.00%
+  Equal masses of buyers. Both open columns assume publication. The prior rule preserves ordinary service in A
+  and certification in B. With this rule announced before the offer, Beijing would retain exclusivity and the world
+  share would stay at 23.48%. The two countries use the same technology, different from Table 1’s. Appendix A.7
+  specifies the parameters.
+
+Both markets end up at 25% under discretion (Table 3). In A the local copy draws buyers away
+from the American service. In B it makes that service safer. The American share rises by 7.05
+percentage points in B, more than offsetting the four points lost in A. Preventing the concession
+in B makes release worthwhile for Beijing. Washington also gains overall.
+In B the loss from an actual cutoff would rise from 0.07903 to 0.09125. Each original American
+customer has a better alternative, but there are more American customers. Washington would
+have more business to sacrifice after failure. Greater aggregate exposure to a cutoff coexists with
+less political influence.
+
+
+
+
+                                                         10
+Which market shares can political incentives sustain?
+Which shares enter the tests in Table 2? For each forecast, we can ask how much Washington
+would have to value alignment for buyers to confirm that forecast. Appendix A.5 derives the
+answer.
+Proposition 4 (Political stakes and equilibrium shares). (a) Ordering. Under discretion, raising
+µ weakly lowers both the smallest and the largest equilibrium share in each regime. This need
+not order an arbitrary share at the lower mean against an arbitrary share at the higher mean.
+(b) Finding all shares. For this part and part (c), assume a unique share r j under mandatory
+demands in each regime, p > 0 and 0 < a j < 1 on Ij , and G continuous and strictly increasing
+on its support [−e, e], with µ ≥ e > 0. Proposition 1’s ratio restriction suffices for uniqueness
+under mandatory demands.
+For a forecast n ∈ [r j , Bj ], define the required demand frequency w j (n) and the corresponding
+threshold mean M j (n) by
+
+                                2( B j − n )
+                w j (n) =                        ,        M j (n) = Tj (n) − G −1 (1 − w j (n)).
+                            (h + Bj − n) Q j (n)
+
+Use the support endpoints for the extreme quantiles. At r j and Bj the curve gives the threshold
+means L j = Tj (r j ) + e and K j = Tj ( Bj ) − e. The equilibrium set Ej (µ) is the union of all qualifying
+rows below.
+                                   rj               if µ ≥ L j ,
+                                   Bj               if µ ≤ K j ,
+                                   n ∈ (r j , Bj ) whenever M j (n) = µ.
+Indifference at a support endpoint has probability zero.
+(c) Complete deterrence. At least one pair has π F = 1 and πO = 0 exactly when L F ≤ µ ≤ KO .
+Every pair does so if and only if this interval condition holds and
+
+                       MF (n) < µ       on (r F , BF ],        MO (n) > µ   on [rO , BO ).
+
+Thus max MF < µ < min MO suffices. Equality at the maximum is allowed only if r F alone
+attains it, and at the minimum only if BO alone attains it (Appendix A.5).
+In Figure 3 both curves reach their maximum in the interior. A horizontal line at a given µ
+identifies all the equilibrium shares, including those on the vertical segments.
+
+
+
+
+                                                          11
+                            A Closed weights                                                            B Open weights
+
+                                                           µ = 0.620
+                    0.620                                                                       0.705
+
+
+
+
+ Mean valuation µ                                                            Mean valuation µ
+                    0.615
+                                                                                                0.700
+                                                                                                                               µ = 0.700
+                                  Detail: LF = 0.620123
+                    0.610
+                                                                                                0.695
+
+                    0.605
+                            20.01%                22.01%                                        0.690
+                    0.600
+                              One equilibrium                                                                          Three equilibria
+
+                             20           22         24          26                                      11       13     15    17     19   21
+                                        Initial US share (%)                                                       Initial US share (%)
+
+Figure 3: Equilibrium shares in Table 1’s economy. Curves trace M j (n) and vertical segments
+give endpoint solutions. Rust dots mark all solutions at µ = 0.620 in A and µ = 0.700 in B.
+The panels use different scales. The dark dot in the detail marks the start of the left segment at
+L F ≃ 0.620123, above the dashed line. At 0.620 only the 22.01% share solves.
+
+At µ = 0.62 the frequency of demands falls from 81.19% to zero, yet the American share falls
+from 22.01% to 21%. The political response in Proposition 1 is necessary but insufficient. At
+µ = 0.63 every administration demands alignment under closed weights and none does after
+release. The gain in reliability now suffices.
+In panel B at µ = 0.70, all administrations demand alignment at the lowest open share, some at
+the middle share and none at the highest. Only the highest, 21%, induces Beijing to pay. Both
+endpoints also solve at µ = 0.69. Moving from the lowest at 0.69 to the highest at 0.70 gives a
+gain despite the weak decline of both extremes in Proposition 4.
+How much leverage can disappear? Under Proposition 4(b), suppose expected alignment with
+closed weights, JF (n) = w F (n) a F (n), is highest at r F . Washington can lose at most α F . Any
+pair with complete deterrence attains that bound. Other pairs need not. In Table 1’s economy,
+complete deterrence with unique shares holds between approximately 0.620404 and 0.688563.
+Washington loses 0.2401 units of alignment there and Beijing pays for release.
+The value of the first sale. At µ = 0.63, counting only the margin at risk would give Washington
+a loss of 0.00452 from release. Counting the first sale as well turns that loss into a gain of 0.00534.
+Appendix A.5 derives the valuation at which Washington is indifferent.
+
+What does a unique forecast buy us?
+One open share suffices. Fix any closed equilibrium n F . If adoption is unique under open
+weights, expansion is equivalent to
+
+                                                                                                2( BO − n F )
+                                                    n F < BO ,        qO ( n F ) <                            .
+                                                                                                h + BO − n F
+
+The first condition asks whether perfectly secure access could win enough buyers. The second
+asks whether the risk at the original share is low enough to attract them.
+
+
+
+                                                                          12
+Two different political comparisons. The local test requires πO (n F ) < π F (n F ) at a single fore-
+cast. Proposition 1 compares πO (nO ) and π F (n F ) at the two actual shares. With several open
+equilibria, the latter comparison can hold even when the former fails.
+In the earlier example, the local test fails at 80% even though 83% is an open equilibrium. Ap-
+pendix A.5 derives the electoral mass required to pass the test. It also gives a special case in
+which, among markets with unique adoption in both regimes, only those with intermediate po-
+litical stakes can gain American customers.
+
+What can country data tell us about AI diffusion?
+The identical final shares in Table 3 conceal opposite changes. If the Brazilian insurer buys
+American service twice, visits to Chinese websites reveal neither its fallback nor any concession
+Brazil avoided.
+Do Chinese providers gain more ground in countries diplomatically distant from the United
+States? RAND maps changes in their share of national traffic to the language model websites it
+tracks around the release of DeepSeek R1 (Wang and Siler-Evans 2026, Figure 2). Microsoft AI
+Economy Institute (2026, 10) reports DeepSeek’s share in 2025. I recovered 114 and 145 country
+classifications, respectively.
+
+
+Table 4: Diplomatic distance from the United States, gains in Chinese providers’ web traffic share
+and DeepSeek’s market share
+                                      Moderate or large gain in             DeepSeek share above 5%
+                                     Chinese traffic share (RAND)                 (Microsoft)
+          Sample                     Estimate [95% CI]           Cases/N   Estimate [95% CI]     Cases/N
+          All eligible countries         23.1 [7.9, 38.3]         53/109     8.2 [−5.6, 21.9]      84/136
+          Eligible in both               23.2 [7.1, 39.4]         51/105    6.0 [−14.3, 26.3]      57/105
+          Listed by OpenAI             17.7 [−0.4, 35.8]          51/107    4.4 [−12.8, 21.7]      81/133
+ Cases count countries meeting the column criterion among N observations. RAND compares January–August
+ 2025 with March–December 2024. I pool its +5 to +10 and +10 or more percentage point bands as mapped.
+ The replication files document color coding and manual checks. Linear probability models give estimates in
+ percentage points per standard deviation of diplomatic distance, controlling for log GDP per capita and continent
+ indicators (Americas pooled). I exclude the US and China, then three countries in RAND and seven in Microsoft
+ missing income or votes. The 95% intervals use HC3 standard errors and omit uncertainty in map readings.
+
+In RAND, a country one standard deviation farther from the United States is 23.1 percentage
+points more likely to record a moderate or large gain, conditional on income and continent (Table
+4).1 Counting only the top band (19/109) gives 18.0 points [3.6, 32.5]. Keeping both bands but
+dropping countries flagged for manual review on either map (42 cases in 88 countries) gives 19.2
+[−3.3, 41.7].
+Excluding Russia and Belarus lowers the original estimate to 17.7 points and the interval in-
+cludes zero. They and, in Microsoft, Iran are absent from OpenAI’s December 2026 list, which
+cannot establish access in 2025. All three Microsoft estimates are imprecise.
+Anticipated sanctions can depress demand for dollar securities (Bianchi and Sosa-Padilla 2025).
+Here, existing restrictions alone could explain the pattern. Voting distance measures neither
+beliefs nor µ. Even with a direct measure of µ, a single slope could mask opposite effects across
+markets (Table 1). Domestic policy also matters. Gao et al. (2026) find that Chinese firms more
+exposed to state priorities were slower to adopt Llama 2, an American model with accessible
+weights.
+   1 Distance is the absolute gap in UN General Assembly ideal points on final votes, scaled by its standard deviation
+
+across the 105 countries in both samples. Votes and GDP per capita are from 2023.
+
+
+
+                                                            13
+Testing the insurance mechanism
+Ask the insurer before its first purchase what it would save with the local copy, how much
+experience would be lost on switching, and how likely it thinks a cutoff is before renewal. Verify
+that the copy could run after suspension. With Figure 1’s d = 0.06 and h = 0.16, the initial risk
+must exceed 2d/(h + d), about 54.55%. A credible upper bound below that threshold rules out
+expansion for that task even if release eliminates all risk.
+Individual offers. Randomly offer a fixed fraction of firms help running the local model before
+the first purchase. Offer the rest help only after the second decision so they cannot count on it
+at renewal. Comparing first purchases for the same task identifies the effect of the offer at that
+coverage.
+The early offer lowers the American share by d if it alone delivers the lower Chinese cost on
+both dates, American prices and experience gains stay fixed, and both groups face the same
+perceived risk and uniform distribution of types with interior thresholds (Appendix A.6). If
+assistance changes what firms learn, the experiment may no longer isolate the price effect.
+Political responses. Universal release reverses the private effect exactly when h[ f (q F ) −
+f (qO )] > d. Varying the fraction offered help would test responses to assistance. The model
+gives no basis for extrapolating from partial coverage to public release. Across countries one
+election reveals demands conditional on a common shock ε. Recovering demand frequencies
+requires averaging over G.
+Record demands, concessions, failures and exceptions separately. Testing decisions at a fixed
+base requires independent variation in access at a predetermined share. Establishing a guarantee
+requires bounds on both equilibrium sets.
+
+Conclusion
+A buyer can profit from a relationship it knows will end. By the time Washington risks a cutoff,
+the buyer has done the work and the supplier has earned the first margin.
+If the probability of an exception after failure rises at most proportionally with sales, even main-
+taining the American share requires less frequent demands in equilibrium.
+Higher sales can reflect a change of equilibrium. With more sales to protect, Washington may
+demand less often under the same rule. For expansion to be guaranteed, at each original equi-
+librium share some administrations must abandon demands even holding sales fixed. A world-
+wide guarantee requires at least one such market.
+This distinction can determine whether Beijing pays. With US prices and margins fixed and
+other Chinese hosting profits set aside, Beijing may decline to pay if Washington responds to
+sales as before, yet pay if Washington reconsiders a demand at the same sales level. American
+suppliers can gain customers and Washington can value those sales more than the influence it
+gives up.
+A partner whose concession alone would not justify the expense may still face a different Amer-
+ican demand because Beijing pays for a worldwide release. Assessing the power conferred by
+technological leadership therefore requires knowing what buyers would lose in a suspension,
+how much business Washington would sacrifice to enforce it, and what the partner would con-
+cede to prevent it.
+
+
+
+
+                                                14
+References
+Bessler, Max. 2026. “The Limits of AI as an Economic Weapon.” Palladium, October 30.
+Bianchi, Javier, and César Sosa-Padilla. 2025. “International Sanctions and Dollar Dominance.” Economic
+Journal 135 (672), 2567–2577.
+Cilizoglu, Menevis, and Navin A. Bapat. 2020. “Economic Coercion and the Problem of Sanctions-
+Proofing.” Conflict Management and Peace Science 37 (4), 385–408.
+Clayton, Christopher, Matteo Maggiori, and Jesse Schreger. 2026. “A Theory of Economic Coercion and
+Fragmentation.” Journal of Political Economy, forthcoming.
+Cooley, Alexander, and Daniel Nexon. 2020. Exit from Hegemony: The Unraveling of the American Global
+Order. Oxford University Press.
+Drezner, Daniel W. 2003. “The Hidden Hand of Economic Coercion.” International Organization 57 (3),
+643–659.
+Farrell, Joseph, and Nancy T. Gallini. 1988. “Second-Sourcing as a Commitment: Monopoly Incentives to
+Attract Competition.” Quarterly Journal of Economics 103 (4), 673–694.
+Gao, Zhenyu, Wenxi Jiang, Haohan Ren, Kemin Wang, and Yuezhi Wu. 2026. “AI Sovereignty.” VoxChina,
+December 16. Working paper, November 2025.
+Ikenberry, G. John. 1998. “Institutions, Strategic Restraint, and the Persistence of American Postwar
+Order.” International Security 23 (3), 43–78.
+Lyra, Rodrigo, and Manoel Galdino. 2026. “When Weak States Win: A Supermodular Game-Theoretic
+Account of the 2006 Bolivia–Brazil Gas Crisis.” Revista Brasileira de Política Internacional 69 (1).
+Mehrl, Marius, Daniel Seussler, and Paul W. Thurner. 2025. “Sharing Rivals, Sending Weapons: Rivalry
+and Cooperation in the International Arms Trade, 1920–1939.” Review of International Organizations 20,
+59–85.
+Microsoft AI Economy Institute. 2026. Global AI Adoption in 2025: A Widening Digital Divide. Microsoft,
+January.
+Peksen, Dursun, and Timothy M. Peterson. 2016. “Sanctions and Alternate Markets: How Trade and
+Alliances Affect the Onset of Economic Coercion.” Political Research Quarterly 69 (1), 4–16.
+Shepard, Andrea. 1987. “Licensing to Enhance Demand for New Technologies.” RAND Journal of Eco-
+nomics 18 (3), 360–368.
+Wang, Austin Horng-En, and Kyle Siler-Evans. 2026. U.S.-China Competition for Artificial Intelligence Mar-
+kets: Analyzing Global Use Patterns of Large Language Models. RAND, RR-A4355-1.
+Yarhi-Milo, Keren, Alexander Lanoszka, and Zack Cooper. 2016. “To Arm or to Ally? The Patron’s
+Dilemma and the Strategic Logic of Arms Transfers and Alliances.” International Security 41 (2), 90–139.
+
+
+
+
+                                                   15
+Appendix. Proofs
+A.1. Buyer choice, continuation and equilibrium
+A unit mass of firms has permanent types x uniform on [0, 1]. Each period firm x needs all eight
+units of work that both technologies cover and a fraction 1 − x of a ninth that only US technology
+covers. Each unit covered saves one. The US price premium net of all costs is 1 − Bj for access
+regime j = F, O. Thus the current advantage is g = Bj − x. Release only improves the Chinese
+offer, with 0 < h < BO < BF < 1, d = BF − BO . In either regime repeating either supplier adds
+h in period two. Switching is free and immediate. Evaluate both dates with equal weight. US
+margins per customer are m1 , m2 > 0 independent of policy. The first service is delivered before
+any cutoff. Chinese service remains available.
+Beijing first decides whether to offer payment for release and the developer accepts or refuses.
+Firms observe the access regime and simultaneously choose their first supplier before the elec-
+tion. Service is delivered and the first margins earned. The election publicly reveals β. Washing-
+ton chooses whether to demand alignment, the partner responds and certification, if required,
+follows. Only failure brings the exception decision. Firms observe access before freely choosing
+their second supplier.
+Normalize the Chinese payoff without experience to zero. If access continues, the second-period
+values for US and Chinese starters are respectively max( g + h, 0) and max( g, h). Under a US
+cutoff they are 0 and h. A firm takes the probability q of a cutoff as given. The difference between
+starting with the US and China is
+
+                            g + (1 − q)[max( g + h, 0) − max( g, h)] − qh.
+
+For g > h it equals g + (1 − 2q)h > 0, for g < −h it equals g − h < 0, and in between it
+equals (2 − q) g − qh. The marginal type satisfies g = h f (q) where f (q) = q/(2 − q). Hence
+n = Bj − h f (q) in Ij = [ Bj − h, Bj ]. Even a certain cutoff leaves the first service and sacrifices the
+experience a Chinese start would have earned.
+In particular, the marginal buyer compares the current gain g, the additional gain g if service
+continues and the loss of experience h otherwise. Its indifference equation is g + (1 − q) g − qh =
+0. If instead h = 0, both continuation maxima are max( g, 0) with access and zero without it.
+With fully transferable experience either start adds h to both of these continuation values. In
+either benchmark the continuation difference vanishes, so the initial choice depends only on the
+sign of g and the American share is Bj .
+On any such threshold allocation, US starters have g ≥ 0 and Chinese starters have g ≤ h. Up to
+null ties all repeat with access. Losing access therefore costs the partner
+                                      Z n
+                          L j (n) =         ( Bj − x + h) dx = n( Bj + h) − n2 /2.
+                                       0
+
+Since L′j (n) = Bj + h − n ≥ h on Ij , exposure rises with the number of American customers. For
+a given share in the overlap, L F (n) − LO (n) = nd. The two signs put no general ordering on
+losses evaluated at different equilibrium shares.
+The public history records the share. For unexpected shares, assign the lowest n types to US
+starts. For any composition use the same continuation maxima to calculate the mass n2 that
+would use US service with access and the total loss from a cutoff. In the decisions below use
+m2 n2 as the margin at risk and the corresponding loss. No individual deviation changes the
+share. On Ij under these beliefs n2 = n.
+A mean-zero shock ε with continuous CDF G reveals β = µ + ε ≥ 0. The independent domestic
+cost of an exception Z ≥ 0 is learned only after failure. Under ordinary service the partner
+minimizes ca2 /2 at zero, c > 0. Under certification the partner chooses a ∈ [0, 1], additional
+
+
+                                                       16
+alignment, and fails with probability 1 − a. Washington values alignment at βa and receives
+both US margins on service actually delivered. After failure an exception costs Z, suspension
+sacrifices m2 n. Washington grants the exception at equality. Define
+
+        p(n) = Pr( Z > m2 n),        D (n) = E min( Z, m2 n),            a j (n) = min{1, p(n)L j (n)/c}.
+
+The partner loses L j with probability (1 − a) p under certification. Its objective ca2 /2 + (1 − a) pL j
+has derivative ca − pL j and second derivative c > 0. Projecting the unconstrained optimum
+onto [0, 1] gives the unique minimizer a j above. Washington keeps the first margin either way.
+Relative to uninterrupted service, failure costs the smaller of the second margin and the political
+cost of an exception, while the effort is valuable even if certification fails. Comparing certification
+with ordinary service gives the increment βa j − (1 − a j ) D. Demand alignment only for a positive
+increment. Hence
+
+      Tj = D (1 − a j )/a j ,   π j = 1 − G ( Tj − µ),        Q j = p (1 − a j ),   qj = πj Qj,   Aj = πj aj.
+
+Use Tj = ∞ at a j = 0. At a j = 1 a demand involves no suspension. A j is expected additional
+alignment. Assume p continuous on the feasible intervals. Since D is Lipschitz and q j ≤ p, the
+residual
+                                  S j (n) = Bj − h f (q j (n)) − n
+is continuous even where p = 0. It is nonnegative on the left endpoint and nonpositive on the
+right. Its zeros are necessary by buyer optimality and sufficient by the continuation strategies
+just constructed. With one zero its sign is strictly positive below and strictly negative above
+that zero. This argument also applies to an imposed continuous demand probability. Unless an
+argument is shown, evaluate each variable at its own policy’s root.
+Attainability. At fixed µ write Ej = {n ∈ Ij : S j (n) = 0}. This nonempty closed subset of a
+compact interval is compact. The functions L j , a j , q j are continuous. So are A j and π j . In fact,
+where p = 0, A j ≤ a j tends to zero, and if Pr( Z > 0) > 0 then D (n) > 0 for n > 0, so Tj tends to
+infinity as a j tends to zero. If Z = 0 almost surely then π j = 0 everywhere. Moreover,
+
+                                 Vj (n) = E[( βa j (n) − (1 − a j (n)) D (n))+ ]
+
+is continuous by dominated convergence with integrable bound β and is at most µa j (n). Profits
+and government values are continuous as well. For each continuous outcome X j denote its
+attained extrema on Ej by X j− , X j+ . These need not occur at the smallest or largest share.
+Choose any pair in EF × EO . Use the specified closed continuation after no offer and after any
+rejected offer, and the specified open continuation after every accepted offer. Complete play by
+A.1 and the optimal financing decision below. No forecast depends on the payment within an
+access regime. Every such pair therefore supports the associated optimal choice. A counterfac-
+tual share in an unreached continuation need not be observed. We attach no probabilities to
+pairs.
+
+A.2. Proposition 1 and its limits
+The restriction on exceptions. If Z has continuous density f Z and distribution function FZ , set
+z = m2 n > 0. Differentiating gives
+
+                                       d 1 − p(n)  z f (z) − FZ (z)
+                                                  = Z               .
+                                      dn    n             n2
+On each feasible interval the derivative is nonpositive exactly when f Z (z) ≤ FZ (z)/z. The right
+side averages the density over [0, z]. Strict increase over that whole range implies a strict viola-
+tion, whereas a positive slope near z alone does not establish one. The proof below uses the ratio
+directly and does not require a density.
+
+                                                         17
+Constant frequency. Let p be continuous and nonincreasing. Assume in addition that (1 −
+p(n))/n is nonincreasing on each feasible interval under comparison. A unit second margin
+and Z uniform on [0, 1] give p(n) = 1 − n and a constant ratio. For a fixed demand probability
+λ ∈ [0, 1] independent of the forecast, buyer types and Z, put
+
+               a B (n) = min{1, p(n)n( B + h − n/2)/c},        q = λp(n)[1 − a B (n)].
+
+A.1 gives existence. Inverting demand gives q = 2( B − n)/( B + h − n). Divide the required
+                                                                                          req
+and actual probabilities of uninterrupted service by n. The fixed point is equivalent to PB (n) =
+ act ( n ), where
+PB,λ
+
+                 req       1 − ( B − h)/n
+                PB (n) =                  ,
+                             B+h−n
+                 act       1 − λp(n)[1 − a B (n)]
+                PB,λ (n) =
+                                      n
+                                  1 1−λ        1 − p(n) λp(n)2 ( B + h − n/2)
+                                                                             
+                         = min      ,       +λ         +                        .
+                                  n    n          n                c
+
+All denominators are positive on IB = [ B − h, B]. The minimum implements the alignment cap,
+                                                                               req
+including a B = 1 on any number of subintervals. The numerator of PB is nonnegative and
+strictly increasing and its denominator strictly decreases. Both entries of the minimum are non-
+                                                                                            req    act
+increasing by the ratio assumption and the monotonicity of p and B + h − n/2. Thus PB − PB,λ
+strictly increases. There is exactly one zero N ( B, λ), even for λ = 0, 1 or an endpoint solution.
+At fixed λ let B2 > B1 . If N ( B1 , λ) < B2 − h, the second share is strictly larger. Otherwise the
+                                                                     req                          act
+first root is in both intervals since it is at most B1 < B2 . There PB falls strictly with B and PB,λ
+rises weakly. Hence the new difference is strictly negative and its zero strictly higher. At fixed
+        act is weakly decreasing in λ, even at saturation. The zero therefore moves weakly left.
+B, n, PB,λ
+Take any two discretionary equilibria. Atomistic buyers treat the base as given. Replacing the
+decision by its frequency at the root preserves the adoption equation at that point. Hence if
+πO ( nO ) ≥ π F ( n F ) ,
+                          nO = N ( BO , πO ) ≤ N ( BO , π F ) < N ( BF , π F ) = n F .
+This proves necessity without ordering the discretionary roots within either regime. Insuffi-
+ciency follows at µ = 0.62 in Table 1.
+A common rule depending on the share. Drop the ratio assumption. For a common continuous
+rule π (n) let Sπj = Bj − h f (πQ j ) − n and Eπj be its zero set on Ij . On the overlap L F − LO =
+nd > 0 implies QO ≥ Q F and SO  π ≤ S π − d.
+                                        F
+Any closed extremum above BO exceeds every open root. Otherwise it lies in the overlap. At
+min EFπ the open residual is then strictly negative, so the left endpoint sign gives a smaller open
+root. At and above max EFπ in the overlap the closed residual is nonpositive, so the open residual
+is strictly negative throughout. Thus min EO   π < min Eπ and max Eπ < max Eπ . This orders
+                                                           F            O            F
+corresponding extrema without ordering every pair.
+A funded gain through exceptions. Outside the ratio restriction, set m1 = m2 = c = v = 1,
+R = 0.02, ϕ = 0, ( BF , BO , h) = (0.32, 0.30, 0.20) and β uniform on [25, 26]. With probability 0.7
+draw Z uniformly on [0.20, 0.22] and otherwise set Z = 1. Across that band p falls continuously
+from one to 0.3 and (1 − p)/n rises. On both feasible intervals L j ≥ 0.045, a j ≥ 0.0135 and
+D ≤ 0.32. Thus Tj < 25 and every administration demands alignment.
+In F, q F (0.12) < 1 and q F (0.20) = 0.916, so S F (0.12) > 0 > SF (0.20). In O, qO (0.22) ≤ 0.30
+and qO (0.30) > 0, so SO (0.22) > 0 > SO (0.30). Choose one root in each bracket. Then A F ≥
+L F (0.12) = 0.0552 and AO ≤ 0.3LO (0.30) = 0.0315. Beijing pays since R A > C/v = 0.02.
+More frequent exceptions after failure sustain expansion in this pair. The common rule π ≡ 1
+precludes a guarantee.
+
+                                                 18
+Size of the gain. For every pair, with f (q) = q/(2 − q),
+
+                    ∆n = h[ f (q F ) − f (qO )] − d,        Π j = n j [m1 + m2 (1 − q j )].
+
+The first identity follows by subtracting the shares in A.1. The second counts n j customers on
+the first date and an expected (1 − q j )n j on the second. Since f ′ (q) = 2/(2 − q)2 > 0, nO > n F
+requires qO < q F . Together these inequalities give (1 − qO )nO > (1 − q F )n F . If initial sales fall,
+the second margin can still cover the loss, as in Table 1 at µ = 0.62. Even setting qO = 0 requires
+h f (q F ) > d for a gain. Multiplying by 2 − q F > 0 gives (h + d)q F > 2d, which is infeasible for
+h ≤ d.
+Expansion implies lower risk and higher profit, and requires q F > 2d/(h + d). If q F ≤ q̄ ∈ (0, 1]
+and ∆n ≥ z > 0, put k = (2 − q̄)/q̄. Then t = BF − n F = h f (q F ) ≥ d + z, so h ≥ kt ≥ k (d + z)
+and d + z < 1/k. Since h < BO = n F + t − d, we obtain n F > h − t + d ≥ (k − 1)z + kd.
+Sensitivity to American margins. At fixed n, Bj , a fall in m2 expands the event Z > m2 n weakly
+and lowers min{ Z, m2 n} weakly for each Z. Hence p weakly increases, D weakly decreases
+and a j weakly increases. Where a j > 0, both nonnegative factors in Tj = D (1/a j − 1) weakly
+decrease. Starting from a j = 0, the old threshold is infinite. A price cut that also changes Bj or
+equilibrium adoption need not have just this effect.
+With policy-specific margins, uninterrupted business is worth (m1j + m2j )n j to Washington,
+while suppliers earn [m1j + m2j (1 − q j )]n j . To see why a gain in customers need not raise ei-
+ther amount, fix an expanding pair from A.4. Hold buyers’ terms and m2 fixed and vary the first
+margin through unit costs. Neither the adoption equation nor the demand decision depends on
+m1 . Since n F > 0, taking m1F sufficiently large relative to fixed m1O makes both amounts larger
+under retention. This is a comparison of given margins, without an optimal pricing assumption.
+
+A.3. Proposition 2 and the tests in Table 2
+                                                                                     −
+Commercial effects. By A.1, for continuous outcomes the extrema of XO − XF are XO      − XF+ and
+  +     −
+XO − X F . They are attainable but intermediate differences may be absent. Imposing publication
+                                                   −                               −
+in every pair, strict expansion is guaranteed iff nO > n+                    +
+                                                         F and possible iff nO > n F . A positive
+effect depends on expectations exactly when it is possible and not guaranteed, including ties in
+the other pairs.
+Guaranteed strict expansion is equivalent to n+                                                 +
+                                                    F < BO and SO > 0 everywhere on [ BO − h, n F ].
+          +
+Indeed n F ≥ BF − h > BO − h, and before the first open root the continuous residual is strictly
+positive by its left endpoint sign. Conversely positivity on that entire interval rules out every
+root there, including a tangency. For a weak target z > 0, require n+     F + z ≤ BO and strict
+                                               +
+positivity on [ BO − h, n+
+                         F + z ) . A root at n F + z is allowed.
+A change in incentives at the original share. Under guaranteed expansion, every n ∈ EF lies in
+the interval just tested. Hence
+
+                         0 < SO (n) − S F (n) = h[ f (q F (n)) − f (qO (n))] − d.
+
+Since f increases strictly, q F (n) > qO (n). But L F (n) − LO (n) = nd > 0, so QO (n) ≥ Q F (n). Thus
+πO (n) < π F (n). In fact q F (n) > 0 implies p(n) > 0 and a F (n) < 1, so 0 < aO (n) < a F (n). The
+electoral interval TF (n) < β ≤ TO (n) has strictly positive probability at every closed root. This
+proves necessity in Proposition 2.
+Either base in a single pair. Suppose n F < nO . Both shares lie in the overlap since BO − h <
+BF − h ≤ n F < nO ≤ BO < BF . By the endpoint signs in A.1,
+
+                             n F < min EO =⇒ SO (n F ) > 0 = SF (n F ),
+                             nO > max EF =⇒ SO (nO ) = 0 > S F (nO ).
+
+
+                                                       19
+The preceding argument gives πO < π F at the corresponding base in each case. If decisions
+stay unchanged at both bases, min EO ≤ n F < nO ≤ max EF , requiring multiplicity under both
+policies. Neither implication uses Proposition 1.
+Why the converse fails. Take m2 = 1, Z = 2 almost surely and c > L F ( BF ). Then p = 1, D = n,
+0 < a F < 1 and Proposition 1 gives a unique forced share r F < BF . Choose max{h, r F } < BO <
+BF . For β uniform on [0, H ] as H grows, π F converges uniformly to one since TF is bounded. All
+closed roots approach r F by compactness and uniqueness of the limiting root. Hence for large
+finite H they all lie below BO .
+On the overlap 0 < TF < TO < H for large H, so the frequency falls strictly everywhere there.
+Yet both frequencies approach one uniformly. Since QO ≥ Q F , the limiting difference SO − S F
+is at most −d throughout the overlap. For large finite H the open residual is therefore nega-
+tive at every closed root, ruling out guaranteed expansion. A.5 proves the remaining claim of
+Proposition 2 for an expanding pair.
+Political effects. In each pair,
+
+    R A = A F − AO = a F ( π F − πO ) + πO ( a F − aO ) ,   π F − πO = G ( TO − µ) − G ( TF − µ).
+
+For δ ∈ [0, 1], R A ≥ δ iff A F ≥ δ and, if aO > 0, πO ≤ ( A F − δ)/aO . The developer forgoes foreign
+exclusivity income R > 0 and accepts τ ≥ R. Domestic transfers cancel and raising funds costs
+ϕτ. With the tie rules the cheapest accepted payment τ = R is optimal among successful offers.
+Beijing releases iff vR A > C = (1 + ϕ) R and otherwise retains.
+Write R−        −     +       +      +      −
+        A = A F − AO and R A = A F − AO . These are exactly the extrema of R A . Therefore
+Beijing always publishes iff vR−                              +
+                                A > C, never publishes iff vR A ≤ C and its choice depends on
+                   −            +
+expectations iff vR A ≤ C < vR A . This includes v = 0. Actual loss relative to retention equals
+R A on funded pairs and zero elsewhere. For δ > 0, a realized loss of at least δ is guaranteed iff
+R−              −                                               +
+  A ≥ δ and vR A > C. Possibility uses the same two tests with R A .
+Ordinary service yields both margins and the option value Vj in A.1 already deducts expected
+costs of failure. Thus Uj = (m1 + m2 )n j + Vj . Washington strictly prefers release in all pairs iff
+UO− > UF+ and in some pair iff UO+ > UF− . These tests compare policies regardless of funding.
+Observing payment restricts attention to pairs with vR A > C. This set need not be compact.
+To infer expansion, check directly that this set is nonempty and nO > n F for every member.
+Actual expansion relative to retention is possible iff both inequalities hold in the same pair and
+guaranteed iff both hold in every pair.
+Sensitivity to Chinese profits. Fix a closed equilibrium and a rule for demands. Suppose the
+developer forgoes R(n F ) > 0 on publication and the change in other Chinese providers’ profits
+is ∆H for the chosen pair. The smallest accepted offer is now τ = R(n F ). The transfer cancels in
+national income, leaving the developer’s loss and the cost of raising funds. Relative to retention
+Beijing gains
+                             v( A F − AO ) + ∆H − R(n F ) − ϕR(n F ).
+Strict positivity is necessary and sufficient for payment. A negative ∆H can reverse the sign of
+a positive baseline gain. Local use need not involve a purchase from a Chinese host, so market
+shares alone do not determine ∆H. For inference after payment, retain exactly the pairs with
+positive gain under the rule in question and apply the same nonempty-set test as above. For one
+worldwide release sum the national alignment and hosting terms and subtract (1 + ϕ) times the
+developer’s total forgone rent once.
+
+A.4. Proposition 3 and Corollary 1
+                                                                             π (n )
+Three rules for demands. Fix n F ∈ EF . Under the prior rule let u ∈ EOF F be an open share
+at the constant demand frequency π F (n F ). Under the closed schedule let w ∈ EO
+                                                                                π with π ( n ) =
+
+
+
+
+                                                    20
+π F (max{n, BF − h}) on IO . For each election only the decision to demand alignment is imposed.
+The partner chooses effort and Washington decides on exceptions optimally under open weights.
+Under discretion let nO ∈ EO . Beijing’s gross benefits from release are
+
+                                  b P (n F , u) = v[ A F (n F ) − π F (n F ) aO (u)],
+                                 bS (n F , w) = v[ A F (n F ) − π (w) aO (w)],
+                                b D (n F , nO ) = v[ A F (n F ) − AO (nO )].
+
+Each n F admits all three kinds of open continuation by A.1. The quadruples (n F , u, w, nO ) form
+a compact set since the residuals are continuous, including jointly in n F , u under the prior rule.
+Holding n F fixed, the three open shares can be chosen independently. Beijing retains in a tie.
+For either imposed rule k = P, S, discretion induces release otherwise withheld iff bk ≤ C < b D .
+For reversal against both rules replace bk by b∗ = max{b P , bS }. Thus reversal against both is
+guaranteed iff max b∗ ≤ C < min b D over feasible quadruples. It is possible iff at some common
+nF ,
+                  max{min b P (n F , u), min bS (n F , w)} ≤ C < max b D (n F , nO ).
+                            u                  w                             nO
+
+Dropping either term inside the maximum gives the corresponding test for one imposed rule.
+Proof of Proposition 3. I first construct a market where release eliminates demands under dis-
+cretion. I bound the concession that survives when Washington can still respond to sales along
+the closed schedule. Finally I allow all primitives to vary and check every admissible continua-
+tion.
+Construction. Set Z = 2 almost surely, m1 = m2 = 1 and
+
+           (h, BF , BO , c) = (0.25, 0.55, 0.52, 0.4125),     µ = 0.27,            ε ∼ U [−0.01, 0.01],
+                                       (v, R, ϕ) = (0.30, 0.10, 0.20).
+
+Thus C/v = 0.40. Each failure ends in suspension since m2 n < 2. Hence p = 1, D = n and
+(1 − p)/n = 0. Proposition 1 gives a unique share r j under mandatory demands in each policy.
+On each feasible interval,
+                                                                                                   c
+   0 < L j (n) ≤ L F ( BF ) = 0.28875 < c,           a j (n) = L j (n)/c,         Tj (n) =                − n.
+                                                                                             Bj + h − n/2
+
+Both thresholds decrease strictly because Bj + h − n/2 ≥ 0.51 and c < 2(0.51)2 .
+At n = 1/2 in F, the partner stands to lose 0.275 and concedes 2/3 if pressed. The resulting risk
+of 1/3 reproduces the forecast since 0.55 − 0.25 f (1/3) = 0.50. Thus r F = 1/2, α F = 2/3 and
+TF (r F ) = 1/4.
+Discretion. Below r F the residual under mandatory demands is strictly positive by A.1. Discretion
+can only reduce risk at a given share, so no lower share solves. At and above r F , TF (n) ≤ 0.25 <
+0.26 = min β. Every administration demands alignment and the only solution is r F . In O, even
+the lowest threshold satisfies
+
+                           TO ( BO ) = 0.4125/0.51 − 0.52 > 0.28 = max β.
+
+No administration demands alignment. The unique open share is BO = 0.52.
+The prior rule. At n F = 1/2 the prior decision requires certification after every election, so u = rO .
+Since rO ≥ BO − h = 0.27 and LO increases, αO = aO (rO ) ≥ 0.27(0.77 − 0.135)/0.4125 > 0.40.
+Thus α F − αO < C/v < α F . Beijing strictly prefers retention under the prior rule and release
+under discretion. More generally, under complete deterrence with unique mandatory shares, the
+interval of positive costs giving this strict reversal against the prior rule has width v min{α F , αO }
+for v > 0.
+
+                                                        21
+The closed schedule. At any feasible open share aO (n) > 0.40, so even certain demands give risk
+below 0.60. Every open root under the schedule therefore satisfies
+
+                        w > 0.52 − 0.25 f (0.60) = 0.52 − 0.25(3/7) > 0.40.
+
+In particular, w lies in both feasible intervals. Since TF falls, π is nondecreasing there. At 0.46 the
+closed demand frequency is
+
+                                         0.28 − (0.4125/0.57 − 0.46)  31
+                          π F (0.46) =                               = .
+                                                     0.02             38
+If w ≤ 0.46, then π (w) < 0.82 and aO (w) > aO (0.40) > 0.55. But
+
+                                                            12     2(0.52 − 0.46)
+                  π (w) QO (w) < 0.82(0.45) = 0.369 <          =                    .
+                                                            31   0.25 + 0.52 − 0.46
+The last fraction is the risk that reproduces a share of 0.46. Lower risk attracts more buyers,
+contradicting w ≤ 0.46. Thus every such root exceeds 0.46, giving
+
+                       π (w) aO (w) ≥ (31/38) aO (0.46) > 0.80(0.60) = 0.48.
+
+Beijing can prevent less than 2/3 − 0.48 < 0.40 = C/v. It strictly prefers retention even when
+Washington can adjust its decision to sales.
+American preferences. Under discretion the American share rises by two percentage points and
+expected alignment falls from 2/3 to zero. Under complete deterrence VO = 0 and VF = α F [µ −
+TF (r F )] because the closed demand is made with probability one. Washington gains
+
+                       UO − UF = 2(0.52 − 0.50) − 32 (0.27 − 0.25) = 75
+                                                                      2
+                                                                        > 0.
+
+An open set of primitives. The five margins
+
+                   C − bP ,   C − bS ,    b D − C,    nO − n F ,   UO (nO ) − UF (n F )
+
+are strictly positive at every constructed quadruple. The third implies A F (n F ) > AO (nO ) since
+C, v > 0. Suppose arbitrarily small perturbations admitted a quadruple violating one of these
+tests. Take a sequence tending to the construction and a subsequence with the same nonpositive
+margin and quadruples converging in [0, 1]4 . The limiting shares belong to their limiting feasible
+intervals.
+Use the ordinary topology for scalar parameters. Within the admissible laws allow weak conver-
+gence of both shocks, with convergence of the first absolute moment of the electoral shock. At
+the construction no relevant m2 n is an atom of Z. Thus p converges even at moving cutoffs, and
+D converges because the truncated costs are bounded locally and Lipschitz in the cutoff. Since
+p > 0 and 0 < a j < 1 at the limit, the thresholds converge. Continuity of the limiting electoral
+distribution gives convergence of demand probabilities.
+For each perturbation the schedule is that economy’s closed schedule. Its argument max{w, BF −
+h} converges to the corresponding limiting argument, so π (w) converges as well. All four resid-
+uals therefore converge, including the one imposing π F (n F ) at u. The limiting quadruple is
+admissible. The option values converge by truncation and uniform integrability of β, which
+bounds the positive part.
+The same margin would be nonpositive at a limiting quadruple, a contradiction. Hence all six
+comparisons hold on a relatively open neighborhood, even if new equilibria appear. Neither
+complete deterrence nor uniqueness need persist. The extension below BF − h is immaterial
+locally. Even with certain demands the open residual is strictly positive on [0.27, 0.30] at the
+construction. A sequence of nonpositive residuals on the corresponding moving intervals would
+contradict this strict sign by the same compactness argument.
+
+                                                     22
+Why the two restrictions differ. Change only R to 0.0225, so C/v = 0.09. Forecasts are un-
+changed. Since aO (0.44) > 0.58, the mandatory residual at 0.44 exceeds 0.08 − 0.25 f (0.42) > 0.
+Hence rO > 0.44 by uniqueness, and 2/3 − αO < 0.09. Beijing still retains under the prior rule
+and pays under discretion.
+Under the closed schedule, 0.92 < π (0.466) = (0.28 + 0.466 − 0.4125/0.567)/0.02 < 0.93 and
+aO (0.466) < 0.61. Risk exceeds 0.92(0.39) > 27/76, the risk that reproduces 0.466. The residual
+is negative there and positive at 0.30. At a root between them, expected alignment is below
+0.93(0.61) by monotonicity. Since 2/3 − 0.93(0.61) > 0.09, Beijing pays at this root even under
+the closed schedule.
+Corollary 1. With additive payoffs and unrestricted country decisions, optimization separates
+for every common election draw. Each partner faces only its local decisions and the forecasts are
+combinable across markets. For positive buyer weights summing to one (here 1/J), guaranteed
+strict expansion given release is therefore equivalent to
+
+                                        ∑ ωi nOi
+                                              −
+                                                 > ∑ ωi n +
+                                                          Fi .
+                                         i            i
+
+Possibility reverses the superscripts, keeping the inequality direction. The extrema are simul-
+taneously attainable. Guaranteed actual expansion additionally requires v ∑i R−  A,i > C. Wash-
+ington compares the sum of its national payoff changes to zero. For each rule k = P, S, D, sum
+bik across countries using the same closed vector throughout. Apply the financing tests to these
+sums, counting C once. For reversal against both rules, take the larger of the two sums under
+the imposed rules.
+Under Proposition 1 each fixed closed vector implies strictly lower prior shares in every market.
+A worldwide gain under discretion therefore requires a national sign reversal and a strict drop
+in demand frequency there, for any discretionary pair of vectors. This compares shares given
+                                                                         −
+release. Even without the ratio restriction, a positive weighted sum of nOi − n+
+                                                                               Fi requires at least
+one strictly positive term.
+Without the ratio restriction, suppose instead that shares are unique under each rule. For each
+country fix λi = π Fi (n Fi ). Its closed share solves the constant-frequency problem at λi . Even
+if other closed shares solve that imposed problem, A.2 places its smallest open solution strictly
+below its smallest closed solution. Uniqueness under the prior rule makes that open solution
+the only one. Thus every country loses customers under the prior rule. If the weighted gain
+under discretion is positive, at least one country’s effect changes sign. This reasoning does not
+compare frequencies at different shares.
+For given continuations, the reversal from retention under the prior rule to payment under dis-
+cretion and Washington’s preference under discretion have the respective tests
+
+                                 v ∑( A Fi − AiP ) ≤ C < v ∑( A Fi − AiD ),
+                                    i                            i
+                        (m1 + m2 ) ∑(nOi − n Fi ) > ∑(VFi − VOi ).
+                                    i                     i
+
+The first applies the bilateral payment rule to the sum of benefits. The second sums UOi − UFi
+from A.3. Equal country masses give each national term the same weight.
+For opposite national effects, add a second country to the construction in Proposition 3 with
+µ2 = 0.02 and the same election. There β 2 ≤ 0.03. Both thresholds decrease to minima above
+0.03, since TF ( BF ) = 0.4125/0.525 − 0.55 > 0.03 and TO ( BO ) > 0.28. Ordinary service prevails.
+The American share falls from 0.55 to 0.52 while it rises from 0.50 to 0.52 in the first country.
+The second contributes zero alignment under either policy, so Beijing still pays for release under
+discretion.
+
+
+
+                                                 23
+A.5. Proposition 4. Political stakes and the roots
+(a) Ordering. Raising µ weakly increases π j at every forecast, so the residual weakly decreases.
+It is nonpositive at the old smallest root and remains nonnegative at the left endpoint. Thus the
+new smallest root is weakly lower. Above the old largest root the residual was already strictly
+negative and stays so. The largest root also weakly falls. At a unique interior root where S is
+continuously differentiable nearby and Sn ̸= 0, the crossing implies Sn < 0 and the local branch
+satisfies dn/dµ = −Sµ /Sn . Neither argument orders arbitrary roots.
+(b) Inversion. Under the assumptions of part (b), suppress j. Since 0 < Q < 1 on I, the unique
+forced share satisfies B − h < r < B. Below r the forced residual is positive, hence so is the
+discretionary residual. For n ∈ [r, B] the risk required by buyers is 2( B − n)/(h + B − n). Divide
+by Q(n) to obtain the required frequency
+
+                                                     2( B − n )
+                                        w(n) =                    .
+                                                 (h + B − n) Q(n)
+At r, w = 1. Above r the forced residual is negative, so required risk is below Q. Thus 0 < w < 1
+in the interior and w( B) = 0. In the interior π = w iff µ = M (n) = T (n) − G −1 (1 − w(n)). Using
+the support endpoints for the extreme quantiles extends M continuously to L = M (r ) = T (r ) + e
+and K = M ( B) = T ( B) − e. At r every µ ≥ L gives the required probability one. At B every
+µ ≤ K gives zero. These conditions are necessary too, since G increases strictly on its support.
+Count the qualifying endpoints and all distinct interior intersections. If M strictly increases there
+are two roots at L, K, three between and one elsewhere. If it strictly decreases there is one root
+everywhere, interior for K < µ < L. In Table 1’s economy LO < KO . For any µ1 < µ2 between
+them both rO and BO solve at both means. Comparing rO at the lower mean with BO at the higher
+gives the increase allowed by part (a).
+(c) Complete deterrence. A pair with certain demands in F and none in O exists iff L F ≤ µ ≤ KO .
+Only that pair survives throughout
+
+                                        max MF < µ < min MO .
+
+Unique complete deterrence requires the corresponding weak inequalities. Indeed r F alone re-
+quires µ ≥ L F , µ > K F and no interior intersection, so by continuity MF (n) < µ for all n > r F in
+its domain. Symmetrically BO alone requires µ ≤ KO and MO (n) > µ for all n < BO . At equality
+with the maximum only r F may attain it, and at equality with the minimum only BO may attain
+it. These rules allow a singleton. Always intersect with µ ≥ e.
+Influence under complete deterrence. In such a pair R A = α F = a F (r F ), so for δ ∈ (0, 1] the
+target is met iff p(r F )L F (r F ) ≥ cδ. It is realized if in addition vα F > C. Washington has VO = 0
+and VF = α F [µ − TF (r F )], so prefers release below
+
+                                µ∗ = TF (r F ) + (m1 + m2 )( BO − r F )/α F
+
+and opposes it above for that pattern. The first margin affects preferences before the election but
+only the second enters enforcement.
+At every closed root A F = JF (n F ) with JF (n) = w F (n) a F (n) on [r F , BF ]. If JF is maximized at r F ,
+then R A ≤ α F in all pairs. A sufficient condition is nonincreasing pL F there since w F ≤ 1. If there
+exists a complete deterrence pair at some admissible mean, this upper bound is attained. Over
+all means and pairs a realized reduction of at least δ > 0 is then possible iff α F ≥ δ and vα F > C.
+This need not guarantee that loss at that mean.
+
+
+
+
+                                                     24
+A test at one forecast under uniqueness. Fix any closed root n = n F . If O has a unique root,
+then nO > n iff n < BO and SO (n) > 0, by the sign property on IO and n > BO − h. Equivalently
+the second test is qO (n) < 2( BO − n)/(h + BO − n). For a gain of at least z > 0, replace n in these
+tests by n + z and allow equality. Because QO (n) ≥ Q F (n) on the overlap, the strict test requires
+πO (n) < π F (n). Guaranteed expansion across all pairs also gives the strict test at every closed
+root by A.3, even with many open roots.
+Electoral mass. Required risk reduction. Fix n = n F passing the strict local test. Write q = q F ,
+t = BF − n and suppress the common argument n throughout. Since n < BO , t > d. Subtract the
+maximum risk compatible with keeping the original share from q = 2t/(h + t) to obtain
+
+                                     2t   2( t − d )          2hd
+                         q − qO >       −            =                    .
+                                    h+t h+t−d          (h + t)(h + t − d)
+
+Administrations that switch. Since QO ≥ Q F > 0, the risk reduction is at most Q F (π F − πO ). If the
+electoral density is bounded by ρ > 0, then
+
+                                   2hd
+                                                 < π F − πO ≤ ρ( TO − TF ).
+                          (h + t)(h + t − d) Q F
+The left side is a lower bound on the drop the cheaper Chinese offer requires. The right side caps
+the electoral probability between the thresholds.
+Necessary bound. Write ℓ = L F (n)/n = h + t + n/2. Since q > 0, 0 < aO = a F (ℓ − d)/ℓ < a F < 1.
+Thus TO − TF = Dd/[ a F (ℓ − d)]. Substitute this difference and Q F = p(1 − a F ), cancel d and use
+h + t = 2h/(2 − q). Then
+
+                         2h(ℓ − d)          2−q          n (2 − q )     (2 − q)(3 − q)
+                                                                   
+             pTF >                       ≥          1+                >                .
+                    ρ(h + t)(h + t − d)       ρ              4h               2ρ
+
+The weak inequality uses (ℓ − d)/(h + t − d) = 1 + n/[2(h + t − d)]. The last step uses BF > h,
+hence n/h > 2(1 − q)/(2 − q). Multiplying by A F > 0 and using A F pTF = Dq gives
+
+                                                  A F (2 − q F )(3 − q F )
+                                  D (n F )q F >                            .
+                                                            2ρ
+
+Passing this test alone does not ensure enough administrations switch.
+
+
+
+
+                                                     25
+Proposition 2. Expansion under an unchanged decision rule. Set m2 = 1, Z uniform on [0, 1], β
+uniform on [0.51, 0.61] and ( BF , BO , h, c) = (0.84, 0.83, 0.76, 0.384).
+At 80% in F,
+                    p = 0.20,   L F = 0.96,    a F = 0.50,   D = 0.48,    TF = 0.48.
+Hence π F = 1 and q F = 0.10. Buyers reproduce the forecast since 0.84 − 0.76(0.10/1.90) = 0.80.
+At this same forecast in O, LO = 0.952, aO = 0.1904/0.384 and TO < 0.51. Every administration
+still demands alignment. Since QO ≥ Q F there, SO (0.80) ≤ −d < 0. There is a smaller open root
+by continuity.
+At 83% in O, LO = 0.97525, p = 0.17, D = 0.48555 and TO > 0.61. No one demands and
+BO = 0.83 is an open root. In F, L F = 0.98355 and a F = 0.17(0.98355)/0.384, so TF (0.83) > 0.61
+as well. The decisions agree across policies at both forecasts, although the thresholds differ.
+At 84% in F, a F = 0.413 and D = 0.4872, so TF > 0.61 and BF = 0.84 is a closed root. Comparing
+the two largest shares gives a loss.
+Impose the closed decision at every election and share under both policies, using the decision
+at BF − h for lower forecasts. This gives a continuous frequency π (n) = π F (max{n, BF − h}).
+The pair (0.80, 0.83) survives, with demand frequency falling from one to zero. The imposed
+decisions need not be optimal elsewhere under open weights. This proves the possibility in
+Proposition 2 without implying that release coordinates buyers on this pair.
+The strict local test fails at 0.80. With ρ = 10, the two sides of the necessary density inequality
+are 0.048 and 0.13775. The inequality fails too, despite the gain in this pair.
+Partial demands. Under unique adoption in both regimes, take brackets [l, u] ⊆ Ij with S j (l ) ≥
+0 ≥ S j (u). The root lies inside. Because L j increases and p decreases weakly, lower and upper
+bounds on a j are min(1, p(u)L j (l )/c) and min(1, p(l )L j (u)/c). For p > 0 throughout the brack-
+ets multiply these by 1 − G (max Tj − µ) and 1 − G (min Tj − µ) respectively, taking extrema on
+the bracket. Subtract the opposite bounds across regimes to bound R A . Bisection retaining the
+signs converges to the roots and these bounds resolve every strict comparison by continuity.
+Tracking one sign change need not bound all solutions under multiplicity.
+As a special case, under A.5’s inversion assumptions, if both M j increase strictly and e < L F <
+K F < LO < KO , the unique pairs outside the two closed bands are ( BF , BO ), (r F , BO ), (r F , rO ) in
+order. The respective reductions are 0, α F , α F − αO with α j = a j (r j ) > 0, so the middle reduction
+is strictly largest even without the bound on JF . The corresponding share changes are −d, BO −
+r F , rO − r F . The last is strictly negative by A.2’s common-rule comparison with π ≡ 1 and unique
+forced shares. The illustrations do not assume this ordering of bands.
+For buyer fractions ω L , ω M , ω H in those three ranges, the aggregate change is −ω L d + ω M ( BO −
+r F ) − ω H (r F − rO ). Hence worldwide expansion given release occurs iff ω M ( BO − r F ) > ω L d +
+ω H (r F − rO ). With only the first two patterns and BO > r F , the change is positive iff ω L <
+( BO − r F )/( BF − r F ). The same averaging applies to any given pair of countries displaying just
+these two patterns.
+
+
+
+
+                                                   26
+A.6. Individual offers
+The offer at fixed coverage. At a common risk q, give the treatment group the improved Chinese
+option for both dates and the control group access to the improvement only after the second
+decision. Fix the fraction offered early help and randomize the offer independently of permanent
+type. In each group the population distribution of x remains uniform on [0, 1]. An individual
+firm’s assignment leaves the aggregate environment unchanged.
+The private contrast. Perfect delivery, common h and unchanged American prices shift the first
+US purchase threshold by exactly −d. To see this, apply A.1 with BO to early recipients and
+BF to late recipients. The latter cannot use the improvement on either date. The thresholds are
+interior because 0 ≤ f (q) ≤ 1 and 0 < h < BO < BF < 1. For either threshold t the share buying
+American service is Pr( x < t) = t. Thus
+
+                            Pr(US first | early) − Pr(US first | late)
+                                 = ( BO − h f (q)) − ( BF − h f (q)) = −d.
+
+The risk adjustment cancels because the two groups anticipate the same risk and earn the same
+return to experience. An intervention changing experience, prices of US service or individual
+beliefs differently would not isolate that private channel.
+The policy contrast. Under universal release the risks need not agree. Subtracting the two
+policy shares in A.2 instead gives −d + h[ f (q F ) − f (qO )]. Since d > 0, this reverses the sign of
+the individual contrast exactly when h[ f (q F ) − f (qO )] > d. An individual offer experiment at
+one coverage cannot by itself identify the political effect of coverage.
+The distinction persists across markets. For country i at a given share n, the demand indicator
+under discretion is 1{ε > Tj (n) − µi }. Its expectation over elections is 1 − G ( Tj (n) − µi ). In a
+single election all markets share the same draw of ε. Variation across those markets therefore
+compares decisions conditional on that draw. The two policy regimes supply no decision rule
+for intermediate coverage rates.
+
+
+
+
+                                                 27
+A.7. Verification of the illustrations
+The synthetic examples in Table 5 were chosen after an exploratory search. They illustrate pos-
+sibilities and say nothing about prevalence. A.2 and A.5 use separate parameters and direct
+substitution. Unless specified otherwise, m1 = m2 = 1, Z is uniform on [0, 1], ε is uniform on
+[−0.05, 0.05], v = 0.60, R = 0.10 and ϕ = 0.20. Thus p = 1 − n, D = n − n2 /2, C = 0.12 and π
+equals (µ + e − T )/(2e) clipped to [0, 1]. Integrating the increment over demanding draws gives
+V = aπ (µ + e − eπ − T ) under discretion.
+Counting roots. For each market write a = pL/c. The calculations verify 0 < a < 1 on I by
+checking endpoints and excluding roots of 1 − a there. The unique forced root solves
+
+                            ( B − n)(2 − Q) − hQ = 0,               Q = (1 − a)(1 − n).
+
+On [r, B] write M = T − e + 2ew = P/H with H = a(h + B − n) Q > 0. Isolate roots of P′ H − PH ′
+for extrema and P − µH for interior shares. Test endpoints as in A.5. The code maps each
+open interval to the positive half-line, applies Descartes’ rule with rational coefficients, bisects
+to width 10−16 or less and checks residuals to 10−12 . Only plots use a grid.
+
+
+    Table 5: Forced shares, endpoint thresholds and extrema of the electoral valuation curve
+Illustration         Policy                   r                 L                 K            min M           max M
+Table 1              F               0.200143           0.620123          0.600128           0.600128        0.620404
+                     O               0.111283           0.688563          0.702580           0.688563        0.705875
+Table 3              F               0.179513           0.592187          0.577850           0.577850        0.593034
+                     O               0.097275           0.626036          0.626227           0.626036        0.633182
+ Entries rounded to six decimals.           Table 1 uses ( BF , BO , h, c) = (0.27, 0.21, 0.16, 0.22).   Table 3 uses
+ (0.29, 0.25, 0.24, 0.28). Extrema include endpoints and interior stationary points.
+
+Table 1. The sole interior stationary point of M occurs at 0.20962250 in F and 0.18775207 in O.
+Both are maxima. In F, 0.62 lies between K F and L F . The decreasing portion crosses it once
+and neither endpoint solves. In O, 0.70 lies strictly between LO and KO . The increasing portion
+crosses it once and both endpoints solve. At this mean the three open shares in ascending order
+give Beijing net gains of −0.06074, −0.05578 and 0.02405. In F,
+
+                                                        2( BF − n)L F (n)
+                                    JF ( n ) =                                  .
+                                                  (h + BF − n)[c − p(n)L F (n)]
+
+Its derivative is negative at r F with no interior zeros on the relevant interval, using the same
+polynomial test. Hence JF attains its maximum at r F as required by the bound in A.5.
+At 0.63 the closed share is 0.20014301. Conditional alignment is 0.24007665 and the suspen-
+sion risk is 0.60783000. With open weights, requiring certification after every electoral outcome
+would give a share of 0.11128339 and alignment of 0.14131749. Under discretion the share is 0.21
+with zero alignment. Substitution gives µ∗ = 0.652238 and 2(0.21 − 0.20014301) − 0.01437515 ≃
+0.00534 for Washington’s gain. The option forgone at 0.68 costs an additional 0.05(0.24007665).
+
+
+
+
+                                                           28
+First-sale comparison in Table 1. With m1 = m2 = 1, omitting the first margin subtracts
+0.21 − 0.20014301 from Washington’s gain. Counting only the second gives 0.21 − 0.20014301 −
+0.01437515 ≃ −0.00452. From A.5 the corresponding indifference threshold falls by (0.21 −
+0.20014301)/0.24007665, from about 0.65224 to 0.61118. The strict comparisons at µ = 0.63 thus
+reverse. The loss of alignment under complete deterrence is 0.24007665, above C/v = 0.20. At
+µ = 0.62 and 0.80 the respective reductions are 0.2027 and 0.0988.
+Table 3. Both policies give ordinary service in A. In B, 0.593034 < 0.61 < 0.626036 up to round-
+ing, so release deters every demand. The equal-weight shares are (0.29 + 0.17951262)/2 under
+retention, (0.25 + 0.09727463)/2 with release under the prior rule and 0.25 with discretion. The
+limiting buyer fraction for A is (0.25 − 0.17951262)/(0.29 − 0.17951262) ≃ 0.63797. The reduc-
+tion in alignment under discretion is 0.23158051 in B and zero in A. Under the prior rule B
+would still concede 0.13841808. Counting the cost once gives Beijing net gains of 0.01895 under
+discretion and −0.06410 under the prior rule. Washington’s two gains under discretion sum to
+−0.08 + 0.12527 = 0.04527.
+An induced demand. For ( BF , BO , h, c) = (0.628, 0.56, 0.50, 0.50) both curves increase strictly,
+with L F ≃ 0.60155 and KO ≃ 0.59575. At µ = 0.60 the sole shares are BF and rO ≃ 0.46698.
+Expected alignment would rise from zero to 0.41145. This is a conditional comparison since
+Beijing retains exclusivity.
+A region around Figure 1. This illustration compares discretion with the prior rule. It does not
+test retention under the entire closed schedule. With the technology, margins and shock distri-
+butions of Table 1, the five comparisons involving the prior rule and discretion hold throughout
+
+                      0.625 ≤ µ ≤ 0.640,        0.12 ≤ C/v ≤ 0.23,        v > 0.
+
+Here exceptions occur with positive probability after failure. The following rational bounds
+certify a sufficient region containing Figure 1. The openness argument in A.4 also applies at
+these points since the uniform exception cost has no atoms.
+The forced residual B − h f ( Q) − n is positive at the left endpoint and negative at the right
+endpoint of [0.200, 0.201] in F and [0.110, 0.112] in O. By Proposition 1 each bracket contains
+the only forced root. Bounding 1 − n and L at opposite ends gives 0.23 < α F < 0.241 and
+0.13 < αO < 0.15.
+To rule out other discretionary shares, write ℓ = B + h − n/2. Multiplying M − b by the positive
+factor (h + B − n) Qℓ gives the polynomial
+                                                     
+          Pb (n) = c(1 − n/2) − ( D + e + b)(1 − n)ℓ (h + B − n)(1 − a) + 4e( B − n)ℓ.
+
+In F take (b, n0 , s) = (0.625, 0.20, −1) and in O take (0.640, 0.11, 1). In both cases all nine coeffi-
+cients of                                                     
+                                                 8     n0 + Bt
+                                         s(1 + t) Pb
+                                                        1+t
+are strictly positive. The replication files report the fractions by exact interpolation at the integers
+zero through eight, sufficient because the degree is at most eight. For t ≥ 0 this proves the sign
+on [n0 , B) and the leading coefficient gives the sign at B. Only the polynomial extension is used
+below r. Hence max MF < 0.625 and min MO > 0.640 on the respective inversion domains. By
+A.5 only r F and BO survive under discretion, with complete deterrence.
+Now α F − αO < 0.111 < 0.12 and α F > 0.23, so Beijing reverses its decision. The initial share
+rises by more than 0.009 and alignment falls by more than 0.23. Since D (r F ) > 0.18, Washington’s
+gain exceeds 2(0.009) − 0.241(0.64) + 0.759(0.18) = 0.00038.
+
+
+
+
+                                                  29
+
