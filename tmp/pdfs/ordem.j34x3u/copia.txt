@@ -1,0 +1,283 @@
+Veto Institutions, Hostage-Taking, and Tacit
+Cooperation
+Justin Fox Washington University in St. Louis
+Mattias Polborn Vanderbilt University
+Abstract: We analyze the effects of veto institutions in a dynamic model where control of the legislative and executive
+branches fluctuates between two parties. In our setting, there are universal projects (benefiting both parties) and partisan
+projects (benefiting one party at the expense of the other). When government is divided, the legislature can leverage the
+universal project to achieve a lopsided and dynamically inefficient distribution of partisan projects under the absolute veto.
+While the line-item veto eliminates this type of hostage-taking, it also prevents beneficial logrolls. A novel institution, the
+alternating line-item veto, can both eliminate hostage-taking and preserve beneficial interparty logrolls. No veto institution
+prevents dynamically inefficient, lopsided outcomes under unified government; this can only be done through norms, and
+we show that a no-veto regime, or a regime with a line-item veto, best facilitates such a cooperative norm.
+I
+n September 2013, some congressional Republicans
+threatened to make increases in the debt ceiling
+contingent upon the defunding of the Affordable
+Care Act. In response, President Barack Obama accused
+them of holding Congress and the entire nation hostage
+(Epstein 2013). Earlier that year, Obama stated that he
+would not negotiate “with a gun at the head of the
+American people—the threat that ‘unless we get our
+way [on spending reductions] … we’re going to threaten
+to wreck the entire economy [by not raising the debt
+ceiling]’” (White House 2013). Accusations of hostage-
+taking have featured regularly in partisan rhetoric ever
+since.
+Naturally, those accused of hostage-taking see their
+actions as justified protection of their core positions. It
+is therefore helpful to cut through this rhetoric and ana-
+lyze how various veto institutions affect the incidence of
+hostage-taking and the overall efficiency of the political
+system.
+We focus on three particular veto institutions: the
+absolute veto (AV), the line-item veto (LIV), and a novel
+institution we call the alternating line-item veto (ALIV).
+In the spirit of extant work, we consider the effectiveness
+ofthesevetoinstitutionsinlimitingtheopportunisticbe-
+havior of the legislature. Moving beyond extant work, we
+also consider how veto institutions affect the ability of
+parties to sustain a norm of cooperation whereby those
+who control the legislature refrain from opportunistic
+behavior.
+We analyze an infinitely repeated model of policy-
+makingwhere,inanygivenperiod,therearebothuniver-
+sal projects (benefiting both parties) and partisan projects
+(benefiting one party at the expense of the other). These
+projects must be reauthorized in every period. Further,
+controloverthelegislativeandexecutivebranchesofgov-
+ernment fluctuates stochastically between two political
+parties.Importantly,unifiedanddividedgovernmentare
+both possibilities.1
+Justin Fox is Associate Professor, Department of Political Science, Washington University in St. Louis, One Brookings Drive, St. Louis, MO
+63130. Mattias Polborn is Professor, Department of Economics and Department of Political Science, Vanderbilt University, VU Station B
+#351819, 2301 Vanderbilt Place, Nashville, TN 37235; and Professor, Department of Economics, University of Cologne.
+[Correction added on January 14, after initial online publication: The institutionalaffiliation for JustinFox was changed from Washington
+University to Washington University in St. Louis.]
+We are very grateful for the comments of three referees and the editors that helped us to considerably improve the article. In addition,
+we thank Vincent Anesi, Marcus Berliant, Randy Calvert, Dan Gibbs, and Frank Lovett for helpful comments and discussions; we also
+thank participants at the Formal Theory Workshop at Washington University in St. Louis and the 2022 Annual Meetings of the Armenian
+Economic Association.
+1
+Our model applies best to U.S. states where, generally, the legislative majority party can pass new legislation by simple majority, but
+enactment requires that the executive does not veto the legislation.
+American Journal of Political Science, Vol. 68, No. 3, July 2024, Pp. 927–941
+©2023, Midwest Political Science Association. DOI: 10.1111/ajps.12757
+927928 JUSTIN FOX AND MATTIAS POLBORN
+A key feature of the different veto institutions in
+our model is the degree to which the legislature can
+bundle disparate projects into a single bill. Combining
+partisan projects and universal projects into a single
+legislative proposal provides the legislature with substan-
+tial political power relative to an executive with an AV. As
+the executive’s choice under AV is between accepting and
+rejecting the legislature’s proposal as is, the legislature
+can leverage the universal project to hold the executive
+hostage: To get the universal project that everyone likes,
+the executive is saddled with a bunch of partisan projects
+she does not.
+In contrast,if the executive hasa LIV, combiningdif-
+ferent projects into one bill is pointless because the ex-
+ecutive can simply veto the projects she does not like.
+The LIV therefore eliminates the legislature’s power to
+thwart the veto by combining different projects into a
+single piece of legislation. However, this is a two-edged
+sword because it also eliminates beneficial logrolls, such
+as passing a combination of two good partisan projects
+(i.e., one project that substantially benefits the left party
+at a small cost to the right party, and another one where
+costs and benefits are reversed).
+OurmodifiedversionoftheLIV,theALIV,alsoelim-
+inates hostage-taking; however, unlike the LIV, it leaves
+logrolls intact.
+After characterizing the stage-game equilibrium un-
+der each institution, we examine how different institu-
+tions affect the parties’ ability to sustain a norm in which
+power is never exploited. Employing standard repeated-
+game techniques, where noncooperation is punished
+through Nash reversion, we find that either a LIV or a
+no-veto regime outperforms AV and ALIV in terms of
+facilitating such a norm. Intuitively, regimes in which
+the punishment for deviating from cooperative play is
+more severe (i.e., institutions with lower static equilib-
+riumpayoffs)providestrongerincentivestomaintainco-
+operation, even in those periods when a party is in com-
+plete control of the government. And the regimes with
+the lowest static equilibrium payoff are either LIV (as it
+eliminates all forms of interparty logrolling) or a regime
+with no veto (as there are no checks on the ability of the
+party controlling the legislature to impose costs on the
+other party).
+Finally, we connect our analysis to the larger empir-
+ical literature on the effects of veto regimes on aggregate
+spending. Contrary to institutional reformers’ expec-
+tations, a large body of empirical work finds that the
+LIV has little effect on spending levels in U.S. states.
+In the one-shot version of our model, LIV reduces
+expected government spending relative to AV (as no
+partisan projects survive under LIV). However, when we
+consider the repeated version of our model and allow
+for the possibility of tacit cooperation, LIV can lead to
+higher spending than AV. This possibility arises when
+stage-game payoffs are lower under LIV than AV, and so
+LIV does a better job at facilitating interparty collusion
+on high-spending policy paths.
+Relationsto Literature
+Ourmodelspeakstoseveraldifferentstrandsintheexist-
+ing literature. First, a number of scholars have analyzed
+the effects of AV and LIV on a range of outcomes—from
+aggregate spending (e.g., Carter and Schap 1987) to bud-
+get volatility (e.g., Jo and Rothenberg 2020) to the al-
+location of resources between private and public goods
+(e.g., Indridason 2011; Palanza and Sin 2014).2
+Much
+of this work employs standard two-dimensional spatial
+models (e.g., Brown 2012; Carter and Schap 1987; Jo and
+Rothenberg 2020). In contrast, we consider a setting in
+whichthereareanumberofdiscreteprojectsandthetask
+for policy makers is to decide which ones to implement.
+Our setup facilitates the analysis of logrolling, bundling,
+and hostage-taking.3
+Second, our work builds upon scholarship address-
+inglogrollinginalegislativesetting,whichidentifiescon-
+ditions under which legislators’ ex ante utility benefits
+from a norm of universalism (e.g., Weingast 1979).4
+We
+build on these insights, but in a setting where parties, as
+opposed to individual legislators, are the unit of analysis.
+Our work addresses how alternative veto regimes affect
+the ability to achieve interparty universalism in settings
+with and without repeat play.
+Third, our article contributes to a line of work in
+which the agenda setter can combine a valence issue with
+a conflictual issue to achieve policy gains on the latter.
+For instance, Cho (2017) illustrates how an agenda set-
+ter can leverage cost-free pork to achieve desired pol-
+icy change on an ideological dimension. Callander and
+Martin (2017) consider a dynamic model of veto bar-
+gaining in which policy degrades between periods, which
+the agenda setter can leverage to achieve her ideal policy
+on the ideological dimension. Lee (2022) illustrates how
+policy makers may refrain from addressing valence issues
+today in the hope of bundling them with a divisive issue
+tomorrow. In each of these settings, as well as our own,
+2
+See Palanza and Sin (2020) for a review of this literature.
+3
+Further, whereas some have analyzed veto institutions in settings
+of incomplete information (e.g., Groseclose and McCarty 2001),
+our focus on complete information facilitates comparisons with
+more traditional scholarship.
+4
+See Casella and Macé (2021) for a review of the literature on
+logrolling.
+15405907, 2024, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/ajps.12757 by University Of Sao Paulo - Brazil, Wiley Online Library on [07/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons LicenseVETO INSTITUTIONS AND HOSTAGE-TAKING 929
+bundlingcanresultininefficiencies.Wedifferinthatour
+primary focus is on how different veto institutions can
+mitigate such harm.
+Finally, our work is related to models of how
+institutions affect tacit cooperation among rival fac-
+tions. Whereas earlier work has shown how check-and-
+balance institutions can impede tacit cooperation (e.g.,
+DeFigueiredo2002;Dixit,Grossman,andGul2000;Inv-
+ernizzi and Ting 2021), we show how a particular check-
+and-balance institution, namely, LIV, can facilitate tacit
+cooperation.5
+TheModel
+Political power in our model is vested in a legislature and
+an executive, and the control of these institutions fluctu-
+ates stochastically between two internally homogeneous
+factions, labeled “Left” (L) and “Right” (R).6
+Each fac-
+tion’s probability of controlling the legislature is one-half
+in every period. Further, the faction that controls the leg-
+islature controls the executive with probability ρ. Thus,
+higher values of ρ correspond to a higher probability of
+unified government. Because of the symmetric setting,
+partieshavethesameexantepreferencerankingoverany
+pair of institutional arrangements.7
+The polity can enact five types of projects. A good L-
+project provides for a payoff of B for group L and a payoff
+of −(1 − B) for group R, where B ∈ (1/2,1). A good R-
+project is defined symmetrically.8
+A bad L-project provides for a payoff of b for group L
+andapayoffof−(1 − b)forgroupR,whereb ∈ (0,1/2).
+A bad R-project is defined symmetrically.
+Finally, the universal project gives a payoff u > 0 to
+each group. The universal project models policies that
+benefit everyone in society—such as those that address
+current or future crises, provide public goods, or fix pol-
+icy decay. All other projects (e.g., good L-project, bad L-
+project) are referred to as partisan projects so as to em-
+phasize that they only help a part of the polity.
+Payoffsaccrueineveryperiodinwhichtherespective
+projects are in force, and they are additive. For example,
+5
+Our analysis is thus part of a larger literature examining how po-
+litical institutions affect tacit cooperation (e.g., Acharya and Lee
+2018; Carrubba and Volden 2000; Stephenson 2003).
+6
+These designations should be understood purely as labels. Also,
+we use the terms factions and parties interchangeably.
+7
+See Fox and Polborn (2021) for a related analysis with asymmet-
+rical political power.
+8
+We call these projects “good” because they give a higher benefit
+for the favored group, relative to the cost of the other group.
+in a period in which the good L-project, the good R-
+project,andtheuniversalprojectareallinforce,eachfac-
+tion receives a payoff of B − (1 − B) + u = 2B − 1 + u.
+In contrast, if instead both the good and the bad L-
+projects are in force, then L receives a payoff of B + b
+while R gets −(1 − B) − (1 − b) = B + b − 2. Finally,
+if no projects are in force, then both factions’ payoffs are
+zero. Both factions discount future payoffs by δ ∈ [0,1)
+per period.
+Importantly, all projects are noncontinuing: For a
+project to be in force in period t, the period-t legislature
+must pass it (either as a stand-alone bill or as part of a
+bundle of projects), and it cannot be vetoed.
+Three observations are immediate. First, both fac-
+tions are better off when both good projects are imple-
+mented than when neither is. Second, both factions are
+better off when neither bad project is implemented than
+whenbothofthemare.Third,bothfactionsarebetteroff
+when the universal project is implemented.
+We analyze the effects of the following institutions:
+• NoVeto(NV):Whateverbillthelegislaturepasses
+becomes law.
+• AbsoluteVeto(AV):Ifthelegislaturepassesabun-
+dle consisting of several projects, the executive
+can either veto or accept the entire bundle; she
+cannot single out parts and veto only those of
+which she disapproves.9
+For example, suppose an L-controlled legislature
+proposes a bill that combines the universal project and
+the good L-project, but none of the other projects, to
+an R-executive. She can then choose whether to sign this
+package or veto it, but she cannot only let the universal
+project become law.10
+• Line-Item Veto (LIV): The executive can veto the
+entire bundle, veto parts of the bundle, or sign it.
+9
+We refer to this form of veto authority as “absolute,” as we are not
+allowing for the possibility of overrides. Nevertheless, one could
+adapt our model to allow for supermajority overrides by reinter-
+preting ρ as the sum of two probabilities: that of controlling the
+executive given control of the legislature and that of having a veto-
+proof supermajority in the absence of controlling the executive.
+10
+Observe that the legislature could choose to propose the univer-
+sal project and the good L-project as separate bills. More gener-
+ally, the legislature could pass a number of projects in a set of
+different bills, some of which are vetoed and some of which are
+implemented. However, in our setting, any final combination of
+projects that are implemented along the equilibrium path can be
+implemented by combining exactly those projects eventually im-
+plemented into one bill that is not vetoed, and not proposing any
+other bills. Therefore, our restriction that the legislature can only
+offer a single bill under AV is without loss of generality. This re-
+striction is also without loss of generality for LIV and ALIV in the
+setting considered.
+15405907, 2024, 3, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/ajps.12757 by University Of Sao Paulo - Brazil, Wiley Online Library on [07/11/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

@@ -1,0 +1,18 @@
+% Páginas originais do corpus de tutoria, sem margens adicionais.
+\pdfminorversion=7
+\pdfhorigin=0pt \pdfvorigin=0pt
+\pdfinfo{/Title (IA Diffusion - Aberturas de artigos)}
+\def\pagina#1#2{%
+  \pdfximage page #2 {#1.pdf}%
+  \setbox0=\hbox{\pdfrefximage\pdflastximage}%
+  \pdfpagewidth=\wd0 \pdfpageheight=\ht0
+  \shipout\box0 }
+\pdfoutline goto page 1 {/Fit} {Gao e Szabo - pp. 1-3}
+\pdfoutline goto page 4 {/Fit} {Goldstein - pp. 2-6}
+\pdfoutline goto page 9 {/Fit} {Callander e McCarty - pp. 1-2}
+\pdfoutline goto page 11 {/Fit} {Fox e Polborn - pp. 1-3}
+\pagina{GS26}1\pagina{GS26}2\pagina{GS26}3
+\pagina{GOL24}2\pagina{GOL24}3\pagina{GOL24}4\pagina{GOL24}5\pagina{GOL24}6
+\pagina{CM24}1\pagina{CM24}2
+\pagina{FP24}1\pagina{FP24}2\pagina{FP24}3
+\end
