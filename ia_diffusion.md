@@ -9,6 +9,15 @@ There is a competion between american and chinese models for the market of AI an
 
 It seems that the US should try to avoid chinese open weights, or at least its utilization or access by third parties. However, as pointed weaponazing interdepdnente theory, firms in other countries may anticipate the risk of chokepoint weapoinization, which would estimulate then to adopt other alternatives. If chine deployed only closed models, it would be hardly more convicing to them. By using open wiehgts, they function as disciplinary force to the US future coercion, allowing firms to invest in closed  wierhgt american IA today. Not only they have an alternative, but the very existence of the alternative decreased the incentive of americans to weaponize AI in the future, making adoption of american AI techology  by other countries incentive-compatible. Thus, beyond the obvious competion between countries,  there is also one relation of mutualism, a kind os simbiose between them. The open wiehgt models are enough to solve the commitment problem of US promising not to coerce in the future, as long as they keep sufficiently good to be a credible alternative. And the lower coercion benefits China, who want the US to be less able to coerce other countries in align their foreign policy to american interest.
 
+Previous research on geopolitics of coercion emphasize the need for a hegemonic power to find a way to tie tis hand in order to make a credible commitment. Ikenberry studies international institutions as a way to contrain the behavior  of the hegemon. Clayton et al [xxxx] model self-restraint by the hegemon through a credible commitment.  [citar Maglione, Farrel etc.]. AI, by its own nature, allows the frontier provied of techonology to be in a pusion to abuse the power it will command. In this article, we provide an alternative account in which a rival superpower has the incentive to pursue a course of action that effectively constrains the behavior of the hegemon, allowing cliens of IA sefvies in other countries to expect rationally that abuse of power is less likely enough to happen in the future.
+I prociede a formal model between two superpowers (say USA and China) that play on two levels: commercial and political. China decide between open of closing the weights of AI models. Firms in third parties decide between american closed source or chinese open models. There is uncertainty about the type of the US governmet, hawk or soft in weaponizing AI chokepoint in the futre. That is decided by nature (presidential elections). Washinton decides if demand foreing policy alingment of a third countrie, which can acquiesce or fight. Then the US react, either retreating of sanctioning the country with supestion in access to AI. As a result, companies must anticipate this possibility when choosing their vendors.
+
+The core mechanism involves two opposite channels. On one hand, [...]. 
+
+The main results are the following. 
+
+This article contributes to the literature on ....
+
 ## The model
 
 ## What do American sales reveal about political demands?
