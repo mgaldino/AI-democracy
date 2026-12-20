@@ -1,0 +1,92 @@
+693
+1 3
+Toreformortoreplace?Successionasamechanismof…
+succession has been generally overlooked, subsumed under the wider category of
+institutional creation.2
+To the extent it addresses institutional succession (which is only indirectly as
+generic “creation”), existing literature portrays succession as inherently more dif-
+ficult and costly than reform, given that it involves crafting de novo institutions with
+all the added costs and uncertainties this entails (Cottrell, 2009; Panke & Peter-
+sohn, 2011; Jupille et al., 2013). In contrast, we argue that reform and succession
+are equally expedient mechanisms of institutional change, but under different condi-
+tions. On the one hand, by moving negotiations outside an existing institution, suc-
+cession bypasses veto players that may stunt reform. On the other hand, succession
+suffers from potential scale diseconomies since not every member of an existing
+IGO may join its successor, resulting in a loss of efficiency for institutions subject to
+scale economies (which are the focus of our analysis). By contrast, reform processes
+typically involve all existing parties to an agreement and are therefore less imper-
+illed by diseconomies of scale. Depending on which negotiation hurdle prevails, we
+expect that reform will be preferred to succession or vice-versa. For institutions not
+subject to scale-economies, rival regime-creation presents an alternative mechanism
+of change (as we illustrate later). Rival creation is not, however, a direct focus of our
+theory which concentrates on explaining the choice between reform/succession in
+institutions subject to scale economies.
+Our discussion advances choice-based theories of institutional bargaining in
+three directions. First, we advance existing work on institutional contestation and
+change by identifying a hitherto neglected mechanism of institutional change—suc-
+cession—and specifying under what conditions it can be expected. Second, we dis-
+tinguish succession from other outcomes of institutional contestation such as rival
+regime-creation. Third, we nuance existing notions of “exit-power” (Hirshman,
+1972, Gray and Slapin 2013) and “go-it-alone” power (Gruber, 2000) by showing
+how what we label “outside options” (a form of collective exit power) can be suc-
+cessfully invoked by coalitions of stronger and weaker states alike.
+The article is organized as follows. After a brief review of existing literature in
+Section 1, Section 2 defines institutional succession and outlines our theorical argu-
+ment regarding when succession will be preferred to reform, or vice-versa. Sec-
+tion 3 offers four brief cases illustrating our main analytical findings. Three cases
+(the succession of the International Sugar Council by the International Sugar Organ-
+ization, 1967; the succession of the GATT by the WTO, 1995; and the succession of
+the International Vine & Wine Office by the International Organization of Vine &
+Wine, 2001) are explicitly selected because they display the dependent outcome of
+interest: succession. However, each organization has also undergone long periods of
+continuity and several instances of reform prior to being replaced, thereby ensuring
+2
+Existing literature fails to distinguish succession from de novo institutional creation as such. This fails
+to capture the difference between the creation of ‘rival’ IGOs such as the New Development Bank and
+the AIIB in relation to the World Bank (Kellerman, 2019) and the creation of the WTO as a replacement
+for the GATT. Both examples involve institutional creation but the effect on the institutional landscape is
+different.694 M.Eilstrup‑Sangiovanni,D.Verdier
+1 3
+within-case variation on the dependent variable. In addition, we consider one “con-
+trol” case, the IMF, which has been reformed several times but never replaced. By
+demonstrating the consistency of within-case and across-case findings we strengthen
+confidence in our theory (Mahoney, 2003:360–2). We do not claim this research
+design offers a full test of our theory. Rather by illustrating how different mecha-
+nisms of institutional change unfold according to our expectations across a diverse
+set of cases we confirm the plausibility of our theory and to identify potential ave-
+nues for theoretical refinements to guide future research. Our case analysis is based
+on both primary sources (treaties, protocols, diplomatic cables, minutes of meet-
+ings, and private papers of senior international bureaucrats) and secondary academic
+sources.
+1 Existing literature
+Why do states sometimes dispose of an existing IGO only to replace it with a new
+organization that fulfils an equivalent function? Existing literature offers limited
+insights on this question. For many decades, institutionalist scholars of all theoreti-
+cal stripes cited high costs of negotiation and contracting (Keohane, 1984; Stein,
+1990); self-reinforcing lock-in mechanisms (Stinchcombe, 1965; Pierson, 2004);
+learning effects (Pierson, 2004; North, 1990); socialization (Finnemore, 1993; Cot-
+trell, 2009), and cognitive biases such as endowment effects and bounded rationality
+to ground the expectation that states prefer to “stick with the institutional devil they
+know” rather than embark on new and uncertain cooperation ventures (Jupille et al.,
+2013:7; 2017:118).
+More recently, scholars have theorized institutional choice under conditions of
+“institutional complexity”—when multiple separate, but partially overlapping,
+institutions exist in a governance domain (Eilstrup-Sangiovanni & Westerwinter,
+2021). Some have focused on how powerful states may (threaten to) shift a con-
+tested issue from one existing institution to another where they are more likely to get
+their way (Helfer, 2004; Urpelainen & van de Graaf, 2014). Others have focused on
+how dissatisfied states may seek to challenge the status quo by creating new, rival,
+organizations that will become focal points for cooperation (Morse & Keohane,
+2014:387; Urpelainen & van de Graff, 2014; Vabulas & Snidal, 2013; Kellerman,
+2019). Unlike such strategies which lead to the existence of parallel, overlapping
+institutions with potentially inconsistent rules and procedures,3
+succession directly
+replaces an existing IGO with a formal successor that takes over the former IGO’s
+membership, mandate, and core functions, leaving just one institution in place.
+Since it involves the creation of a new institution to replace an existing one,
+succession is a priori presumed to be costly and difficult (Cottrell, 2009; Jupille
+et al., 2017:127). Thus, the only study we are aware of that theorizes institutional
+3
+E.g., Kellerman (2019) offers an analysis of the inconsistency and inefficiencies created by the parallel
+operation of the New Development Bank, The Asian Infrastructure and Investment Bank and the World
+Bank.
