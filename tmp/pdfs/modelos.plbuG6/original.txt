@@ -1,0 +1,140 @@
+695
+1 3
+Toreformortoreplace?Successionasamechanismof…
+replacement relative to a wider set of strategies for institutional change, by Jupille
+et al. (2013, 2017), invokes bounded rationality to argue that continued use of exist-
+ing institution is always the default choice, whereas states will consider creating a
+new institution “only when all other options [i.e. living with the status quo, regime-
+shifting, or reform] are exhausted” (2013:7, 39; 2017:126–7). By contrast, we argue
+that, in the hands of fully rational actors, reform and succession present equally suit-
+able instruments of institutional change, but under different circumstances, which
+we theorize in the next section.
+2  A theory of institutional change
+2.1 Keyconcepts
+Institutional change can take many forms; from reform to regime-shifting, rival
+regime-creation, or complete dissolution whereby states return to pre-institutional
+non-cooperation. Here we focus on two main forms of institutional change: reform
+and succession, although our argument also has implications for other forms of
+change such as rival creation.
+Reform refers to the amendment of an institution’s founding treaty to introduce
+new rules or procedures or amend existing ones. Reform is provided for by most
+IGO founding treaties and typically requires either unanimity or some form of super-
+majority. As such, reform processes generally include all member states.4
+Institutional succession occurs when an international institution along with its
+implementing body is formally dissolved and replaced by a successor that assumes
+all (or most) of its functions (Myers, 1993; Schermers & Blokker, 2003:145). Impor-
+tantly, succession implies an existing IGO terminating as a direct consequence of
+a new one coming into force and formally replacing it, as was the case when the
+Organization for African Unity gave way to the African Union on 9 July 2002. Suc-
+cession thus entails institutional dissolution and creation through a single undertak-
+ing, with one conditioned upon the other.
+As a legal act, succession applies only to formal IGOs constituted by charter
+or treaty, not to informal norms, conventions or customs which can only be infor-
+mally replaced. Succession must similarly be distinguished from situations in which
+a formal IGO is informally replaced by a competitor that fulfils a similar purpose
+(Schermers & Blokker, 2003).5
+For example, the creation of the Organization of
+African States (OAS) in 1963 resulted in the gradual disuse of the Conference of
+Independent African States (Wessels, 2011). Yet, since there was no direct transfer
+of functions from one to the other, this is not a case of succession, but rather of
+4
+Article 40(2) of the 1969 Vienna Convention on the Law of Treaties stipules that, “…any proposal to
+amend a multilateral treaty […] must be notified to all the contracting states, each one of which shall
+have the right to take part in […] the negotiation and conclusion of any agreement on amendment”.
+5
+Some have explained institutional replacement as a result of normative contestation whereby institu-
+tional de-legitimation leads states to informally abandon an existing institution in favour of a new venue
+for cooperation. See Cottrell, 2009, 2016, Schmidtke and Lenz, 2023.696 M.Eilstrup‑Sangiovanni,D.Verdier
+1 3
+organizational rivalry leading to the gradual demise of the Conference and the even-
+tual assimilation of its functions by the OAS.
+Finally, succession differs from rival regime-creation (Morse & Keohane, 2014)
+since—unlike rival creation—succession does not give rise to parallel, competing
+institutions, but cleanly wraps up an existing IGO before unfolding a new one. This
+is a crucial distinction, and one that dictates an important scope condition for our
+theory of institutional choice. If there were no significant loss of efficiency from
+operating parallel, rival institutions, states that found themselves dissatisfied with
+an existing institution could presumably create a more auspicious competitor at
+relatively low cost. However, many international institutions are subject to signif-
+icant scale-economies and network effects: the more members, the more efficient
+the institution is (Meyer, 2010). Where scale-economies obtain, the existence of
+multiple competing institutions reduces aggregate payoffs from cooperation while
+increasing overall transaction costs. Commodity agreements are perfect examples,
+for—unlike, say, development aid which can be pursued effectively through separate
+small-scale initiatives (Lipscy, 2017:28)—there is room for only one effective cartel
+at a time.6
+Scale-economies are also present in most regulatory regimes, such as the
+various “Basel” committees. In areas such as human rights, refugee protection, or
+peacekeeping, the need for legitimacy often militates against competition between
+rival organizations, although it does not always exclude it. We posit scale economies
+as a scope condition of our theory of succession (condition #1).
+When successful, succession may deliver sweeping institutional change—such
+as abolishing some institutional functions or reshaping membership—that exceeds
+what can typically be achieved through reform (Klabbers, 2002:325). The replace-
+ment of the GATT provides a good example. However, sweeping change is not a
+defining feature of succession. As we show in the next section, the fundamental dif-
+ference between reform and succession is in the instrument of institutional change;
+either a (super)majoritarian decision by existing state parties in the case of reform,
+or, in the case of succession, an extra-institutional bargain initiated by a subset of
+members who, by moving negotiations outside an existing institution, can present a
+new agreement as a “take-it-or-leave-it” deal to others. Reform and succession rep-
+resent different mechanisms of institutional change—not different degrees of depar-
+ture from the status quo.7
+6
+A cartel designed to manipulate oil prices is more effective with every oil producing country
+that joins. In contrast, development aid can be pursued effectively through small-scale initiatives,
+although multiple development banks can sometimes compete with each other in ways that create inef-
+ficiencies. See Kellerman, 2019.
+7
+In some cases, institutional succession has been an instrument of relatively minor, superficial changes,
+such as changing an IO’s name or headquarters (see Klabbers, 2002). Such cases are not what interest us
+here.697
+1 3
+Toreformortoreplace?Successionasamechanismof…
+2.2 Dynamicsofinstitutionalchange
+Since they arise from consensual decisions by sovereign states, we assume that, at
+the point of creation, IGOs deliver actual or expected benefits for all contracting
+parties. However, subsequent events (endogenous or exogenous to institutions) may
+produce winners and losers, leading to demand for institutional change.
+Our theory of institutional change builds on a stylized version of an institution as
+comprising two coalitions: institutional leaders is the coalition that sets the agenda,
+while institutional followers can either reject or accept the measures proposed by
+institutional leaders. The notion that there are only two coalitions is a standard
+simplifying assumption when modelling institutional bargaining processes.8
+Simi-
+larly, agenda control is a simple, yet realistic, way of conceptualizing institutional
+power. Agenda-setting power (the formulation of proposals that are difficult to
+amend) is sometimes a formal right of powerful states, sometimes a de facto capac-
+ity of resource rich actors to control the parameters of discussion and limit propos-
+als for consideration (Bachrach & Baratz, 1962; Steinberg, 2002:341; Lukes, 2005).
+Weaker states, by contrast, are generally agenda-takers.9
+This does not mean they
+are powerless. While they may not hold individual veto power, insofar as reform
+typically requires super-majoritarian support, institutional followers can often block
+agreement until their views are considered (Eilstrup-Sangiovanni, 2023; Hofmann,
+2019).
+In an institutionalized context of this kind, initial payoffs from cooperation tend
+to reflect this inherent power discrepancy in that institutional leaders offer terms of
+cooperation that yield low payoffs to followers—roughly equal to the latter’s reser-
+vation value (that is, what they would receive absent an agreement). Leaders then
+claim the residual benefits from cooperation. The deal is unequal, yet stable because,
+their reservation being met, there is nothing followers can do to improve upon it.
+The institution is stable until an unexpected change in circumstances undermines
+the initial deal. We assume that demand for institutional change always reflects an
+unexpected change in circumstances. If the change was expected, we would expect
+institutional founders to have anticipated how these circumstances would gener-
+ate demand for institutional change and to have designed the institution to insure
+against such circumstances from the outset. To introduce a choice between reform
+and succession, the adverse effects of changing circumstances must also be asym-
+metrical. We could imagine an exogenous shock that reduces cooperative payoffs
+to all parties lest some technical fix is implemented. In this case, reform would pre-
+sumably be straightforward to agree per the standard assumption that cooperation is
+relatively easier when distributional differences are outweighed by joint efficiency
+8
+The notion that institutionalized bargaining take place between coalitions of states that trade benefits
+and concessions as a group is a standard assumption of rational bargaining theory and is consistent with
+empirical observations across diverse domains of trade, finance, and the environment. See e.g., Hoek-
+man, 1989.
+9
+For example, weak countries are generally excluded from the initial informal caucuses at the GATT
+where powerful countries discuss important initiatives. Steinberg, 2002:354.
