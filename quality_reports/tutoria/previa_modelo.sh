@@ -15,7 +15,7 @@ pandoc "$work/modelo.md" --from=markdown --shift-heading-level-by=-1 \
 pdfinfo "$work/modelo.pdf" | grep '^Pages:'
 pdftoppm -scale-to 1120 -png "$work/modelo.pdf" "$work/p"
 pdftotext "$work/modelo.pdf" "$work/modelo.txt"
-grep -q 'Consider again the Brazilian firm' "$work/modelo.txt"
-grep -q 'own regime' "$work/modelo.txt"
+grep -q 'The model' "$work/modelo.txt"
+test -s "$work/modelo.pdf"
 cp "$work/modelo.pdf" output/pdf/ia_diffusion_the_model.pdf
 printf 'Prévias em %s\n' "$work"

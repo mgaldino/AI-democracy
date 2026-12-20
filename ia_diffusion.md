@@ -24,13 +24,13 @@ How much can we learn about a country’s international power from the market sh
 
 Consider again the Brazilian firm choosing between an American and a Chinese AI model. Suppose it has to perform the same set of tasks twice, once before and once after a US presidential election. If Washington cuts off access to the American model after the election, the firm can switch immediately to the Chinese model at no cost. Why, then, should the prospect of a cutoff affect its choice today?
 
-The firm learns how to use a model by putting it to work on its own tasks. Had it chosen the Chinese model from the outset, it could draw on that experience after a cutoff. Suppose, for instance, that using the same model twice saves a firm an additional 16 cents the second time. Consider two firms, both certain that Washington will cut off access after the election. One would save 20 cents today by choosing the American model over the Chinese one. The other would save only 10 cents. The first firm still comes out 4 cents ahead by choosing the American model. The second would lose 6 cents and chooses the Chinese model instead.
+The firm learns how to use a model by putting it to work on its own tasks. Had it chosen the Chinese model from the outset, it could draw on that experience after a cutoff. Suppose, for instance, that using the same model twice saves a firm an additional 16 cents the second time. To isolate the choice of supplier, suppose for now that two firms take a cutoff after the election as certain. One would save 20 cents today by choosing the American model over the Chinese one. The other would save only 10 cents. The first firm still comes out 4 cents ahead by choosing the American model. The second is 6 cents better off choosing the Chinese model from the outset.
 
 **China’s decision.** Both models have already been trained. Before firms choose a supplier, Beijing can offer a Chinese developer a payment $\tau$ to release its model weights. The developer can accept or refuse, and release is verifiable. If the weights remain closed ($j=F$), Brazilian firms can still buy access to the Chinese model as a hosted service, even after a US cutoff. If the developer releases the weights ($j=O$), firms can also run the model locally at a lower cost, independently of American infrastructure. The Chinese option is available in both periods.
 
 I hold the capabilities of both models and the terms offered by the American provider fixed. What matters for the argument is how much it costs a Brazilian firm to carry out its tasks if it loses access to American AI. A Chinese provider that could offer an equally cheap hosted service independent of American infrastructure would have the same effect.
 
-**The first purchase.** I normalize the mass of firms in the third country, Brazil, to one. To see why some firms have more to gain than others from using American AI, suppose both models can perform eight units of work and only the American model can perform a ninth. In each period, firm $x$ needs all eight units and a fraction $1-x$ of the ninth. Each unit of work the model performs saves the firm one unit of income. The firm’s type $x$ is private information, is uniformly distributed on $[0,1]$ and remains the same in both periods.
+**The first purchase.** I normalize the mass of firms in the third country, Brazil, to one. To see why some firms have more to gain than others from using American AI, suppose both models can perform eight units of work and only the American model can perform a ninth. In each period, firm $x$ needs all eight units and a fraction $1-x$ of the ninth. Each unit of work the model performs saves the firm one unit of income. Types are uniformly distributed on $[0,1]$. Each firm privately knows its type, which remains the same in both periods.
 
 After accounting for operating costs, the American model costs $1-B_j$ more per period than the cheapest Chinese option. The firm’s current gain from choosing the American model is therefore
 $$
@@ -86,7 +86,7 @@ a_j(n)=\min\{1,p(n)\mathcal L_j(n)/c\}.
 $$
 An increase in American sales gives Brazil more to lose from a cutoff. It also makes Washington more reluctant to carry one out.
 
-**Which administrations will demand alignment?** Washington requires certification if the value of Brazil’s concession, $\beta a_j$, exceeds the expected cost to Washington, $(1-a_j)D$. At a given share $n$, define
+**Which administrations will demand alignment?** Washington requires certification if the value of Brazil’s concession, $\beta a_j$, exceeds the expected cost of making the demand, $(1-a_j)D$. At a given share $n$, define
 $$
 T_j=\frac{(1-a_j)D}{a_j},\qquad
 \pi_j=1-G(T_j-\mu),\qquad Q_j=p(1-a_j).
