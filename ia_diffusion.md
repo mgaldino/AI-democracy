@@ -2,7 +2,8 @@
 
 Manoel Galdino
 
-
+# Introduction
+Artificial Intelligence (AI) technology has a potential to be the most improtant stratretic network technology in the next years. The US companies, such as Anthropic, OpenAI and Googlehave the frontier models, with Chinese open weight firms consistently lagging a few months in capacity[inserir citacao]. Being a potential future chokpeoint, standard weaponization theory would expect that US and China would have opposit interests on AI technology addoptions. 
 
 ## The model
 
