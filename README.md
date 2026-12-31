@@ -1,4 +1,4 @@
-# AI Diffusion under the Threat of Economic Coercion
+# AI as a Technological Chokepoint: Competition between the United States and China
 
 Manoel Galdino (University of São Paulo)
 

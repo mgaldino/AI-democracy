@@ -1,5 +1,5 @@
 ---
-title: "AI Diffusion under the Threat of Economic Coercion"
+title: "AI as a Technological Chokepoint: Competition between the United States and China"
 author: "Manoel Galdino^[Department of Political Science, University of São Paulo.]"
 date: "December 31, 2026"
 output:
@@ -37,8 +37,16 @@ header-includes:
       \end{quote}%
     }
 abstract: |
-  Why would a rival pay to make a leading power's exports more reliable? Firms choose between American and Chinese AI before a US election, and only repeat customers benefit from experience with a supplier. Washington may later condition American service on a concession from the firms' government. Releasing Chinese model weights makes the fallback cheaper, so that government would concede less to keep American service. Some administrations then find the concession too small to justify the sales it puts at risk and stop asking. American service becomes safer, and American suppliers can gain customers. If they gain under every combination of equilibrium forecasts, then at each original market share some administrations must drop demands they would have made. With US prices and margins fixed, I give conditions under which Beijing declines to pay if Washington's demands respond to sales as before, yet pays if Washington reconsiders them. American suppliers then gain customers and both governments prefer release. One release can also have opposite commercial effects across countries.
+  Control over frontier AI gives a leading power a chokepoint it can use to coerce other countries. Why would a rival pay to make that power's exports more reliable? Firms choose between American and Chinese AI before a US election, and only repeat customers benefit from experience with a supplier. Washington may later condition American service on a concession from the firms' government. Releasing Chinese model weights makes the fallback cheaper, so that government would concede less to keep American service. Some administrations then find the concession too small to justify the sales it puts at risk and stop asking. American service becomes safer, and American suppliers can gain customers. If they gain under every combination of equilibrium forecasts, then at each original market share some administrations must drop demands they would have made. With US prices and margins fixed, I give conditions under which Beijing declines to pay if Washington's demands respond to sales as before, yet pays if Washington reconsiders them. American suppliers then gain customers and both governments prefer release. One release can also have opposite commercial effects across countries.
 ---
+
+Artificial intelligence (AI) is a general-purpose technology that, unlike its predecessors, can enhance human performance on virtually any cognitive task and can even take over the task entirely. Google DeepMind CEO Demis Hassabis expects artificial general intelligence (AGI) around 2030 (Fried 2026). OpenAI’s chief scientist, Jakub Pachocki (2026), anticipates that AI systems could increasingly drive their own development, potentially leading to recursive self-improvement (RSI). As the technological frontier advances, the competitiveness of many industries will depend on access to leading AI models, even if firms do not always need the very best model. American and Chinese firms lead the development of frontier models, whose capabilities have continued to improve rapidly (Stanford HAI 2026, Álvarez and Barry 2026). A country that controls access to this technology will be in a position to weaponize it. Its government could deny access to AI services or monitor the sensitive data that flow through them, exploiting what Farrell and Newman (2019) call the chokepoint and panopticon effects, respectively. If AI proves to be the most transformative technology of the modern era, as Jones (2026) expects, control over it will confer extraordinary power.
+
+American and Chinese firms compete for the AI market, and the country whose closed models are most widely adopted will be in a position to exploit the AI chokepoint. Yet there is an important difference in how firms in the two countries have made their models available. Once users have downloaded a model’s weights, they can control where their sensitive data go. As long as they have the local computing resources to run the model, the provider cannot cut off access to their copy. American firms lead in closed models, while Chinese firms have released many of the most important open-weight models. In January 2026, Emberson (2026) reported that the leading Chinese models had lagged behind the US frontier by an average of seven months since 2023, as measured by the Epoch Capabilities Index. Given this gap, Chinese models would be less attractive alternatives to American ones if Chinese firms also kept their weights closed. By reducing some of the risks of using AI and leaving users to bear only the costs of running the models locally, open weights put a ceiling on what providers can charge for closed models. I hold American prices fixed to isolate the political effect.
+
+At first glance, the United States should try to prevent Chinese firms from releasing their model weights, or at least limit access to those weights in third countries. Yet, as Farrell and Newman (2019) point out, the prospect of a government exploiting a chokepoint can prompt firms in other countries to seek alternatives. If, nonetheless, Chinese firms offered only closed models, other companies would have little reason to find them more reassuring, because China could also exploit the chokepoint. By releasing their weights, Chinese firms forego that possibility, constraining Washington’s future ability to coerce. But this reduced ability to coerce encourages firms abroad to invest in American AI today. As a result, buyers gain the valuable alternative of running a Chinese model locally. In a nutshell, less coercion benefits China, which wants to limit Washington’s ability to pressure other countries into aligning their foreign policies with American interests. It also benefits American firms, which gain market share because future suspension of AI access is less likely. The two countries thus compete, yet their relationship also resembles what ecologists call mutualistic symbiosis, in which both parties benefit despite potential conflicts of interest (Holland and Bronstein 2008, Saffo 2014). The model sets aside coercion by China, so release matters there because it makes the alternative to American service cheaper.
+
+Previous research on the geopolitics of coercion emphasizes the need for a hegemon to tie its own hands to make a credible commitment. Ikenberry (1998) examines how international institutions can constrain a hegemon’s behavior. Clayton, Maggiori, and Schreger (2026) model how a hegemon can commit to limiting what it extracts from other countries. The very nature of AI puts the country that controls access to frontier models in a position to abuse that power. In this article, I offer an alternative account in which a rival superpower has an incentive to constrain the hegemon’s behavior. A related argument in industrial organization comes from Farrell and Gallini (1988), who show how a monopolist can attract buyers today by committing to face competition after they adopt its technology. It is also related to the idea that a stronger third player can improve a weaker state's bargaining position (Cooley and Nexon 2020, Lyra and Galdino 2026). Here it is the hegemon’s rival that decides whether to finance the release of the weights. As a result, buyers of AI services in third countries can rationally conclude that the risk of coercion is low enough to justify adopting the hegemon’s technology.
 
 Suppose a Brazilian insurer must choose an AI model to process claims before and after a US election. It could use the American service now and switch immediately to a Chinese model if Washington later cuts access. Why sign the American contract if the insurer were certain that Washington would do so?
 
@@ -48,13 +56,13 @@ Now suppose Beijing pays a developer to release its model weights, the parameter
 
 The answer depends on what Washington asks for. After the election Washington may condition service on a concession, for instance by requiring Brazil to tighten inspections of Chinese cargo and suspending access if an audit fails. I call the concession *alignment*. The election decides how much the administration in office values it, and firms sign before knowing that value. A cheaper fallback leaves Brazil with less to lose in a cutoff, so Brazil would concede less. A demand that Washington maintains therefore becomes more likely to end in suspension. But the smaller concession may also be too small to justify the American sales it puts at risk. Washington then stops asking, and American service becomes safer.
 
-I show that this last step can decide whether Beijing pays. With US prices and margins fixed and other Chinese hosting profits set aside, Beijing may decline to pay if Washington's demands respond to sales just as they would with closed weights, and pay if Washington reconsiders its demand at a given level of sales. In that case American suppliers gain customers and Washington itself prefers release, and these comparisons can hold across all equilibrium forecasts. I also show that a rise in American sales that holds across all forecasts always involves some administrations dropping their demands. One release can expand American sales in one country and shrink them in another even if only the value that Washington places on a further concession differs.
+I show that this last step can decide whether Beijing pays. With US prices and margins fixed and other Chinese hosting profits set aside, Beijing may decline to pay if Washington's demands respond to sales just as they would with closed weights, and pay if Washington reconsiders its demand at a given level of sales. In that case American suppliers gain customers and Washington itself prefers release, and these comparisons can hold across all equilibrium forecasts. I also show that a rise in American sales that holds across all forecasts always involves some administrations dropping their demands.
 
 The paper therefore asks two questions. Why would Beijing pay? What do American sales reveal about Washington's demands? The answer to the second isolates the change in Washington's behavior on which the answer to the first rests.
 
 Even the prospect of help from a third party can discourage coercion. Peksen and Peterson (2016) find that the association between dependence on US trade and the onset of sanctions weakens as the economic weight of the target's allies rises. They suggest that Washington may refrain in order to preserve trade. Cilizoglu and Bapat (2020) show how uncertainty about access to interest-free loans from a patron shapes the sender's decision to carry out a threat. A threat can secure a concession without sanctions (Drezner 2003), and continued service can also follow an exception or no demand at all. The model puts the commercial cost of a cutoff and the target's outside option in the same decision.
 
-An outside patron can improve a weaker state's bargaining position (Cooley and Nexon 2020, Lyra and Galdino 2026). A supplier can reassure buyers by inviting competition (Shepard 1987, Farrell and Gallini 1988), and a dominant power can attract partners by limiting its discretion (Ikenberry 1998, Clayton, Maggiori, and Schreger 2026). Here a rival can make American service more reliable without any American promise of restraint. Open models may also limit American leverage by taking over routine tasks while firms reserve harder ones for American models (Bessler 2026). Here the local model can win business for its American competitor on the very task it could perform.
+A supplier can also reassure buyers by inviting competition (Shepard 1987). Open models may also limit American leverage by taking over routine tasks while firms reserve harder ones for American models (Bessler 2026). Here the local model can win business for its American competitor on the very task it could perform.
 
 Consider a hypothetical market where 27% of firms would start with American AI if service were secure. A local Chinese copy reduces that share to 21%. Repeating a supplier adds 0.17 to the firm's second-period payoff. Firms discount the second purchase at 10% over the interval between purchases, as in all the illustrations below. The experience gained by starting with China is then worth $0.17/1.10$ today if a cutoff is certain. For a firm whose current American advantage is 0.20, even a certain cutoff leaves a gain of about 0.045 over starting with China. For a firm with an advantage of 0.10, the same comparison yields a loss of about 0.055.
 
@@ -98,6 +106,8 @@ Each row is a separate game with unique adoption under each policy. Only Washing
 \end{table}
 
 Two comparisons in Table \ref{tab:payoffs} separate the interests at stake. Moving from $\mu=0.64$ to $0.68$ leaves the same firms with the same suppliers, but Washington now values the concession too much to welcome release. At $0.631$ American suppliers lose customers and yet earn more, because enough suspensions disappear to raise what they earn on the business they keep. The partner is better off upon release in every row of the table. In the induced-demand market of Table \ref{tab:markets}, the cheaper fallback instead provokes a demand that Washington would not otherwise make, and the same measure of the partner's welfare falls by 0.1154.
+
+How much can we learn about a country’s international power from the market share of its firms? The literature on weaponized interdependence draws attention to the political uses of control over access to a network (Farrell and Newman 2019). I show that a single decision by China to release a model’s weights can raise the American market share in one country and lower it in another, even if the two countries differ only in how much Washington values an additional concession from each. A firm may choose an American supplier precisely because it can fall back on a Chinese model. To assess Washington’s leverage, we need to know what buyers would lose if service were suspended, what their government would concede to prevent a suspension, and how much business Washington would put at risk by carrying it out.
 
 ## The model
 
@@ -563,6 +573,8 @@ A partner whose concession alone would not justify the expense may still see Was
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{3pt}
 
+Álvarez, Emilia, and Alexander Barry. 2026. “[Updating the ECI Methodology to Use a Bayesian Model](https://epoch.ai/publications/eci-bayesian-methodology).” *Epoch AI*, November 4. Accessed December 20, 2026.
+
 Bessler, Max. 2026. “[The Limits of AI as an Economic Weapon](https://www.palladiummag.com/2026/10/30/the-limits-of-ai-as-an-economic-weapon/).” *Palladium*, October 30.
 
 Bianchi, Javier, and César Sosa-Padilla. 2025. “[International Sanctions and Dollar Dominance](https://doi.org/10.1093/ej/ueaf052).” *Economic Journal* 135 (672), 2567–2577.
@@ -575,11 +587,21 @@ Cooley, Alexander, and Daniel Nexon. 2020. [*Exit from Hegemony: The Unraveling 
 
 Drezner, Daniel W. 2003. “[The Hidden Hand of Economic Coercion](https://doi.org/10.1017/S0020818303573052).” *International Organization* 57 (3), 643–659.
 
+Emberson, Luke. 2026. “[Chinese AI Models Have Lagged the US Frontier by 7 Months on Average since 2023](https://epoch.ai/data-insights/us-vs-china-eci).” *Epoch AI*, January 2. Accessed December 20, 2026.
+
+Farrell, Henry, and Abraham L. Newman. 2019. “[Weaponized Interdependence: How Global Economic Networks Shape State Coercion](https://doi.org/10.1162/isec_a_00351).” *International Security* 44 (1), 42–79.
+
 Farrell, Joseph, and Nancy T. Gallini. 1988. “[Second-Sourcing as a Commitment: Monopoly Incentives to Attract Competition](https://doi.org/10.2307/1886069).” *Quarterly Journal of Economics* 103 (4), 673–694.
+
+Fried, Ina. 2026. “[DeepMind CEO: AI Agents Are a ‘Practice Run’ for AGI](https://www.axios.com/2026/05/26/deepmind-ceo-demis-hassabis).” *Axios*, May 26. Accessed December 20, 2026.
 
 Gao, Zhenyu, Wenxi Jiang, Haohan Ren, Kemin Wang, and Yuezhi Wu. 2026. “[AI Sovereignty](https://www.voxchina.org/show-3-493.html).” *VoxChina*, December 16. [Working paper](https://www.aof.org.hk/docs/default-source/hkimr/conference-workshop/the-16th-annual-international-conference-on-the-chinese-economy/37-yuezhi-wu_zhenyu-gao_wenxi-jiang_haohan-ren_kemin-wang.pdf), November 2025.
 
+Holland, J. N., and Judith L. Bronstein. 2008. “[Mutualism](https://doi.org/10.1016/B978-008045405-4.00673-X).” In *Encyclopedia of Ecology*, 2485–2491. Elsevier.
+
 Ikenberry, G. John. 1998. “[Institutions, Strategic Restraint, and the Persistence of American Postwar Order](https://doi.org/10.2307/2539338).” *International Security* 23 (3), 43–78.
+
+Jones, Charles I. 2026. “[AI and Our Economic Future](https://doi.org/10.1257/jep.20261505).” *Journal of Economic Perspectives* 40 (3), 3–22.
 
 Lyra, Rodrigo, and Manoel Galdino. 2026. “[When Weak States Win: A Supermodular Game-Theoretic Account of the 2006 Bolivia–Brazil Gas Crisis](https://doi.org/10.1590/0034-7329202600103).” *Revista Brasileira de Política Internacional* 69 (1).
 
@@ -587,9 +609,15 @@ Mehrl, Marius, Daniel Seussler, and Paul W. Thurner. 2025. “[Sharing Rivals, S
 
 Microsoft AI Economy Institute. 2026. [*Global AI Adoption in 2025: A Widening Digital Divide*](https://www.microsoft.com/en-us/research/wp-content/uploads/2026/01/Microsoft-AI-Diffusion-Report-2025-H2.pdf). Microsoft, January.
 
+Pachocki, Jakub. 2026. “[An Alien Mind](https://openai.com/index/an-alien-mind/).” *OpenAI*, September 6. Accessed December 20, 2026.
+
 Peksen, Dursun, and Timothy M. Peterson. 2016. “[Sanctions and Alternate Markets: How Trade and Alliances Affect the Onset of Economic Coercion](https://doi.org/10.1177/1065912915620049).” *Political Research Quarterly* 69 (1), 4–16.
 
+Saffo, Mary Beth. 2014. “[Mutualistic Symbioses](https://doi.org/10.1002/9780470015902.a0003281.pub2).” In *eLS*. John Wiley & Sons.
+
 Shepard, Andrea. 1987. “[Licensing to Enhance Demand for New Technologies](https://doi.org/10.2307/2555601).” *RAND Journal of Economics* 18 (3), 360–368.
+
+Stanford HAI (Stanford Institute for Human-Centered Artificial Intelligence). 2026. [*The 2026 AI Index Report*](https://hai.stanford.edu/ai-index/2026-ai-index-report). Stanford University. Accessed December 20, 2026.
 
 Wang, Austin Horng-En, and Kyle Siler-Evans. 2026. [*U.S.-China Competition for Artificial Intelligence Markets: Analyzing Global Use Patterns of Large Language Models*](https://www.rand.org/pubs/research_reports/RRA4355-1.html). RAND, RR-A4355-1.
 

@@ -140,6 +140,8 @@ As de Manoel estão no início deste plano, com as alternativas descartadas. Dec
 - **Sete trechos novos** (seção 8 da revisão): Manoel os aprovou como estão em 31/12/2026 ("Podem ficar"). Alternativa descartada: ajustá-los ou retirá-los.
 - **Leitura "2b-c" = 4(b)-(c)**: informada a Manoel, que não a contestou.
 
+- **Introdução**: por decisão de Manoel, o Rmd usa os §§1 a 4 e 8 de `ia_diffusion.md`, literais, com o miolo da versão da IA entre eles. Descartado: usar a introdução inteira dele, porque os §§5 a 7 têm trechos que ele ainda quer reescrever; e esperar, porque manteria a introdução da IA. Manoel aprovou seis correções de inglês, duas ressalvas (preços fixos e coerção chinesa fora do modelo) e o título dele, "AI as a Technological Chokepoint: Competition between the United States and China". As correções estão no Rmd; `ia_diffusion.md` não foi alterado.
+
 ### Próximos passos
 1. Reescrita integral do artigo por Manoel.
 
