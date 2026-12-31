@@ -18,4 +18,4 @@ sh model/reproduzir_ia_duas.sh
 
 This recomputes the numerical illustrations, redraws the figures and builds the PDF. See [model/LEIA_IA_DUAS.md](model/LEIA_IA_DUAS.md) for details.
 
-Other folders contain material from an earlier project on automation and political regimes, available in full in the git history.
+The git history also contains an earlier project on automation and political regimes.
