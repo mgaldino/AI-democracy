@@ -2,6 +2,10 @@
 
 ## Reproduce the paper
 
+The regime labels are C (closed weights) and O (open weights). The curves CSV uses these codes in its first column. The reaction CSV spells out the starting regime and the two counterfactual rules. In the paper, $K$ is publication cost, $r$ is the discount rate and $f_r(q)$ is the adjustment for risk. The share under mandatory demands is $n_j^{\mathrm{all}}$. The two endpoint means $\mu_j^{\mathrm{all}}$ and $\mu_j^{\mathrm{none}}$ need not be ordered. The frequency $\pi_j^{\mathrm{req}}(n)$ supports a forecast, whereas $\pi_j(n;\mu)$ follows from Washington's incentives. The three superscripts P, S and D in Appendix A.4 denote the prior rule, closed schedule and discretion.
+
+Internal names in the shared solvers are retained for compatibility. For example, the certificate uses the Python alias F for rational arithmetic, BF for the closed secure share and C for the effort cost coefficient $c$. The paper driver translates the historical solver labels when writing results.
+
 The examples use a common buyer discount rate of 10% between purchases. Only buyers discount the second net flow. In Table 1 the secure shares are 0.27 and 0.21, the repetition premium is 0.17, the effort cost coefficient is 0.23 and the election shock has half-width 0.05. Appendices A.4 and A.5 use separate markets. The shared solver modules retain a zero-rate default for older callers. Use the paper driver below to reproduce the discounted examples.
 
 From the extracted root run `sh model/reproduzir_ia_duas.sh`. The PDF goes to output/pdf/ia_diffusion.pdf. Use Python 3.10 or later with assertions enabled, R with rmarkdown and knitr, Pandoc and pdfLaTeX with TikZ, mathpazo, amsmath, amssymb and booktabs. The Python calculation uses only the standard library. The figures use base R. No network or new search is required.

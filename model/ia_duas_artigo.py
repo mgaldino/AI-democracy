@@ -21,6 +21,28 @@ def write_csv(name, header, rows):
         writer.writerows(rows)
 
 
+def article_labels(line):
+    """Render labels emitted by the shared, historical ia_h_comum module."""
+    replacements = (
+        ("| r | L | K |",
+         r"| $n_j^{\mathrm{all}}$ | $\mu_j^{\mathrm{all}}$ | $\mu_j^{\mathrm{none}}$ |"),
+        ("| nF | nO | qF | qO | AF | AO | perda F | perda O |",
+         r"| $n_{\mathrm C}$ | $n_{\mathrm O}$ | $q_{\mathrm C}$ | $q_{\mathrm O}$ | "
+         r"$A_{\mathrm C}$ | $A_{\mathrm O}$ | perda C | perda O |"),
+        ("T fechado na raiz r, T aberto na raiz r, T fechado em B, T aberto em B.",
+         r"$T_{\mathrm C}(n_{\mathrm C}^{\mathrm{all}})$, "
+         r"$T_{\mathrm O}(n_{\mathrm O}^{\mathrm{all}})$, "
+         r"$T_{\mathrm C}(B_{\mathrm C})$, $T_{\mathrm O}(B_{\mathrm O})$."),
+        ("em F e nenhuma em O", "em C e nenhuma em O"),
+        ("mundiais em F,", "mundiais em C,"),
+        ("ΔC mundo", "ganho líquido mundial de Pequim"),
+        ("ΔC", "ganho líquido de Pequim"),
+    )
+    for old, new in replacements:
+        line = line.replace(old, new)
+    return line
+
+
 def curve(label, market):
     """Graph only. Locate extrema separately, using the rational functions."""
     grid = {market.r + (market.B - market.r) * i / 400 for i in range(401)}
@@ -32,7 +54,7 @@ def curve(label, market):
 
 
 def check_envelope(market):
-    # J = (2+rate)(B-n)L / [(h+B-n)(c-pL)] on [r,B], since p>0 and 0<a<1.
+    # J = (2+rate)(B-n)L / [(h+B-n)(c-pL)] on [n_all,B], since p>0 and 0<a<1.
     x = ip.X
     num = market.k * (market.B-x) * market.loss
     den = (market.h+market.B-x) * (market.c-ip.p*market.loss)
@@ -41,8 +63,9 @@ def check_envelope(market):
     assert den(market.r) > 0 and den(market.B) > 0
     assert not interior and deriv(market.r) < 0
     assert abs(num(market.r)/den(market.r)-market.a(market.r)) < F("1e-12")
-    ip.emit("\n## Envoltória de alinhamento em F\n")
-    ip.emit("Pontos críticos interiores de J, sinal da derivada em r e J(r)\n")
+    ip.emit("\n## Envoltória de alinhamento em C\n")
+    ip.emit(r"Pontos críticos interiores de $J_{\mathrm C}=\pi_{\mathrm C}^{\mathrm{req}}a_{\mathrm C}$, "
+            r"sinal da derivada e valor da função em $n_{\mathrm C}^{\mathrm{all}}$"+"\n")
     ip.emit(f"{len(interior)} | {int(deriv(market.r)>0)-int(deriv(market.r)<0)} | "
             f"{float(market.a(market.r)):.10f}")
     for n in interior:
@@ -63,7 +86,7 @@ def verify_exceptions():
         q = p*(1-p*loss(b, n))
         return b-n-h*q/(KAPPA-q)
 
-    # D ≤ B_F. Across both intervals the effort is at least min_a.
+    # D ≤ B_C. Across both intervals the effort is at least min_a.
     min_a = p_min*loss(bo, bo-h/(1+RATE))
     assert 0 < min_a < loss(bf,bf) < 1 and bf*(1-min_a)/min_a < 25
     assert left < band_lo < band_hi < bo
@@ -74,10 +97,10 @@ def verify_exceptions():
     reduction = loss(bf,left)-p_min*loss(bo,bo)
     assert reduction > F(".02")
     ip.emit("\n## A.2. Expansão financiada por exceções\n")
-    ip.emit("B fechado 0,32, B aberto 0,30, h=0,20, c=v=1 e C=0,02. "
+    ip.emit("B fechado 0,32, B aberto 0,30, h=0,20, c=v=1 e K=0,02. "
             "Z uniforme em [0,20, 0,22] com probabilidade 0,70 e unitário no restante. "
             "β uniforme em [25, 26]. Em cada linha, pontas do intervalo e resíduos.\n")
-    ip.emit("- F | "+ip.fmt(left,band_lo,*rf))
+    ip.emit("- C | "+ip.fmt(left,band_lo,*rf))
     ip.emit("- O | "+ip.fmt(band_hi,bo,*ro))
     ip.emit("- Limite inferior da queda de alinhamento no par | "+ip.fmt(reduction))
 
@@ -129,12 +152,12 @@ def verify_financing():
     assert roots
     ip.emit("\n## A.4. Reversão sob as duas regras impostas\n")
     ip.emit("Z=2, margens unitárias, h=0,265, c=0,42375, β uniforme de 0,26 a 0,28. "
-            "B fechado 0,55 e aberto 0,52. Sob discrição há exigência certa em F e nenhuma em O.\n")
-    ip.emit("- Participações em F e O, concessão em F, limiares em F e O, ΔU, "
+            "B fechado 0,55 e aberto 0,52. Sob discrição há exigência certa em C e nenhuma em O.\n")
+    ip.emit(r"- Participações $n_{\mathrm C}$ e $n_{\mathrm O}^{\mathrm{D}}$, concessão em C, limiares em C e O, ΔU, "
             "teto de custo inicial | "+ip.fmt(n,bo,af(n),tf,to,gain,gain/bo))
-    ip.emit("- Regra anterior, participação, concessão, benefício bruto dividido por v | "
+    ip.emit(r"- Regra anterior, $n_{\mathrm O}^{\mathrm{P}}$, concessão, benefício bruto dividido por v | "
             +ip.fmt(prior,ao(prior),af(n)-ao(prior)))
-    ip.emit("\n| Função fechada, w | π | A | benefício bruto dividido por v |")
+    ip.emit("\n"+r"| Função fechada, $n_{\mathrm O}^{\mathrm{S}}$ | π | A | benefício bruto dividido por v |")
     ip.emit("|---|---|---|---|")
     for w in sorted(roots):
         pi = max(F(0),min(F(1),freq(w)))
@@ -144,8 +167,8 @@ def verify_financing():
         assert pi*ao(w)>F(".48") and benefit<F(".40")<af(n)
         ip.emit("| "+ip.fmt(w,pi,pi*ao(w),benefit)+" |")
     assert any(af(n)-ao(w)*min(F(1),freq(w))>F(".09") for w in roots)
-    ip.emit("\nCom C/v=0,40 as duas restrições preservam a exclusividade. "
-            "Com C/v=0,09 só a regra anterior garante retenção.")
+    ip.emit("\nCom K/v=0,40 as duas restrições preservam a exclusividade. "
+            "Com K/v=0,09 só a regra anterior garante retenção.")
 
 
 def verify_counterexample():
@@ -189,13 +212,13 @@ def verify_counterexample():
     at_n = common*(1+n0*(KAPPA-q)/(2*KAPPA*h))
     assert lhs == F(".048") < rhs == F(61,420) < at_n
     ip.emit("\n## Contraexemplo analítico da seção A.5\n")
-    ip.emit("Z uniforme unitário, margem final 1, B em F e O de 0,84 e 0,83, "
+    ip.emit("Z uniforme unitário, margem final 1, B em C e O de 0,84 e 0,83, "
             "h=0,80, c=0,3968, μ=0,56, e=0,05. Comparações com frações exatas, "
             "exibição arredondada. As linhas com resíduo não nulo são previsões fora do equilíbrio.\n")
     ip.emit("| Regime e base | p | perda | a | D | T | π | q | resíduo |")
     ip.emit("|"+"---|"*9)
-    for label, row in (("F 0,80",closed), ("O 0,80",same), ("O 0,83",upper),
-                       ("F 0,83",prior_at_upper), ("F 0,84",prior_max)):
+    for label, row in (("C 0,80",closed), ("O 0,80",same), ("O 0,83",upper),
+                       ("C 0,83",prior_at_upper), ("C 0,84",prior_max)):
         ip.emit("| "+label+" | "+ip.fmt(*row)+" |")
     ip.emit("\nResíduo na borda inferior aberta e lados esquerdo e direito "
             "da desigualdade de densidade, seguidos do limite usando n observado\n")
@@ -209,9 +232,12 @@ def main():
     ip.lines.clear()
     ip.emit("# Duas datas | ilustrações sintéticas do artigo\n")
     ip.emit("Executar python3 -B model/ia_duas_artigo.py. Exemplos sintéticos. "
-            "Apenas as firmas compradoras descontam a segunda compra à taxa de 10%. "
-            "A coluna r indica a participação com exigência obrigatória. "
-            "Z uniforme unitário, eleição uniforme com e=0,05, margens unitárias, v=0,6 e C=0,12. "
+            "Apenas as firmas compradoras descontam o segundo fluxo líquido à taxa r de 10%. "
+            "C indica pesos fechados e O indica pesos abertos. "
+            r"$n_j^{\mathrm{all}}$ indica a participação com exigência obrigatória. "
+            r"$\mu_j^{\mathrm{all}}$ e $\mu_j^{\mathrm{none}}$ são as médias limítrofes "
+            "para exigência certa e nenhuma exigência, respectivamente. "
+            "Z uniforme unitário, eleição uniforme com e=0,05, margens unitárias, v=0,6 e K=0,12. "
             "Participação relativa a todas as firmas do mercado. Variações aberto menos fechado, "
             "condicionais à abertura. Múltiplas linhas por média indicam continuações distintas. "
             "Isolamento de raízes por Descartes com coeficientes racionais. A malha de desenho não conta raízes.")
@@ -258,14 +284,14 @@ def main():
         if expands:
             assert u[2]>KAPPA*d/(f.h+d)
             assert ip.D(u[0])*u[2] > ip.eps*u[4]*(KAPPA-u[2])*(3*KAPPA-2*u[2])/KAPPA
-        ip.emit(f"- μ {val}, πF, πO, redução de alinhamento e Δn | "
+        ip.emit(f"- μ {val}, "+r"$\pi_{\mathrm C}$, $\pi_{\mathrm O}$, redução de alinhamento e Δn | "
                 +ip.fmt(u[1],w[1],u[4]-w[4],w[0]-u[0]))
     for mu in (F(".70"), F(".708")):
         u, = f.eq(mu)
         alternatives = o.eq(mu)
         assert len(alternatives)==3 and [ip.changes(u,w)[2]>0 for w in alternatives]==[False,False,True]
         ip.emit(f"\n## Efeitos possíveis em μ={float(mu)}\n")
-        ip.emit("| nO | redução de alinhamento | Δn | ΔU | ΔC |")
+        ip.emit(r"| $n_{\mathrm O}$ | redução de alinhamento | Δn | ΔU | ganho líquido de Pequim |")
         ip.emit("|---|---|---|---|---|")
         for w in alternatives:
             ip.emit("| "+ip.fmt(w[0],u[4]-w[4],w[0]-u[0],*ip.changes(u,w)[1:])+" |")
@@ -286,9 +312,11 @@ def main():
     assert low[1]==low_open[1]==0 and high[1]==1 and high_open[1]==0
     assert low_open[0] < low[0] and prior[0] < high[0] < high_open[0]
     assert high_open[5]>high[5]
-    ip.emit("\n## Dois mercados | F, O com regra anterior e O com discrição\n")
-    for label, left, right in [("F",low,high),("P",low_open,prior),("D",low_open,high_open)]:
-        ip.emit(f"- {label} | parcelas A, B, mundo e alinhamento total | "
+    ip.emit("\n## Dois mercados | C, O com regra anterior e O com discrição\n")
+    for label, left, right in [(r"$n_{\mathrm C}$",low,high),
+                               (r"$n_{\mathrm O}^{\mathrm{P}}$",low_open,prior),
+                               (r"$n_{\mathrm O}^{\mathrm{D}}$",low_open,high_open)]:
+        ip.emit(f"- {label} | parcelas no país A, no país B e no mundo, alinhamento total | "
                 +ip.fmt(left[0],right[0],(left[0]+right[0])/2,left[4]+right[4]))
     ip.emit("\nFração limite de compradores no mercado de baixo valor\n")
     ip.emit(ip.fmt((ow.B-fw.r)/(fw.B-fw.r)))
@@ -300,14 +328,14 @@ def main():
     verify_exceptions()
     verify_financing()
     verify_counterexample()
-    curves = [*curve("F",f), *curve("O",o)]
+    curves = [*curve("C",f), *curve("O",o)]
     REPORT.parent.mkdir(exist_ok=True)
     FIG.mkdir(exist_ok=True)
     write_csv("ia_duas_curvas.csv", ["regime","n","mu"], curves)
     write_csv("ia_duas_reacao.csv", ["rule","share","risk","alignment"],
               [(name,float(s[0]),float(s[2]),float(s[4])) for name,s in scenarios])
     ip.emit("\nVerificações das ilustrações e exportação para as figuras concluídas.")
-    REPORT.write_text("\n".join(ip.lines)+"\n", encoding="utf-8")
+    REPORT.write_text("\n".join(map(article_labels, ip.lines))+"\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

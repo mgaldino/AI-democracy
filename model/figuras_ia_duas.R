@@ -6,7 +6,7 @@ stopifnot(identical(names(curves), c("regime","n","mu")),
           identical(names(cases), c("rule","share","risk","alignment")),
           !anyNA(curves), !anyNA(cases), !anyDuplicated(curves[1:2]),
           identical(cases$rule, c("Closed","Prior","Discretion")),
-          all(table(curves$regime) == 402), setequal(curves$regime, c("F","O")),
+          all(table(curves$regime) == 402), setequal(curves$regime, c("C","O")),
           all(vapply(c(curves[-1], cases[-1]), function(x)
             is.numeric(x) && all(is.finite(x) & x >= 0 & x <= 1), logical(1))))
 ink <- "#172D40"
@@ -23,7 +23,7 @@ reaction_figure <- function(x) {
   plot.new()
   plot.window(c(0,100), c(0,4.2))
   pos <- c(30,54,78)
-  text(pos, 3.72, c("US share","Cutoff risk","Alignment"), adj=0, font=2)
+  text(pos, 3.72, c("US share (%)","Cutoff risk (%)","Alignment"), adj=0, font=2)
   text(1, 3.72, "Access and rule", adj=0, font=2)
   segments(1, 3.27, 99, 3.27, col=rule)
   text(1, 3:1 - 0.22, c("Closed","Open, prior rule","Open, discretion"),
@@ -68,7 +68,7 @@ closed_detail <- function(share_pct, valuation, reference, crossing) {
   points(sx(endpoint), sy(valuation[1]), pch=16, col=ink, cex=.65)
   points(sx(crossing), sy(reference), pch=21, col="white", bg=rust, cex=1.1)
   text((left+right)/2, top-.0011,
-       bquote("Detail:" ~~ L[F] == .(sprintf("%.6f", valuation[1]))), col=ink, cex=.84)
+       bquote(mu["C"]^"all" == .(sprintf("%.6f", valuation[1]))), col=ink, cex=.84)
   text(sx(c(endpoint,crossing)), bottom+.00125,
        sprintf("%.2f%%", c(endpoint,crossing)), col=grey, cex=.78)
 }
@@ -79,9 +79,9 @@ roots_figure <- function(dat) {
   on.exit(dev.off())
   par(mfrow=c(1,2), mar=c(3.35,4.55,1.95,.55), mgp=c(2.15,.5,0),
       xaxs="i", yaxs="i", las=1, tcl=-.18, col.axis=grey, col.lab=ink, fg=ink)
-  for (j in c("F","O")) {
+  for (j in c("C","O")) {
     z <- dat[dat$regime == j, ]
-    left <- j=="F"
+    left <- j=="C"
     ref <- if(left) .631 else .708
     hue <- if(left) ink else teal
     ticks <- if(left) seq(.610,.630,.005) else seq(.700,.715,.005)
@@ -97,10 +97,10 @@ roots_figure <- function(dat) {
     axis(2,ticks,sprintf("%.3f",ticks),lwd=0,lwd.ticks=1,cex.axis=.9)
     mtext(expression("Mean valuation" ~ mu), side=2, line=3, las=0, col=ink, cex=.92)
     abline(h=ticks,col=rule,lwd=.75)
-    mtext(if(left) "A   Closed weights" else "B   Open weights", side=3,
+    mtext(if(left) "A   Closed weights (C)" else "B   Open weights (O)", side=3,
           line=.55,adj=0,col=ink,font=2)
     lines(X,Y,col=hue,lwd=2.3)
-    # Endpoint equilibria at r and B are vertical rays, clipped to the panel.
+    # Endpoint equilibria at n_all and B are vertical rays, clipped to the panel.
     segments(X[1],Y[1],X[1],yr[2],col=hue,lwd=2.3)
     segments(tail(X,1),tail(Y,1),tail(X,1),yr[1],col=hue,lwd=2.3)
     abline(h=ref,col=rust,lwd=1.3,lty=2)

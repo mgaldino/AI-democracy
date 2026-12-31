@@ -83,25 +83,29 @@ def main():
         raise RuntimeError("Execute sem -O")
     lines = ["# Certificado exato da reversão na economia da Tabela 1", "",
              "B fechado 0,27, B aberto 0,21, h 0,17, c 0,23, e 0,05. "
-             "Margens unitárias e Z uniforme unitário. Taxa de 10% entre compras para as firmas. "
+             "Margens unitárias e Z uniforme unitário. Taxa r de 10% entre compras para as firmas. "
+             r"Para pesos fechados (C) e abertos (O), $n_j^{\mathrm{all}}$ é a participação "
+             r"com exigência obrigatória e $\pi_j^{\mathrm{req}}$ é a frequência de exigências de Washington "
+             "necessária para sustentar a participação prevista. "
+             r"Usamos $M_j=T_j-e+2e\pi_j^{\mathrm{req}}$. "
              "O primeiro termo é produto de polinômios de graus 4, 1 e 3. "
              "O segundo é 2(2+0,10)e(B−n)(B+h−n/2), de grau 2.",
              "", "Cada vetor segue a ordem de t⁰ até t⁸. As entradas são frações exatas."]
     for label, b, lo, hi, mu, sign in [
-        ("F", BF, F(".2003"), F(".2004"), LOW, -1),
+        ("C", BF, F(".2003"), F(".2004"), LOW, -1),
         ("O", BO, F(".1132"), F(".1134"), HIGH, 1),
     ]:
         assert 0 < H < b < 1 and b - H / (1 + RATE) < lo < hi < b and loss(b, b) < C
         assert forced(b, lo) > 0 > forced(b, hi)
         lower = (1 - hi) * loss(b, lo) / C
         upper = (1 - lo) * loss(b, hi) / C
-        if label == "F":
+        if label == "C":
             assert F(".236") < lower < upper < F(".237")
         else:
             assert F(".14") < lower < upper < F(".142")
         lines += ["", f"## {label}", "",
                   f"Resíduo forçado em {lo} e {hi} igual a {forced(b, lo)} e {forced(b, hi)}.",
-                  f"Limites da concessão na raiz entre {lower} e {upper}.",
+                  rf"Limites da concessão em $n_{{\mathrm {label}}}^{{\mathrm{{all}}}}$ entre {lower} e {upper}.",
                   f"Polinômio de sinal {sign} vezes o numerador de M menos {mu}."]
         for x, y, coeff in certify(b, lo, b, mu, sign):
             lines += ["", f"Intervalo [{x}, {y}]", "", "~~~", *map(str, coeff), "~~~"]
@@ -113,7 +117,7 @@ def main():
               "2(0,21−0,2004)−0,237×0,65+0,763×0,18 = 0,00249.",
               "A diferença de concessões sob a regra anterior é inferior a 0,097. "
               "A redução sob discrição supera 0,236.",
-              "Com μ entre 0,635 e 0,65 e C/v entre 0,12 e 0,23, as cinco condições valem."]
+              "Com μ entre 0,635 e 0,65 e K/v entre 0,12 e 0,23, as cinco condições valem."]
     REPORT.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 

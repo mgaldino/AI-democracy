@@ -1,13 +1,13 @@
 # Certificado exato da reversão na economia da Tabela 1
 
-B fechado 0,27, B aberto 0,21, h 0,17, c 0,23, e 0,05. Margens unitárias e Z uniforme unitário. Taxa de 10% entre compras para as firmas. O primeiro termo é produto de polinômios de graus 4, 1 e 3. O segundo é 2(2+0,10)e(B−n)(B+h−n/2), de grau 2.
+B fechado 0,27, B aberto 0,21, h 0,17, c 0,23, e 0,05. Margens unitárias e Z uniforme unitário. Taxa r de 10% entre compras para as firmas. Para pesos fechados (C) e abertos (O), $n_j^{\mathrm{all}}$ é a participação com exigência obrigatória e $\pi_j^{\mathrm{req}}$ é a frequência de exigências de Washington necessária para sustentar a participação prevista. Usamos $M_j=T_j-e+2e\pi_j^{\mathrm{req}}$. O primeiro termo é produto de polinômios de graus 4, 1 e 3. O segundo é 2(2+0,10)e(B−n)(B+h−n/2), de grau 2.
 
 Cada vetor segue a ordem de t⁰ até t⁸. As entradas são frações exatas.
 
-## F
+## C
 
 Resíduo forçado em 2003/10000 e 501/2500 igual a 2358230860361043/68520476557615190000 e -3104596435799/66919886387997500.
-Limites da concessão na raiz entre 27215167609/115000000000 e 6807038403/28750000000.
+Limites da concessão em $n_{\mathrm C}^{\mathrm{all}}$ entre 27215167609/115000000000 e 6807038403/28750000000.
 Polinômio de sinal -1 vezes o numerador de M menos 127/200.
 
 Intervalo [2003/10000, 27/100]
@@ -27,7 +27,7 @@ Intervalo [2003/10000, 27/100]
 ## O
 
 Resíduo forçado em 283/2500 e 567/5000 igual a 1165927338931/20040738576982500 e -147977750512093/1924379303261395000.
-Limites da concessão na raiz entre 2028589563/14375000000 e 4064007087/28750000000.
+Limites da concessão em $n_{\mathrm O}^{\mathrm{all}}$ entre 2028589563/14375000000 e 4064007087/28750000000.
 Polinômio de sinal 1 vezes o numerador de M menos 13/20.
 
 Intervalo [283/2500, 21/100]
@@ -46,4 +46,4 @@ Intervalo [283/2500, 21/100]
 
 Ganho americano estritamente superior a 249/100000, por 2(0,21−0,2004)−0,237×0,65+0,763×0,18 = 0,00249.
 A diferença de concessões sob a regra anterior é inferior a 0,097. A redução sob discrição supera 0,236.
-Com μ entre 0,635 e 0,65 e C/v entre 0,12 e 0,23, as cinco condições valem.
+Com μ entre 0,635 e 0,65 e K/v entre 0,12 e 0,23, as cinco condições valem.
