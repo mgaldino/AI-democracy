@@ -30,6 +30,12 @@ header-includes:
   - \widowpenalty=10000
   - \clubpenalty=10000
   - \raggedbottom
+  - |
+    \AddToHook{env/abstract/before}{%
+      \begin{quote}\small
+      \textbf{Author's note.} The first draft of this paper was written entirely by AI. The author is rewriting the paper from scratch, so successive versions will mix AI and human writing. Over time, the share of text written by AI will decrease and the share written by the author will increase.
+      \end{quote}%
+    }
 abstract: |
   Why would a rival pay to make a leading power's exports more reliable? Firms choose between American and Chinese AI before a US election, and only repeat customers benefit from experience with a supplier. Washington may later condition American service on a concession from the firms' government. Releasing Chinese model weights makes the fallback cheaper, so that government would concede less to keep American service. Some administrations then find the concession too small to justify the sales it puts at risk and stop asking. American service becomes safer, and American suppliers can gain customers. If they gain under every combination of equilibrium forecasts, then at each original market share some administrations must drop demands they would have made. With US prices and margins fixed, I give conditions under which Beijing declines to pay if Washington's demands respond to sales as before, yet pays if Washington reconsiders them. American suppliers then gain customers and both governments prefer release. One release can also have opposite commercial effects across countries.
 ---

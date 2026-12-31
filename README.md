@@ -1,40 +1,21 @@
-# The Prosperity Trap
+# AI Diffusion under the Threat of Economic Coercion
 
-**AI Automation and the Crossed Fragility of Democracies and Autocracies**
+Manoel Galdino (University of São Paulo)
 
-Manoel Galdino (University of São Paulo) and Umberto Mignozzetti (University of California, San Diego)
+> **Author's note.** The first draft of this paper was written entirely by AI. The author is rewriting the paper from scratch, so successive versions will mix AI and human writing. Over time, the share of text written by AI will decrease and the share written by the author will increase.
 
-> **Please do not cite this draft.** The current draft was written by AI solely to help the authors organize their thinking.
+[Paper (PDF)](output/pdf/ia_diffusion.pdf) · [Source](ia_diffusion.Rmd) · [Replication archive](output/ia_diffusion_fontes.zip)
 
-[AI-written draft](paper.Rmd) · [Numerical example](https://github.com/mgaldino/AI-democracy/blob/main/paper.Rmd#L224-L247) · [Main result](https://github.com/mgaldino/AI-democracy/blob/main/paper.Rmd#L314-L337)
+Why would a rival pay to make a leading power's exports more reliable? The paper models firms that choose between American and Chinese AI before a US election, a Washington that may later condition American service on a political concession, and a Beijing that can pay for the release of Chinese model weights.
 
-Suppose AI raises your income today but may cost you your job tomorrow. Would you vote for higher taxes today to insure yourself against that possibility?
+## Reproducing the paper
 
-In our model, when AI initially raises most workers’ incomes, a majority opposes the taxes needed to fund social insurance. By the time job losses generate support for compensation, the legislature can pass a law, but the benefits arrive too late. We call this the **prosperity trap**.
-
-## Why the timing of job losses matters
-
-We compare two paths of automation in a two-period model. We assume that democratic governments learn about job losses through protest, but legislation takes time to implement. In autocracies, the ruling elite relies on a noisy assessment of the economy. Once the elite authorizes compensation, the government can act by decree.
-
-**Table 1. How the two regimes respond under the conditions of Proposition 3.**
-
-| Path of automation | Democracy | Autocracy |
-|---|---|---|
-| Job losses start early and accumulate | Protest prompts legislation while there is still time to compensate workers. | The elite misses the warning signs as the number of displaced workers grows. |
-| Incomes rise before a sudden wave of job losses | Early gains undermine support for insurance. When workers demand compensation, it comes too late. | The shock is large enough for the elite to recognize it and authorize immediate compensation. |
-
-For a range of parameter values, democracy survives the first path and falls under the second. Autocracy exhibits the opposite pattern. We call this reversal **crossed fragility**.
-
-One policy implication follows. If a democracy sets up insurance in advance and benefits start automatically when job losses reach a specified level, workers need not wait for a new law.
-
-## Files and PDF build
-
-[paper.Rmd](paper.Rmd) is the current AI-written draft. [paper_original.pdf](paper_original.pdf) and the [slides](presentation.pdf) describe earlier versions. The [Lean files](formal_proofs/) also correspond to an earlier formulation.
-
-To build the current PDF, install R with the `rmarkdown` package, Pandoc and a LaTeX distribution. From the repository root, run
+With Python 3, R with the `rmarkdown` package, Pandoc and a LaTeX distribution installed, run from the repository root
 
 ```sh
-Rscript --vanilla -e 'rmarkdown::render("paper.Rmd")'
+sh model/reproduzir_ia_duas.sh
 ```
 
-This produces `paper.pdf` using the [bibliography](references.bib) and the plots in [figures/](figures/).
+This recomputes the numerical illustrations, redraws the figures and builds the PDF. See [model/LEIA_IA_DUAS.md](model/LEIA_IA_DUAS.md) for details.
+
+Other folders contain material from an earlier project on automation and political regimes, available in full in the git history.
