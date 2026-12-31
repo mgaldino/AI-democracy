@@ -6,7 +6,7 @@ Cada vetor segue a ordem de t⁰ até t⁸. As entradas são frações exatas.
 
 ## C
 
-Resíduo forçado em 2003/10000 e 501/2500 igual a 2358230860361043/68520476557615190000 e -3104596435799/66919886387997500.
+Resíduo obrigatório em 2003/10000 e 501/2500 igual a 2358230860361043/68520476557615190000 e -3104596435799/66919886387997500.
 Limites da concessão em $n_{\mathrm C}^{\mathrm{all}}$ entre 27215167609/115000000000 e 6807038403/28750000000.
 Polinômio de sinal -1 vezes o numerador de M menos 127/200.
 
@@ -26,7 +26,7 @@ Intervalo [2003/10000, 27/100]
 
 ## O
 
-Resíduo forçado em 283/2500 e 567/5000 igual a 1165927338931/20040738576982500 e -147977750512093/1924379303261395000.
+Resíduo obrigatório em 283/2500 e 567/5000 igual a 1165927338931/20040738576982500 e -147977750512093/1924379303261395000.
 Limites da concessão em $n_{\mathrm O}^{\mathrm{all}}$ entre 2028589563/14375000000 e 4064007087/28750000000.
 Polinômio de sinal 1 vezes o numerador de M menos 13/20.
 
@@ -44,6 +44,10 @@ Intervalo [283/2500, 21/100]
 1298186711043/736000000000000
 ~~~
 
+## Função fechada
+
+T_C crescente em [127/1100, 0,21]. T_C(0,2004) = 24681303442301/42453762500000, inferior a 0,585. A participação obrigatória aberta fica abaixo de 0,1134, menor que a borda inferior 127/1100. Com o Lema 2, a função fechada reproduz a regra anterior.
+
 Ganho americano estritamente superior a 249/100000, por 2(0,21−0,2004)−0,237×0,65+0,763×0,18 = 0,00249.
 A diferença de concessões sob a regra anterior é inferior a 0,097. A redução sob discrição supera 0,236.
-Com μ entre 0,635 e 0,65 e K/v entre 0,12 e 0,23, as cinco condições valem.
+Com μ entre 0,635 e 0,65 e K/v entre 0,12 e 0,23, as seis comparações valem.

@@ -78,6 +78,40 @@ def certify(b, left, right, mu, sign):
     return certify(b, left, mid, mu, sign) + certify(b, mid, right, mu, sign)
 
 
+def closed_schedule():
+    """Appendix A.7: the closed schedule reproduces the prior rule.
+
+    T_C(n) = F(n) - n(1-n/2), with F = c(1-n/2)/((1-n)(B_C+h-n/2)).
+    F'/F = 1/((1-n)(2-n)) + 1/(2(B_C+h)-n). F and F'/F increase with n,
+    so bounds at n = 0.1 show that T_C increases on [0.1, 0.21]. This interval
+    covers the shares between the mandatory open share and the lowest
+    feasible closed share.
+    """
+    start, top, share = F("0.1"), F(".21"), F(".2004")
+    left = BF - H / (1 + RATE)
+    assert start < left < share < top
+
+    def big_f(n):
+        return C * (1 - n / 2) / ((1 - n) * (BF + H - n / 2))
+
+    def log_derivative(n):
+        return 1 / ((1 - n) * (2 - n)) + 1 / (2 * (BF + H) - n)
+
+    assert big_f(start) > F(3, 5) and log_derivative(start) > F(9, 5)
+    # F' > 27/25 > 1 > 1 - n, the derivative of n(1-n/2).
+    assert F(3, 5) * F(9, 5) == F(27, 25) > 1
+    threshold = big_f(share) - share * (1 - share / 2)
+    a = alignment(BF, share)
+    assert threshold == (share - share * share / 2) * (1 - a) / a
+    assert threshold < LOW - E
+    # Mandatory shares: closed below 0.2004, open below the closed schedule's
+    # lowest feasible closed share.
+    assert forced(BF, share) < 0
+    assert forced(BO, F(".1134")) < 0
+    assert F(".1134") < left
+    return left, threshold
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Execute sem -O")
@@ -104,7 +138,7 @@ def main():
         else:
             assert F(".14") < lower < upper < F(".142")
         lines += ["", f"## {label}", "",
-                  f"Resíduo forçado em {lo} e {hi} igual a {forced(b, lo)} e {forced(b, hi)}.",
+                  f"Resíduo obrigatório em {lo} e {hi} igual a {forced(b, lo)} e {forced(b, hi)}.",
                   rf"Limites da concessão em $n_{{\mathrm {label}}}^{{\mathrm{{all}}}}$ entre {lower} e {upper}.",
                   f"Polinômio de sinal {sign} vezes o numerador de M menos {mu}."]
         for x, y, coeff in certify(b, lo, b, mu, sign):
@@ -113,11 +147,18 @@ def main():
     margin = 2 * (BO - F(".2004")) - F(".237") * HIGH + F(".763") * F(".18")
     assert margin == F(".00249")
     assert F(".237") - F(".14") < F(".12") < F(".23") < F(".236")
+    left, threshold = closed_schedule()
+    lines += ["", "## Função fechada",
+              "",
+              f"T_C crescente em [{left}, 0,21]. T_C(0,2004) = {threshold}, "
+              "inferior a 0,585. A participação obrigatória aberta fica abaixo "
+              f"de 0,1134, menor que a borda inferior {left}. Com o Lema 2, "
+              "a função fechada reproduz a regra anterior."]
     lines += ["", f"Ganho americano estritamente superior a {margin}, por "
               "2(0,21−0,2004)−0,237×0,65+0,763×0,18 = 0,00249.",
               "A diferença de concessões sob a regra anterior é inferior a 0,097. "
               "A redução sob discrição supera 0,236.",
-              "Com μ entre 0,635 e 0,65 e K/v entre 0,12 e 0,23, as cinco condições valem."]
+              "Com μ entre 0,635 e 0,65 e K/v entre 0,12 e 0,23, as seis comparações valem."]
     REPORT.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 

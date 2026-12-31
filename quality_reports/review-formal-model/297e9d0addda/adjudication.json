@@ -1,0 +1,1490 @@
+{
+  "schema_version": "1.0",
+  "adjudication_id": "ia_diffusion:297e9d0addda:round1",
+  "source": {
+    "reviewed_artifact": "quality_reports/argument_contracts/ia_diffusion/297e9d0addda/ia_diffusion.Rmd",
+    "sha256": "297e9d0adddaa3754c7c8868661ab595195317b9ec57aedc2fbf08e82a65c242",
+    "artifact_intact": true
+  },
+  "contract": {
+    "required": true,
+    "path": "quality_reports/argument_contracts/ia_diffusion/297e9d0addda/argument_contract.json",
+    "sha256": "62d0027ef0d8ae0aa7d29c5a0c9d56479346c549999583ff55076f62fc6e08a8",
+    "contract_id": "ia_diffusion:297e9d0addda:round1",
+    "artifact_sha256": "297e9d0adddaa3754c7c8868661ab595195317b9ec57aedc2fbf08e82a65c242",
+    "status": "PASS",
+    "stale": false
+  },
+  "review_sources": [
+    {
+      "review_id": "R1",
+      "path": "quality_reports/review-formal-model/297e9d0addda/design.md",
+      "sha256": "a861c611dcd11469cb58cb76ab2461c66a32140a46c8366948864efae0d8a738"
+    },
+    {
+      "review_id": "R2",
+      "path": "quality_reports/review-formal-model/297e9d0addda/technical-writing.md",
+      "sha256": "e6325f99fc5091017d0eeb70c873a9703c23ceef02129af8a117eb742d9ab54d"
+    },
+    {
+      "review_id": "R3",
+      "path": "quality_reports/review-formal-model/297e9d0addda/exposition.md",
+      "sha256": "a21033316dcc351d206be939e439af22b6230a570af646dc2949b24a9297c956"
+    },
+    {
+      "review_id": "R4",
+      "path": "quality_reports/argument_contracts/ia_diffusion/297e9d0addda/section_reads/section_S01_framing.md",
+      "sha256": "60cfbf269f07e8cef0029ba24e9c5e0de06100c34a5df00fc4a29b083787efd5"
+    },
+    {
+      "review_id": "R5",
+      "path": "quality_reports/argument_contracts/ia_diffusion/297e9d0addda/section_reads/section_S05_equilibrium_sets.md",
+      "sha256": "9996f5d69bdd2b415f39e33f00f67e908437774ece35a444ea204429fbac7f2b"
+    }
+  ],
+  "findings": [
+    {
+      "finding_id": "D-01",
+      "source_review": "R1",
+      "quoted_finding": "The commitment problem that makes release valuable to Washington is never stated, and no commitment benchmark is given.",
+      "type": "scope_or_consistency",
+      "severity": "major",
+      "scientific_dimension": "mechanism",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L45",
+        "L202-L206",
+        "L287-L291"
+      ],
+      "defect_evidence": [
+        "L45 says a rival can make American service more reliable 'without any American promise of restraint'. No passage states what Washington would earn from such a promise.",
+        "L287-L291 gives the condition for Washington to prefer release to retention. Binding itself before the first purchase is never compared with either."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "check_editor.py, section B"
+      ],
+      "reasoning": "The algebra is one line. In a complete-deterrence pair release yields (m1+m2)B_O and ordinary service promised in advance with closed weights yields (m1+m2)B_C. The benchmark also states the opposite side of the paper's claim that Washington welcomes release: release is a second best for a government that cannot tie its own hands.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Add the benchmark as a remark after L291 and say in one sentence why the promise is unavailable. Which reason to give is the author's choice."
+    },
+    {
+      "finding_id": "D-02",
+      "source_review": "R1",
+      "quoted_finding": "The baseline contains components the headline does not need, and the exception stage generates most of the paper's side conditions.",
+      "type": "method",
+      "severity": "major",
+      "scientific_dimension": "parsimony",
+      "held_decision": true,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L123-L127",
+        "L143-L156",
+        "L172-L181",
+        "L620",
+        "L661-L669"
+      ],
+      "defect_evidence": [
+        "The construction that proves Proposition 3 sets Z=2 almost surely (L661), so exceptions never occur in it.",
+        "The ratio restriction and the caveats at L172, L210 and L220 exist because exceptions are possible."
+      ],
+      "refuting_evidence": [
+        "The paper's own proof that the converse of Proposition 2 fails already sets Z=2 (L620). Exceptions are not what drives that part.",
+        "Exceptions do carry two results that no simpler version delivers: the funded gain at L583-L585 and the uniquely induced demand at L919. The reviewer concedes both.",
+        "The author decided on 18 December 2026 to keep the possibility of exceptions, with Z as the domestic political cost imposed by advocates of containing China."
+      ],
+      "mechanical_checks": [
+        "check_editor.py, section C"
+      ],
+      "reasoning": "The factual part holds: the headline does not need exceptions, the electoral shock or discounting. The recommendation to remove exceptions from the baseline meets a recorded decision of the author and is not forwarded as a correction. The reviewer also describes the single-pair claim as the failure of Proposition 2's converse; these are two claims in the paper.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "No change to the baseline without the author. A sentence saying which results use exceptions is compatible with the decision taken."
+    },
+    {
+      "finding_id": "D-03",
+      "source_review": "R1",
+      "quoted_finding": "The abstract says \"I identify conditions\" for the reversal. The paper gives a restatement in endogenous alignment levels and an existence result on an unspecified open set.",
+      "type": "overclaim",
+      "severity": "major",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L22",
+        "L276-L281",
+        "L684",
+        "L710-L724",
+        "L921-L923"
+      ],
+      "defect_evidence": [
+        "The abstract says 'I identify conditions'. Proposition 3 asserts that a nonempty relatively open set of primitives exists and does not describe it.",
+        "The displayed condition at L278 is written in expected alignment levels, which are equilibrium objects."
+      ],
+      "refuting_evidence": [
+        "L276-L279 gives an exact condition for Beijing's three choices at given forecasts, L206 the exact condition for Washington's preference, and L287-L291 its form under complete deterrence.",
+        "L921-L923 gives an explicit region in mu and K/v for the five comparisons with the prior rule."
+      ],
+      "mechanical_checks": [
+        "check_editor.py, section D: numerical search over random markets, no formal proof"
+      ],
+      "reasoning": "The word 'conditions' promises more than existence. The proposed characterization follows step by step when I rederive it, and it survives a numerical search. It is proved only for p=1, r=0 and a valuation known in advance, so it is a special case and would not replace Proposition 3 as stated for each finite discount rate.",
+      "proposed_fix_assessment": "needs_design",
+      "disposition": "Either adjust the verb in the abstract or add the special case as a proposition after an independent proof check."
+    },
+    {
+      "finding_id": "D-04",
+      "source_review": "R1",
+      "quoted_finding": "Beijing's payoff omits any distaste for American commercial success, the feature that makes the title question a puzzle.",
+      "type": "scope_or_consistency",
+      "severity": "major",
+      "scientific_dimension": "mechanism",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L127",
+        "L200",
+        "L270"
+      ],
+      "defect_evidence": [
+        "Beijing's payoff contains the cost of alignment and the cost of publication (L127, L200). American sales and profits do not enter, and the text does not say so.",
+        "L270 adds Chinese hosting profits, a different object."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "check_editor.py, section E"
+      ],
+      "reasoning": "The paper is entitled to the omission. The project record of 16 December 2026 lists it among proposed hypotheses, without a decision by the author. What is missing is the statement of the choice, since the title question is puzzling only to a reader who assumes that Beijing dislikes American commercial success.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "State the assumption in one sentence. Reporting the largest tolerated weight on American profits is optional and belongs to the author."
+    },
+    {
+      "finding_id": "D-05",
+      "source_review": "R1",
+      "quoted_finding": "Proposition 2 is presented as telling what sales reveal, but its antecedent is not observable and its conclusion follows by eliminating the only other channel.",
+      "type": "scope_or_consistency",
+      "severity": "major",
+      "scientific_dimension": "inference",
+      "held_decision": true,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L164",
+        "L212-L234",
+        "L440"
+      ],
+      "defect_evidence": [
+        "The section title asks what American sales reveal, while the antecedent of Proposition 2 quantifies over all equilibrium pairs and cannot be read from observed sales (L440)."
+      ],
+      "refuting_evidence": [
+        "The limits are stated in the text: L210, L220 and L440.",
+        "The proof uses that at a common share release weakly raises risk given a demand (L605-L609), which is a property of the model and the source of the substantive message at L222.",
+        "The author approved this order of presentation: results for every pair, then guarantees and possibilities, then simplifications under uniqueness (plan of 14 December 2026)."
+      ],
+      "mechanical_checks": [
+        "Read L599-L622"
+      ],
+      "reasoning": "The title of the section overstates what an observer can learn. The proposition is correct and has content.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Change the section title or add one sentence saying that the test is theoretical. The rank of Proposition 2 is the author's choice."
+    },
+    {
+      "finding_id": "D-06",
+      "source_review": "R1",
+      "quoted_finding": "The regression does not bear on the model and dilutes a one-model paper.",
+      "type": "scope_or_consistency",
+      "severity": "major",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L399-L430"
+      ],
+      "defect_evidence": [
+        "L430 says voting distance 'measures neither beliefs nor mu' and that even a direct measure 'could mask opposite effects'.",
+        "No predicted slope is stated, and the abstract and introduction do not mention the regression."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Text search for the regression in L20-L88"
+      ],
+      "reasoning": "Two independent reviewers reach the same point (D-06 and X-07), and the paper supplies the evidence for it. Whether a descriptive table belongs in the paper is a choice about the paper's identity.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Move Table 4 to an online appendix, or keep it and say what a reader should take from it."
+    },
+    {
+      "finding_id": "D-07",
+      "source_review": "R1",
+      "quoted_finding": "The empirical premise of the question is not documented.",
+      "type": "scope_or_consistency",
+      "severity": "major",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L25-L47",
+        "L127",
+        "L403"
+      ],
+      "defect_evidence": [
+        "The introduction gives no case of Beijing paying for or encouraging a release and no case of Washington conditioning AI access on alignment.",
+        "The model assumes R>0 (L127) and does not discuss release that developers would choose unpaid."
+      ],
+      "refuting_evidence": [
+        "The opening is framed as a supposition and L33 calls the market hypothetical, so the paper does not claim that either event took place."
+      ],
+      "mechanical_checks": [
+        "Text search for cases in L20-L88 and for DeepSeek in the whole file"
+      ],
+      "reasoning": "The paper makes no false claim. A reader still needs a reason to regard the case R>0 as the relevant one. Cases have to be documented by sources, which neither the reviewer nor I supplied.",
+      "proposed_fix_assessment": "needs_design",
+      "disposition": "Search for documented cases, or say openly that both are scenarios, and add a sentence on R<=0."
+    },
+    {
+      "finding_id": "D-08",
+      "source_review": "R1",
+      "quoted_finding": "The flagship economy is disclaimed for the headline comparison, and a second economy is introduced to carry it, although the first already does.",
+      "type": "scope_or_consistency",
+      "severity": "major",
+      "scientific_dimension": "evidence for the headline",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L56",
+        "L272-L285",
+        "L661-L703",
+        "L921"
+      ],
+      "defect_evidence": [
+        "L921: 'It does not test retention under the entire closed schedule.' L56 sends the reader to Proposition 3 for the rule featured in the abstract.",
+        "In Table 1's economy the closed schedule demands alignment for sure at every open share when mu=0.64, so it reproduces the prior rule and all six comparisons hold there."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "check_editor.py, section A (exact) for the demand at every share, section B2 (floating point) for the six comparisons"
+      ],
+      "reasoning": "The manuscript is accurate, since it says the test was not run. The test can be run exactly and is passed. For every mu in [0.635, 0.650] the threshold stays below the lowest valuation at every share an open equilibrium under the schedule can have, because those shares lie below the largest closed share (L581). One limit must accompany the result: over the relevant shares the schedule never varies in this economy, so it does not show a rule that actually reacts to sales. The A.4 market does.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Extend the region at L921 with a written proof and let Figure 1 carry the headline. Keep the A.4 market as the case in which the schedule reacts to sales."
+    },
+    {
+      "finding_id": "D-09",
+      "source_review": "R1",
+      "quoted_finding": "The closed schedule has no institutional interpretation, so the meaning of \"if Washington responds to sales as before\" is unclear.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "interpretation",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L166-L170",
+        "L274-L279"
+      ],
+      "defect_evidence": [
+        "The closed schedule reacts to elections and sales, ignores the new fallback and need not be optimal (L276). No institution or thought experiment is named that would behave so."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [],
+      "reasoning": "The reader needs to know whether the comparison is between two possible worlds or a decomposition of one change.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Say that the schedule is a counterfactual that isolates the change in the decision at a given share, or name an institution."
+    },
+    {
+      "finding_id": "D-10",
+      "source_review": "R1",
+      "quoted_finding": "Whether higher sales discourage demands under a fixed rule is central to the argument and is shown only by examples with opposite signs.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "mechanism",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L181",
+        "L283",
+        "L448"
+      ],
+      "defect_evidence": [
+        "Whether larger sales discourage demands under a fixed rule is shown only by two examples with opposite signs (L283)."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Rederived by hand: with p=1, T_j'(n)=m2[c/(2 l_j(n)^2)-1], with l_j(n)=B_j+h-n/2"
+      ],
+      "reasoning": "The one-line condition is right when exceptions never occur: sales discourage demands exactly when c>2 l_j(n)^2. It does not cover the general case.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Add the condition as a remark, with its scope."
+    },
+    {
+      "finding_id": "D-11",
+      "source_review": "R1",
+      "quoted_finding": "The target of coercion has a payoff function and its welfare is never reported.",
+      "type": "scope_or_consistency",
+      "severity": "minor",
+      "scientific_dimension": "interpretation",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L123",
+        "L202",
+        "L919"
+      ],
+      "defect_evidence": [
+        "The partner has a payoff (L123) and its change upon release is not reported in Table 1 or elsewhere."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "check_editor.py, section E: gain at mu=0.64, loss in the induced-demand economy, undiscounted"
+      ],
+      "reasoning": "The two signs are informative: the partner gains where the demand disappears and loses where release provokes one.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Add a partner column to Table 1 after stating whether buyers' second-date surplus is discounted. The numbers in the report are undiscounted."
+    },
+    {
+      "finding_id": "D-12",
+      "source_review": "R1",
+      "quoted_finding": "The partner government is passive before the first purchase, although each adoption raises national exposure in a way the firm ignores.",
+      "type": "scope_or_consistency",
+      "severity": "minor",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L129-L141"
+      ],
+      "defect_evidence": [
+        "Each adoption raises the loss the partner faces, firms take the aggregate as given (L129), and the partner has no action before the first purchase."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [],
+      "reasoning": "The omission is legitimate and is not explained.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "One sentence justifying a passive partner before adoption is enough."
+    },
+    {
+      "finding_id": "D-13",
+      "source_review": "R1",
+      "quoted_finding": "The generality of the mechanism is conceded in one sentence and never used.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L90",
+        "L444-L452"
+      ],
+      "defect_evidence": [
+        "L90 concedes that any equally cheap independent offer would have the same effect. The conclusion does not return to it."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [],
+      "reasoning": "The point bears on what the paper contributes beyond AI and on what is specific to model weights.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Add a short paragraph in the conclusion."
+    },
+    {
+      "finding_id": "D-14",
+      "source_review": "R1",
+      "quoted_finding": "Two microfoundations add objects that vanish immediately.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "parsimony",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L92",
+        "L127",
+        "L200",
+        "L270",
+        "L635-L639"
+      ],
+      "defect_evidence": [
+        "The eight common units enter no later expression."
+      ],
+      "refuting_evidence": [
+        "The developer, R and phi are used again at L270, for hosting profits and forgone rent that varies with the closed share, and at L635-L639."
+      ],
+      "mechanical_checks": [
+        "Text search for R, phi and tau"
+      ],
+      "reasoning": "The criticism holds for the units and not for the developer. The units were made explicit in answer to an earlier report, so removing them reopens a point the author has settled.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "See T-21."
+    },
+    {
+      "finding_id": "X-01",
+      "source_review": "R3",
+      "quoted_finding": "The step that drives the paper, a higher threshold for demands at a given share after release, is never stated in the main text. The reader gets the first link at L141, the second in words after Proposition 2, and the third only in the appendix.",
+      "type": "exposition",
+      "severity": "major",
+      "scientific_dimension": "mechanism",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L141",
+        "L151-L156",
+        "L170",
+        "L222",
+        "L609",
+        "L622"
+      ],
+      "defect_evidence": [
+        "L170 says the two frequencies 'can differ' at the same share and gives neither direction nor reason.",
+        "The ordering T_O(n)>T_C(n), from which the direction follows, is written only in the appendix (L609, L622)."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "check_editor.py, section E: signs of the effort and threshold comparisons in random markets",
+        "Rederived by hand"
+      ],
+      "reasoning": "L33, L208 and L222 give parts of the step in words. The complete step, a smaller concession at given sales and therefore a higher threshold for demanding, is absent from the body. The proposed Lemma 1 is correct with its side conditions, p(n)>0 and a_O(n)<1.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Add the lemma before Proposition 1. This is the single most useful change in the paper."
+    },
+    {
+      "finding_id": "X-02",
+      "source_review": "R3",
+      "quoted_finding": "The abstract omits the link between a smaller concession and safer service. As written, the sentence suggests the opposite of what L31 says about demands that Washington maintains.",
+      "type": "exposition",
+      "severity": "major",
+      "scientific_dimension": "clarity of the claim",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L22",
+        "L31"
+      ],
+      "defect_evidence": [
+        "L22: service becomes safer 'by reducing what a partner would concede to avert a cutoff'. L31 says a demand Washington maintains 'can become more likely to end in suspension'."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [],
+      "reasoning": "The intermediate step, that Washington stops asking, is missing from the abstract, so the sentence reads as the opposite of L31.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Insert the step. The author writes the sentence."
+    },
+    {
+      "finding_id": "X-03",
+      "source_review": "R3",
+      "quoted_finding": "The main figure illustrates the prior rule, while the abstract and Proposition 3 emphasize the closed schedule. The headline comparison has no figure or table.",
+      "type": "exposition",
+      "severity": "major",
+      "scientific_dimension": "evidence for the headline",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L53-L61",
+        "L283-L285",
+        "L921"
+      ],
+      "defect_evidence": [
+        "Figure 1 shows the prior rule. The abstract and Proposition 3 feature the closed schedule, which has no figure or table."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "check_editor.py, sections A and B2"
+      ],
+      "reasoning": "Same resolution as D-08. The reviewer's warning about the thin margin at 0.21 is right, and the margin does not matter for the result, since equilibrium shares under the schedule stay below the largest closed share.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Relabel the middle row of Figure 1 once the proof in D-08 is written."
+    },
+    {
+      "finding_id": "X-04",
+      "source_review": "R3",
+      "quoted_finding": "The main text uses four numerical economies and switches among them with vague pointers. The parameters of the third appear only in A.4.",
+      "type": "exposition",
+      "severity": "major",
+      "scientific_dimension": "clarity",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L224-L226",
+        "L238",
+        "L272",
+        "L283-L293",
+        "L311-L336",
+        "L397"
+      ],
+      "defect_evidence": [
+        "The body uses four economies and refers to them as 'the earlier example', 'this example' and 'Return to Figure 1'. The parameters of the A.4 market appear only in the appendix."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Text search for example references in the body"
+      ],
+      "reasoning": "Checked against the list of parameters in A.4, A.5 and A.7.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Use Table 1's economy as the thread and name the others."
+    },
+    {
+      "finding_id": "X-05",
+      "source_review": "R3",
+      "quoted_finding": "The introduction relies on terms it has not explained (alignment, administrations, equilibrium forecasts), states its contribution in the ninth paragraph, and places literature between two steps of the argument.",
+      "type": "exposition",
+      "severity": "major",
+      "scientific_dimension": "clarity",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L31-L47"
+      ],
+      "defect_evidence": [
+        "'Alignment' is used at L31 and explained at L123. The first 'I show' is in the ninth paragraph (L41). L39 places the sanctions literature between two steps of the argument."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [],
+      "reasoning": "Each statement can be read off the text.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Useful for the introduction the author is rewriting."
+    },
+    {
+      "finding_id": "X-06",
+      "source_review": "R3",
+      "quoted_finding": "Proposition 4(b)-(c) is a method for locating equilibrium shares. It follows the multi-country extension, takes most of a page to state and has little political content. Table 2 and \"How to check a guarantee\" are similarly mechanical.",
+      "type": "exposition",
+      "severity": "major",
+      "scientific_dimension": "length",
+      "held_decision": true,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L230-L264",
+        "L340-L397"
+      ],
+      "defect_evidence": [
+        "Proposition 4(b)-(c), the alignment function at L385 and the local test at L389-L397 are tools for locating shares and take about two pages of the body."
+      ],
+      "refuting_evidence": [
+        "Proposition 4(a) states a substantive result: higher stakes weakly lower the smallest and the largest share.",
+        "The special case at L397, in which only intermediate stakes let suppliers gain, is political content.",
+        "The author approved an order of presentation that keeps guarantees and possibilities in the body."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The body can lose 4(b)-(c) without losing a claim of the abstract. What remains in the body is the author's choice.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Candidate for the appendix, together with T-02."
+    },
+    {
+      "finding_id": "X-07",
+      "source_review": "R3",
+      "quoted_finding": "The regression is tied to no prediction of the model, and the text says its regressor measures neither relevant quantity. The abstract and introduction do not announce it.",
+      "type": "scope_or_consistency",
+      "severity": "major",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L399-L430"
+      ],
+      "defect_evidence": [
+        "Same passages as D-06."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Same as D-06"
+      ],
+      "reasoning": "Duplicates D-06. Counted once in the priorities.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "See D-06."
+    },
+    {
+      "finding_id": "X-08",
+      "source_review": "R3",
+      "quoted_finding": "The players are never listed and no objective function is displayed in the model section. Setup and solution are mixed, and the order of the solution is not explained.",
+      "type": "exposition",
+      "severity": "major",
+      "scientific_dimension": "presentation of the model",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L90-L162",
+        "L202-L205",
+        "L528"
+      ],
+      "defect_evidence": [
+        "The players are not listed. In the body only Washington's payoff is displayed, on p. 7. The partner's objective is written inline at L528."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Read all displays between L90 and L206"
+      ],
+      "reasoning": "Payoffs are given in words at L123-L127, so nothing is missing for a patient reader. The presentation departs from what readers of formal papers expect.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "List the players and display the payoffs."
+    },
+    {
+      "finding_id": "X-09",
+      "source_review": "R3",
+      "quoted_finding": "The paper leads with the financing puzzle and then spends its first results section on what sales reveal. The relation between the two questions is not explained.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "structure",
+      "held_decision": true,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L22",
+        "L25-L41",
+        "L164-L234",
+        "L281"
+      ],
+      "defect_evidence": [
+        "The paper opens with why Beijing would pay and answers first what sales reveal, without saying how the questions are ordered."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [],
+      "reasoning": "The diagnosis holds. The remedy touches a recorded preference of the author: the centre is how the possibility of coercion changes the relation between technological leadership, market share and power, and Beijing's financing alone would put that mechanism in the background.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "One sentence stating the hierarchy is compatible with either order."
+    },
+    {
+      "finding_id": "X-10",
+      "source_review": "R3",
+      "quoted_finding": "Compressed sentences omit the inference that links them, and several pronouns lack a clear referent. The closing paragraph leaves the direction of change unstated.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "clarity",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L226",
+        "L228",
+        "L268",
+        "L307",
+        "L383",
+        "L395",
+        "L440",
+        "L452"
+      ],
+      "defect_evidence": [
+        "L226 uses 'the entire fall', 'the closed rule' and 'the thresholds' without naming their referents. L452 leaves open whether the demand is dropped, reduced or created."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [],
+      "reasoning": "I had to consult A.5 to recover the inference at L226.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Write out the inference at the cited lines."
+    },
+    {
+      "finding_id": "X-11",
+      "source_review": "R3",
+      "quoted_finding": "Several labels refer to overlapping rules, and \"closed rule\" is used a page before the closed schedule is defined. The American share is also called forecast, base, customer base and adoption.",
+      "type": "scope_or_consistency",
+      "severity": "minor",
+      "scientific_dimension": "terminology",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L166-L170",
+        "L226",
+        "L274-L276",
+        "L831"
+      ],
+      "defect_evidence": [
+        "'The closed rule' is used at L226 and the 'closed schedule' is defined at L274. L831 and L843 use 'unchanged decision rule' and 'the closed decision'."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Text search for the four labels"
+      ],
+      "reasoning": "Four labels for one object that Proposition 3 needs the reader to separate from the prior rule.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Define all rules at L166 and use one label for each."
+    },
+    {
+      "finding_id": "X-12",
+      "source_review": "R3",
+      "quoted_finding": "The notation is heavy, has no summary table and reuses letters.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "notation",
+      "held_decision": true,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L196",
+        "L270",
+        "L297",
+        "L385"
+      ],
+      "defect_evidence": [
+        "R, R_A and R(n_C) are three objects. J counts countries and J_C(n) is alignment."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Text search for the symbols"
+      ],
+      "reasoning": "The collisions exist. The current notation was approved by the author on 31 December 2026; R, R_A and J were not discussed individually in that record.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "A notation table is safe. Renaming symbols needs the author."
+    },
+    {
+      "finding_id": "X-13",
+      "source_review": "R3",
+      "quoted_finding": "The introduction reports a five-row table of payoffs indexed by μ, which is defined on p. 4, with two rows that differ only between 0.631 and 0.64.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "structure",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L49-L86"
+      ],
+      "defect_evidence": [
+        "Table 1 is indexed by mu before mu is defined."
+      ],
+      "refuting_evidence": [
+        "L56 and L82 describe mu in words as Washington's mean valuation of alignment.",
+        "The rows at 0.631 and 0.64 carry a distinct message, stated at L86: suppliers gain while buyers fall."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The two rows are not redundant. Whether the table belongs in the introduction is a matter of taste.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Optional."
+    },
+    {
+      "finding_id": "X-14",
+      "source_review": "R3",
+      "quoted_finding": "Robustness remarks interrupt the main argument, and frequent pointers to the appendix break the reading.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "structure",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L208",
+        "L270",
+        "L293"
+      ],
+      "defect_evidence": [
+        "Three robustness remarks stand inside the main sections, and the body has 24 pointers to the appendix."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Count of 'Appendix' in the body: 24"
+      ],
+      "reasoning": "The remarks are useful scope conditions. Gathering them costs nothing.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "One robustness paragraph."
+    },
+    {
+      "finding_id": "X-15",
+      "source_review": "R3",
+      "quoted_finding": "Literature paragraphs list findings without saying what each implies for this model. The arms-trade citations support no claim in the paper.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "literature",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L39",
+        "L43-L47"
+      ],
+      "defect_evidence": [
+        "The sentences on arms transfers at L43 support no claim of the model."
+      ],
+      "refuting_evidence": [
+        "L39 links the cited findings to the model's sequence of threat, concession and exception, and L45 ends by stating the difference from strategic restraint."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "The criticism holds for L43 and is too broad for L39 and L45.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Cut or connect the two sentences at L43."
+    },
+    {
+      "finding_id": "X-16",
+      "source_review": "R3",
+      "quoted_finding": "Formal statements are set in ordinary text, so it is unclear where they end. Definitions and comments sit inside Proposition 4.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "presentation of results",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L174-L177",
+        "L214-L220",
+        "L299-L303",
+        "L344-L369"
+      ],
+      "defect_evidence": [
+        "Propositions are bold run-in text in roman type with no end mark. Definitions and comments sit inside Proposition 4."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "No theorem environment in the source"
+      ],
+      "reasoning": "Read off the source and the PDF.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Use theorem environments."
+    },
+    {
+      "finding_id": "X-17",
+      "source_review": "R3",
+      "quoted_finding": "The appendix repeats the setup, splits the proof of Proposition 2 between A.3 and A.5, and files computational checks under \"Proofs\". The disclosure that examples came from a search appears only on p. 29.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "presentation of proofs",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L503-L505",
+        "L599-L622",
+        "L831-L845",
+        "L874-L939"
+      ],
+      "defect_evidence": [
+        "L622 defers the remaining claim of Proposition 2 to A.5. The disclosure of the search is at L876 and absent from the note to Table 1 (L82)."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Text search for 'exploratory'"
+      ],
+      "reasoning": "Overlaps T-06. The disclosure in the note to Table 1 is a cheap gain in transparency.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Join the proof and repeat the disclosure in the note."
+    },
+    {
+      "finding_id": "X-18",
+      "source_review": "R3",
+      "quoted_finding": "Small matters of form. Forced page breaks leave blank space and separate the discussion of Figure 3 from the figure. The captions of Tables 1 and 4 touch the top rule. \"I\" alternates with \"we\", \"iff\" appears in prose, and one sentence starts with a symbol.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "form",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L53",
+        "L192",
+        "L295",
+        "L338",
+        "L375",
+        "L65",
+        "L248",
+        "L407",
+        "L886",
+        "L129",
+        "L212",
+        "L342",
+        "L533"
+      ],
+      "defect_evidence": [
+        "Five manual page breaks in the body. Tables 1, 2, 4 and 5 lack the space that Table 3 has after its caption (L314). 'I', 'we' and 'us' alternate. The sentence at L533 starts with a symbol."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Page 3 of the PDF inspected: the caption touches the top rule of Table 1",
+        "Search for newpage and smallskip in the source"
+      ],
+      "reasoning": "Matters of form.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Mechanical corrections."
+    },
+    {
+      "finding_id": "T-01",
+      "source_review": "R2",
+      "quoted_finding": "The general ordering result for common rules carries the paper's central distinction and has no number.",
+      "type": "exposition",
+      "severity": "major",
+      "scientific_dimension": "presentation of results",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L181",
+        "L579-L581",
+        "L585",
+        "L734",
+        "L849"
+      ],
+      "defect_evidence": [
+        "The result that any continuous common rule strictly lowers both extreme shares is stated in a paragraph and used at L585, L734 and L849."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Read L579-L581"
+      ],
+      "reasoning": "It is what makes Proposition 2 informative: a gain in all pairs cannot come from a common rule. It needs no ratio restriction.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Give it a number and place it before Proposition 2."
+    },
+    {
+      "finding_id": "T-02",
+      "source_review": "R2",
+      "quoted_finding": "Proposition 4 packs three claims, two sets of hypotheses, six definitions and several remarks into one statement.",
+      "type": "exposition",
+      "severity": "major",
+      "scientific_dimension": "presentation of results",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L344-L369"
+      ],
+      "defect_evidence": [
+        "The statement contains three claims, a change of hypotheses at L346, six definitions and several remarks. alpha_j is defined there and next used in the body at L385."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Text search for alpha_j"
+      ],
+      "reasoning": "Read off the statement.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Split, or move (b)-(c) to the appendix with X-06."
+    },
+    {
+      "finding_id": "T-03",
+      "source_review": "R2",
+      "quoted_finding": "Own-equilibrium and same-share comparisons are told apart only by whether an argument is printed.",
+      "type": "exposition",
+      "severity": "major",
+      "scientific_dimension": "notation",
+      "held_decision": true,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L162",
+        "L177",
+        "L218",
+        "L395"
+      ],
+      "defect_evidence": [
+        "A suppressed argument is what separates equilibrium values from values at a common share (L162)."
+      ],
+      "refuting_evidence": [
+        "Propositions 1 and 2 are not ambiguous where it matters: Proposition 2 prints the argument (L218) and L395 states the contrast in words with arguments on both sides."
+      ],
+      "mechanical_checks": [
+        "Read L174-L177 and L214-L218"
+      ],
+      "reasoning": "Adjudicated severity: minor. A star on equilibrium values would help and touches a notation the author has just approved.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Optional change of notation."
+    },
+    {
+      "finding_id": "T-04",
+      "source_review": "R2",
+      "quoted_finding": "One concept has several names and one name covers several concepts.",
+      "type": "scope_or_consistency",
+      "severity": "major",
+      "scientific_dimension": "terminology",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L82",
+        "L92",
+        "L166-L170",
+        "L214",
+        "L226",
+        "L228",
+        "L274",
+        "L831",
+        "L843"
+      ],
+      "defect_evidence": [
+        "'Policy' means Beijing's access choice at L82, L92 and L228 and Washington's demands in the title of Proposition 2 (L214). 'Forced' and 'mandatory' alternate."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Counts in the whole file: forced 8 plus one capitalized use at L886, mandatory 9"
+      ],
+      "reasoning": "Same root as X-11. The two meanings of policy meet in the paper's central proposition.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "One word for Beijing's choice and one for Washington's."
+    },
+    {
+      "finding_id": "T-05",
+      "source_review": "R2",
+      "quoted_finding": "Symbols collide, worst of all $R$ (income) and $R_A$ (alignment) in the same payment condition.",
+      "type": "exposition",
+      "severity": "major",
+      "scientific_dimension": "notation",
+      "held_decision": true,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L127",
+        "L196-L200",
+        "L276",
+        "L297",
+        "L385"
+      ],
+      "defect_evidence": [
+        "The payment condition v R_A > K = (1+phi) R puts two unrelated objects under one letter."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Text search for the symbols"
+      ],
+      "reasoning": "Same as X-12. Adjudicated severity: minor, since every symbol is defined.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Renaming R_A is the change with the largest benefit if the author reopens the notation."
+    },
+    {
+      "finding_id": "T-06",
+      "source_review": "R2",
+      "quoted_finding": "The proof of Proposition 2 is split across two appendix sections, with its last claim proved inside the section on Proposition 4.",
+      "type": "exposition",
+      "severity": "major",
+      "scientific_dimension": "presentation of proofs",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L605-L622",
+        "L831-L845"
+      ],
+      "defect_evidence": [
+        "The last claim of Proposition 2 is proved inside the section on Proposition 4. No proof has an end mark."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "L622: 'A.5 proves the remaining claim of Proposition 2'"
+      ],
+      "reasoning": "Read off the text.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "One headed proof for each result."
+    },
+    {
+      "finding_id": "T-07",
+      "source_review": "R2",
+      "quoted_finding": "The step that proves Proposition 3 for every finite discount rate is missing from the outline, follows a remark, and is one dense paragraph.",
+      "type": "exposition",
+      "severity": "major",
+      "scientific_dimension": "presentation of proofs",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L659",
+        "L722-L724"
+      ],
+      "defect_evidence": [
+        "The outline of the proof announces three steps. The extension to every finite discount rate, which the statement claims, is a dense paragraph after an unrelated remark."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Read L659 and L722-L724"
+      ],
+      "reasoning": "The step is present and two readers found no error in it. Its place invites a referee to think it is missing.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Announce the fourth step and split the paragraph."
+    },
+    {
+      "finding_id": "T-08",
+      "source_review": "R2",
+      "quoted_finding": "Players and payoffs are never collected, and the equilibrium concept has no name.",
+      "type": "exposition",
+      "severity": "major",
+      "scientific_dimension": "presentation of the model",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L123-L129",
+        "L203",
+        "L521",
+        "L528"
+      ],
+      "defect_evidence": [
+        "Same as X-08. In addition the equilibrium concept has no name and beliefs after unexpected shares appear only at L521."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Text search for 'perfect' and 'Bayesian'"
+      ],
+      "reasoning": "L129 states the requirements in full, so the concept is defined and unnamed.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Name the concept after checking that the name fits the requirement of a common forecast for each regime."
+    },
+    {
+      "finding_id": "T-09",
+      "source_review": "R2",
+      "quoted_finding": "The ratio restriction, the only assumption beyond regularity behind Proposition 1, has no substantive motivation.",
+      "type": "exposition",
+      "severity": "major",
+      "scientific_dimension": "assumptions",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L172-L174",
+        "L446"
+      ],
+      "defect_evidence": [
+        "The text gives no political reason to expect the probability of an exception to rise at most proportionally with sales."
+      ],
+      "refuting_evidence": [
+        "The elasticity reading the reviewer asks for is in the text in words: 'at most proportionally with sales' (L172, L446)."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "What is missing is a motivation, or the word benchmark, and a line saying that Proposition 2 does without the restriction outside its own statement.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Add the motivation."
+    },
+    {
+      "finding_id": "T-10",
+      "source_review": "R2",
+      "quoted_finding": "The distinction between a move across equilibria and a change of decision has no diagram.",
+      "type": "exposition",
+      "severity": "major",
+      "scientific_dimension": "presentation of results",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L210-L228"
+      ],
+      "defect_evidence": [
+        "The 80/83 example is told in prose, and the body does not report the full equilibrium sets."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "check_editor.py, section E: three shares under each policy"
+      ],
+      "reasoning": "A plot of the induced share against the forecast shows the three crossings at once.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Add the diagram. It can share a figure with the lemma in X-01."
+    },
+    {
+      "finding_id": "T-11",
+      "source_review": "R2",
+      "quoted_finding": "Proposition 3 refers to \"all six comparisons\" without listing them and to an open set without a topology.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "presentation of results",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L281",
+        "L716"
+      ],
+      "defect_evidence": [
+        "'All six comparisons' are not listed. The topology that gives meaning to an open set of probability laws is at L716."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [],
+      "reasoning": "Read off the statement.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "List them and name the topology in a footnote."
+    },
+    {
+      "finding_id": "T-12",
+      "source_review": "R2",
+      "quoted_finding": "Propositions 1 and 2 carry examples and commentary in the statement.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "presentation of results",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L174",
+        "L220"
+      ],
+      "defect_evidence": [
+        "Propositions 1 and 2 contain an example and a comment."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [],
+      "reasoning": "Read off the statements.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Move both to the text."
+    },
+    {
+      "finding_id": "T-13",
+      "source_review": "R2",
+      "quoted_finding": "Figure 3 hides the condition it could show.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "figures",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L377-L381"
+      ],
+      "defect_evidence": [
+        "The two panels use different vertical scales, so the interval of complete deterrence cannot be seen."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Table 5: 0.631386 and 0.699856"
+      ],
+      "reasoning": "Read off the figure and Table 5.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Common axis with the band shaded."
+    },
+    {
+      "finding_id": "T-14",
+      "source_review": "R2",
+      "quoted_finding": "Figure 1 repeats nine numbers with bars whose scales are not given, and omits the benchmark used in the text.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "figures",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L51-L61"
+      ],
+      "defect_evidence": [
+        "The bars carry no scale and the 14.03% benchmark used in the text is absent from the figure."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Page 3 of the PDF inspected"
+      ],
+      "reasoning": "Read off the figure.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Show the decomposition 20.03, 14.03, 21.00."
+    },
+    {
+      "finding_id": "T-15",
+      "source_review": "R2",
+      "quoted_finding": "Assumptions are unnumbered and dispersed, and two terms are used without a definition.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "assumptions",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L129",
+        "L147",
+        "L160",
+        "L276"
+      ],
+      "defect_evidence": [
+        "Continuity on 'the feasible adoption intervals' is assumed at L147 before the interval is introduced at L160. 'Admissible' is not defined."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Text search for 'admissible': L129, L276 and L281 in the body, L659, L716, L718 and L798 in the appendix, none a definition"
+      ],
+      "reasoning": "Read off the text.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Reorder and define."
+    },
+    {
+      "finding_id": "T-16",
+      "source_review": "R2",
+      "quoted_finding": "The numerical economies have no names and their parameters are dispersed.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "clarity",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L82",
+        "L268",
+        "L283",
+        "L397",
+        "L876",
+        "L900"
+      ],
+      "defect_evidence": [
+        "Table 1's parameters are at L876 and L900. L268 cites a threshold of 0.20 without its components."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "0.12/0.60=0.20"
+      ],
+      "reasoning": "Same root as X-04.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "One parameter table with names."
+    },
+    {
+      "finding_id": "T-17",
+      "source_review": "R2",
+      "quoted_finding": "No displayed equation has a number, and cross-references are verbal.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "form",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L133-L160",
+        "L605",
+        "L618",
+        "L849"
+      ],
+      "defect_evidence": [
+        "No display is numbered. L849 refers to 'A.5's inversion assumptions' inside A.5."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "No tag or label in the source"
+      ],
+      "reasoning": "Read off the source.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Number the displays cited again."
+    },
+    {
+      "finding_id": "T-18",
+      "source_review": "R2",
+      "quoted_finding": "\"Guarantee\" is used as a technical term before it is defined.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "terminology",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L181",
+        "L212"
+      ],
+      "defect_evidence": [
+        "'Guarantee' is used at L181 and defined at L212."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [],
+      "reasoning": "Read off the text.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Define it with the equilibrium sets."
+    },
+    {
+      "finding_id": "T-19",
+      "source_review": "R2",
+      "quoted_finding": "The first row of Table 1 shows $-0.1200$ three times for unrelated reasons.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "form",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L73"
+      ],
+      "defect_evidence": [
+        "The first row of Table 1 shows -0.1200 three times. Two entries are 2(0.21-0.27) and the third is the publication cost."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "2(0.21-0.27)=-0.12 and K=1.2 x 0.10=0.12"
+      ],
+      "reasoning": "A coincidence that can mislead.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Explain it in the note. Changing R would alter other entries."
+    },
+    {
+      "finding_id": "T-20",
+      "source_review": "R2",
+      "quoted_finding": "Table 2 mixes outcomes with release imposed and outcomes of the full game.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "form",
+      "held_decision": false,
+      "status": "PARTIAL",
+      "source_locations": [
+        "L244-L266"
+      ],
+      "defect_evidence": [
+        "Table 2 mixes outcomes given release with outcomes that depend on Beijing."
+      ],
+      "refuting_evidence": [
+        "The note to the table says which rows impose release, and L266 gives the test for actual expansion."
+      ],
+      "mechanical_checks": [],
+      "reasoning": "Nothing is wrong or missing. Two panels would read better.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Optional."
+    },
+    {
+      "finding_id": "T-21",
+      "source_review": "R2",
+      "quoted_finding": "The eight common units of work play no role, and A.1 repeats the model almost verbatim.",
+      "type": "exposition",
+      "severity": "minor",
+      "scientific_dimension": "parsimony",
+      "held_decision": true,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L92",
+        "L503-L505"
+      ],
+      "defect_evidence": [
+        "The eight common units enter no later expression, and A.1 repeats the setup."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Text search for the units"
+      ],
+      "reasoning": "The units entered in answer to an earlier report and the author accepted them.",
+      "proposed_fix_assessment": "owner_decision",
+      "disposition": "Trimming A.1 is safe. The units are the author's choice."
+    },
+    {
+      "finding_id": "E-01",
+      "source_review": "R4",
+      "quoted_finding": "The conclusion states the reversal 'with US prices and margins fixed and other Chinese hosting profits set aside' (L450). The abstract (L22) and the introduction (L41) state it without these qualifiers.",
+      "type": "scope_or_consistency",
+      "severity": "minor",
+      "scientific_dimension": "scope",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L22",
+        "L41",
+        "L450"
+      ],
+      "defect_evidence": [
+        "The qualifiers at L450 are absent from L22 and L41."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Text search"
+      ],
+      "reasoning": "L208 and L270 show that both assumptions matter for the sign of the result.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Carry the first qualifier to the introduction."
+    },
+    {
+      "finding_id": "E-02",
+      "source_review": "R5",
+      "quoted_finding": "The exploratory search is disclosed for the examples in Table 5 (L876). The origin of the A.4 construction (L661-L668) and of the induced-demand economy (L919) is not stated.",
+      "type": "artifact",
+      "severity": "minor",
+      "scientific_dimension": "reproducibility",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L661-L668",
+        "L876",
+        "L919"
+      ],
+      "defect_evidence": [
+        "L876 limits the disclosure to Table 5."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Text search for 'exploratory'"
+      ],
+      "reasoning": "The provenance of an existence example does not affect its validity. The disclosure should cover all of them.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "One sentence, after confirming the origin in the project records."
+    },
+    {
+      "finding_id": "E-03",
+      "source_review": "R4",
+      "quoted_finding": "'Suppliers gain' means customers at L22 and L37 and profit at L86.",
+      "type": "scope_or_consistency",
+      "severity": "minor",
+      "scientific_dimension": "terminology",
+      "held_decision": false,
+      "status": "CONFIRMED",
+      "source_locations": [
+        "L22",
+        "L37",
+        "L86"
+      ],
+      "defect_evidence": [
+        "At mu=0.631 suppliers lose customers and earn more, so the two meanings diverge inside Table 1."
+      ],
+      "refuting_evidence": [],
+      "mechanical_checks": [
+        "Table 1, second row: 21.59% to 21.00% and +0.0975"
+      ],
+      "reasoning": "The ambiguity sits in the sentence that previews Proposition 2.",
+      "proposed_fix_assessment": "safe",
+      "disposition": "Write 'gain customers' where customers are meant."
+    }
+  ],
+  "summary": {
+    "total": 56,
+    "confirmed": 45,
+    "partial": 11,
+    "refuted": 0,
+    "unresolved": 0,
+    "held_decisions": 8
+  },
+  "adjudication": {
+    "verdict": "READY_FOR_IMPLEMENTATION",
+    "checked_at": "2026-12-31T10:57:55-03:00",
+    "reasons": [
+      "The artifact and the contract share the hash of the live manuscript.",
+      "Confirmed and partial findings exist and none is unresolved.",
+      "Findings marked owner_decision or needs_design are not forwarded as corrections."
+    ]
+  }
+}

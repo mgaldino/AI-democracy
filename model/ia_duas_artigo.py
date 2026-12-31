@@ -53,6 +53,108 @@ def curve(label, market):
         yield label, f"{float(n):.12f}", f"{float(mu):.12f}"
 
 
+def partner_payoff(market, state, gain):
+    """Firms' undiscounted net earnings on both dates less the cost of alignment.
+
+    ``gain`` is the improvement of the Chinese offer on each date (zero with
+    closed weights, B_C - B_O with open weights). The reference is a Chinese
+    start without experience under closed weights. Uniform Z, m2 = 1.
+    """
+    n, pi, q, a, loss = state[0], state[1], state[2], state[3], state[5]
+    return (2 * gain + n * market.B - n * n / 2 + (1 - n) * market.h
+            + (1 - q) * loss - pi * market.c * a * a / 2)
+
+
+def partner_change(closed_market, open_market, closed_state, open_state):
+    """Open minus closed partner payoff."""
+    gain = closed_market.B - open_market.B
+    return (partner_payoff(open_market, open_state, gain)
+            - partner_payoff(closed_market, closed_state, F(0)))
+
+
+def write_thresholds(main_closed, main_open, main_mu, closed_share, open_share):
+    """Data for the figure of the thresholds T_C(n) and T_O(n).
+
+    Panel A is the main market at ``main_mu``. Panel B is the
+    unchanged-decision market. Columns give the band of values of alignment
+    that the election can produce and the two shares marked in each panel.
+    """
+    # Market construction writes to the report; keep those rows out of it.
+    mark = len(ip.lines)
+    closed_b, open_b = (ip.Market(F(b), F(".80"), F(".3968"), rate=RATE)
+                        for b in (".84", ".83"))
+    mu_b = F(".56")
+    panels = (
+        ("A", main_closed, main_open, main_mu, closed_share, open_share,
+         main_closed.left, F(".235"), main_open.B),
+        ("B", closed_b, open_b, mu_b, F(".80"), F(".83"),
+         F(".775"), closed_b.B, open_b.B),
+    )
+    rows = []
+    for panel, c_m, o_m, mu, n_closed, n_open, start, end_c, end_o in panels:
+        low, high = mu - ip.eps, mu + ip.eps
+        assert c_m.left <= start and o_m.left <= start
+        for regime, market, end in (("C", c_m, end_c), ("O", o_m, end_o)):
+            grid = {start + (end - start) * i / 200 for i in range(201)}
+            grid.update(n for n in (n_closed, n_open) if start <= n <= end)
+            for n in sorted(grid):
+                rows.append([panel, regime, f"{float(n):.12f}",
+                             f"{float(market.T(n)):.12f}",
+                             f"{float(low):.2f}", f"{float(high):.2f}",
+                             f"{float(n_closed):.12f}", f"{float(n_open):.12f}"])
+        if panel == "A":
+            assert c_m.T(n_closed) < low and o_m.T(n_closed) > high
+        else:
+            assert c_m.T(n_closed) < low and o_m.T(n_closed) < low
+            assert c_m.T(n_open) > high and o_m.T(n_open) > high
+    del ip.lines[mark:]
+    write_csv("ia_duas_limiares.csv",
+              ["panel", "regime", "n", "threshold", "band_low", "band_high",
+               "closed_share", "open_share"], rows)
+
+
+def verify_full_sets():
+    """All equilibrium shares of the unchanged-decision market at mu = 0.56."""
+    closed, opened = hc.check(".84", ".83", ".80", ".3968", ".56", rate=RATE)
+    for market, expected in ((closed, (".80", ".8138", ".84")),
+                             (opened, (".7893", ".8205", ".83"))):
+        shares = sorted(state[0] for state in market.eq(F(".56")))
+        assert len(shares) == 3
+        assert all(abs(n - F(x)) < F("0.00005") for n, x in zip(shares, expected))
+        ip.emit("\nParticipações de equilíbrio do mercado de decisões inalteradas | "
+                + ip.fmt(*shares))
+
+
+def verify_closed_form_instance():
+    """Lemma 3 at the schedule market with mu = 0.27 and e = 0.004."""
+    bf, bo, h, c = map(F, (".55", ".52", ".265", ".42375"))
+    mu, e, ratio = F(".27"), F(".004"), F(".40")
+    low_n, high_n = F(".457"), F(".459")
+
+    def alignment(b, n):
+        return n * (b + h - n / 2) / c
+
+    def threshold(b, n):
+        return c / (b + h - n / 2) - n
+
+    def forced(n):
+        q = 1 - alignment(bo, n)
+        return bo - n - h * q / (KAPPA - q)
+
+    assert bf * (bf / 2 + h) < c < 2 * (bo / 2 + h) ** 2
+    assert alignment(bf, F(".5")) == F(2, 3)
+    assert forced(low_n) > 0 > forced(high_n)
+    assert low_n > bf - h / (1 + RATE)
+    assert threshold(bf, low_n) <= mu - e
+    assert mu + e <= threshold(bo, bo)
+    assert F(".5") < bo
+    # alpha_O lies between its values at the two ends of the bracket.
+    assert F(2, 3) - alignment(bo, low_n) < ratio < F(2, 3)
+    assert 2 * (bo - F(".5")) > F(2, 3) * (mu - threshold(bf, F(".5")))
+    ip.emit("\n## Caso em forma fechada\n")
+    ip.emit("Condições do Lema 3 verificadas com μ=0,27 e e=0,004.")
+
+
 def check_envelope(market):
     # J = (2+rate)(B-n)L / [(h+B-n)(c-pL)] on [n_all,B], since p>0 and 0<a<1.
     x = ip.X
@@ -172,7 +274,7 @@ def verify_financing():
 
 
 def verify_counterexample():
-    """Exact witnesses for Appendix A.5, without isolating all roots."""
+    """Exact witnesses for Appendix A.3, without isolating all roots."""
     bf, bo, h, c = map(F, (".84", ".83", ".80", ".3968"))
     mu, e = F(".56"), F(".05")
     rho = 1 / (2*e)
@@ -211,7 +313,7 @@ def verify_counterexample():
     rhs = common*(3*KAPPA-2*q)/(2*KAPPA)
     at_n = common*(1+n0*(KAPPA-q)/(2*KAPPA*h))
     assert lhs == F(".048") < rhs == F(61,420) < at_n
-    ip.emit("\n## Contraexemplo analítico da seção A.5\n")
+    ip.emit("\n## Contraexemplo analítico da seção A.3\n")
     ip.emit("Z uniforme unitário, margem final 1, B em C e O de 0,84 e 0,83, "
             "h=0,80, c=0,3968, μ=0,56, e=0,05. Comparações com frações exatas, "
             "exibição arredondada. As linhas com resíduo não nulo são previsões fora do equilíbrio.\n")
@@ -230,6 +332,7 @@ def main():
         raise RuntimeError("Run without -O")
     assert ip.eps == F(".05") and ip.cost == F(".12") and ip.v == F(".6")
     ip.lines.clear()
+    FIG.mkdir(exist_ok=True)
     ip.emit("# Duas datas | ilustrações sintéticas do artigo\n")
     ip.emit("Executar python3 -B model/ia_duas_artigo.py. Exemplos sintéticos. "
             "Apenas as firmas compradoras descontam o segundo fluxo líquido à taxa r de 10%. "
@@ -256,6 +359,7 @@ def main():
     assert ip.changes(closed, forced)[2] < 0
     fixed_risk = closed[0] - (f.B-o.B)
     assert fixed_risk < closed[0] < opened[0] and forced[0] < fixed_risk
+    write_thresholds(f, o, mu, closed[0], opened[0])
     ip.emit("\n## Comparações em μ=0,64\n")
     ip.emit("| Regra | n | π | q | a | A | perda | valor de condicionar sob a regra | lucro | renda EUA |")
     ip.emit("|"+"---|"*10)
@@ -286,6 +390,14 @@ def main():
             assert ip.D(u[0])*u[2] > ip.eps*u[4]*(KAPPA-u[2])*(3*KAPPA-2*u[2])/KAPPA
         ip.emit(f"- μ {val}, "+r"$\pi_{\mathrm C}$, $\pi_{\mathrm O}$, redução de alinhamento e Δn | "
                 +ip.fmt(u[1],w[1],u[4]-w[4],w[0]-u[0]))
+    ip.emit("\n## Variação do ganho do parceiro\n")
+    for val, expected in ((".35", ".091200"), (".631", ".136325"), (".64", ".144051"),
+                          (".68", ".144051"), (".80", ".104509")):
+        u, = f.eq(F(val))
+        w, = o.eq(F(val))
+        change = partner_change(f, o, u, w)
+        assert abs(change - F(expected)) < F("0.000001")
+        ip.emit(f"- μ {val} | "+ip.fmt(change))
     for mu in (F(".70"), F(".708")):
         u, = f.eq(mu)
         alternatives = o.eq(mu)
@@ -325,15 +437,21 @@ def main():
     u, = fr.eq(F(".60"))
     w, = ore.eq(F(".60"))
     assert u[1]==0 and w[1]==1 and ip.changes(u,w)[2]<0
+    induced = partner_change(fr, ore, u, w)
+    assert abs(induced - F("-.115438")) < F("0.000001")
+    ip.emit("\nVariação do ganho do parceiro na exigência induzida | "+ip.fmt(induced))
+    verify_full_sets()
+    verify_closed_form_instance()
     verify_exceptions()
     verify_financing()
     verify_counterexample()
     curves = [*curve("C",f), *curve("O",o)]
     REPORT.parent.mkdir(exist_ok=True)
-    FIG.mkdir(exist_ok=True)
     write_csv("ia_duas_curvas.csv", ["regime","n","mu"], curves)
-    write_csv("ia_duas_reacao.csv", ["rule","share","risk","alignment"],
-              [(name,float(s[0]),float(s[2]),float(s[4])) for name,s in scenarios])
+    reaction = [(name,float(s[0]),float(s[2]),float(s[4])) for name,s in scenarios]
+    # Benchmark: release with risk held at its closed-weights level.
+    reaction.insert(1, ("FixedRisk", float(fixed_risk), float(closed[2]), "NA"))
+    write_csv("ia_duas_reacao.csv", ["rule","share","risk","alignment"], reaction)
     ip.emit("\nVerificações das ilustrações e exportação para as figuras concluídas.")
     REPORT.write_text("\n".join(map(article_labels, ip.lines))+"\n", encoding="utf-8")
 

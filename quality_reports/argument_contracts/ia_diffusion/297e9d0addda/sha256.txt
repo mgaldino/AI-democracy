@@ -1,0 +1,2 @@
+297e9d0adddaa3754c7c8868661ab595195317b9ec57aedc2fbf08e82a65c242  ia_diffusion.Rmd
+33717801f5ea466bfebefcac1d8d3af70a13b363c574e7b5c9bce7088cb741fe  ia_diffusion.pdf

@@ -1,0 +1,85 @@
+{
+ "schema_version": "1.0",
+ "contract_id": "ia_diffusion:297e9d0addda:round1",
+ "profile": "formal",
+ "source": {
+  "reviewed_artifact": "ia_diffusion.Rmd",
+  "sha256": "297e9d0adddaa3754c7c8868661ab595195317b9ec57aedc2fbf08e82a65c242",
+  "git_tag": "ia-diffusion-v2.1",
+  "pdf": {"path": "ia_diffusion.pdf", "sha256": "33717801f5ea466bfebefcac1d8d3af70a13b363c574e7b5c9bce7088cb741fe"},
+  "editable_sources": [{"path": "ia_diffusion.Rmd", "sha256": "297e9d0adddaa3754c7c8868661ab595195317b9ec57aedc2fbf08e82a65c242"}]
+ },
+ "document": {"title": "AI Diffusion under the Threat of Economic Coercion", "language": "en", "format": "Rmd and PDF", "word_count": 14646, "page_count": 30, "substantive_sections": 6},
+ "section_map": [
+  {"section_id": "S01", "title": "Abstract, introduction, conclusion", "locator": "L21-86, L442-452; pp. 1-3, 14", "reader_id": "reader-S01-S06", "function": "question, contribution, headline example", "claims": ["C01", "C03", "C04", "C06"], "evidence": ["Figure 1", "Table 1"], "non_claims": ["A rise in American sales does not by itself show that Washington changed its decision at the original share (L35)", "Numbers are hypothetical (L33, L49)"], "ambiguities": ["L452 'a different American demand' does not state the direction of the change", "L47 'on the very task it could perform' does not say how this relates to the ninth unit only American AI covers (L92)"]},
+  {"section_id": "S02", "title": "The model, A.1", "locator": "L88-162, L501-545; pp. 3-5, 16-17", "reader_id": "reader-S02", "function": "primitives, timing, equilibrium", "claims": ["C02"], "evidence": ["Figure 2", "A.1 derivation"], "non_claims": ["No selection among forecasts and no probabilities over them (L129, L545)"], "ambiguities": []},
+  {"section_id": "S03", "title": "What do American sales reveal, A.2, A.3", "locator": "L164-234, L547-639, L831-845; pp. 6-8, 17-21, 27", "reader_id": "reader-S03", "function": "necessity of fewer demands, inference from expansion", "claims": ["C02", "C03", "C04", "C05"], "evidence": ["Propositions 1 and 2", "A.2 funded example", "A.5 80%/83% example"], "non_claims": ["Fewer demands do not suffice for expansion (L373, L577)", "A gain in one pair does not reveal a change of decision at a fixed share (L210, L220)"], "ambiguities": []},
+  {"section_id": "S04", "title": "When does Beijing pay, A.4", "locator": "L236-336, L641-770; pp. 8-11, 21-25", "reader_id": "reader-S04", "function": "financing, response rules, one release in several countries", "claims": ["C06", "C07"], "evidence": ["Tables 2 and 3", "Proposition 3", "Corollary 1", "A.4 construction"], "non_claims": ["No claim of genericity or prevalence (L876)", "Figure 1's region does not test the closed schedule (L921)"], "ambiguities": []},
+  {"section_id": "S05", "title": "Which market shares, A.5, A.7", "locator": "L340-397, L774-851, L874-939; pp. 11-13, 25-30", "reader_id": "reader-S05", "function": "equilibrium sets and verification of illustrations", "claims": ["C08"], "evidence": ["Figure 3", "Table 5", "Proposition 4"], "non_claims": ["No order between arbitrary shares at different means (L344)"], "ambiguities": ["L876 states the exploratory search for Table 5's examples only. The origin of the induced-demand economy (L919) and the A.4 construction (L661-668) is not stated"]},
+  {"section_id": "S06", "title": "Country data, A.6", "locator": "L399-440, L855-870; pp. 13-14, 28", "reader_id": "reader-S01-S06", "function": "descriptive association, measurement and designs", "claims": ["C09", "C10"], "evidence": ["Table 4", "A.6"], "non_claims": ["The association does not identify the mechanism (L430)", "Voting distance measures neither beliefs nor mu (L430)"], "ambiguities": ["L403, L426-430: no sentence says what slope the model predicts or whether Table 4 is suggestive evidence or a demonstration of limits", "L430 'existing restrictions' is unspecified", "L434-436, L857-859: which access regime generates the common risk q in the experiment", "L440 'variation in access': Chinese access regime or access to American service"]}
+ ],
+ "synthesis": {
+  "thesis": "A rival may pay to release its model weights because a cheaper fallback lowers the concession a partner would make to avert a US cutoff. When Washington then finds the demand not worth the American sales it risks, American service becomes safer, American suppliers can gain customers, and both governments can prefer release.",
+  "research_question": "Why would a rival pay to make a leading power's exports more reliable, and what does a rise in American sales reveal about Washington's demands?",
+  "contribution": "Separates two sources of a gain in American customers after release: a move between equilibria under an unchanged rule for demands, and a change in Washington's decision at a given level of sales. Shows that guaranteed expansion requires the second at every closed equilibrium share, and that allowing it can reverse Beijing's decision to finance release.",
+  "claim_type": "theoretical: necessity results (Propositions 1 and 2), existence on an open set (Proposition 3), characterization (Proposition 4), possibility illustrations and a descriptive association",
+  "core_claims": [
+   {"claim_id": "C01", "text": "A buyer may start with the American supplier even if certain of a later cutoff, because the first service is delivered and only the experience with the Chinese supplier is forgone.", "strength": "derived, for firms with g>h/(1+r)"},
+   {"claim_id": "C02", "text": "Under the ratio restriction on exceptions, at any constant demand probability release lowers the American share. Under discretion, for any pair of equilibrium shares, n_O>=n_C implies a lower demand frequency at n_O than at n_C.", "strength": "necessity, conditional on (1-p)/n nonincreasing"},
+   {"claim_id": "C03", "text": "If expansion is guaranteed (every pair in E_C x E_O, release imposed, fixed mu), then at every closed equilibrium share the open demand frequency is strictly lower than the closed one at that same share.", "strength": "necessity, no ratio restriction. The converse fails"},
+   {"claim_id": "C04", "text": "A gain in a single pair can occur with no change in any administration's decision at either customer base. This requires multiple equilibria under both policies. A continuous common rule can permit such a gain but never guarantee it.", "strength": "possibility by example plus general exclusion of a guarantee"},
+   {"claim_id": "C05", "text": "Expansion requires q_C>(2+r)d/(h+d) and is impossible if h<=(1+r)d. At fixed US prices and margins expansion raises supplier profit. Beijing pays exactly when v R_A>K=(1+phi)R.", "strength": "derived"},
+   {"claim_id": "C06", "text": "For each finite buyer discount rate there is a nonempty relatively open set of the other primitives on which Beijing retains under both the prior rule and the closed schedule and pays under discretion, with a higher American share, lower expected alignment and Washington better off before the election, for every admissible combination of continuations sharing the same closed equilibrium.", "strength": "existence"},
+   {"claim_id": "C07", "text": "One release can raise the American share in one country and lower it in another even if only mu_i differs. Guaranteed worldwide expansion given release is equivalent to a comparison of weighted extreme shares.", "strength": "possibility and exact test, additive payoffs and separable national decisions"},
+   {"claim_id": "C08", "text": "Raising mu weakly lowers the smallest and largest share in each regime (a). Under extra assumptions the threshold-mean curve M_j finds every equilibrium share (b) and gives exact conditions for complete deterrence (c).", "strength": "(a) standing model only. (b), (c) unique share under mandatory demands, p>0, 0<a_j<1, G strictly increasing on [-e,e], mu>=e"},
+   {"claim_id": "C09", "text": "Countries farther from the United States in UN voting were more likely to record a moderate or large rise in Chinese providers' traffic share in RAND data (23.1 points per SD). Microsoft estimates are imprecise.", "strength": "descriptive association"},
+   {"claim_id": "C10", "text": "Randomized early help with the local model lowers the treated group's first American purchases by d relative to late recipients under the listed conditions, and does not identify the effect of public release.", "strength": "derived design result"}
+  ],
+  "evidence_map": [
+   {"claim_id": "C01", "source_locator": "L25-27, L131-133, L509-511", "evidence": "Adoption cutoff g=h f_r(q)", "scope": "h<B_O, first service delivered before any cutoff"},
+   {"claim_id": "C02", "source_locator": "L174-177, L556-577", "evidence": "Proof by monotone required and actual probabilities of uninterrupted service", "scope": "Ratio restriction. A.2 gives a counterexample outside it (L583-585)"},
+   {"claim_id": "C03", "source_locator": "L212-220, L605-622", "evidence": "Comparison of residuals S_O and S_C at a closed root", "scope": "Release imposed in every pair. Fixed mu"},
+   {"claim_id": "C04", "source_locator": "L181, L220-228, L579-581, L611-618, L831-845", "evidence": "80%/83% example and ordering of extrema", "scope": "Single pair. No selection"},
+   {"claim_id": "C05", "source_locator": "L183-206, L587-597, L624-639", "evidence": "Direct algebra", "scope": "Fixed US prices and margins, other hosting profits omitted in the baseline"},
+   {"claim_id": "C06", "source_locator": "L274-285, L643-724", "evidence": "Construction at r=0.10, compactness argument, family for any finite r", "scope": "Set may differ by r. Figure 1 and Table 3 illustrate discretion against the prior rule only (L921)"},
+   {"claim_id": "C07", "source_locator": "L297-309, L726-745, Table 3", "evidence": "Separability and two-country constructions", "scope": "Unrestricted country decisions, no common constraint on exceptions"},
+   {"claim_id": "C08", "source_locator": "L344-369, L776-790", "evidence": "Monotone residual and inversion", "scope": "Hypotheses at L346 apply to (b) and (c) only"},
+   {"claim_id": "C09", "source_locator": "L403-430, Table 4", "evidence": "Linear probability models, HC3", "scope": "Existing restrictions alone could explain the pattern. Excluding Russia and Belarus the interval includes zero"},
+   {"claim_id": "C10", "source_locator": "L434-438, L857-868", "evidence": "Subtraction of thresholds at a common risk", "scope": "Perfect delivery, common r, q and h, uniform types, interior thresholds"}
+  ],
+  "scope_conditions": ["0<h<B_O<B_C<1", "US prices and margins fixed across regimes", "Other Chinese hosting profits omitted in the baseline, sensitivity at L270 and L635-639", "Two purchases, one election between them", "Only buyers discount", "American technology unchanged, training complete", "Examples illustrate possibilities and say nothing about prevalence (L876)"],
+  "non_claims": ["No claim that the reversal is generic, common or empirically prevalent", "No equilibrium selection and no probabilities over equilibrium pairs", "Fewer demands are necessary and not sufficient for expansion", "A single gain does not reveal a change of decision at fixed sales", "Imposed rules need not be optimal after release", "Figure 1 and Table 3 do not test the closed schedule", "The country association does not identify the mechanism", "No optimal pricing response by American suppliers is derived", "No statement on the partner government's preference over release was found", "Washington has no veto over release"],
+  "terminology": [
+   {"preferred": "expansion (more initial American customers)", "avoid": ["higher supplier profit", "higher Washington payoff"], "reason": "The three can move in different directions (Table 1)"},
+   {"preferred": "guaranteed / possible", "avoid": ["likely", "typical"], "reason": "Quantifiers over equilibrium pairs, with no probabilities"},
+   {"preferred": "prior rule / closed schedule (a common rule) / discretion", "avoid": ["old policy"], "reason": "The prior rule fixes decisions at n_C. The closed schedule lets them vary with share"},
+   {"preferred": "influence = expected additional alignment A_j", "avoid": ["overall US power"], "reason": "Defined at L194"},
+   {"preferred": "q (risk taken as given), Q_j (cutoff risk given a demand), q_j (unconditional risk)", "avoid": ["risk without an index"], "reason": "Release weakly raises Q at a common share while q can fall"}
+  ],
+  "ambiguities": [],
+  "profile_fields": {
+   "players": ["Beijing", "Chinese developer", "unit mass of firms with private type x uniform on [0,1]", "Washington", "partner government"],
+   "timing": ["1 Beijing offers tau, developer accepts or refuses", "2 first purchase, delivery, share n public", "3 election reveals beta", "4 Washington chooses ordinary service or certification", "5 partner chooses alignment a, certification follows", "6 only after failure Washington learns Z and grants an exception or suspends", "7 second purchase"],
+   "information": ["x private", "beta public after the election", "Z learned only after failure", "payment reveals no private information"],
+   "actions_strategies": ["tau", "accept or refuse", "supplier at each date", "demand or ordinary service", "a in [0,1]", "exception or suspension"],
+   "equilibrium_concept": "Described without a standard name: sequentially optimal actions after every public history, correct forecasts by atomistic firms, the same adoption forecast within each access regime, stated tie rules (L129), composition after unexpected shares in A.1 (L521). All admissible forecasts compared, none selected.",
+   "assumptions": ["A cutoff erases the return to repeating the American supplier and leaves delivered work untouched", "Switching free, experience supplier-specific, gain h", "Effort cost ca^2/2, failure with probability 1-a", "p continuous on feasible intervals", "Independence of beta, Z and types", "Release changes one primitive, B_j"],
+   "propositions": ["Proposition 1 (ratio restriction)", "Proposition 2 (no ratio restriction)", "Proposition 3 (existence for each finite r)", "Corollary 1", "Proposition 4(a), (b), (c)"],
+   "mechanisms": ["Cheaper fallback lowers the partner's loss at a given base, hence its concession", "A smaller concession raises Washington's threshold for a demand", "Fewer demands lower cutoff risk and raise first American purchases", "Beijing pays to avert the concession"],
+   "comparative_statics": ["Share weakly falls in constant demand probability and rises in B (Proposition 1)", "Extreme shares weakly fall in mu (Proposition 4a)", "At fixed risks a higher r lowers the value of a given risk reduction (L190, L591)", "Lower m_2 at a fixed share weakly lowers the threshold for a demand (L208, L595)"]
+  },
+  "not_applicable": {}
+ },
+ "reconciliation": {
+  "questions": ["Does the abstract's reversal concern the prior rule or the closed schedule?", "Does Figure 1 illustrate the headline reversal?", "Does 'suppliers gain' mean customers or profit?", "Is 85.52% confirmed?", "Do the textual ambiguities listed in the section map change any formal claim?", "Is the abstract's last joint-gain sentence universal?"],
+  "responses": ["The closed schedule. 'Responds to sales as before' (L22, L41, L450) is L274. Proposition 3 covers both rules.", "Only its prior-rule half. L56 and L921 say so. The closed-schedule illustration is the A.4 market, summarized at L283-285.", "Customers at L22 and L37. Profit at L86 and in Table 1.", "Yes. The S05 reader recomputed it from A.7.", "No. Either reading of each leaves the propositions and stated limits unchanged. They are recorded as wording and may be raised as exposition.", "It is supported by Proposition 3 as an existence result on the conditions the abstract mentions. Table 1 shows markets where Beijing pays and Washington loses."],
+  "unresolved": []
+ },
+ "gate": {
+  "status": "PASS",
+  "round": 1,
+  "checked_at": "2026-12-31T10:28:55-03:00",
+  "checks": {"coverage": true, "anchors": true, "scope": true, "nonclaims": true, "preferred_specification": true, "ambiguities": true, "source_hash": true},
+  "reasons": ["Five independent section readers covered all six substantive sections in full", "Readers rederived the displayed formulas and followed every proof step by hand. None failed", "Preferred specification is not applicable in the statistical sense. The baseline is constant K, fixed margins and discretion", "Remaining ambiguities concern wording and do not alter a formal claim", "PASS records interpretive fidelity. It does not certify the proofs"]
+ }
+}

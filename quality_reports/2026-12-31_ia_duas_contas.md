@@ -75,6 +75,14 @@ Variações de Washington com e sem primeira margem, seguidas do valor da opçã
 - μ .68, $\pi_{\mathrm C}$, $\pi_{\mathrm O}$, redução de alinhamento e Δn | 1.00000000 | 0.00000000 | 0.23670611 | 0.00965741
 - μ .80, $\pi_{\mathrm C}$, $\pi_{\mathrm O}$, redução de alinhamento e Δn | 1.00000000 | 1.00000000 | 0.09548011 | -0.08705643
 
+## Variação do ganho do parceiro
+
+- μ .35 | 0.09120000
+- μ .631 | 0.13632505
+- μ .64 | 0.14405114
+- μ .68 | 0.14405114
+- μ .80 | 0.10450924
+
 ## Efeitos possíveis em μ=0.7
 
 | $n_{\mathrm O}$ | redução de alinhamento | Δn | ΔU | ganho líquido de Pequim |
@@ -144,6 +152,39 @@ $T_{\mathrm C}(n_{\mathrm C}^{\mathrm{all}})$, $T_{\mathrm O}(n_{\mathrm O}^{\ma
 
 0.55892700 | 0.51876526 | 0.70192297 | 0.64575105
 
+Variação do ganho do parceiro na exigência induzida | -0.11543755
+
+## B fechado 0.84, B aberto 0.83, h 0.8, c 0.3968
+
+| B | h | c | $n_j^{\mathrm{all}}$ | $\mu_j^{\mathrm{all}}$ | $\mu_j^{\mathrm{none}}$ | mínimo M | máximo M | críticos (n, M) |
+|---|---|---|---|---|---|---|---|---|
+| 0.84000000 | 0.80000000 | 0.39680000 | 0.80000000 | 0.53000000 | 0.64181639 | 0.53000000 | 0.64181639 | nenhum |
+| 0.83000000 | 0.80000000 | 0.39680000 | 0.78932434 | 0.49512342 | 0.58828442 | 0.49512342 | 0.58828442 | nenhum |
+
+| μ | $n_{\mathrm C}$ | $n_{\mathrm O}$ | $q_{\mathrm C}$ | $q_{\mathrm O}$ | $A_{\mathrm C}$ | $A_{\mathrm O}$ | perda C | perda O | ΔΠ | ΔU | ganho líquido de Pequim |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0.56000000 | 0.80000000 | 0.78932434 | 0.10000000 | 0.10160742 | 0.50000000 | 0.51770688 | 0.99200000 | 0.97508222 | -0.02155253 | -0.00187892 | -0.13062413 |
+| 0.56000000 | 0.80000000 | 0.82049367 | 0.10000000 | 0.02466107 | 0.50000000 | 0.11365773 | 0.99200000 | 1.00079975 | 0.10075309 | 0.00241398 | 0.11180536 |
+| 0.56000000 | 0.80000000 | 0.83000000 | 0.10000000 | 0.00000000 | 0.50000000 | 0.00000000 | 0.99200000 | 1.00845000 | 0.14000000 | 0.02000000 | 0.18000000 |
+| 0.56000000 | 0.81383055 | 0.78932434 | 0.06651885 | 0.10160742 | 0.31791013 | 0.51770688 | 1.00352202 | 0.97508222 | -0.07507856 | -0.00027287 | -0.23987805 |
+| 0.56000000 | 0.81383055 | 0.82049367 | 0.06651885 | 0.02466107 | 0.31791013 | 0.11365773 | 1.00352202 | 1.00079975 | 0.04722707 | 0.00402003 | 0.00255144 |
+| 0.56000000 | 0.81383055 | 0.83000000 | 0.06651885 | 0.00000000 | 0.31791013 | 0.00000000 | 1.00352202 | 1.00845000 | 0.08647397 | 0.02160605 | 0.07074608 |
+| 0.56000000 | 0.84000000 | 0.78932434 | 0.00000000 | 0.10160742 | 0.00000000 | 0.51770688 | 1.02480000 | 0.97508222 | -0.18155253 | -0.04187892 | -0.43062413 |
+| 0.56000000 | 0.84000000 | 0.82049367 | 0.00000000 | 0.02466107 | 0.00000000 | 0.11365773 | 1.02480000 | 1.00079975 | -0.05924691 | -0.03758602 | -0.18819464 |
+| 0.56000000 | 0.84000000 | 0.83000000 | 0.00000000 | 0.00000000 | 0.00000000 | 0.00000000 | 1.02480000 | 1.00845000 | -0.02000000 | -0.02000000 | -0.12000000 |
+
+$T_{\mathrm C}(n_{\mathrm C}^{\mathrm{all}})$, $T_{\mathrm O}(n_{\mathrm O}^{\mathrm{all}})$, $T_{\mathrm C}(B_{\mathrm C})$, $T_{\mathrm O}(B_{\mathrm O})$.
+
+0.48000000 | 0.44512342 | 0.69181639 | 0.63828442
+
+Participações de equilíbrio do mercado de decisões inalteradas | 0.80000000 | 0.81383055 | 0.84000000
+
+Participações de equilíbrio do mercado de decisões inalteradas | 0.78932434 | 0.82049367 | 0.83000000
+
+## Caso em forma fechada
+
+Condições do Lema 3 verificadas com μ=0,27 e e=0,004.
+
 ## A.2. Expansão financiada por exceções
 
 B fechado 0,32, B aberto 0,30, h=0,20, c=v=1 e K=0,02. Z uniforme em [0,20, 0,22] com probabilidade 0,70 e unitário no restante. β uniforme em [25, 26]. Em cada linha, pontas do intervalo e resíduos.
@@ -165,7 +206,7 @@ Z=2, margens unitárias, h=0,265, c=0,42375, β uniforme de 0,26 a 0,28. B fecha
 
 Com K/v=0,40 as duas restrições preservam a exclusividade. Com K/v=0,09 só a regra anterior garante retenção.
 
-## Contraexemplo analítico da seção A.5
+## Contraexemplo analítico da seção A.3
 
 Z uniforme unitário, margem final 1, B em C e O de 0,84 e 0,83, h=0,80, c=0,3968, μ=0,56, e=0,05. Comparações com frações exatas, exibição arredondada. As linhas com resíduo não nulo são previsões fora do equilíbrio.
 
